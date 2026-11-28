@@ -12,6 +12,9 @@
   "u20:2026-11-27": {
    "at": "2026-11-28T18:13:59.087588+00:00",
    "status": "credited"
+  },
+  "u7:2026-11-27": {
+   "status": "identity_check"
   }
  },
  "variable": "xp_paie",
