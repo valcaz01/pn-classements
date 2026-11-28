@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T14:33:55+00:00",
+ "updated": "2026-11-28T14:36:32+00:00",
  "week_start": "2026-11-23",
  "xp": {
   "total": [
@@ -161,7 +161,7 @@
    },
    {
     "name": "LesdixGaga",
-    "value": 11
+    "value": 12
    },
    {
     "name": "marinadrk",
@@ -330,15 +330,15 @@
     "value": 10
    },
    {
+    "name": "LesdixGaga",
+    "value": 10
+   },
+   {
     "name": "toutoune-09",
     "value": 10
    },
    {
     "name": ".:Krustiz:.",
-    "value": 9
-   },
-   {
-    "name": "LesdixGaga",
     "value": 9
    },
    {
@@ -415,7 +415,7 @@
    },
    {
     "name": "Padre",
-    "value": 2646
+    "value": 2649
    },
    {
     "name": "BiBiCHarBo",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Padre",
-    "value": 2518
+    "value": 2521
    },
    {
     "name": "apo4020",
