@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T15:18:24+00:00",
+ "updated": "2026-11-28T15:20:53+00:00",
  "week_start": "2026-11-23",
  "xp": {
   "total": [
@@ -49,7 +49,7 @@
    },
    {
     "name": "Astreu",
-    "value": 42
+    "value": 43
    },
    {
     "name": "tiff34",
@@ -116,16 +116,16 @@
     "value": 21
    },
    {
+    "name": "girly12",
+    "value": 20
+   },
+   {
     "name": "Padre",
     "value": 20
    },
    {
     "name": "dadou07",
     "value": 19
-   },
-   {
-    "name": "girly12",
-    "value": 18
    },
    {
     "name": "irysse",
@@ -262,15 +262,15 @@
     "value": 20
    },
    {
+    "name": "girly12",
+    "value": 20
+   },
+   {
     "name": "Mi,hermano",
     "value": 20
    },
    {
     "name": "flo578",
-    "value": 18
-   },
-   {
-    "name": "girly12",
     "value": 18
    },
    {
@@ -310,12 +310,12 @@
     "value": 14
    },
    {
-    "name": "Proxymore",
+    "name": "Astreu",
     "value": 13
    },
    {
-    "name": "Astreu",
-    "value": 12
+    "name": "Proxymore",
+    "value": 13
    },
    {
     "name": "Bestsabrina77",
@@ -411,11 +411,11 @@
   "total": [
    {
     "name": "habbo-160-3",
-    "value": 2920
+    "value": 2922
    },
    {
     "name": "Padre",
-    "value": 2686
+    "value": 2688
    },
    {
     "name": "BiBiCHarBo",
@@ -613,11 +613,11 @@
   "week": [
    {
     "name": "Padre",
-    "value": 2558
+    "value": 2560
    },
    {
     "name": "habbo-160-3",
-    "value": 1039
+    "value": 1041
    },
    {
     "name": "apo4020",
@@ -781,7 +781,7 @@
    },
    {
     "name": "leMr.IVAR",
-    "value": 69
+    "value": 71
    },
    {
     "name": "Lord_Fullbody",
