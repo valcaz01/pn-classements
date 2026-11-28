@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T18:11:07+00:00",
+ "updated": "2026-11-28T18:15:02+00:00",
  "week_start": "2026-11-23",
  "xp": {
   "total": [
@@ -415,7 +415,7 @@
    },
    {
     "name": "Padre",
-    "value": 2823
+    "value": 2826
    },
    {
     "name": "BiBiCHarBo",
@@ -459,7 +459,7 @@
    },
    {
     "name": "Mr.Dino",
-    "value": 898
+    "value": 899
    },
    {
     "name": "tiff34",
@@ -495,7 +495,7 @@
    },
    {
     "name": "habbo22t",
-    "value": 661
+    "value": 665
    },
    {
     "name": "charlie-XCX123",
@@ -534,19 +534,19 @@
     "value": 319
    },
    {
+    "name": "Richesse",
+    "value": 314
+   },
+   {
     "name": "gotica",
     "value": 313
    },
    {
-    "name": "Richesse",
-    "value": 310
+    "name": "xX_Reiina_Xx",
+    "value": 311
    },
    {
     "name": "Vyp",
-    "value": 307
-   },
-   {
-    "name": "xX_Reiina_Xx",
     "value": 307
    },
    {
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Padre",
-    "value": 2695
+    "value": 2698
    },
    {
     "name": "habbo-160-3",
@@ -633,7 +633,7 @@
    },
    {
     "name": "Mr.Dino",
-    "value": 716
+    "value": 717
    },
    {
     "name": "Pantheon_",
@@ -684,19 +684,19 @@
     "value": 365
    },
    {
+    "name": "Richesse",
+    "value": 314
+   },
+   {
     "name": "Postillon",
     "value": 311
    },
    {
-    "name": "Richesse",
-    "value": 310
+    "name": "xX_Reiina_Xx",
+    "value": 311
    },
    {
     "name": "Vyp",
-    "value": 307
-   },
-   {
-    "name": "xX_Reiina_Xx",
     "value": 307
    },
    {
@@ -724,12 +724,12 @@
     "value": 217
    },
    {
-    "name": "LorenzoVisconti",
-    "value": 207
+    "name": "habbo22t",
+    "value": 209
    },
    {
-    "name": "habbo22t",
-    "value": 205
+    "name": "LorenzoVisconti",
+    "value": 207
    },
    {
     "name": "fym",
