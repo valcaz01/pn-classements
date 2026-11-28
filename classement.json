@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T19:55:43+00:00",
+ "updated": "2026-11-28T19:58:41+00:00",
  "week_start": "2026-11-23",
  "xp": {
   "total": [
@@ -33,15 +33,15 @@
    },
    {
     "name": "Shizuku",
-    "value": 53
+    "value": 54
+   },
+   {
+    "name": "Pantheon_",
+    "value": 51
    },
    {
     "name": "fym",
     "value": 50
-   },
-   {
-    "name": "Pantheon_",
-    "value": 49
    },
    {
     "name": "Lovepanda",
@@ -172,6 +172,10 @@
     "value": 11
    },
    {
+    "name": "Hectorr",
+    "value": 8
+   },
+   {
     "name": "Lewddon",
     "value": 8
    },
@@ -194,10 +198,6 @@
    {
     "name": "SuzieOuistiti!",
     "value": 7
-   },
-   {
-    "name": "Hectorr",
-    "value": 6
    },
    {
     "name": "-Tsukiri-",
@@ -231,18 +231,18 @@
    },
    {
     "name": "Pantheon_",
-    "value": 31
+    "value": 33
    },
    {
     "name": ".Libellule",
     "value": 30
    },
    {
-    "name": "Mr.Dino",
-    "value": 26
+    "name": "Shizuku",
+    "value": 27
    },
    {
-    "name": "Shizuku",
+    "name": "Mr.Dino",
     "value": 26
    },
    {
@@ -366,6 +366,10 @@
     "value": 7
    },
    {
+    "name": "Hectorr",
+    "value": 6
+   },
+   {
     "name": "guest77145",
     "value": 5
    },
@@ -375,10 +379,6 @@
    },
    {
     "name": "-Massimo-",
-    "value": 4
-   },
-   {
-    "name": "Hectorr",
     "value": 4
    },
    {
@@ -423,7 +423,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 1614
+    "value": 1615
    },
    {
     "name": "marinadrk",
@@ -503,7 +503,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 574
+    "value": 575
    },
    {
     "name": "Mi,hermano",
@@ -534,11 +534,11 @@
     "value": 327
    },
    {
-    "name": "Non-Non",
-    "value": 319
+    "name": "Seew-",
+    "value": 321
    },
    {
-    "name": "Seew-",
+    "name": "Non-Non",
     "value": 319
    },
    {
@@ -594,12 +594,12 @@
     "value": 178
    },
    {
-    "name": "Piingouin.",
-    "value": 131
+    "name": "leMr.IVAR",
+    "value": 132
    },
    {
-    "name": "leMr.IVAR",
-    "value": 130
+    "name": "Piingouin.",
+    "value": 131
    },
    {
     "name": "tuesday001",
@@ -641,7 +641,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 680
+    "value": 681
    },
    {
     "name": "halos34",
@@ -669,7 +669,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 425
+    "value": 426
    },
    {
     "name": "Monsieur-RF",
@@ -689,7 +689,7 @@
    },
    {
     "name": "Seew-",
-    "value": 319
+    "value": 321
    },
    {
     "name": "xX_Reiina_Xx",
@@ -773,7 +773,7 @@
    },
    {
     "name": "leMr.IVAR",
-    "value": 103
+    "value": 105
    },
    {
     "name": "sami75.19",
