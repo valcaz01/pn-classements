@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T14:43:03+00:00",
+ "updated": "2026-11-28T14:46:08+00:00",
  "week_start": "2026-11-23",
  "xp": {
   "total": [
@@ -25,7 +25,7 @@
    },
    {
     "name": ".Libellule",
-    "value": 57
+    "value": 59
    },
    {
     "name": "halos34",
@@ -116,11 +116,11 @@
     "value": 21
    },
    {
-    "name": "dadou07",
-    "value": 19
+    "name": "Padre",
+    "value": 20
    },
    {
-    "name": "Padre",
+    "name": "dadou07",
     "value": 19
    },
    {
@@ -140,6 +140,10 @@
     "value": 17
    },
    {
+    "name": "Seew-",
+    "value": 15
+   },
+   {
     "name": "guest77145",
     "value": 14
    },
@@ -149,10 +153,6 @@
    },
    {
     "name": ".Dylan.",
-    "value": 13
-   },
-   {
-    "name": "Seew-",
     "value": 13
    },
    {
@@ -235,7 +235,7 @@
    },
    {
     "name": ".Libellule",
-    "value": 25
+    "value": 27
    },
    {
     "name": "halos34",
@@ -278,11 +278,11 @@
     "value": 18
    },
    {
-    "name": "---Jayden---",
-    "value": 17
+    "name": "Padre",
+    "value": 18
    },
    {
-    "name": "Padre",
+    "name": "---Jayden---",
     "value": 17
    },
    {
@@ -302,15 +302,15 @@
     "value": 15
    },
    {
+    "name": "Seew-",
+    "value": 15
+   },
+   {
     "name": "gotica",
     "value": 14
    },
    {
     "name": "Proxymore",
-    "value": 13
-   },
-   {
-    "name": "Seew-",
     "value": 13
    },
    {
@@ -415,7 +415,7 @@
    },
    {
     "name": "Padre",
-    "value": 2655
+    "value": 2657
    },
    {
     "name": "BiBiCHarBo",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Padre",
-    "value": 2527
+    "value": 2529
    },
    {
     "name": "apo4020",
