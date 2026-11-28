@@ -4,7 +4,12 @@
   "checked_at": "2026-11-26T21:44:31.532080+00:00",
   "status": "ready"
  },
- "receipts": {},
+ "receipts": {
+  "u15:2026-11-27": {
+   "at": "2026-11-28T18:04:10.444455+00:00",
+   "status": "credited"
+  }
+ },
  "variable": "xp_paie",
  "version": 1
 }
