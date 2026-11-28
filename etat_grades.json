@@ -149,7 +149,7 @@
   "grade": null,
   "humeur": "&",
   "pseudo": "m007b",
-  "verifie": "2026-11-28T13:13:54+00:00"
+  "verifie": "2026-11-28T16:15:24+00:00"
  },
  "11138739": {
   "alertes": {},
@@ -7992,11 +7992,21 @@
   "alertes": {
    "cadet": "2026-11-28T03:40:56+00:00"
   },
-  "depuis": "2026-11-21T23:00:00+00:00",
-  "grade": "cadet",
-  "humeur": "[PN] Cadet",
+  "badge": {
+   "cadet": {
+    "habbo": ".Libellule",
+    "habbo_id": "25357971",
+    "le": "2026-11-28T17:15:19+01:00",
+    "par": ".Libellule",
+    "par_id": "676079051773050918",
+    "xp": true
+   }
+  },
+  "depuis": "2026-11-28T16:15:24+00:00",
+  "grade": "pa",
+  "humeur": "[PN] Policier adjoint",
   "pseudo": "LorenzoVisconti",
-  "verifie": "2026-11-28T14:54:53+00:00"
+  "verifie": "2026-11-28T16:15:24+00:00"
  },
  "25813834": {
   "alertes": {},
@@ -9640,7 +9650,7 @@
   "grade": null,
   "humeur": "10euro la coupe",
   "pseudo": "hamid.coiffure",
-  "verifie": "2026-11-28T13:13:54+00:00"
+  "verifie": "2026-11-28T16:15:24+00:00"
  },
  "25962133": {
   "alertes": {},
@@ -14254,7 +14264,7 @@
   "grade": null,
   "humeur": "pbzfgiku",
   "pseudo": "luckyfurni392",
-  "verifie": "2026-11-28T13:13:54+00:00"
+  "verifie": "2026-11-28T16:15:24+00:00"
  },
  "26043636": {
   "alertes": {},
