@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T15:13:53+00:00",
+ "updated": "2026-11-28T15:15:53+00:00",
  "week_start": "2026-11-23",
  "xp": {
   "total": [
@@ -411,11 +411,11 @@
   "total": [
    {
     "name": "habbo-160-3",
-    "value": 2915
+    "value": 2917
    },
    {
     "name": "Padre",
-    "value": 2682
+    "value": 2684
    },
    {
     "name": "BiBiCHarBo",
@@ -613,15 +613,15 @@
   "week": [
    {
     "name": "Padre",
-    "value": 2554
+    "value": 2556
+   },
+   {
+    "name": "habbo-160-3",
+    "value": 1036
    },
    {
     "name": "apo4020",
     "value": 1035
-   },
-   {
-    "name": "habbo-160-3",
-    "value": 1034
    },
    {
     "name": "tiff34",
@@ -792,12 +792,12 @@
     "value": 68
    },
    {
-    "name": "LouunaS",
+    "name": "leMr.IVAR",
     "value": 66
    },
    {
-    "name": "leMr.IVAR",
-    "value": 64
+    "name": "LouunaS",
+    "value": 66
    },
    {
     "name": "Leif",
