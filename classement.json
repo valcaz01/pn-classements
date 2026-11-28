@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T18:48:11+00:00",
+ "updated": "2026-11-28T18:53:37+00:00",
  "week_start": "2026-11-23",
  "xp": {
   "total": [
@@ -415,11 +415,11 @@
    },
    {
     "name": "Padre",
-    "value": 2856
+    "value": 2861
    },
    {
     "name": "BiBiCHarBo",
-    "value": 1758
+    "value": 1759
    },
    {
     "name": "Pantheon_",
@@ -427,7 +427,7 @@
    },
    {
     "name": "marinadrk",
-    "value": 1559
+    "value": 1563
    },
    {
     "name": "fym",
@@ -435,7 +435,7 @@
    },
    {
     "name": "Icarem",
-    "value": 1285
+    "value": 1290
    },
    {
     "name": "halos34",
@@ -467,7 +467,7 @@
    },
    {
     "name": "Lovepanda",
-    "value": 835
+    "value": 836
    },
    {
     "name": "Lewddon",
@@ -495,7 +495,7 @@
    },
    {
     "name": "habbo22t",
-    "value": 667
+    "value": 668
    },
    {
     "name": "charlie-XCX123",
@@ -550,12 +550,12 @@
     "value": 307
    },
    {
-    "name": "Kouukii",
-    "value": 283
+    "name": "Seew-",
+    "value": 285
    },
    {
-    "name": "Seew-",
-    "value": 282
+    "name": "Kouukii",
+    "value": 283
    },
    {
     "name": "Bestsabrina77",
@@ -570,11 +570,11 @@
     "value": 233
    },
    {
-    "name": "LorenzoVisconti",
-    "value": 229
+    "name": "-Tsukiri-",
+    "value": 228
    },
    {
-    "name": "-Tsukiri-",
+    "name": "LorenzoVisconti",
     "value": 228
    },
    {
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Padre",
-    "value": 2728
+    "value": 2733
    },
    {
     "name": "habbo-160-3",
@@ -641,7 +641,7 @@
    },
    {
     "name": "marinadrk",
-    "value": 657
+    "value": 661
    },
    {
     "name": "halos34",
@@ -653,7 +653,7 @@
    },
    {
     "name": "Icarem",
-    "value": 593
+    "value": 598
    },
    {
     "name": "girly12",
@@ -700,6 +700,10 @@
     "value": 307
    },
    {
+    "name": "Seew-",
+    "value": 285
+   },
+   {
     "name": "Shizuku",
     "value": 285
    },
@@ -708,12 +712,8 @@
     "value": 283
    },
    {
-    "name": "Seew-",
-    "value": 282
-   },
-   {
     "name": "Lovepanda",
-    "value": 278
+    "value": 279
    },
    {
     "name": "Bestsabrina77",
@@ -729,7 +729,7 @@
    },
    {
     "name": "habbo22t",
-    "value": 212
+    "value": 213
    },
    {
     "name": "fym",
@@ -749,7 +749,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 157
+    "value": 158
    },
    {
     "name": "_.Flora._",
