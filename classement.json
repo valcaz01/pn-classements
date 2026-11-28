@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T15:04:24+00:00",
+ "updated": "2026-11-28T15:06:26+00:00",
  "week_start": "2026-11-23",
  "xp": {
   "total": [
@@ -411,11 +411,11 @@
   "total": [
    {
     "name": "habbo-160-3",
-    "value": 2906
+    "value": 2908
    },
    {
     "name": "Padre",
-    "value": 2672
+    "value": 2674
    },
    {
     "name": "BiBiCHarBo",
@@ -487,7 +487,7 @@
    },
    {
     "name": "Proxymore",
-    "value": 692
+    "value": 694
    },
    {
     "name": ".Libellule",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Padre",
-    "value": 2544
+    "value": 2546
    },
    {
     "name": "apo4020",
@@ -621,7 +621,7 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 1025
+    "value": 1027
    },
    {
     "name": "tiff34",
@@ -660,15 +660,15 @@
     "value": 510
    },
    {
+    "name": "Proxymore",
+    "value": 422
+   },
+   {
     "name": "Lewddon",
     "value": 420
    },
    {
     "name": "Monsieur-RF",
-    "value": 420
-   },
-   {
-    "name": "Proxymore",
     "value": 420
    },
    {
@@ -805,7 +805,7 @@
    },
    {
     "name": "leMr.IVAR",
-    "value": 57
+    "value": 59
    },
    {
     "name": "Piingouin.",
