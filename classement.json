@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T19:58:41+00:00",
+ "updated": "2026-11-28T20:02:26+00:00",
  "week_start": "2026-11-23",
  "xp": {
   "total": [
@@ -37,7 +37,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 51
+    "value": 52
    },
    {
     "name": "fym",
@@ -100,12 +100,12 @@
     "value": 24
    },
    {
-    "name": "Postillon",
+    "name": "Padre",
     "value": 23
    },
    {
-    "name": "Padre",
-    "value": 22
+    "name": "Postillon",
+    "value": 23
    },
    {
     "name": "_.Flora._",
@@ -231,7 +231,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 33
+    "value": 34
    },
    {
     "name": ".Libellule",
@@ -262,6 +262,10 @@
     "value": 21
    },
    {
+    "name": "Padre",
+    "value": 21
+   },
+   {
     "name": "andrew16a",
     "value": 20
    },
@@ -275,10 +279,6 @@
    },
    {
     "name": "Mi,hermano",
-    "value": 20
-   },
-   {
-    "name": "Padre",
     "value": 20
    },
    {
@@ -423,7 +423,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 1615
+    "value": 1617
    },
    {
     "name": "marinadrk",
@@ -503,7 +503,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 575
+    "value": 579
    },
    {
     "name": "Mi,hermano",
@@ -595,7 +595,7 @@
    },
    {
     "name": "leMr.IVAR",
-    "value": 132
+    "value": 136
    },
    {
     "name": "Piingouin.",
@@ -641,7 +641,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 681
+    "value": 683
    },
    {
     "name": "halos34",
@@ -660,16 +660,16 @@
     "value": 516
    },
    {
+    "name": "Hectorr",
+    "value": 430
+   },
+   {
     "name": "Proxymore",
     "value": 430
    },
    {
     "name": "Lewddon",
     "value": 428
-   },
-   {
-    "name": "Hectorr",
-    "value": 426
    },
    {
     "name": "Monsieur-RF",
@@ -773,7 +773,7 @@
    },
    {
     "name": "leMr.IVAR",
-    "value": 105
+    "value": 109
    },
    {
     "name": "sami75.19",
