@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T19:48:28+00:00",
+ "updated": "2026-11-28T19:52:22+00:00",
  "week_start": "2026-11-23",
  "xp": {
   "total": [
@@ -33,7 +33,7 @@
    },
    {
     "name": "Shizuku",
-    "value": 51
+    "value": 53
    },
    {
     "name": "fym",
@@ -242,6 +242,10 @@
     "value": 26
    },
    {
+    "name": "Shizuku",
+    "value": 26
+   },
+   {
     "name": "halos34",
     "value": 25
    },
@@ -251,10 +255,6 @@
    },
    {
     "name": "Kouukii",
-    "value": 24
-   },
-   {
-    "name": "Shizuku",
     "value": 24
    },
    {
@@ -415,7 +415,7 @@
    },
    {
     "name": "Padre",
-    "value": 2915
+    "value": 2917
    },
    {
     "name": "BiBiCHarBo",
@@ -423,7 +423,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 1608
+    "value": 1612
    },
    {
     "name": "marinadrk",
@@ -503,7 +503,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 568
+    "value": 571
    },
    {
     "name": "Mi,hermano",
@@ -538,15 +538,15 @@
     "value": 319
    },
    {
+    "name": "Seew-",
+    "value": 317
+   },
+   {
     "name": "xX_Reiina_Xx",
     "value": 316
    },
    {
     "name": "gotica",
-    "value": 313
-   },
-   {
-    "name": "Seew-",
     "value": 313
    },
    {
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Padre",
-    "value": 2787
+    "value": 2789
    },
    {
     "name": "habbo-160-3",
@@ -641,7 +641,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 674
+    "value": 678
    },
    {
     "name": "halos34",
@@ -668,12 +668,12 @@
     "value": 428
    },
    {
-    "name": "Monsieur-RF",
-    "value": 420
+    "name": "Hectorr",
+    "value": 422
    },
    {
-    "name": "Hectorr",
-    "value": 419
+    "name": "Monsieur-RF",
+    "value": 420
    },
    {
     "name": "andrew16a",
@@ -688,12 +688,12 @@
     "value": 328
    },
    {
-    "name": "xX_Reiina_Xx",
-    "value": 316
+    "name": "Seew-",
+    "value": 317
    },
    {
-    "name": "Seew-",
-    "value": 313
+    "name": "xX_Reiina_Xx",
+    "value": 316
    },
    {
     "name": "Postillon",
