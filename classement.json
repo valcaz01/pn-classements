@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T21:11:45+00:00",
+ "updated": "2026-11-28T21:16:49+00:00",
  "week_start": "2026-11-23",
  "xp": {
   "total": [
@@ -411,7 +411,7 @@
   "total": [
    {
     "name": "Padre",
-    "value": 2986
+    "value": 2991
    },
    {
     "name": "habbo-160-3",
@@ -419,7 +419,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 1813
+    "value": 1818
    },
    {
     "name": "Pantheon_",
@@ -435,7 +435,7 @@
    },
    {
     "name": "Icarem",
-    "value": 1310
+    "value": 1315
    },
    {
     "name": "halos34",
@@ -451,7 +451,7 @@
    },
    {
     "name": "Mr.Dino",
-    "value": 953
+    "value": 958
    },
    {
     "name": "dadou07",
@@ -467,15 +467,15 @@
    },
    {
     "name": "Lovepanda",
-    "value": 841
+    "value": 843
+   },
+   {
+    "name": "andrew16a",
+    "value": 781
    },
    {
     "name": "Lewddon",
     "value": 781
-   },
-   {
-    "name": "andrew16a",
-    "value": 776
    },
    {
     "name": "Monsieur-RF",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Padre",
-    "value": 2858
+    "value": 2863
    },
    {
     "name": "habbo-160-3",
@@ -633,7 +633,7 @@
    },
    {
     "name": "Mr.Dino",
-    "value": 771
+    "value": 776
    },
    {
     "name": "Pantheon_",
@@ -649,7 +649,7 @@
    },
    {
     "name": "Icarem",
-    "value": 618
+    "value": 623
    },
    {
     "name": "dadou07",
@@ -664,16 +664,16 @@
     "value": 456
    },
    {
+    "name": "andrew16a",
+    "value": 431
+   },
+   {
     "name": "Proxymore",
     "value": 430
    },
    {
     "name": "Lewddon",
     "value": 428
-   },
-   {
-    "name": "andrew16a",
-    "value": 426
    },
    {
     "name": "Monsieur-RF",
@@ -712,12 +712,12 @@
     "value": 288
    },
    {
-    "name": "Shizuku",
+    "name": "Lovepanda",
     "value": 286
    },
    {
-    "name": "Lovepanda",
-    "value": 284
+    "name": "Shizuku",
+    "value": 286
    },
    {
     "name": "habbo22t",
@@ -733,7 +733,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 212
+    "value": 217
    },
    {
     "name": "fym",
