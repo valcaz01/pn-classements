@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T19:06:13+00:00",
+ "updated": "2026-11-28T19:10:02+00:00",
  "week_start": "2026-11-23",
  "xp": {
   "total": [
@@ -57,7 +57,7 @@
    },
    {
     "name": "flo578",
-    "value": 39
+    "value": 41
    },
    {
     "name": "Mr.Dino",
@@ -266,6 +266,10 @@
     "value": 20
    },
    {
+    "name": "flo578",
+    "value": 20
+   },
+   {
     "name": "girly12",
     "value": 20
    },
@@ -276,10 +280,6 @@
    {
     "name": "Padre",
     "value": 20
-   },
-   {
-    "name": "flo578",
-    "value": 18
    },
    {
     "name": "---Jayden---",
@@ -415,7 +415,7 @@
    },
    {
     "name": "Padre",
-    "value": 2874
+    "value": 2878
    },
    {
     "name": "BiBiCHarBo",
@@ -427,7 +427,7 @@
    },
    {
     "name": "marinadrk",
-    "value": 1576
+    "value": 1580
    },
    {
     "name": "fym",
@@ -495,7 +495,7 @@
    },
    {
     "name": "habbo22t",
-    "value": 681
+    "value": 685
    },
    {
     "name": "charlie-XCX123",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Padre",
-    "value": 2746
+    "value": 2750
    },
    {
     "name": "habbo-160-3",
@@ -637,7 +637,7 @@
    },
    {
     "name": "marinadrk",
-    "value": 674
+    "value": 678
    },
    {
     "name": "Pantheon_",
@@ -721,7 +721,7 @@
    },
    {
     "name": "habbo22t",
-    "value": 226
+    "value": 230
    },
    {
     "name": "LorenzoVisconti",
