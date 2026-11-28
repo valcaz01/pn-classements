@@ -4944,9 +4944,9 @@
   "alertes": {},
   "depuis": "2026-11-27T23:00:00+00:00",
   "grade": "cadet",
-  "humeur": "[PN] Recrue",
+  "humeur": "[PN] Cadette",
   "pseudo": "liline_la_best",
-  "verifie": "2026-11-28T22:40:21+00:00"
+  "verifie": "2026-11-28T22:48:26+00:00"
  },
  "24805077": {
   "alertes": {},
@@ -10340,6 +10340,14 @@
   "pseudo": "Pacho.Antonelo",
   "verifie": "2026-11-28T21:11:45+00:00"
  },
+ "25983966": {
+  "alertes": {},
+  "depuis": null,
+  "grade": null,
+  "humeur": "",
+  "pseudo": "DoWorrylaSLP",
+  "verifie": "2026-11-28T22:48:26+00:00"
+ },
  "25983969": {
   "alertes": {},
   "depuis": null,
@@ -10851,6 +10859,14 @@
   "humeur": "BAN 3J PTN",
   "pseudo": "SosoM",
   "verifie": "2026-11-28T20:02:26+00:00"
+ },
+ "26000596": {
+  "alertes": {},
+  "depuis": null,
+  "grade": null,
+  "humeur": "Manjiro Sano / Toman.",
+  "pseudo": "Sait_Gjo77",
+  "verifie": "2026-11-28T22:48:26+00:00"
  },
  "26000661": {
   "alertes": {},
