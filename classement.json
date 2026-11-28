@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T18:05:03+00:00",
+ "updated": "2026-11-28T18:08:04+00:00",
  "week_start": "2026-11-23",
  "xp": {
   "total": [
@@ -13,7 +13,7 @@
    },
    {
     "name": "charlie-XCX123",
-    "value": 84
+    "value": 85
    },
    {
     "name": "habbo-160-3",
@@ -60,16 +60,16 @@
     "value": 39
    },
    {
+    "name": "Mr.Dino",
+    "value": 36
+   },
+   {
     "name": "andrew16a",
     "value": 35
    },
    {
     "name": "apo4020",
     "value": 35
-   },
-   {
-    "name": "Mr.Dino",
-    "value": 34
    },
    {
     "name": "Proxymore",
@@ -215,7 +215,7 @@
    },
    {
     "name": "charlie-XCX123",
-    "value": 51
+    "value": 52
    },
    {
     "name": "tiff34",
@@ -238,15 +238,15 @@
     "value": 28
    },
    {
+    "name": "Mr.Dino",
+    "value": 26
+   },
+   {
     "name": "halos34",
     "value": 25
    },
    {
     "name": "Kouukii",
-    "value": 24
-   },
-   {
-    "name": "Mr.Dino",
     "value": 24
    },
    {
@@ -415,7 +415,7 @@
    },
    {
     "name": "Padre",
-    "value": 2819
+    "value": 2820
    },
    {
     "name": "BiBiCHarBo",
@@ -459,7 +459,7 @@
    },
    {
     "name": "Mr.Dino",
-    "value": 894
+    "value": 895
    },
    {
     "name": "tiff34",
@@ -495,7 +495,7 @@
    },
    {
     "name": "habbo22t",
-    "value": 656
+    "value": 659
    },
    {
     "name": "charlie-XCX123",
@@ -538,16 +538,16 @@
     "value": 313
    },
    {
+    "name": "Richesse",
+    "value": 307
+   },
+   {
     "name": "Vyp",
     "value": 307
    },
    {
-    "name": "Richesse",
-    "value": 304
-   },
-   {
     "name": "xX_Reiina_Xx",
-    "value": 304
+    "value": 307
    },
    {
     "name": "Kouukii",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Padre",
-    "value": 2691
+    "value": 2692
    },
    {
     "name": "habbo-160-3",
@@ -633,7 +633,7 @@
    },
    {
     "name": "Mr.Dino",
-    "value": 712
+    "value": 713
    },
    {
     "name": "Pantheon_",
@@ -688,16 +688,16 @@
     "value": 311
    },
    {
+    "name": "Richesse",
+    "value": 307
+   },
+   {
     "name": "Vyp",
     "value": 307
    },
    {
-    "name": "Richesse",
-    "value": 304
-   },
-   {
     "name": "xX_Reiina_Xx",
-    "value": 304
+    "value": 307
    },
    {
     "name": "Shizuku",
@@ -729,7 +729,7 @@
    },
    {
     "name": "habbo22t",
-    "value": 200
+    "value": 203
    },
    {
     "name": "fym",
