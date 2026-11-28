@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T15:49:24+00:00",
+ "updated": "2026-11-28T15:51:53+00:00",
  "week_start": "2026-11-23",
  "xp": {
   "total": [
@@ -411,11 +411,11 @@
   "total": [
    {
     "name": "habbo-160-3",
-    "value": 2949
+    "value": 2952
    },
    {
     "name": "Padre",
-    "value": 2715
+    "value": 2718
    },
    {
     "name": "BiBiCHarBo",
@@ -451,7 +451,7 @@
    },
    {
     "name": "dadou07",
-    "value": 947
+    "value": 949
    },
    {
     "name": "Shizuku",
@@ -491,7 +491,7 @@
    },
    {
     "name": ".Libellule",
-    "value": 653
+    "value": 654
    },
    {
     "name": "habbo22t",
@@ -559,7 +559,7 @@
    },
    {
     "name": "Seew-",
-    "value": 259
+    "value": 260
    },
    {
     "name": "sami75.19",
@@ -594,12 +594,12 @@
     "value": 131
    },
    {
-    "name": "tuesday001",
+    "name": "leMr.IVAR",
     "value": 126
    },
    {
-    "name": "leMr.IVAR",
-    "value": 123
+    "name": "tuesday001",
+    "value": 126
    },
    {
     "name": "SuzieOuistiti!",
@@ -613,11 +613,11 @@
   "week": [
    {
     "name": "Padre",
-    "value": 2587
+    "value": 2590
    },
    {
     "name": "habbo-160-3",
-    "value": 1068
+    "value": 1071
    },
    {
     "name": "apo4020",
@@ -649,7 +649,7 @@
    },
    {
     "name": "dadou07",
-    "value": 595
+    "value": 597
    },
    {
     "name": "Icarem",
@@ -681,7 +681,7 @@
    },
    {
     "name": ".Libellule",
-    "value": 324
+    "value": 325
    },
    {
     "name": "Postillon",
@@ -717,7 +717,7 @@
    },
    {
     "name": "Seew-",
-    "value": 259
+    "value": 260
    },
    {
     "name": "---Jayden---",
@@ -777,7 +777,7 @@
    },
    {
     "name": "leMr.IVAR",
-    "value": 96
+    "value": 99
    },
    {
     "name": "Astreu",
