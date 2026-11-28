@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T14:54:53+00:00",
+ "updated": "2026-11-28T14:57:24+00:00",
  "week_start": "2026-11-23",
  "xp": {
   "total": [
@@ -415,7 +415,7 @@
    },
    {
     "name": "Padre",
-    "value": 2664
+    "value": 2667
    },
    {
     "name": "BiBiCHarBo",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Padre",
-    "value": 2536
+    "value": 2539
    },
    {
     "name": "apo4020",
@@ -809,7 +809,7 @@
    },
    {
     "name": "leMr.IVAR",
-    "value": 49
+    "value": 52
    }
   ]
  }
