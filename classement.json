@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T20:39:23+00:00",
+ "updated": "2026-11-28T20:43:55+00:00",
  "week_start": "2026-11-23",
  "xp": {
   "total": [
@@ -21,7 +21,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 74
+    "value": 75
    },
    {
     "name": ".Libellule",
@@ -318,16 +318,16 @@
     "value": 13
    },
    {
+    "name": "BiBiCHarBo",
+    "value": 13
+   },
+   {
     "name": "habbo22t",
     "value": 13
    },
    {
     "name": "Proxymore",
     "value": 13
-   },
-   {
-    "name": "BiBiCHarBo",
-    "value": 12
    },
    {
     "name": "_.Flora._",
@@ -411,7 +411,7 @@
   "total": [
    {
     "name": "Padre",
-    "value": 2955
+    "value": 2960
    },
    {
     "name": "habbo-160-3",
@@ -455,7 +455,7 @@
    },
    {
     "name": "Mr.Dino",
-    "value": 928
+    "value": 933
    },
    {
     "name": "Shizuku",
@@ -479,7 +479,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 748
+    "value": 753
    },
    {
     "name": "Astreu",
@@ -511,7 +511,7 @@
    },
    {
     "name": "girly12",
-    "value": 534
+    "value": 539
    },
    {
     "name": "Postillon",
@@ -555,11 +555,11 @@
    },
    {
     "name": "Kouukii",
-    "value": 290
+    "value": 293
    },
    {
     "name": "Bestsabrina77",
-    "value": 269
+    "value": 273
    },
    {
     "name": "sami75.19",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Padre",
-    "value": 2827
+    "value": 2832
    },
    {
     "name": "habbo-160-3",
@@ -633,7 +633,7 @@
    },
    {
     "name": "Mr.Dino",
-    "value": 746
+    "value": 751
    },
    {
     "name": "Pantheon_",
@@ -657,7 +657,7 @@
    },
    {
     "name": "girly12",
-    "value": 534
+    "value": 539
    },
    {
     "name": "Hectorr",
@@ -677,7 +677,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 398
+    "value": 403
    },
    {
     "name": ".Libellule",
@@ -705,7 +705,7 @@
    },
    {
     "name": "Kouukii",
-    "value": 290
+    "value": 293
    },
    {
     "name": "Shizuku",
@@ -717,7 +717,7 @@
    },
    {
     "name": "Bestsabrina77",
-    "value": 269
+    "value": 273
    },
    {
     "name": "habbo22t",
