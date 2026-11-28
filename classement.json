@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T16:31:09+00:00",
+ "updated": "2026-11-28T16:34:04+00:00",
  "week_start": "2026-11-23",
  "xp": {
   "total": [
@@ -120,11 +120,11 @@
     "value": 21
    },
    {
-    "name": "girly12",
-    "value": 20
+    "name": "Padre",
+    "value": 21
    },
    {
-    "name": "Padre",
+    "name": "girly12",
     "value": 20
    },
    {
@@ -184,6 +184,10 @@
     "value": 8
    },
    {
+    "name": "MagicalArt",
+    "value": 7
+   },
+   {
     "name": "Pepper",
     "value": 7
    },
@@ -197,10 +201,6 @@
    },
    {
     "name": "-Tsukiri-",
-    "value": 5
-   },
-   {
-    "name": "xX_Reiina_Xx",
     "value": 5
    }
   ],
@@ -274,11 +274,11 @@
     "value": 19
    },
    {
-    "name": "flo578",
-    "value": 18
+    "name": "Padre",
+    "value": 19
    },
    {
-    "name": "Padre",
+    "name": "flo578",
     "value": 18
    },
    {
@@ -382,6 +382,10 @@
     "value": 4
    },
    {
+    "name": "MagicalArt",
+    "value": 4
+   },
+   {
     "name": "marinadrk",
     "value": 4
    },
@@ -400,10 +404,6 @@
    {
     "name": ":.Florence.:.",
     "value": 2
-   },
-   {
-    "name": "Boilred",
-    "value": 2
    }
   ]
  },
@@ -415,7 +415,7 @@
    },
    {
     "name": "Padre",
-    "value": 2752
+    "value": 2753
    },
    {
     "name": "BiBiCHarBo",
@@ -491,7 +491,7 @@
    },
    {
     "name": ".Libellule",
-    "value": 687
+    "value": 690
    },
    {
     "name": "habbo22t",
@@ -602,18 +602,18 @@
     "value": 126
    },
    {
-    "name": "SuzieOuistiti!",
+    "name": "MagicalArt",
     "value": 123
    },
    {
-    "name": "MagicalArt",
-    "value": 122
+    "name": "SuzieOuistiti!",
+    "value": 123
    }
   ],
   "week": [
    {
     "name": "Padre",
-    "value": 2624
+    "value": 2625
    },
    {
     "name": "habbo-160-3",
@@ -681,7 +681,7 @@
    },
    {
     "name": ".Libellule",
-    "value": 358
+    "value": 361
    },
    {
     "name": "Postillon",
