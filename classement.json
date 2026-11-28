@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T21:03:19+00:00",
+ "updated": "2026-11-28T21:07:53+00:00",
  "week_start": "2026-11-23",
  "xp": {
   "total": [
@@ -53,7 +53,7 @@
    },
    {
     "name": "Astreu",
-    "value": 44
+    "value": 46
    },
    {
     "name": "flo578",
@@ -294,6 +294,10 @@
     "value": 17
    },
    {
+    "name": "Astreu",
+    "value": 16
+   },
+   {
     "name": "fym",
     "value": 16
    },
@@ -304,10 +308,6 @@
    {
     "name": "Postillon",
     "value": 15
-   },
-   {
-    "name": "Astreu",
-    "value": 14
    },
    {
     "name": "Bestsabrina77",
@@ -411,7 +411,7 @@
   "total": [
    {
     "name": "Padre",
-    "value": 2978
+    "value": 2983
    },
    {
     "name": "habbo-160-3",
@@ -419,7 +419,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 1808
+    "value": 1812
    },
    {
     "name": "Pantheon_",
@@ -435,7 +435,7 @@
    },
    {
     "name": "Icarem",
-    "value": 1303
+    "value": 1306
    },
    {
     "name": "halos34",
@@ -450,12 +450,12 @@
     "value": 1000
    },
    {
-    "name": "dadou07",
-    "value": 950
+    "name": "Mr.Dino",
+    "value": 952
    },
    {
-    "name": "Mr.Dino",
-    "value": 948
+    "name": "dadou07",
+    "value": 950
    },
    {
     "name": "Shizuku",
@@ -474,12 +474,12 @@
     "value": 781
    },
    {
-    "name": "Monsieur-RF",
-    "value": 769
+    "name": "andrew16a",
+    "value": 772
    },
    {
-    "name": "andrew16a",
-    "value": 768
+    "name": "Monsieur-RF",
+    "value": 769
    },
    {
     "name": "Astreu",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Padre",
-    "value": 2850
+    "value": 2855
    },
    {
     "name": "habbo-160-3",
@@ -633,7 +633,7 @@
    },
    {
     "name": "Mr.Dino",
-    "value": 766
+    "value": 770
    },
    {
     "name": "Pantheon_",
@@ -649,7 +649,7 @@
    },
    {
     "name": "Icarem",
-    "value": 611
+    "value": 614
    },
    {
     "name": "dadou07",
@@ -672,12 +672,12 @@
     "value": 428
    },
    {
-    "name": "Monsieur-RF",
-    "value": 420
+    "name": "andrew16a",
+    "value": 422
    },
    {
-    "name": "andrew16a",
-    "value": 418
+    "name": "Monsieur-RF",
+    "value": 420
    },
    {
     "name": ".Libellule",
@@ -733,7 +733,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 207
+    "value": 211
    },
    {
     "name": "fym",
