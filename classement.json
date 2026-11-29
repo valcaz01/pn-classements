@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T13:07:28+00:00",
+ "updated": "2026-11-29T13:09:56+00:00",
  "week_start": "2026-11-23",
  "xp": {
   "total": [
@@ -100,6 +100,10 @@
     "value": 27
    },
    {
+    "name": "LorenzoVisconti",
+    "value": 24
+   },
+   {
     "name": "sami75.19",
     "value": 24
    },
@@ -110,10 +114,6 @@
    {
     "name": "Postillon",
     "value": 23
-   },
-   {
-    "name": "LorenzoVisconti",
-    "value": 22
    },
    {
     "name": "dadou07",
@@ -266,12 +266,12 @@
     "value": 26
    },
    {
-    "name": "Mi,hermano",
+    "name": "LorenzoVisconti",
     "value": 24
    },
    {
-    "name": "LorenzoVisconti",
-    "value": 22
+    "name": "Mi,hermano",
+    "value": 24
    },
    {
     "name": "girly12",
@@ -431,7 +431,7 @@
    },
    {
     "name": "Icarem",
-    "value": 1332
+    "value": 1333
    },
    {
     "name": "fym",
@@ -439,7 +439,7 @@
    },
    {
     "name": "Mr.Dino",
-    "value": 1206
+    "value": 1209
    },
    {
     "name": "halos34",
@@ -467,7 +467,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 853
+    "value": 856
    },
    {
     "name": "Lovepanda",
@@ -479,7 +479,7 @@
    },
    {
     "name": "Monsieur-RF",
-    "value": 772
+    "value": 774
    },
    {
     "name": "habbo22t",
@@ -503,7 +503,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 622
+    "value": 623
    },
    {
     "name": "girly12",
@@ -567,7 +567,7 @@
    },
    {
     "name": "MagicalArt",
-    "value": 255
+    "value": 257
    },
    {
     "name": "sami75.19",
@@ -595,7 +595,7 @@
    },
    {
     "name": "Piingouin.",
-    "value": 152
+    "value": 154
    },
    {
     "name": "leMr.IVAR",
@@ -625,7 +625,7 @@
    },
    {
     "name": "Mr.Dino",
-    "value": 1024
+    "value": 1027
    },
    {
     "name": "tiff34",
@@ -649,7 +649,7 @@
    },
    {
     "name": "Icarem",
-    "value": 640
+    "value": 641
    },
    {
     "name": "dadou07",
@@ -661,11 +661,11 @@
    },
    {
     "name": "andrew16a",
-    "value": 503
+    "value": 506
    },
    {
     "name": "Hectorr",
-    "value": 473
+    "value": 474
    },
    {
     "name": "Proxymore",
@@ -677,7 +677,7 @@
    },
    {
     "name": "Monsieur-RF",
-    "value": 423
+    "value": 425
    },
    {
     "name": ".Libellule",
@@ -757,7 +757,7 @@
    },
    {
     "name": "MagicalArt",
-    "value": 135
+    "value": 137
    },
    {
     "name": "tuesday001",
@@ -789,7 +789,7 @@
    },
    {
     "name": "Piingouin.",
-    "value": 75
+    "value": 77
    },
    {
     "name": "BOuclette.13",
