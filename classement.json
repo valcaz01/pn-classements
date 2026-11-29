@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T17:20:58+00:00",
+ "updated": "2026-11-29T17:23:57+00:00",
  "week_start": "2026-11-23",
  "xp": {
   "total": [
@@ -68,12 +68,12 @@
     "value": 41
    },
    {
-    "name": "apo4020",
-    "value": 35
+    "name": "Proxymore",
+    "value": 36
    },
    {
-    "name": "Proxymore",
-    "value": 34
+    "name": "apo4020",
+    "value": 35
    },
    {
     "name": "Mi,hermano",
@@ -310,6 +310,10 @@
     "value": 16
    },
    {
+    "name": "Proxymore",
+    "value": 16
+   },
+   {
     "name": "Bestsabrina77",
     "value": 15
    },
@@ -324,10 +328,6 @@
    {
     "name": "Postillon",
     "value": 15
-   },
-   {
-    "name": "Proxymore",
-    "value": 14
    },
    {
     "name": "Piingouin.",
@@ -402,7 +402,7 @@
     "value": 4
    },
    {
-    "name": "MrDrMathieu1990",
+    "name": "L.Chevalier30",
     "value": 4
    }
   ]
@@ -411,7 +411,7 @@
   "total": [
    {
     "name": "Padre",
-    "value": 3527
+    "value": 3530
    },
    {
     "name": "habbo-160-3",
@@ -419,11 +419,11 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 1865
+    "value": 1868
    },
    {
     "name": "Pantheon_",
-    "value": 1755
+    "value": 1758
    },
    {
     "name": "marinadrk",
@@ -431,7 +431,7 @@
    },
    {
     "name": "Mr.Dino",
-    "value": 1366
+    "value": 1369
    },
    {
     "name": "Icarem",
@@ -495,7 +495,7 @@
    },
    {
     "name": ".Libellule",
-    "value": 705
+    "value": 707
    },
    {
     "name": "charlie-XCX123",
@@ -595,7 +595,7 @@
    },
    {
     "name": "Piingouin.",
-    "value": 183
+    "value": 186
    },
    {
     "name": "irysse",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Padre",
-    "value": 3399
+    "value": 3402
    },
    {
     "name": "habbo-160-3",
@@ -621,7 +621,7 @@
    },
    {
     "name": "Mr.Dino",
-    "value": 1184
+    "value": 1187
    },
    {
     "name": "apo4020",
@@ -633,7 +633,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 821
+    "value": 824
    },
    {
     "name": "-Massimo-",
@@ -689,7 +689,7 @@
    },
    {
     "name": ".Libellule",
-    "value": 376
+    "value": 378
    },
    {
     "name": "Bestsabrina77",
@@ -725,7 +725,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 264
+    "value": 267
    },
    {
     "name": "habbo22t",
@@ -785,7 +785,7 @@
    },
    {
     "name": "Piingouin.",
-    "value": 106
+    "value": 109
    },
    {
     "name": "sami75.19",
