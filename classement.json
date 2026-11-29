@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T21:35:00+00:00",
+ "updated": "2026-11-29T21:37:56+00:00",
  "week_start": "2026-11-23",
  "xp": {
   "total": [
@@ -120,15 +120,15 @@
     "value": 23
    },
    {
+    "name": "dadou07",
+    "value": 22
+   },
+   {
     "name": "gotica",
     "value": 22
    },
    {
     "name": "---Jayden---",
-    "value": 21
-   },
-   {
-    "name": "dadou07",
     "value": 21
    },
    {
@@ -302,16 +302,16 @@
     "value": 18
    },
    {
+    "name": "dadou07",
+    "value": 18
+   },
+   {
     "name": "habbo22t",
     "value": 18
    },
    {
     "name": "Proxymore",
     "value": 18
-   },
-   {
-    "name": "dadou07",
-    "value": 17
    },
    {
     "name": "fym",
@@ -411,7 +411,7 @@
   "total": [
    {
     "name": "Padre",
-    "value": 3623
+    "value": 3625
    },
    {
     "name": "habbo-160-3",
@@ -419,7 +419,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 1881
+    "value": 1884
    },
    {
     "name": "BiBiCHarBo",
@@ -431,11 +431,11 @@
    },
    {
     "name": "Mr.Dino",
-    "value": 1482
+    "value": 1485
    },
    {
     "name": "Icarem",
-    "value": 1363
+    "value": 1366
    },
    {
     "name": "fym",
@@ -447,7 +447,7 @@
    },
    {
     "name": "dadou07",
-    "value": 1053
+    "value": 1055
    },
    {
     "name": "apo4020",
@@ -459,7 +459,7 @@
    },
    {
     "name": "Shizuku",
-    "value": 961
+    "value": 964
    },
    {
     "name": "tiff34",
@@ -467,7 +467,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 898
+    "value": 901
    },
    {
     "name": "Lovepanda",
@@ -613,11 +613,11 @@
   "week": [
    {
     "name": "Padre",
-    "value": 3495
+    "value": 3497
    },
    {
     "name": "Mr.Dino",
-    "value": 1300
+    "value": 1303
    },
    {
     "name": "habbo-160-3",
@@ -633,7 +633,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 947
+    "value": 950
    },
    {
     "name": "-Massimo-",
@@ -645,7 +645,7 @@
    },
    {
     "name": "dadou07",
-    "value": 701
+    "value": 703
    },
    {
     "name": "halos34",
@@ -653,7 +653,7 @@
    },
    {
     "name": "Icarem",
-    "value": 671
+    "value": 674
    },
    {
     "name": "girly12",
@@ -661,7 +661,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 548
+    "value": 551
    },
    {
     "name": "Proxymore",
@@ -709,7 +709,7 @@
    },
    {
     "name": "Shizuku",
-    "value": 329
+    "value": 332
    },
    {
     "name": "Postillon",
