@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T14:03:55+00:00",
+ "updated": "2026-11-29T14:06:55+00:00",
  "week_start": "2026-11-23",
  "xp": {
   "total": [
@@ -116,6 +116,10 @@
     "value": 23
    },
    {
+    "name": "Seew-",
+    "value": 22
+   },
+   {
     "name": "dadou07",
     "value": 21
    },
@@ -129,10 +133,6 @@
    },
    {
     "name": "Non-Non",
-    "value": 21
-   },
-   {
-    "name": "Seew-",
     "value": 21
    },
    {
@@ -274,11 +274,11 @@
     "value": 24
    },
    {
-    "name": "girly12",
-    "value": 21
+    "name": "Seew-",
+    "value": 22
    },
    {
-    "name": "Seew-",
+    "name": "girly12",
     "value": 21
    },
    {
@@ -439,7 +439,7 @@
    },
    {
     "name": "Mr.Dino",
-    "value": 1256
+    "value": 1258
    },
    {
     "name": "halos34",
@@ -527,7 +527,7 @@
    },
    {
     "name": "Richesse",
-    "value": 377
+    "value": 380
    },
    {
     "name": "xX_Reiina_Xx",
@@ -543,7 +543,7 @@
    },
    {
     "name": "Seew-",
-    "value": 322
+    "value": 324
    },
    {
     "name": "Non-Non",
@@ -599,7 +599,7 @@
    },
    {
     "name": "leMr.IVAR",
-    "value": 170
+    "value": 172
    },
    {
     "name": "tuesday001",
@@ -621,7 +621,7 @@
    },
    {
     "name": "Mr.Dino",
-    "value": 1074
+    "value": 1076
    },
    {
     "name": "apo4020",
@@ -681,7 +681,7 @@
    },
    {
     "name": "Richesse",
-    "value": 377
+    "value": 380
    },
    {
     "name": ".Libellule",
@@ -697,7 +697,7 @@
    },
    {
     "name": "Seew-",
-    "value": 322
+    "value": 324
    },
    {
     "name": "Kouukii",
@@ -757,7 +757,7 @@
    },
    {
     "name": "leMr.IVAR",
-    "value": 143
+    "value": 145
    },
    {
     "name": "MagicalArt",
