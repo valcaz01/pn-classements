@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T20:08:58+00:00",
+ "updated": "2026-11-29T20:12:28+00:00",
  "week_start": "2026-11-23",
  "xp": {
   "total": [
@@ -411,7 +411,7 @@
   "total": [
    {
     "name": "Padre",
-    "value": 3567
+    "value": 3570
    },
    {
     "name": "habbo-160-3",
@@ -423,7 +423,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 1811
+    "value": 1814
    },
    {
     "name": "marinadrk",
@@ -451,7 +451,7 @@
    },
    {
     "name": "dadou07",
-    "value": 1030
+    "value": 1031
    },
    {
     "name": "-Massimo-",
@@ -479,7 +479,7 @@
    },
    {
     "name": "habbo22t",
-    "value": 775
+    "value": 778
    },
    {
     "name": "Monsieur-RF",
@@ -487,7 +487,7 @@
    },
    {
     "name": "Proxymore",
-    "value": 770
+    "value": 772
    },
    {
     "name": "Astreu",
@@ -563,11 +563,11 @@
    },
    {
     "name": "LorenzoVisconti",
-    "value": 299
+    "value": 301
    },
    {
     "name": "leMr.IVAR",
-    "value": 269
+    "value": 273
    },
    {
     "name": "MagicalArt",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Padre",
-    "value": 3439
+    "value": 3442
    },
    {
     "name": "habbo-160-3",
@@ -633,7 +633,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 877
+    "value": 880
    },
    {
     "name": "-Massimo-",
@@ -645,7 +645,7 @@
    },
    {
     "name": "dadou07",
-    "value": 678
+    "value": 679
    },
    {
     "name": "halos34",
@@ -665,7 +665,7 @@
    },
    {
     "name": "Proxymore",
-    "value": 498
+    "value": 500
    },
    {
     "name": "Hectorr",
@@ -705,7 +705,7 @@
    },
    {
     "name": "habbo22t",
-    "value": 320
+    "value": 323
    },
    {
     "name": "Postillon",
@@ -720,24 +720,24 @@
     "value": 303
    },
    {
-    "name": "Shizuku",
-    "value": 296
+    "name": "LorenzoVisconti",
+    "value": 297
    },
    {
-    "name": "LorenzoVisconti",
-    "value": 295
+    "name": "Shizuku",
+    "value": 296
    },
    {
     "name": "BiBiCHarBo",
     "value": 278
    },
    {
-    "name": "Mi,hermano",
-    "value": 245
+    "name": "leMr.IVAR",
+    "value": 246
    },
    {
-    "name": "leMr.IVAR",
-    "value": 242
+    "name": "Mi,hermano",
+    "value": 245
    },
    {
     "name": "---Jayden---",
