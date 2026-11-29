@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T17:06:59+00:00",
+ "updated": "2026-11-29T17:10:28+00:00",
  "week_start": "2026-11-23",
  "xp": {
   "total": [
@@ -61,7 +61,7 @@
    },
    {
     "name": "Mr.Dino",
-    "value": 44
+    "value": 45
    },
    {
     "name": "flo578",
@@ -140,11 +140,11 @@
     "value": 20
    },
    {
-    "name": "irysse",
-    "value": 18
+    "name": "Piingouin.",
+    "value": 20
    },
    {
-    "name": "Piingouin.",
+    "name": "irysse",
     "value": 18
    },
    {
@@ -239,7 +239,7 @@
    },
    {
     "name": "Mr.Dino",
-    "value": 34
+    "value": 35
    },
    {
     "name": "andrew16a",
@@ -326,6 +326,10 @@
     "value": 15
    },
    {
+    "name": "Piingouin.",
+    "value": 13
+   },
+   {
     "name": "Proxymore",
     "value": 13
    },
@@ -335,10 +339,6 @@
    },
    {
     "name": "LesdixGaga",
-    "value": 11
-   },
-   {
-    "name": "Piingouin.",
     "value": 11
    },
    {
@@ -423,7 +423,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 1742
+    "value": 1745
    },
    {
     "name": "marinadrk",
@@ -431,7 +431,7 @@
    },
    {
     "name": "Mr.Dino",
-    "value": 1355
+    "value": 1356
    },
    {
     "name": "Icarem",
@@ -542,12 +542,12 @@
     "value": 333
    },
    {
-    "name": "Seew-",
-    "value": 332
+    "name": "Kouukii",
+    "value": 333
    },
    {
-    "name": "Kouukii",
-    "value": 330
+    "name": "Seew-",
+    "value": 332
    },
    {
     "name": "gotica",
@@ -591,7 +591,7 @@
    },
    {
     "name": "leMr.IVAR",
-    "value": 223
+    "value": 226
    },
    {
     "name": "irysse",
@@ -621,7 +621,7 @@
    },
    {
     "name": "Mr.Dino",
-    "value": 1173
+    "value": 1174
    },
    {
     "name": "apo4020",
@@ -633,7 +633,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 808
+    "value": 811
    },
    {
     "name": "-Massimo-",
@@ -696,12 +696,12 @@
     "value": 339
    },
    {
-    "name": "Seew-",
-    "value": 332
+    "name": "Kouukii",
+    "value": 333
    },
    {
-    "name": "Kouukii",
-    "value": 330
+    "name": "Seew-",
+    "value": 332
    },
    {
     "name": "Postillon",
@@ -745,7 +745,7 @@
    },
    {
     "name": "leMr.IVAR",
-    "value": 196
+    "value": 199
    },
    {
     "name": "charlie-XCX123",
