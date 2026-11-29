@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T11:07:57+00:00",
+ "updated": "2026-11-29T11:10:55+00:00",
  "week_start": "2026-11-23",
  "xp": {
   "total": [
@@ -172,6 +172,10 @@
     "value": 11
    },
    {
+    "name": "MagicalArt",
+    "value": 9
+   },
+   {
     "name": "tuesday001",
     "value": 9
    },
@@ -194,10 +198,6 @@
    {
     "name": "Weavem",
     "value": 8
-   },
-   {
-    "name": "MagicalArt",
-    "value": 7
    },
    {
     "name": "SuzieOuistiti!",
@@ -370,6 +370,10 @@
     "value": 6
    },
    {
+    "name": "MagicalArt",
+    "value": 6
+   },
+   {
     "name": "Fleabag",
     "value": 5
    },
@@ -394,10 +398,6 @@
     "value": 4
    },
    {
-    "name": "MagicalArt",
-    "value": 4
-   },
-   {
     "name": "MrDrMathieu1990",
     "value": 4
    },
@@ -411,7 +411,7 @@
   "total": [
    {
     "name": "Padre",
-    "value": 3362
+    "value": 3365
    },
    {
     "name": "habbo-160-3",
@@ -419,7 +419,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 1834
+    "value": 1837
    },
    {
     "name": "Pantheon_",
@@ -443,7 +443,7 @@
    },
    {
     "name": "Mr.Dino",
-    "value": 1142
+    "value": 1145
    },
    {
     "name": "apo4020",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Padre",
-    "value": 3234
+    "value": 3237
    },
    {
     "name": "habbo-160-3",
@@ -625,7 +625,7 @@
    },
    {
     "name": "Mr.Dino",
-    "value": 960
+    "value": 963
    },
    {
     "name": "tiff34",
@@ -729,7 +729,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 233
+    "value": 236
    },
    {
     "name": "---Jayden---",
