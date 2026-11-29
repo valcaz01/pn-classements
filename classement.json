@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T15:33:31+00:00",
+ "updated": "2026-11-29T15:36:58+00:00",
  "week_start": "2026-11-23",
  "xp": {
   "total": [
@@ -88,16 +88,16 @@
     "value": 30
    },
    {
+    "name": "Kouukii",
+    "value": 30
+   },
+   {
     "name": ".:Krustiz:.",
     "value": 29
    },
    {
     "name": "Padre",
     "value": 29
-   },
-   {
-    "name": "Kouukii",
-    "value": 28
    },
    {
     "name": "LorenzoVisconti",
@@ -250,12 +250,12 @@
     "value": 30
    },
    {
-    "name": "Shizuku",
+    "name": "Kouukii",
     "value": 30
    },
    {
-    "name": "Kouukii",
-    "value": 28
+    "name": "Shizuku",
+    "value": 30
    },
    {
     "name": "Lovepanda",
@@ -411,7 +411,7 @@
   "total": [
    {
     "name": "Padre",
-    "value": 3463
+    "value": 3467
    },
    {
     "name": "habbo-160-3",
@@ -423,7 +423,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 1711
+    "value": 1715
    },
    {
     "name": "marinadrk",
@@ -439,7 +439,7 @@
    },
    {
     "name": "Mr.Dino",
-    "value": 1308
+    "value": 1311
    },
    {
     "name": "halos34",
@@ -511,7 +511,7 @@
    },
    {
     "name": "Mi,hermano",
-    "value": 542
+    "value": 545
    },
    {
     "name": "Postillon",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Padre",
-    "value": 3335
+    "value": 3339
    },
    {
     "name": "habbo-160-3",
@@ -621,7 +621,7 @@
    },
    {
     "name": "Mr.Dino",
-    "value": 1126
+    "value": 1129
    },
    {
     "name": "apo4020",
@@ -637,7 +637,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 777
+    "value": 781
    },
    {
     "name": "marinadrk",
@@ -749,7 +749,7 @@
    },
    {
     "name": "Mi,hermano",
-    "value": 180
+    "value": 183
    },
    {
     "name": "leMr.IVAR",
@@ -789,7 +789,7 @@
    },
    {
     "name": "juju141nam",
-    "value": 86
+    "value": 88
    },
    {
     "name": "Astreu",
