@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T23:13:59+00:00",
+ "updated": "2026-11-29T23:17:27+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -210,11 +210,11 @@
   "total": [
    {
     "name": "Padre",
-    "value": 3673
+    "value": 3676
    },
    {
     "name": "habbo-160-3",
-    "value": 3178
+    "value": 3179
    },
    {
     "name": "Pantheon_",
@@ -277,11 +277,11 @@
     "value": 795
    },
    {
-    "name": "Lewddon",
-    "value": 781
+    "name": "Proxymore",
+    "value": 784
    },
    {
-    "name": "Proxymore",
+    "name": "Lewddon",
     "value": 781
    },
    {
@@ -412,19 +412,23 @@
   "week": [
    {
     "name": "Padre",
-    "value": 14
-   },
-   {
-    "name": "habbo-160-3",
-    "value": 11
+    "value": 17
    },
    {
     "name": "Zebra-",
-    "value": 11
+    "value": 15
+   },
+   {
+    "name": "habbo-160-3",
+    "value": 12
    },
    {
     "name": "Proxymore",
-    "value": 5
+    "value": 8
+   },
+   {
+    "name": "Thomaaas28",
+    "value": 2
    }
   ]
  }
