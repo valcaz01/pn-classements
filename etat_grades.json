@@ -6444,6 +6444,14 @@
   "pseudo": "momo75",
   "verifie": "2026-11-29T10:14:27+00:00"
  },
+ "25434002": {
+  "alertes": {},
+  "depuis": null,
+  "grade": null,
+  "humeur": "(R.F) Soldat",
+  "pseudo": "MrWish",
+  "verifie": "2026-11-29T12:45:27+00:00"
+ },
  "25441365": {
   "alertes": {},
   "depuis": null,
@@ -14336,11 +14344,21 @@
   "alertes": {
    "cadet": "2026-11-27T23:01:25+00:00"
   },
-  "depuis": "2026-11-25T23:00:00+00:00",
-  "grade": "cadet",
-  "humeur": "[PN] Cadette",
+  "badge": {
+   "cadet": {
+    "habbo": "Monsieur-RF",
+    "habbo_id": "25181624",
+    "le": "2026-11-29T13:44:39+01:00",
+    "par": "Monsieur-RF",
+    "par_id": "552202342913802240",
+    "xp": true
+   }
+  },
+  "depuis": "2026-11-29T12:45:27+00:00",
+  "grade": "pa",
+  "humeur": "[PN] Policière adjointe",
   "pseudo": "xX_Reiina_Xx",
-  "verifie": "2026-11-29T11:39:28+00:00"
+  "verifie": "2026-11-29T12:45:27+00:00"
  },
  "26043208": {
   "alertes": {},
