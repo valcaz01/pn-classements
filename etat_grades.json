@@ -9412,11 +9412,21 @@
   "alertes": {
    "cadet": "2026-11-29T11:19:54+00:00"
   },
-  "depuis": "2026-11-21T23:00:00+00:00",
-  "grade": "cadet",
-  "humeur": "[PN] Cadette",
+  "badge": {
+   "cadet": {
+    "habbo": "Monsieur-RF",
+    "habbo_id": "25181624",
+    "le": "2026-11-29T13:30:11+01:00",
+    "par": "Monsieur-RF",
+    "par_id": "552202342913802240",
+    "xp": true
+   }
+  },
+  "depuis": "2026-11-29T12:29:56+00:00",
+  "grade": "pa",
+  "humeur": "[PN] Policière adjointe",
   "pseudo": "MagicalArt",
-  "verifie": "2026-11-29T09:52:25+00:00"
+  "verifie": "2026-11-29T12:29:56+00:00"
  },
  "25935767": {
   "alertes": {},
