@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T10:45:27+00:00",
+ "updated": "2026-11-29T10:48:27+00:00",
  "week_start": "2026-11-23",
  "xp": {
   "total": [
@@ -411,7 +411,7 @@
   "total": [
    {
     "name": "Padre",
-    "value": 3341
+    "value": 3343
    },
    {
     "name": "habbo-160-3",
@@ -419,7 +419,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 1821
+    "value": 1824
    },
    {
     "name": "Pantheon_",
@@ -443,7 +443,7 @@
    },
    {
     "name": "Mr.Dino",
-    "value": 1122
+    "value": 1125
    },
    {
     "name": "apo4020",
@@ -483,7 +483,7 @@
    },
    {
     "name": "habbo22t",
-    "value": 711
+    "value": 714
    },
    {
     "name": "Proxymore",
@@ -591,7 +591,7 @@
    },
    {
     "name": "MagicalArt",
-    "value": 178
+    "value": 180
    },
    {
     "name": "leMr.IVAR",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Padre",
-    "value": 3213
+    "value": 3215
    },
    {
     "name": "habbo-160-3",
@@ -629,7 +629,7 @@
    },
    {
     "name": "Mr.Dino",
-    "value": 940
+    "value": 943
    },
    {
     "name": "-Massimo-",
@@ -725,7 +725,7 @@
    },
    {
     "name": "habbo22t",
-    "value": 256
+    "value": 259
    },
    {
     "name": "---Jayden---",
@@ -737,7 +737,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 220
+    "value": 223
    },
    {
     "name": "charlie-XCX123",
@@ -809,7 +809,7 @@
    },
    {
     "name": "MagicalArt",
-    "value": 58
+    "value": 60
    }
   ]
  }
