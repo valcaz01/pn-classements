@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T11:22:56+00:00",
+ "updated": "2026-11-29T11:25:25+00:00",
  "week_start": "2026-11-23",
  "xp": {
   "total": [
@@ -411,7 +411,7 @@
   "total": [
    {
     "name": "Padre",
-    "value": 3377
+    "value": 3379
    },
    {
     "name": "habbo-160-3",
@@ -419,7 +419,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 1849
+    "value": 1851
    },
    {
     "name": "Pantheon_",
@@ -439,7 +439,7 @@
    },
    {
     "name": "Mr.Dino",
-    "value": 1156
+    "value": 1158
    },
    {
     "name": "halos34",
@@ -587,7 +587,7 @@
    },
    {
     "name": "MagicalArt",
-    "value": 203
+    "value": 205
    },
    {
     "name": "irysse",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Padre",
-    "value": 3249
+    "value": 3251
    },
    {
     "name": "habbo-160-3",
@@ -625,7 +625,7 @@
    },
    {
     "name": "Mr.Dino",
-    "value": 974
+    "value": 976
    },
    {
     "name": "tiff34",
@@ -729,7 +729,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 248
+    "value": 250
    },
    {
     "name": "---Jayden---",
@@ -781,7 +781,7 @@
    },
    {
     "name": "MagicalArt",
-    "value": 83
+    "value": 85
    },
    {
     "name": "Astreu",
@@ -804,11 +804,11 @@
     "value": 66
    },
    {
-    "name": "CovidJr",
-    "value": 61
+    "name": "Lunatic...",
+    "value": 63
    },
    {
-    "name": "Leif",
+    "name": "CovidJr",
     "value": 61
    }
   ]
