@@ -293,7 +293,7 @@
   "grade": null,
   "humeur": "",
   "pseudo": "soso69100.",
-  "verifie": "2026-11-29T12:19:28+00:00"
+  "verifie": "2026-11-29T15:21:29+00:00"
  },
  "12373990": {
   "alertes": {},
@@ -1325,7 +1325,7 @@
   "grade": null,
   "humeur": "Ennemi numéro 1 de Batman",
   "pseudo": "Prometheus..",
-  "verifie": "2026-11-29T12:19:28+00:00"
+  "verifie": "2026-11-29T15:21:29+00:00"
  },
  "17378365": {
   "alertes": {},
@@ -3501,6 +3501,14 @@
   "humeur": "[R.F] Caporale [Ptit’]",
   "pseudo": "ThugLifeciara",
   "verifie": "2026-11-29T14:47:27+00:00"
+ },
+ "23977212": {
+  "alertes": {},
+  "depuis": null,
+  "grade": null,
+  "humeur": "you got me spinning like a ballerina",
+  "pseudo": "Girlwhowaited",
+  "verifie": "2026-11-29T15:21:29+00:00"
  },
  "23988287": {
   "alertes": {},
@@ -6174,11 +6182,11 @@
  },
  "25305814": {
   "alertes": {},
-  "depuis": "2026-11-19T23:00:00+00:00",
-  "grade": "cadet",
+  "depuis": null,
+  "grade": null,
   "humeur": "[PN] Brigadier [Formation]",
   "pseudo": "alexandre-780",
-  "verifie": "2026-11-29T14:39:28+00:00"
+  "verifie": "2026-11-29T15:21:29+00:00"
  },
  "25307189": {
   "alertes": {},
@@ -8054,7 +8062,7 @@
   "grade": null,
   "humeur": "Blindax",
   "pseudo": "TontonPrime09",
-  "verifie": "2026-11-29T12:19:28+00:00"
+  "verifie": "2026-11-29T15:21:29+00:00"
  },
  "25767350": {
   "alertes": {},
@@ -9638,7 +9646,7 @@
   "grade": null,
   "humeur": "[C.I.A.] Chargée de sup. [S] [5]",
   "pseudo": "Lauud",
-  "verifie": "2026-11-29T12:19:28+00:00"
+  "verifie": "2026-11-29T15:21:29+00:00"
  },
  "25941049": {
   "alertes": {},
@@ -15768,7 +15776,7 @@
   "grade": null,
   "humeur": "J'ai pas le moral mais j'ai une morale",
   "pseudo": "Baekhyun",
-  "verifie": "2026-11-29T12:19:28+00:00"
+  "verifie": "2026-11-29T15:21:29+00:00"
  },
  "432663": {
   "alertes": {},
