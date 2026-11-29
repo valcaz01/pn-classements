@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T20:05:32+00:00",
+ "updated": "2026-11-29T20:08:58+00:00",
  "week_start": "2026-11-23",
  "xp": {
   "total": [
@@ -32,11 +32,11 @@
     "value": 60
    },
    {
-    "name": "Pantheon_",
-    "value": 57
+    "name": "Shizuku",
+    "value": 59
    },
    {
-    "name": "Shizuku",
+    "name": "Pantheon_",
     "value": 57
    },
    {
@@ -246,16 +246,16 @@
     "value": 34
    },
    {
+    "name": "Shizuku",
+    "value": 32
+   },
+   {
     "name": "halos34",
     "value": 31
    },
    {
     "name": "Kouukii",
     "value": 31
-   },
-   {
-    "name": "Shizuku",
-    "value": 30
    },
    {
     "name": "Lovepanda",
@@ -411,7 +411,7 @@
   "total": [
    {
     "name": "Padre",
-    "value": 3564
+    "value": 3567
    },
    {
     "name": "habbo-160-3",
@@ -423,7 +423,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 1807
+    "value": 1811
    },
    {
     "name": "marinadrk",
@@ -451,7 +451,7 @@
    },
    {
     "name": "dadou07",
-    "value": 1026
+    "value": 1030
    },
    {
     "name": "-Massimo-",
@@ -478,16 +478,16 @@
     "value": 781
    },
    {
+    "name": "habbo22t",
+    "value": 775
+   },
+   {
     "name": "Monsieur-RF",
     "value": 774
    },
    {
-    "name": "habbo22t",
-    "value": 772
-   },
-   {
     "name": "Proxymore",
-    "value": 768
+    "value": 770
    },
    {
     "name": "Astreu",
@@ -563,11 +563,11 @@
    },
    {
     "name": "LorenzoVisconti",
-    "value": 296
+    "value": 299
    },
    {
     "name": "leMr.IVAR",
-    "value": 266
+    "value": 269
    },
    {
     "name": "MagicalArt",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Padre",
-    "value": 3436
+    "value": 3439
    },
    {
     "name": "habbo-160-3",
@@ -633,7 +633,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 873
+    "value": 877
    },
    {
     "name": "-Massimo-",
@@ -644,12 +644,12 @@
     "value": 720
    },
    {
-    "name": "halos34",
-    "value": 677
+    "name": "dadou07",
+    "value": 678
    },
    {
-    "name": "dadou07",
-    "value": 674
+    "name": "halos34",
+    "value": 677
    },
    {
     "name": "Icarem",
@@ -665,7 +665,7 @@
    },
    {
     "name": "Proxymore",
-    "value": 496
+    "value": 498
    },
    {
     "name": "Hectorr",
@@ -705,7 +705,7 @@
    },
    {
     "name": "habbo22t",
-    "value": 317
+    "value": 320
    },
    {
     "name": "Postillon",
@@ -725,7 +725,7 @@
    },
    {
     "name": "LorenzoVisconti",
-    "value": 292
+    "value": 295
    },
    {
     "name": "BiBiCHarBo",
@@ -737,7 +737,7 @@
    },
    {
     "name": "leMr.IVAR",
-    "value": 239
+    "value": 242
    },
    {
     "name": "---Jayden---",
