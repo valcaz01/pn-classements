@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T16:06:57+00:00",
+ "updated": "2026-11-29T16:09:58+00:00",
  "week_start": "2026-11-23",
  "xp": {
   "total": [
@@ -9,7 +9,7 @@
    },
    {
     "name": "Icarem",
-    "value": 95
+    "value": 97
    },
    {
     "name": "charlie-XCX123",
@@ -53,7 +53,7 @@
    },
    {
     "name": "Astreu",
-    "value": 47
+    "value": 48
    },
    {
     "name": "andrew16a",
@@ -223,7 +223,7 @@
    },
    {
     "name": "Icarem",
-    "value": 50
+    "value": 52
    },
    {
     "name": "Pantheon_",
@@ -295,7 +295,7 @@
    },
    {
     "name": "Astreu",
-    "value": 17
+    "value": 18
    },
    {
     "name": "dadou07",
@@ -382,6 +382,10 @@
     "value": 5
    },
    {
+    "name": "juju141nam",
+    "value": 5
+   },
+   {
     "name": "marinadrk",
     "value": 5
    },
@@ -398,10 +402,6 @@
     "value": 4
    },
    {
-    "name": "juju141nam",
-    "value": 4
-   },
-   {
     "name": "MrDrMathieu1990",
     "value": 4
    }
@@ -411,7 +411,7 @@
   "total": [
    {
     "name": "Padre",
-    "value": 3486
+    "value": 3488
    },
    {
     "name": "habbo-160-3",
@@ -435,7 +435,7 @@
    },
    {
     "name": "Mr.Dino",
-    "value": 1327
+    "value": 1329
    },
    {
     "name": "fym",
@@ -511,7 +511,7 @@
    },
    {
     "name": "Mi,hermano",
-    "value": 563
+    "value": 565
    },
    {
     "name": "Postillon",
@@ -591,7 +591,7 @@
    },
    {
     "name": "leMr.IVAR",
-    "value": 200
+    "value": 201
    },
    {
     "name": "irysse",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Padre",
-    "value": 3358
+    "value": 3360
    },
    {
     "name": "habbo-160-3",
@@ -621,7 +621,7 @@
    },
    {
     "name": "Mr.Dino",
-    "value": 1145
+    "value": 1147
    },
    {
     "name": "apo4020",
@@ -741,7 +741,7 @@
    },
    {
     "name": "Mi,hermano",
-    "value": 201
+    "value": 203
    },
    {
     "name": "charlie-XCX123",
@@ -753,7 +753,7 @@
    },
    {
     "name": "leMr.IVAR",
-    "value": 173
+    "value": 174
    },
    {
     "name": "_.Flora._",
