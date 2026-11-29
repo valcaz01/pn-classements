@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T12:29:56+00:00",
+ "updated": "2026-11-29T12:32:27+00:00",
  "week_start": "2026-11-23",
  "xp": {
   "total": [
@@ -97,7 +97,7 @@
    },
    {
     "name": "Monsieur-RF",
-    "value": 26
+    "value": 27
    },
    {
     "name": "sami75.19",
@@ -298,15 +298,15 @@
     "value": 17
    },
    {
+    "name": "Monsieur-RF",
+    "value": 17
+   },
+   {
     "name": "BiBiCHarBo",
     "value": 16
    },
    {
     "name": "fym",
-    "value": 16
-   },
-   {
-    "name": "Monsieur-RF",
     "value": 16
    },
    {
@@ -439,11 +439,11 @@
    },
    {
     "name": "Mr.Dino",
-    "value": 1175
+    "value": 1177
    },
    {
     "name": "halos34",
-    "value": 1156
+    "value": 1159
    },
    {
     "name": "apo4020",
@@ -625,7 +625,7 @@
    },
    {
     "name": "Mr.Dino",
-    "value": 993
+    "value": 995
    },
    {
     "name": "tiff34",
@@ -645,7 +645,7 @@
    },
    {
     "name": "halos34",
-    "value": 674
+    "value": 677
    },
    {
     "name": "Icarem",
