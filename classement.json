@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T23:04:29+00:00",
+ "updated": "2026-11-29T23:07:57+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -210,11 +210,11 @@
   "total": [
    {
     "name": "Padre",
-    "value": 3664
+    "value": 3667
    },
    {
     "name": "habbo-160-3",
-    "value": 3170
+    "value": 3173
    },
    {
     "name": "Pantheon_",
@@ -412,15 +412,15 @@
   "week": [
    {
     "name": "Padre",
-    "value": 5
+    "value": 8
    },
    {
     "name": "Zebra-",
-    "value": 5
+    "value": 7
    },
    {
     "name": "habbo-160-3",
-    "value": 3
+    "value": 6
    }
   ]
  }
