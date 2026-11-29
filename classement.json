@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T11:19:54+00:00",
+ "updated": "2026-11-29T11:22:56+00:00",
  "week_start": "2026-11-23",
  "xp": {
   "total": [
@@ -29,7 +29,7 @@
    },
    {
     "name": "halos34",
-    "value": 57
+    "value": 59
    },
    {
     "name": "Shizuku",
@@ -242,12 +242,12 @@
     "value": 30
    },
    {
-    "name": "Shizuku",
+    "name": "halos34",
     "value": 30
    },
    {
-    "name": "halos34",
-    "value": 28
+    "name": "Shizuku",
+    "value": 30
    },
    {
     "name": "Kouukii",
@@ -411,7 +411,7 @@
   "total": [
    {
     "name": "Padre",
-    "value": 3374
+    "value": 3377
    },
    {
     "name": "habbo-160-3",
@@ -419,7 +419,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 1846
+    "value": 1849
    },
    {
     "name": "Pantheon_",
@@ -439,7 +439,7 @@
    },
    {
     "name": "Mr.Dino",
-    "value": 1153
+    "value": 1156
    },
    {
     "name": "halos34",
@@ -587,7 +587,7 @@
    },
    {
     "name": "MagicalArt",
-    "value": 200
+    "value": 203
    },
    {
     "name": "irysse",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Padre",
-    "value": 3246
+    "value": 3249
    },
    {
     "name": "habbo-160-3",
@@ -625,7 +625,7 @@
    },
    {
     "name": "Mr.Dino",
-    "value": 971
+    "value": 974
    },
    {
     "name": "tiff34",
@@ -729,7 +729,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 245
+    "value": 248
    },
    {
     "name": "---Jayden---",
@@ -780,11 +780,11 @@
     "value": 101
    },
    {
-    "name": "Astreu",
-    "value": 80
+    "name": "MagicalArt",
+    "value": 83
    },
    {
-    "name": "MagicalArt",
+    "name": "Astreu",
     "value": 80
    },
    {
