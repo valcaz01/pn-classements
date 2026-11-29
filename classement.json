@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T22:27:27+00:00",
+ "updated": "2026-11-29T22:29:58+00:00",
  "week_start": "2026-11-23",
  "xp": {
   "total": [
@@ -88,12 +88,12 @@
     "value": 32
    },
    {
-    "name": "Monsieur-RF",
-    "value": 31
+    "name": "Padre",
+    "value": 32
    },
    {
-    "name": "Padre",
-    "value": 30
+    "name": "Monsieur-RF",
+    "value": 31
    },
    {
     "name": ".:Krustiz:.",
@@ -258,15 +258,15 @@
     "value": 31
    },
    {
+    "name": "Padre",
+    "value": 30
+   },
+   {
     "name": "Lovepanda",
     "value": 29
    },
    {
     "name": "LorenzoVisconti",
-    "value": 28
-   },
-   {
-    "name": "Padre",
     "value": 28
    },
    {
@@ -415,7 +415,7 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 3138
+    "value": 3141
    },
    {
     "name": "Pantheon_",
@@ -621,7 +621,7 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 1257
+    "value": 1260
    },
    {
     "name": "apo4020",
