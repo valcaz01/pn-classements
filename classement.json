@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T18:06:31+00:00",
+ "updated": "2026-11-29T18:09:58+00:00",
  "week_start": "2026-11-23",
  "xp": {
   "total": [
@@ -69,7 +69,7 @@
    },
    {
     "name": "Proxymore",
-    "value": 36
+    "value": 37
    },
    {
     "name": "apo4020",
@@ -306,11 +306,11 @@
     "value": 17
    },
    {
-    "name": "fym",
-    "value": 16
+    "name": "Proxymore",
+    "value": 17
    },
    {
-    "name": "Proxymore",
+    "name": "fym",
     "value": 16
    },
    {
@@ -431,7 +431,7 @@
    },
    {
     "name": "Mr.Dino",
-    "value": 1407
+    "value": 1409
    },
    {
     "name": "Icarem",
@@ -455,7 +455,7 @@
    },
    {
     "name": "dadou07",
-    "value": 982
+    "value": 986
    },
    {
     "name": "tiff34",
@@ -621,7 +621,7 @@
    },
    {
     "name": "Mr.Dino",
-    "value": 1225
+    "value": 1227
    },
    {
     "name": "apo4020",
@@ -653,7 +653,7 @@
    },
    {
     "name": "dadou07",
-    "value": 630
+    "value": 634
    },
    {
     "name": "girly12",
