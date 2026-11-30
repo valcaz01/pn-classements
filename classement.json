@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T20:30:31+00:00",
+ "updated": "2026-11-30T20:34:01+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -363,7 +363,7 @@
   "total": [
    {
     "name": "Padre",
-    "value": 4167
+    "value": 4171
    },
    {
     "name": "habbo-160-3",
@@ -419,7 +419,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 944
+    "value": 948
    },
    {
     "name": "Proxymore",
@@ -435,7 +435,7 @@
    },
    {
     "name": "Lewddon",
-    "value": 795
+    "value": 798
    },
    {
     "name": "Monsieur-RF",
@@ -471,7 +471,7 @@
    },
    {
     "name": "leMr.IVAR",
-    "value": 469
+    "value": 473
    },
    {
     "name": "_.Flora._",
@@ -491,7 +491,7 @@
    },
    {
     "name": "Kouukii",
-    "value": 374
+    "value": 377
    },
    {
     "name": "LorenzoVisconti",
@@ -507,7 +507,7 @@
    },
    {
     "name": "Zebra-",
-    "value": 340
+    "value": 344
    },
    {
     "name": "Bestsabrina77",
@@ -565,11 +565,11 @@
   "week": [
    {
     "name": "Padre",
-    "value": 509
+    "value": 513
    },
    {
     "name": "Zebra-",
-    "value": 313
+    "value": 317
    },
    {
     "name": "L.Chevalier30",
@@ -581,7 +581,7 @@
    },
    {
     "name": "leMr.IVAR",
-    "value": 181
+    "value": 185
    },
    {
     "name": "Pantheon_",
@@ -604,12 +604,12 @@
     "value": 118
    },
    {
-    "name": "horacepoutine",
-    "value": 92
+    "name": "Thomaaas28",
+    "value": 95
    },
    {
-    "name": "Thomaaas28",
-    "value": 91
+    "name": "horacepoutine",
+    "value": 92
    },
    {
     "name": "girly12",
@@ -640,12 +640,12 @@
     "value": 45
    },
    {
-    "name": "Hectorr",
-    "value": 42
+    "name": "andrew16a",
+    "value": 44
    },
    {
-    "name": "andrew16a",
-    "value": 40
+    "name": "Hectorr",
+    "value": 42
    },
    {
     "name": "Mednv.",
@@ -668,24 +668,28 @@
     "value": 17
    },
    {
-    "name": "Seew-",
+    "name": "Lewddon",
     "value": 17
    },
    {
-    "name": "Lewddon",
-    "value": 14
+    "name": "Seew-",
+    "value": 17
    },
    {
     "name": "Richesse",
     "value": 11
    },
    {
+    "name": "Kouukii",
+    "value": 10
+   },
+   {
     "name": "-Oranges-",
     "value": 9
    },
    {
-    "name": "Kouukii",
-    "value": 7
+    "name": "Benny-knd",
+    "value": 8
    },
    {
     "name": "-sarah.bz-",
@@ -702,10 +706,6 @@
    {
     "name": "Shizuku",
     "value": 5
-   },
-   {
-    "name": "Benny-knd",
-    "value": 4
    },
    {
     "name": "Edri",
