@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T16:47:00+00:00",
+ "updated": "2026-11-30T16:49:28+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -379,7 +379,7 @@
    },
    {
     "name": "habbo22t",
-    "value": 795
+    "value": 798
    },
    {
     "name": "Lewddon",
@@ -411,7 +411,7 @@
    },
    {
     "name": "girly12",
-    "value": 590
+    "value": 593
    },
    {
     "name": "Postillon",
@@ -585,7 +585,7 @@
    },
    {
     "name": "girly12",
-    "value": 13
+    "value": 16
    },
    {
     "name": "Lewddon",
@@ -609,6 +609,10 @@
    },
    {
     "name": "Edri",
+    "value": 3
+   },
+   {
+    "name": "habbo22t",
     "value": 3
    },
    {
