@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T13:51:28+00:00",
+ "updated": "2026-11-30T13:54:30+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -41,7 +41,7 @@
    },
    {
     "name": "tiff34",
-    "value": 58
+    "value": 59
    },
    {
     "name": "Astreu",
@@ -226,11 +226,11 @@
     "value": 4
    },
    {
-    "name": "Proxymore",
-    "value": 3
+    "name": "tiff34",
+    "value": 4
    },
    {
-    "name": "tiff34",
+    "name": "Proxymore",
     "value": 3
    },
    {
@@ -319,7 +319,7 @@
    },
    {
     "name": "apo4020",
-    "value": 1229
+    "value": 1232
    },
    {
     "name": "halos34",
@@ -403,7 +403,7 @@
    },
    {
     "name": "leMr.IVAR",
-    "value": 387
+    "value": 389
    },
    {
     "name": "xX_Reiina_Xx",
@@ -459,7 +459,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 231
+    "value": 232
    },
    {
     "name": "---Jayden---",
@@ -493,7 +493,7 @@
    },
    {
     "name": "apo4020",
-    "value": 194
+    "value": 197
    },
    {
     "name": "Zebra-",
@@ -501,7 +501,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 149
+    "value": 150
    },
    {
     "name": "Proxymore",
@@ -509,7 +509,7 @@
    },
    {
     "name": "leMr.IVAR",
-    "value": 99
+    "value": 101
    },
    {
     "name": "horacepoutine",
@@ -585,7 +585,7 @@
    },
    {
     "name": "Mednv.",
-    "value": 1
+    "value": 2
    }
   ]
  }
