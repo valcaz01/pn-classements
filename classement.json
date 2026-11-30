@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T19:00:31+00:00",
+ "updated": "2026-11-30T19:03:59+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -343,7 +343,7 @@
   "total": [
    {
     "name": "Padre",
-    "value": 4119
+    "value": 4122
    },
    {
     "name": "habbo-160-3",
@@ -507,7 +507,7 @@
    },
    {
     "name": "Zebra-",
-    "value": 273
+    "value": 277
    },
    {
     "name": "MagicalArt",
@@ -539,13 +539,13 @@
    },
    {
     "name": "fixy94",
-    "value": 221
+    "value": 224
    }
   ],
   "week": [
    {
     "name": "Padre",
-    "value": 461
+    "value": 464
    },
    {
     "name": "apo4020",
@@ -553,7 +553,7 @@
    },
    {
     "name": "Zebra-",
-    "value": 246
+    "value": 250
    },
    {
     "name": "L.Chevalier30",
@@ -577,7 +577,7 @@
    },
    {
     "name": "fixy94",
-    "value": 92
+    "value": 95
    },
    {
     "name": "horacepoutine",
@@ -613,7 +613,7 @@
    },
    {
     "name": "juju141nam",
-    "value": 49
+    "value": 52
    },
    {
     "name": "Hectorr",
@@ -664,6 +664,10 @@
     "value": 5
    },
    {
+    "name": "Fays.4",
+    "value": 4
+   },
+   {
     "name": "habbo-7101",
     "value": 4
    },
@@ -702,10 +706,6 @@
    {
     "name": "Seew-",
     "value": 2
-   },
-   {
-    "name": "Fays.4",
-    "value": 1
    }
   ]
  }
