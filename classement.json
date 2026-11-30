@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T12:40:28+00:00",
+ "updated": "2026-11-30T12:42:56+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -291,7 +291,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 1893
+    "value": 1896
    },
    {
     "name": "BiBiCHarBo",
@@ -315,7 +315,7 @@
    },
    {
     "name": "apo4020",
-    "value": 1185
+    "value": 1187
    },
    {
     "name": "halos34",
@@ -466,12 +466,12 @@
     "value": 228
    },
    {
-    "name": "Zebra-",
+    "name": "L.Chevalier30",
     "value": 210
    },
    {
-    "name": "L.Chevalier30",
-    "value": 209
+    "name": "Zebra-",
+    "value": 210
    },
    {
     "name": "Piingouin.",
@@ -493,7 +493,7 @@
    },
    {
     "name": "apo4020",
-    "value": 150
+    "value": 152
    },
    {
     "name": "Proxymore",
@@ -501,7 +501,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 127
+    "value": 128
    },
    {
     "name": "horacepoutine",
@@ -552,6 +552,10 @@
     "value": 9
    },
    {
+    "name": "Pantheon_",
+    "value": 5
+   },
+   {
     "name": "Shizuku",
     "value": 5
    },
@@ -573,10 +577,6 @@
    },
    {
     "name": "-Winterfell",
-    "value": 2
-   },
-   {
-    "name": "Pantheon_",
     "value": 2
    }
   ]
