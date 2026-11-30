@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T01:50:57+00:00",
+ "updated": "2026-11-30T01:53:27+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -101,7 +101,7 @@
    },
    {
     "name": "LorenzoVisconti",
-    "value": 28
+    "value": 29
    },
    {
     "name": "Seew-",
@@ -215,6 +215,10 @@
    },
    {
     "name": "charlie-XCX123",
+    "value": 1
+   },
+   {
+    "name": "LorenzoVisconti",
     "value": 1
    }
   ]
@@ -375,7 +379,7 @@
    },
    {
     "name": "LorenzoVisconti",
-    "value": 302
+    "value": 304
    },
    {
     "name": "leMr.IVAR",
@@ -452,12 +456,12 @@
     "value": 7
    },
    {
-    "name": "-Winterfell",
-    "value": 2
+    "name": "LorenzoVisconti",
+    "value": 3
    },
    {
-    "name": "LorenzoVisconti",
-    "value": 1
+    "name": "-Winterfell",
+    "value": 2
    }
   ]
  }
