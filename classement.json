@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T13:35:58+00:00",
+ "updated": "2026-11-30T13:38:27+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -407,7 +407,7 @@
    },
    {
     "name": "leMr.IVAR",
-    "value": 373
+    "value": 375
    },
    {
     "name": "Kouukii",
@@ -509,7 +509,7 @@
    },
    {
     "name": "leMr.IVAR",
-    "value": 85
+    "value": 87
    },
    {
     "name": "habbo-160-3",
@@ -578,6 +578,10 @@
    {
     "name": "-Winterfell",
     "value": 2
+   },
+   {
+    "name": "Mednv.",
+    "value": 1
    }
   ]
  }
