@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T23:15:30+00:00",
+ "updated": "2026-11-30T23:18:58+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -17,7 +17,7 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 93
+    "value": 94
    },
    {
     "name": "BiBiCHarBo",
@@ -41,7 +41,7 @@
    },
    {
     "name": "tiff34",
-    "value": 62
+    "value": 63
    },
    {
     "name": "Astreu",
@@ -65,7 +65,7 @@
    },
    {
     "name": "Padre",
-    "value": 47
+    "value": 48
    },
    {
     "name": "apo4020",
@@ -207,23 +207,23 @@
   "week": [
    {
     "name": "Padre",
-    "value": 14
+    "value": 15
    },
    {
     "name": "apo4020",
     "value": 11
    },
    {
+    "name": "habbo-160-3",
+    "value": 8
+   },
+   {
     "name": "pevanq640",
     "value": 8
    },
    {
-    "name": "habbo-160-3",
-    "value": 7
-   },
-   {
     "name": "tiff34",
-    "value": 7
+    "value": 8
    },
    {
     "name": "Zebra-",
@@ -383,11 +383,11 @@
   "total": [
    {
     "name": "Padre",
-    "value": 4285
+    "value": 4286
    },
    {
     "name": "habbo-160-3",
-    "value": 3334
+    "value": 3337
    },
    {
     "name": "Pantheon_",
@@ -443,7 +443,7 @@
    },
    {
     "name": "Proxymore",
-    "value": 935
+    "value": 939
    },
    {
     "name": "Lovepanda",
@@ -487,7 +487,7 @@
    },
    {
     "name": "leMr.IVAR",
-    "value": 512
+    "value": 513
    },
    {
     "name": "Postillon",
@@ -503,7 +503,7 @@
    },
    {
     "name": "Zebra-",
-    "value": 426
+    "value": 429
    },
    {
     "name": "Richesse",
@@ -585,11 +585,11 @@
   "week": [
    {
     "name": "Padre",
-    "value": 627
+    "value": 628
    },
    {
     "name": "Zebra-",
-    "value": 399
+    "value": 402
    },
    {
     "name": "L.Chevalier30",
@@ -601,7 +601,7 @@
    },
    {
     "name": "leMr.IVAR",
-    "value": 226
+    "value": 227
    },
    {
     "name": "Pantheon_",
@@ -613,11 +613,11 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 167
+    "value": 170
    },
    {
     "name": "Proxymore",
-    "value": 160
+    "value": 164
    },
    {
     "name": "fixy94",
