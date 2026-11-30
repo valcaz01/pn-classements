@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T06:25:58+00:00",
+ "updated": "2026-11-30T06:28:29+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -391,7 +391,7 @@
    },
    {
     "name": "leMr.IVAR",
-    "value": 309
+    "value": 312
    },
    {
     "name": "Vyp",
@@ -468,16 +468,16 @@
     "value": 57
    },
    {
+    "name": "leMr.IVAR",
+    "value": 24
+   },
+   {
     "name": "tiff34",
     "value": 24
    },
    {
     "name": "Mr.Dino",
     "value": 22
-   },
-   {
-    "name": "leMr.IVAR",
-    "value": 21
    },
    {
     "name": "-Oranges-",
