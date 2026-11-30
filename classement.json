@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T20:13:29+00:00",
+ "updated": "2026-11-30T20:16:59+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -89,7 +89,7 @@
    },
    {
     "name": "Kouukii",
-    "value": 34
+    "value": 35
    },
    {
     "name": "Monsieur-RF",
@@ -270,6 +270,10 @@
     "value": 3
    },
    {
+    "name": "Kouukii",
+    "value": 3
+   },
+   {
     "name": "leMr.IVAR",
     "value": 3
    },
@@ -322,10 +326,6 @@
     "value": 2
    },
    {
-    "name": "Kouukii",
-    "value": 2
-   },
-   {
     "name": "LesdixGaga",
     "value": 2
    },
@@ -359,7 +359,7 @@
   "total": [
    {
     "name": "Padre",
-    "value": 4151
+    "value": 4155
    },
    {
     "name": "habbo-160-3",
@@ -395,7 +395,7 @@
    },
    {
     "name": "dadou07",
-    "value": 1182
+    "value": 1184
    },
    {
     "name": "halos34",
@@ -415,7 +415,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 927
+    "value": 931
    },
    {
     "name": "Proxymore",
@@ -466,16 +466,16 @@
     "value": 490
    },
    {
+    "name": "leMr.IVAR",
+    "value": 456
+   },
+   {
     "name": "_.Flora._",
     "value": 454
    },
    {
     "name": "flo578",
     "value": 454
-   },
-   {
-    "name": "leMr.IVAR",
-    "value": 452
    },
    {
     "name": "Richesse",
@@ -495,7 +495,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 351
+    "value": 353
    },
    {
     "name": "Seew-",
@@ -511,7 +511,7 @@
    },
    {
     "name": "Zebra-",
-    "value": 326
+    "value": 329
    },
    {
     "name": "gotica",
@@ -561,15 +561,15 @@
   "week": [
    {
     "name": "Padre",
-    "value": 493
+    "value": 497
    },
    {
     "name": "Zebra-",
-    "value": 299
+    "value": 302
    },
    {
     "name": "L.Chevalier30",
-    "value": 269
+    "value": 271
    },
    {
     "name": "apo4020",
@@ -581,7 +581,7 @@
    },
    {
     "name": "leMr.IVAR",
-    "value": 164
+    "value": 168
    },
    {
     "name": "habbo-160-3",
@@ -597,7 +597,7 @@
    },
    {
     "name": "dadou07",
-    "value": 113
+    "value": 115
    },
    {
     "name": "horacepoutine",
@@ -605,7 +605,7 @@
    },
    {
     "name": "Thomaaas28",
-    "value": 74
+    "value": 78
    },
    {
     "name": "girly12",
@@ -648,12 +648,12 @@
     "value": 30
    },
    {
-    "name": "Libertian",
+    "name": "andrew16a",
     "value": 27
    },
    {
-    "name": "andrew16a",
-    "value": 23
+    "name": "Libertian",
+    "value": 27
    },
    {
     "name": "Fays.4",
@@ -730,6 +730,10 @@
    {
     "name": "-Winterfell",
     "value": 2
+   },
+   {
+    "name": "Benny-knd",
+    "value": 1
    }
   ]
  }
