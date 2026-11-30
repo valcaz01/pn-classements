@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T16:20:58+00:00",
+ "updated": "2026-11-30T16:24:28+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -44,12 +44,12 @@
     "value": 61
    },
    {
-    "name": "Lovepanda",
+    "name": "Astreu",
     "value": 54
    },
    {
-    "name": "Astreu",
-    "value": 52
+    "name": "Lovepanda",
+    "value": 54
    },
    {
     "name": "fym",
@@ -104,12 +104,12 @@
     "value": 29
    },
    {
-    "name": "Seew-",
+    "name": "girly12",
     "value": 26
    },
    {
-    "name": "girly12",
-    "value": 24
+    "name": "Seew-",
+    "value": 26
    },
    {
     "name": "sami75.19",
@@ -218,6 +218,10 @@
     "value": 6
    },
    {
+    "name": "girly12",
+    "value": 5
+   },
+   {
     "name": "Mednv.",
     "value": 5
    },
@@ -246,11 +250,11 @@
     "value": 3
    },
    {
-    "name": "fixy94",
+    "name": "Astreu",
     "value": 3
    },
    {
-    "name": "girly12",
+    "name": "fixy94",
     "value": 3
    },
    {
@@ -290,10 +294,6 @@
     "value": 2
    },
    {
-    "name": "Astreu",
-    "value": 1
-   },
-   {
     "name": "charlie-XCX123",
     "value": 1
    },
@@ -307,7 +307,7 @@
   "total": [
    {
     "name": "Padre",
-    "value": 4019
+    "value": 4023
    },
    {
     "name": "habbo-160-3",
@@ -315,7 +315,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 1985
+    "value": 1988
    },
    {
     "name": "BiBiCHarBo",
@@ -509,7 +509,7 @@
   "week": [
    {
     "name": "Padre",
-    "value": 360
+    "value": 364
    },
    {
     "name": "apo4020",
@@ -533,7 +533,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 94
+    "value": 97
    },
    {
     "name": "horacepoutine",
