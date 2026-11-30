@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T14:41:28+00:00",
+ "updated": "2026-11-30T14:43:57+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -17,7 +17,7 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 88
+    "value": 90
    },
    {
     "name": "BiBiCHarBo",
@@ -226,6 +226,10 @@
     "value": 5
    },
    {
+    "name": "habbo-160-3",
+    "value": 4
+   },
+   {
     "name": "Icarem",
     "value": 4
    },
@@ -256,10 +260,6 @@
    {
     "name": "Zebra-",
     "value": 3
-   },
-   {
-    "name": "habbo-160-3",
-    "value": 2
    },
    {
     "name": "Hectorr",
@@ -299,7 +299,7 @@
   "total": [
    {
     "name": "Padre",
-    "value": 3925
+    "value": 3927
    },
    {
     "name": "habbo-160-3",
@@ -379,7 +379,7 @@
    },
    {
     "name": ".Libellule",
-    "value": 717
+    "value": 720
    },
    {
     "name": "Astreu",
@@ -415,7 +415,7 @@
    },
    {
     "name": "leMr.IVAR",
-    "value": 409
+    "value": 412
    },
    {
     "name": "xX_Reiina_Xx",
@@ -459,7 +459,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 259
+    "value": 262
    },
    {
     "name": "MagicalArt",
@@ -487,7 +487,7 @@
    },
    {
     "name": "Zebra-",
-    "value": 214
+    "value": 215
    },
    {
     "name": "Piingouin.",
@@ -495,13 +495,13 @@
    },
    {
     "name": "fixy94",
-    "value": 182
+    "value": 183
    }
   ],
   "week": [
    {
     "name": "Padre",
-    "value": 266
+    "value": 268
    },
    {
     "name": "apo4020",
@@ -509,11 +509,11 @@
    },
    {
     "name": "Zebra-",
-    "value": 187
+    "value": 188
    },
    {
     "name": "L.Chevalier30",
-    "value": 177
+    "value": 180
    },
    {
     "name": "Proxymore",
@@ -521,7 +521,7 @@
    },
    {
     "name": "leMr.IVAR",
-    "value": 121
+    "value": 124
    },
    {
     "name": "horacepoutine",
@@ -541,19 +541,19 @@
    },
    {
     "name": "fixy94",
-    "value": 53
+    "value": 54
    },
    {
     "name": "tiff34",
     "value": 33
    },
    {
-    "name": "Mr.Dino",
+    "name": "Mednv.",
     "value": 30
    },
    {
-    "name": "Mednv.",
-    "value": 28
+    "name": "Mr.Dino",
+    "value": 30
    },
    {
     "name": "Hectorr",
@@ -568,12 +568,12 @@
     "value": 17
    },
    {
-    "name": "Lewddon",
+    "name": ".Libellule",
     "value": 13
    },
    {
-    "name": ".Libellule",
-    "value": 10
+    "name": "Lewddon",
+    "value": 13
    },
    {
     "name": "-Oranges-",
