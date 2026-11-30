@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T13:48:57+00:00",
+ "updated": "2026-11-30T13:51:28+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -41,7 +41,7 @@
    },
    {
     "name": "tiff34",
-    "value": 57
+    "value": 58
    },
    {
     "name": "Astreu",
@@ -65,7 +65,7 @@
    },
    {
     "name": "apo4020",
-    "value": 42
+    "value": 44
    },
    {
     "name": "flo578",
@@ -207,7 +207,7 @@
   "week": [
    {
     "name": "apo4020",
-    "value": 7
+    "value": 9
    },
    {
     "name": "halos34",
@@ -227,6 +227,10 @@
    },
    {
     "name": "Proxymore",
+    "value": 3
+   },
+   {
+    "name": "tiff34",
     "value": 3
    },
    {
@@ -250,6 +254,10 @@
     "value": 2
    },
    {
+    "name": "Mednv.",
+    "value": 2
+   },
+   {
     "name": "Padre",
     "value": 2
    },
@@ -259,10 +267,6 @@
    },
    {
     "name": "Thomaaas28",
-    "value": 2
-   },
-   {
-    "name": "tiff34",
     "value": 2
    },
    {
@@ -398,12 +402,12 @@
     "value": 454
    },
    {
-    "name": "xX_Reiina_Xx",
-    "value": 386
+    "name": "leMr.IVAR",
+    "value": 387
    },
    {
-    "name": "leMr.IVAR",
-    "value": 385
+    "name": "xX_Reiina_Xx",
+    "value": 386
    },
    {
     "name": "Richesse",
@@ -454,15 +458,15 @@
     "value": 233
    },
    {
+    "name": "L.Chevalier30",
+    "value": 231
+   },
+   {
     "name": "---Jayden---",
     "value": 230
    },
    {
     "name": "-Tsukiri-",
-    "value": 228
-   },
-   {
-    "name": "L.Chevalier30",
     "value": 228
    },
    {
@@ -497,7 +501,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 146
+    "value": 149
    },
    {
     "name": "Proxymore",
@@ -505,7 +509,7 @@
    },
    {
     "name": "leMr.IVAR",
-    "value": 97
+    "value": 99
    },
    {
     "name": "horacepoutine",
