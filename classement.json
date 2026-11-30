@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T16:36:29+00:00",
+ "updated": "2026-11-30T16:38:58+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -307,7 +307,7 @@
   "total": [
    {
     "name": "Padre",
-    "value": 4034
+    "value": 4033
    },
    {
     "name": "habbo-160-3",
@@ -347,7 +347,7 @@
    },
    {
     "name": "dadou07",
-    "value": 1074
+    "value": 1077
    },
    {
     "name": "-Massimo-",
@@ -407,7 +407,7 @@
    },
    {
     "name": "girly12",
-    "value": 580
+    "value": 582
    },
    {
     "name": "Postillon",
@@ -588,12 +588,16 @@
     "value": 9
    },
    {
-    "name": "Shizuku",
+    "name": "dadou07",
+    "value": 7
+   },
+   {
+    "name": "girly12",
     "value": 5
    },
    {
-    "name": "dadou07",
-    "value": 4
+    "name": "Shizuku",
+    "value": 5
    },
    {
     "name": "Astreu",
@@ -601,10 +605,6 @@
    },
    {
     "name": "Edri",
-    "value": 3
-   },
-   {
-    "name": "girly12",
     "value": 3
    },
    {
