@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T06:22:58+00:00",
+ "updated": "2026-11-30T06:25:58+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -390,12 +390,12 @@
     "value": 319
    },
    {
-    "name": "Vyp",
-    "value": 307
+    "name": "leMr.IVAR",
+    "value": 309
    },
    {
-    "name": "leMr.IVAR",
-    "value": 306
+    "name": "Vyp",
+    "value": 307
    },
    {
     "name": "MagicalArt",
@@ -477,7 +477,7 @@
    },
    {
     "name": "leMr.IVAR",
-    "value": 18
+    "value": 21
    },
    {
     "name": "-Oranges-",
