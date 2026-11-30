@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T08:53:27+00:00",
+ "updated": "2026-11-30T08:56:29+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -291,7 +291,7 @@
    },
    {
     "name": "apo4020",
-    "value": 1077
+    "value": 1079
    },
    {
     "name": "dadou07",
@@ -442,12 +442,12 @@
     "value": 194
    },
    {
-    "name": "irysse",
-    "value": 181
+    "name": "Zebra-",
+    "value": 182
    },
    {
-    "name": "Zebra-",
-    "value": 179
+    "name": "irysse",
+    "value": 181
    },
    {
     "name": "fixy94",
@@ -457,7 +457,7 @@
   "week": [
    {
     "name": "Zebra-",
-    "value": 152
+    "value": 155
    },
    {
     "name": "Proxymore",
@@ -489,7 +489,7 @@
    },
    {
     "name": "apo4020",
-    "value": 42
+    "value": 44
    },
    {
     "name": "tiff34",
