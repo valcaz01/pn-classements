@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T16:12:57+00:00",
+ "updated": "2026-11-30T16:15:29+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -307,7 +307,7 @@
   "total": [
    {
     "name": "Padre",
-    "value": 4012
+    "value": 4014
    },
    {
     "name": "habbo-160-3",
@@ -315,7 +315,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 1977
+    "value": 1980
    },
    {
     "name": "BiBiCHarBo",
@@ -509,7 +509,7 @@
   "week": [
    {
     "name": "Padre",
-    "value": 353
+    "value": 355
    },
    {
     "name": "apo4020",
@@ -536,12 +536,12 @@
     "value": 92
    },
    {
-    "name": "habbo-160-3",
-    "value": 87
+    "name": "Pantheon_",
+    "value": 89
    },
    {
-    "name": "Pantheon_",
-    "value": 86
+    "name": "habbo-160-3",
+    "value": 87
    },
    {
     "name": "fixy94",
