@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T18:47:58+00:00",
+ "updated": "2026-11-30T18:50:28+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -343,7 +343,7 @@
   "total": [
    {
     "name": "Padre",
-    "value": 4107
+    "value": 4110
    },
    {
     "name": "habbo-160-3",
@@ -351,11 +351,11 @@
    },
    {
     "name": "Pantheon_",
-    "value": 2051
+    "value": 2053
    },
    {
     "name": "BiBiCHarBo",
-    "value": 1934
+    "value": 1936
    },
    {
     "name": "marinadrk",
@@ -419,7 +419,7 @@
    },
    {
     "name": "Monsieur-RF",
-    "value": 775
+    "value": 777
    },
    {
     "name": ".Libellule",
@@ -526,6 +526,10 @@
     "value": 230
    },
    {
+    "name": "Piingouin.",
+    "value": 229
+   },
+   {
     "name": "-Tsukiri-",
     "value": 228
    },
@@ -534,18 +538,14 @@
     "value": 228
    },
    {
-    "name": "Piingouin.",
-    "value": 227
-   },
-   {
     "name": "fixy94",
-    "value": 209
+    "value": 212
    }
   ],
   "week": [
    {
     "name": "Padre",
-    "value": 449
+    "value": 452
    },
    {
     "name": "apo4020",
@@ -561,7 +561,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 160
+    "value": 162
    },
    {
     "name": "Proxymore",
@@ -585,7 +585,7 @@
    },
    {
     "name": "fixy94",
-    "value": 80
+    "value": 83
    },
    {
     "name": "girly12",
@@ -600,12 +600,12 @@
     "value": 62
    },
    {
-    "name": "LorenzoVisconti",
+    "name": "BiBiCHarBo",
     "value": 57
    },
    {
-    "name": "BiBiCHarBo",
-    "value": 55
+    "name": "LorenzoVisconti",
+    "value": 57
    },
    {
     "name": ".Libellule",
@@ -617,11 +617,11 @@
    },
    {
     "name": "juju141nam",
-    "value": 38
+    "value": 41
    },
    {
     "name": "Piingouin.",
-    "value": 33
+    "value": 35
    },
    {
     "name": "Mednv.",
@@ -688,6 +688,10 @@
     "value": 3
    },
    {
+    "name": "Monsieur-RF",
+    "value": 3
+   },
+   {
     "name": "---Jayden---",
     "value": 2
    },
@@ -698,10 +702,6 @@
    {
     "name": "Seew-",
     "value": 2
-   },
-   {
-    "name": "Monsieur-RF",
-    "value": 1
    }
   ]
  }
