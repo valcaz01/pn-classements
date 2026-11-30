@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T18:18:59+00:00",
+ "updated": "2026-11-30T18:22:28+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -343,19 +343,19 @@
   "total": [
    {
     "name": "Padre",
-    "value": 4081
+    "value": 4084
    },
    {
     "name": "habbo-160-3",
-    "value": 3281
+    "value": 3284
    },
    {
     "name": "Pantheon_",
-    "value": 2023
+    "value": 2027
    },
    {
     "name": "BiBiCHarBo",
-    "value": 1906
+    "value": 1910
    },
    {
     "name": "marinadrk",
@@ -383,7 +383,7 @@
    },
    {
     "name": "dadou07",
-    "value": 1138
+    "value": 1142
    },
    {
     "name": "tiff34",
@@ -535,7 +535,7 @@
    },
    {
     "name": "Piingouin.",
-    "value": 198
+    "value": 202
    },
    {
     "name": "fixy94",
@@ -545,7 +545,7 @@
   "week": [
    {
     "name": "Padre",
-    "value": 423
+    "value": 426
    },
    {
     "name": "apo4020",
@@ -561,7 +561,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 132
+    "value": 136
    },
    {
     "name": "Proxymore",
@@ -573,7 +573,7 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 114
+    "value": 117
    },
    {
     "name": "horacepoutine",
@@ -581,7 +581,7 @@
    },
    {
     "name": "dadou07",
-    "value": 69
+    "value": 73
    },
    {
     "name": "girly12",
@@ -612,6 +612,10 @@
     "value": 42
    },
    {
+    "name": "BiBiCHarBo",
+    "value": 31
+   },
+   {
     "name": "Mednv.",
     "value": 30
    },
@@ -620,16 +624,12 @@
     "value": 30
    },
    {
-    "name": "BiBiCHarBo",
-    "value": 27
-   },
-   {
     "name": "Libertian",
     "value": 27
    },
    {
     "name": "juju141nam",
-    "value": 22
+    "value": 25
    },
    {
     "name": ".Dylan.",
@@ -642,6 +642,10 @@
    {
     "name": "-Oranges-",
     "value": 9
+   },
+   {
+    "name": "Piingouin.",
+    "value": 8
    },
    {
     "name": "-sarah.bz-",
@@ -657,10 +661,6 @@
    },
    {
     "name": "habbo-7101",
-    "value": 4
-   },
-   {
-    "name": "Piingouin.",
     "value": 4
    },
    {
