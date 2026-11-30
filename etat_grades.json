@@ -591,6 +591,14 @@
   "pseudo": "Astrarya.",
   "verifie": "2026-11-30T15:58:57+00:00"
  },
+ "14002632": {
+  "alertes": {},
+  "depuis": null,
+  "grade": null,
+  "humeur": "",
+  "pseudo": "maxb5",
+  "verifie": "2026-11-30T16:58:00+00:00"
+ },
  "14038351": {
   "alertes": {},
   "depuis": null,
@@ -3448,7 +3456,7 @@
   "grade": null,
   "humeur": "....",
   "pseudo": "Diablomix",
-  "verifie": "2026-11-30T13:56:57+00:00"
+  "verifie": "2026-11-30T16:58:00+00:00"
  },
  "23798382": {
   "alertes": {},
@@ -8278,7 +8286,7 @@
   "grade": null,
   "humeur": "(R.F) Dir. des services hospitaliers",
   "pseudo": "Themis",
-  "verifie": "2026-11-30T13:56:57+00:00"
+  "verifie": "2026-11-30T16:58:00+00:00"
  },
  "25743377": {
   "alertes": {},
@@ -9158,7 +9166,7 @@
   "grade": null,
   "humeur": "lle boss de la mafia rouge",
   "pseudo": "ttogi-tnf",
-  "verifie": "2026-11-30T13:56:57+00:00"
+  "verifie": "2026-11-30T16:58:00+00:00"
  },
  "25882841": {
   "alertes": {},
@@ -9524,9 +9532,9 @@
   "alertes": {},
   "depuis": "2026-11-29T23:00:00+00:00",
   "grade": "cadet",
-  "humeur": "[PN] Cadette",
+  "humeur": "",
   "pseudo": "Mednv.",
-  "verifie": "2026-11-30T14:29:28+00:00"
+  "verifie": "2026-11-30T16:58:00+00:00"
  },
  "25908701": {
   "alertes": {},
