@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T21:45:09+00:00",
+ "updated": "2026-11-30T21:48:30+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -112,6 +112,10 @@
     "value": 26
    },
    {
+    "name": "dadou07",
+    "value": 24
+   },
+   {
     "name": "sami75.19",
     "value": 24
    },
@@ -126,10 +130,6 @@
    {
     "name": "Postillon",
     "value": 23
-   },
-   {
-    "name": "dadou07",
-    "value": 22
    },
    {
     "name": "gotica",
@@ -176,6 +176,10 @@
     "value": 11
    },
    {
+    "name": "fixy94",
+    "value": 10
+   },
+   {
     "name": "Hectorr",
     "value": 10
    },
@@ -198,10 +202,6 @@
    {
     "name": "tuesday001",
     "value": 9
-   },
-   {
-    "name": "fixy94",
-    "value": 8
    }
   ],
   "week": [
@@ -216,6 +216,10 @@
    {
     "name": "pevanq640",
     "value": 8
+   },
+   {
+    "name": "fixy94",
+    "value": 6
    },
    {
     "name": "girly12",
@@ -255,10 +259,6 @@
    },
    {
     "name": "Astreu",
-    "value": 4
-   },
-   {
-    "name": "fixy94",
     "value": 4
    },
    {
@@ -303,6 +303,10 @@
    },
    {
     "name": "AndyBread_92",
+    "value": 2
+   },
+   {
+    "name": "dadou07",
     "value": 2
    },
    {
@@ -371,7 +375,7 @@
   "total": [
    {
     "name": "Padre",
-    "value": 4232
+    "value": 4235
    },
    {
     "name": "habbo-160-3",
@@ -407,7 +411,7 @@
    },
    {
     "name": "dadou07",
-    "value": 1203
+    "value": 1204
    },
    {
     "name": "halos34",
@@ -494,15 +498,15 @@
     "value": 394
    },
    {
+    "name": "Zebra-",
+    "value": 389
+   },
+   {
     "name": "Kouukii",
     "value": 387
    },
    {
     "name": "xX_Reiina_Xx",
-    "value": 386
-   },
-   {
-    "name": "Zebra-",
     "value": 386
    },
    {
@@ -573,11 +577,11 @@
   "week": [
    {
     "name": "Padre",
-    "value": 574
+    "value": 577
    },
    {
     "name": "Zebra-",
-    "value": 359
+    "value": 362
    },
    {
     "name": "L.Chevalier30",
@@ -601,7 +605,7 @@
    },
    {
     "name": "dadou07",
-    "value": 134
+    "value": 135
    },
    {
     "name": "Proxymore",
@@ -741,6 +745,10 @@
    },
    {
     "name": "iakzkkdd",
+    "value": 3
+   },
+   {
+    "name": "LouunaS",
     "value": 3
    },
    {
