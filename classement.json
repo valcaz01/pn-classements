@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T12:34:57+00:00",
+ "updated": "2026-11-30T12:37:57+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -32,12 +32,12 @@
     "value": 65
    },
    {
-    "name": "Shizuku",
+    "name": "Pantheon_",
     "value": 62
    },
    {
-    "name": "Pantheon_",
-    "value": 60
+    "name": "Shizuku",
+    "value": 62
    },
    {
     "name": "tiff34",
@@ -188,6 +188,10 @@
     "value": 9
    },
    {
+    "name": "L.Chevalier30",
+    "value": 8
+   },
+   {
     "name": "Lewddon",
     "value": 8
    },
@@ -198,10 +202,6 @@
    {
     "name": "Weavem",
     "value": 8
-   },
-   {
-    "name": "L.Chevalier30",
-    "value": 7
    }
   ],
   "week": [
@@ -219,7 +219,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 3
+    "value": 4
    },
    {
     "name": "pevanq640",
@@ -247,6 +247,10 @@
    },
    {
     "name": "Padre",
+    "value": 2
+   },
+   {
+    "name": "Pantheon_",
     "value": 2
    },
    {
@@ -311,7 +315,7 @@
    },
    {
     "name": "apo4020",
-    "value": 1183
+    "value": 1184
    },
    {
     "name": "halos34",
@@ -467,7 +471,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 204
+    "value": 206
    },
    {
     "name": "Piingouin.",
@@ -489,7 +493,7 @@
    },
    {
     "name": "apo4020",
-    "value": 148
+    "value": 149
    },
    {
     "name": "Proxymore",
@@ -497,7 +501,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 122
+    "value": 124
    },
    {
     "name": "horacepoutine",
