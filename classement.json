@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T18:02:29+00:00",
+ "updated": "2026-11-30T18:06:01+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -335,19 +335,19 @@
   "total": [
    {
     "name": "Padre",
-    "value": 4066
+    "value": 4069
    },
    {
     "name": "habbo-160-3",
-    "value": 3267
+    "value": 3269
    },
    {
     "name": "Pantheon_",
-    "value": 2007
+    "value": 2011
    },
    {
     "name": "BiBiCHarBo",
-    "value": 1891
+    "value": 1894
    },
    {
     "name": "marinadrk",
@@ -375,7 +375,7 @@
    },
    {
     "name": "dadou07",
-    "value": 1124
+    "value": 1126
    },
    {
     "name": "tiff34",
@@ -499,7 +499,7 @@
    },
    {
     "name": "Zebra-",
-    "value": 264
+    "value": 268
    },
    {
     "name": "MagicalArt",
@@ -537,19 +537,19 @@
   "week": [
    {
     "name": "Padre",
-    "value": 408
+    "value": 411
    },
    {
     "name": "apo4020",
     "value": 261
    },
    {
-    "name": "L.Chevalier30",
-    "value": 240
+    "name": "Zebra-",
+    "value": 241
    },
    {
-    "name": "Zebra-",
-    "value": 237
+    "name": "L.Chevalier30",
+    "value": 240
    },
    {
     "name": "Proxymore",
@@ -561,11 +561,11 @@
    },
    {
     "name": "Pantheon_",
-    "value": 116
+    "value": 120
    },
    {
     "name": "habbo-160-3",
-    "value": 100
+    "value": 102
    },
    {
     "name": "horacepoutine",
@@ -588,12 +588,12 @@
     "value": 62
    },
    {
-    "name": "LorenzoVisconti",
+    "name": "dadou07",
     "value": 57
    },
    {
-    "name": "dadou07",
-    "value": 55
+    "name": "LorenzoVisconti",
+    "value": 57
    },
    {
     "name": ".Libellule",
@@ -620,16 +620,16 @@
     "value": 17
    },
    {
-    "name": "Lewddon",
-    "value": 13
-   },
-   {
     "name": "BiBiCHarBo",
-    "value": 12
+    "value": 15
    },
    {
     "name": "juju141nam",
-    "value": 11
+    "value": 14
+   },
+   {
+    "name": "Lewddon",
+    "value": 13
    },
    {
     "name": "-Oranges-",
