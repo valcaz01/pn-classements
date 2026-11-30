@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T08:17:29+00:00",
+ "updated": "2026-11-30T08:20:56+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -73,7 +73,7 @@
    },
    {
     "name": "apo4020",
-    "value": 39
+    "value": 40
    },
    {
     "name": "Mi,hermano",
@@ -207,7 +207,7 @@
   "week": [
    {
     "name": "apo4020",
-    "value": 4
+    "value": 5
    },
    {
     "name": "Proxymore",
@@ -227,6 +227,10 @@
    },
    {
     "name": "tiff34",
+    "value": 2
+   },
+   {
+    "name": "Zebra-",
     "value": 2
    },
    {
