@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T11:42:28+00:00",
+ "updated": "2026-11-30T11:45:28+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -9,7 +9,7 @@
    },
    {
     "name": "Icarem",
-    "value": 98
+    "value": 102
    },
    {
     "name": "charlie-XCX123",
@@ -29,7 +29,7 @@
    },
    {
     "name": "halos34",
-    "value": 64
+    "value": 65
    },
    {
     "name": "Shizuku",
@@ -211,6 +211,10 @@
    },
    {
     "name": "halos34",
+    "value": 5
+   },
+   {
+    "name": "Icarem",
     "value": 4
    },
    {
