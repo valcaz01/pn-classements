@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T05:38:28+00:00",
+ "updated": "2026-11-30T05:40:58+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -259,7 +259,7 @@
    },
    {
     "name": "Mr.Dino",
-    "value": 1491
+    "value": 1492
    },
    {
     "name": "Icarem",
@@ -299,7 +299,7 @@
    },
    {
     "name": "Proxymore",
-    "value": 882
+    "value": 884
    },
    {
     "name": "Lovepanda",
@@ -449,7 +449,7 @@
    },
    {
     "name": "Proxymore",
-    "value": 107
+    "value": 109
    },
    {
     "name": "horacepoutine",
@@ -490,6 +490,10 @@
    {
     "name": "-Winterfell",
     "value": 2
+   },
+   {
+    "name": "Mr.Dino",
+    "value": 1
    }
   ]
  }
