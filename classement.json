@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T13:18:59+00:00",
+ "updated": "2026-11-30T13:21:58+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -315,7 +315,7 @@
    },
    {
     "name": "apo4020",
-    "value": 1215
+    "value": 1218
    },
    {
     "name": "halos34",
@@ -411,7 +411,7 @@
    },
    {
     "name": "leMr.IVAR",
-    "value": 360
+    "value": 363
    },
    {
     "name": "LorenzoVisconti",
@@ -488,12 +488,12 @@
     "value": 247
    },
    {
-    "name": "Zebra-",
+    "name": "apo4020",
     "value": 183
    },
    {
-    "name": "apo4020",
-    "value": 180
+    "name": "Zebra-",
+    "value": 183
    },
    {
     "name": "L.Chevalier30",
@@ -513,7 +513,7 @@
    },
    {
     "name": "leMr.IVAR",
-    "value": 72
+    "value": 75
    },
    {
     "name": "Thomaaas28",
