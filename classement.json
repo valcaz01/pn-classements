@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T01:48:28+00:00",
+ "updated": "2026-11-30T01:50:57+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -375,7 +375,7 @@
    },
    {
     "name": "LorenzoVisconti",
-    "value": 301
+    "value": 302
    },
    {
     "name": "leMr.IVAR",
@@ -454,6 +454,10 @@
    {
     "name": "-Winterfell",
     "value": 2
+   },
+   {
+    "name": "LorenzoVisconti",
+    "value": 1
    }
   ]
  }
