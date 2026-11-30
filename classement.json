@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T11:03:58+00:00",
+ "updated": "2026-11-30T11:06:29+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -271,7 +271,7 @@
   "total": [
    {
     "name": "Padre",
-    "value": 3876
+    "value": 3878
    },
    {
     "name": "habbo-160-3",
@@ -291,7 +291,7 @@
    },
    {
     "name": "Mr.Dino",
-    "value": 1513
+    "value": 1515
    },
    {
     "name": "Icarem",
@@ -307,7 +307,7 @@
    },
    {
     "name": "apo4020",
-    "value": 1156
+    "value": 1158
    },
    {
     "name": "dadou07",
@@ -467,13 +467,13 @@
    },
    {
     "name": "fixy94",
-    "value": 167
+    "value": 169
    }
   ],
   "week": [
    {
     "name": "Padre",
-    "value": 217
+    "value": 219
    },
    {
     "name": "Zebra-",
@@ -485,7 +485,7 @@
    },
    {
     "name": "apo4020",
-    "value": 121
+    "value": 123
    },
    {
     "name": "horacepoutine",
@@ -497,7 +497,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 69
+    "value": 71
    },
    {
     "name": "Thomaaas28",
@@ -513,7 +513,11 @@
    },
    {
     "name": "fixy94",
-    "value": 38
+    "value": 40
+   },
+   {
+    "name": "Mr.Dino",
+    "value": 24
    },
    {
     "name": "tiff34",
@@ -522,10 +526,6 @@
    {
     "name": "Hectorr",
     "value": 23
-   },
-   {
-    "name": "Mr.Dino",
-    "value": 22
    },
    {
     "name": "Libertian",
