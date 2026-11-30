@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T05:47:28+00:00",
+ "updated": "2026-11-30T05:49:57+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -259,7 +259,7 @@
    },
    {
     "name": "Mr.Dino",
-    "value": 1497
+    "value": 1499
    },
    {
     "name": "Icarem",
@@ -299,7 +299,7 @@
    },
    {
     "name": "Proxymore",
-    "value": 890
+    "value": 892
    },
    {
     "name": "Lovepanda",
@@ -395,7 +395,7 @@
    },
    {
     "name": "leMr.IVAR",
-    "value": 288
+    "value": 290
    },
    {
     "name": "MagicalArt",
@@ -449,7 +449,7 @@
    },
    {
     "name": "Proxymore",
-    "value": 115
+    "value": 117
    },
    {
     "name": "horacepoutine",
@@ -477,7 +477,7 @@
    },
    {
     "name": "Mr.Dino",
-    "value": 6
+    "value": 8
    },
    {
     "name": "Shizuku",
@@ -493,6 +493,10 @@
    },
    {
     "name": "-Winterfell",
+    "value": 2
+   },
+   {
+    "name": "leMr.IVAR",
     "value": 2
    }
   ]
