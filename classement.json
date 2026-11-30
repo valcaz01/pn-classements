@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T18:09:29+00:00",
+ "updated": "2026-11-30T18:12:59+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -120,6 +120,10 @@
     "value": 23
    },
    {
+    "name": "Piingouin.",
+    "value": 23
+   },
+   {
     "name": "Postillon",
     "value": 23
    },
@@ -137,10 +141,6 @@
    },
    {
     "name": "Non-Non",
-    "value": 21
-   },
-   {
-    "name": "Piingouin.",
     "value": 21
    },
    {
@@ -282,6 +282,10 @@
     "value": 3
    },
    {
+    "name": "Piingouin.",
+    "value": 3
+   },
+   {
     "name": "Proxymore",
     "value": 3
    },
@@ -326,11 +330,11 @@
     "value": 1
    },
    {
-    "name": "LorenzoVisconti",
+    "name": "juju141nam",
     "value": 1
    },
    {
-    "name": "Piingouin.",
+    "name": "LorenzoVisconti",
     "value": 1
    }
   ]
@@ -339,19 +343,19 @@
   "total": [
    {
     "name": "Padre",
-    "value": 4073
+    "value": 4076
    },
    {
     "name": "habbo-160-3",
-    "value": 3272
+    "value": 3275
    },
    {
     "name": "Pantheon_",
-    "value": 2014
+    "value": 2017
    },
    {
     "name": "BiBiCHarBo",
-    "value": 1897
+    "value": 1900
    },
    {
     "name": "marinadrk",
@@ -379,7 +383,7 @@
    },
    {
     "name": "dadou07",
-    "value": 1129
+    "value": 1133
    },
    {
     "name": "tiff34",
@@ -541,7 +545,7 @@
   "week": [
    {
     "name": "Padre",
-    "value": 415
+    "value": 418
    },
    {
     "name": "apo4020",
@@ -560,20 +564,24 @@
     "value": 132
    },
    {
+    "name": "Pantheon_",
+    "value": 126
+   },
+   {
     "name": "leMr.IVAR",
     "value": 124
    },
    {
-    "name": "Pantheon_",
-    "value": 123
-   },
-   {
     "name": "habbo-160-3",
-    "value": 105
+    "value": 108
    },
    {
     "name": "horacepoutine",
     "value": 92
+   },
+   {
+    "name": "dadou07",
+    "value": 64
    },
    {
     "name": "girly12",
@@ -590,10 +598,6 @@
    {
     "name": "tiff34",
     "value": 62
-   },
-   {
-    "name": "dadou07",
-    "value": 60
    },
    {
     "name": "LorenzoVisconti",
@@ -621,7 +625,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 18
+    "value": 21
    },
    {
     "name": ".Dylan.",
@@ -650,6 +654,10 @@
    {
     "name": "Shizuku",
     "value": 5
+   },
+   {
+    "name": "habbo-7101",
+    "value": 4
    },
    {
     "name": "Astreu",
