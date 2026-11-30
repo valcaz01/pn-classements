@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T20:44:28+00:00",
+ "updated": "2026-11-30T20:47:29+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -363,7 +363,7 @@
   "total": [
    {
     "name": "Padre",
-    "value": 4180
+    "value": 4183
    },
    {
     "name": "habbo-160-3",
@@ -431,7 +431,7 @@
    },
    {
     "name": "Lewddon",
-    "value": 808
+    "value": 810
    },
    {
     "name": "habbo22t",
@@ -471,7 +471,7 @@
    },
    {
     "name": "leMr.IVAR",
-    "value": 482
+    "value": 485
    },
    {
     "name": "_.Flora._",
@@ -486,12 +486,12 @@
     "value": 394
    },
    {
-    "name": "xX_Reiina_Xx",
-    "value": 386
+    "name": "Kouukii",
+    "value": 387
    },
    {
-    "name": "Kouukii",
-    "value": 384
+    "name": "xX_Reiina_Xx",
+    "value": 386
    },
    {
     "name": "LorenzoVisconti",
@@ -503,7 +503,7 @@
    },
    {
     "name": "Zebra-",
-    "value": 353
+    "value": 354
    },
    {
     "name": "Seew-",
@@ -565,11 +565,11 @@
   "week": [
    {
     "name": "Padre",
-    "value": 522
+    "value": 525
    },
    {
     "name": "Zebra-",
-    "value": 326
+    "value": 327
    },
    {
     "name": "L.Chevalier30",
@@ -581,7 +581,7 @@
    },
    {
     "name": "leMr.IVAR",
-    "value": 194
+    "value": 197
    },
    {
     "name": "Pantheon_",
@@ -605,7 +605,7 @@
    },
    {
     "name": "Thomaaas28",
-    "value": 105
+    "value": 108
    },
    {
     "name": "horacepoutine",
@@ -657,11 +657,19 @@
    },
    {
     "name": "Lewddon",
-    "value": 27
+    "value": 29
    },
    {
     "name": "Libertian",
     "value": 27
+   },
+   {
+    "name": "Benny-knd",
+    "value": 20
+   },
+   {
+    "name": "Kouukii",
+    "value": 20
    },
    {
     "name": "Fays.4",
@@ -669,14 +677,6 @@
    },
    {
     "name": ".Dylan.",
-    "value": 17
-   },
-   {
-    "name": "Benny-knd",
-    "value": 17
-   },
-   {
-    "name": "Kouukii",
     "value": 17
    },
    {
