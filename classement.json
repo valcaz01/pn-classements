@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T05:08:58+00:00",
+ "updated": "2026-11-30T05:11:57+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -69,7 +69,7 @@
    },
    {
     "name": "Proxymore",
-    "value": 40
+    "value": 41
    },
    {
     "name": "apo4020",
@@ -206,11 +206,11 @@
   ],
   "week": [
    {
-    "name": "horacepoutine",
-    "value": 2
+    "name": "Proxymore",
+    "value": 3
    },
    {
-    "name": "Proxymore",
+    "name": "horacepoutine",
     "value": 2
    },
    {
@@ -303,7 +303,7 @@
    },
    {
     "name": "Proxymore",
-    "value": 856
+    "value": 857
    },
    {
     "name": "habbo22t",
@@ -457,7 +457,7 @@
    },
    {
     "name": "Proxymore",
-    "value": 81
+    "value": 82
    },
    {
     "name": "Thomaaas28",
