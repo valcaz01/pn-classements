@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T21:29:58+00:00",
+ "updated": "2026-11-30T21:33:30+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -371,7 +371,7 @@
   "total": [
    {
     "name": "Padre",
-    "value": 4218
+    "value": 4222
    },
    {
     "name": "habbo-160-3",
@@ -407,7 +407,7 @@
    },
    {
     "name": "dadou07",
-    "value": 1190
+    "value": 1194
    },
    {
     "name": "halos34",
@@ -463,7 +463,7 @@
    },
    {
     "name": "girly12",
-    "value": 653
+    "value": 657
    },
    {
     "name": "charlie-XCX123",
@@ -503,7 +503,7 @@
    },
    {
     "name": "Zebra-",
-    "value": 375
+    "value": 379
    },
    {
     "name": "LorenzoVisconti",
@@ -573,11 +573,11 @@
   "week": [
    {
     "name": "Padre",
-    "value": 560
+    "value": 564
    },
    {
     "name": "Zebra-",
-    "value": 348
+    "value": 352
    },
    {
     "name": "L.Chevalier30",
@@ -604,6 +604,10 @@
     "value": 132
    },
    {
+    "name": "dadou07",
+    "value": 125
+   },
+   {
     "name": "fixy94",
     "value": 122
    },
@@ -612,16 +616,12 @@
     "value": 122
    },
    {
-    "name": "dadou07",
-    "value": 121
-   },
-   {
     "name": "horacepoutine",
     "value": 92
    },
    {
     "name": "girly12",
-    "value": 76
+    "value": 80
    },
    {
     "name": "tiff34",
