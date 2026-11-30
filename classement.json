@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T17:34:32+00:00",
+ "updated": "2026-11-30T17:38:00+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -331,7 +331,7 @@
   "total": [
    {
     "name": "Padre",
-    "value": 4043
+    "value": 4044
    },
    {
     "name": "habbo-160-3",
@@ -343,7 +343,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 1882
+    "value": 1885
    },
    {
     "name": "marinadrk",
@@ -371,11 +371,11 @@
    },
    {
     "name": "dadou07",
-    "value": 1107
+    "value": 1106
    },
    {
     "name": "tiff34",
-    "value": 1011
+    "value": 1015
    },
    {
     "name": "-Massimo-",
@@ -427,7 +427,7 @@
    },
    {
     "name": "girly12",
-    "value": 632
+    "value": 635
    },
    {
     "name": "Mi,hermano",
@@ -471,7 +471,7 @@
    },
    {
     "name": "Seew-",
-    "value": 334
+    "value": 335
    },
    {
     "name": "Fleabag",
@@ -533,7 +533,7 @@
   "week": [
    {
     "name": "Padre",
-    "value": 385
+    "value": 386
    },
    {
     "name": "apo4020",
@@ -576,16 +576,16 @@
     "value": 62
    },
    {
-    "name": "LorenzoVisconti",
-    "value": 57
+    "name": "tiff34",
+    "value": 59
    },
    {
     "name": "girly12",
-    "value": 55
+    "value": 58
    },
    {
-    "name": "tiff34",
-    "value": 55
+    "name": "LorenzoVisconti",
+    "value": 57
    },
    {
     "name": ".Libellule",
@@ -616,12 +616,16 @@
     "value": 13
    },
    {
+    "name": ".Dylan.",
+    "value": 10
+   },
+   {
     "name": "-Oranges-",
     "value": 9
    },
    {
-    "name": ".Dylan.",
-    "value": 7
+    "name": "BiBiCHarBo",
+    "value": 6
    },
    {
     "name": "habbo22t",
@@ -633,10 +637,6 @@
    },
    {
     "name": "Astreu",
-    "value": 3
-   },
-   {
-    "name": "BiBiCHarBo",
     "value": 3
    },
    {
@@ -669,7 +669,7 @@
    },
    {
     "name": "Seew-",
-    "value": 1
+    "value": 2
    }
   ]
  }
