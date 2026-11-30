@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T20:40:59+00:00",
+ "updated": "2026-11-30T20:44:28+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -363,7 +363,7 @@
   "total": [
    {
     "name": "Padre",
-    "value": 4178
+    "value": 4180
    },
    {
     "name": "habbo-160-3",
@@ -431,7 +431,7 @@
    },
    {
     "name": "Lewddon",
-    "value": 804
+    "value": 808
    },
    {
     "name": "habbo22t",
@@ -471,7 +471,7 @@
    },
    {
     "name": "leMr.IVAR",
-    "value": 479
+    "value": 482
    },
    {
     "name": "_.Flora._",
@@ -483,7 +483,7 @@
    },
    {
     "name": "Richesse",
-    "value": 393
+    "value": 394
    },
    {
     "name": "xX_Reiina_Xx",
@@ -491,7 +491,7 @@
    },
    {
     "name": "Kouukii",
-    "value": 381
+    "value": 384
    },
    {
     "name": "LorenzoVisconti",
@@ -502,11 +502,11 @@
     "value": 355
    },
    {
-    "name": "Seew-",
-    "value": 350
+    "name": "Zebra-",
+    "value": 353
    },
    {
-    "name": "Zebra-",
+    "name": "Seew-",
     "value": 350
    },
    {
@@ -565,11 +565,11 @@
   "week": [
    {
     "name": "Padre",
-    "value": 520
+    "value": 522
    },
    {
     "name": "Zebra-",
-    "value": 323
+    "value": 326
    },
    {
     "name": "L.Chevalier30",
@@ -581,7 +581,7 @@
    },
    {
     "name": "leMr.IVAR",
-    "value": 191
+    "value": 194
    },
    {
     "name": "Pantheon_",
@@ -605,7 +605,7 @@
    },
    {
     "name": "Thomaaas28",
-    "value": 102
+    "value": 105
    },
    {
     "name": "horacepoutine",
@@ -656,12 +656,12 @@
     "value": 30
    },
    {
-    "name": "Libertian",
+    "name": "Lewddon",
     "value": 27
    },
    {
-    "name": "Lewddon",
-    "value": 23
+    "name": "Libertian",
+    "value": 27
    },
    {
     "name": "Fays.4",
@@ -672,20 +672,20 @@
     "value": 17
    },
    {
+    "name": "Benny-knd",
+    "value": 17
+   },
+   {
+    "name": "Kouukii",
+    "value": 17
+   },
+   {
     "name": "Seew-",
     "value": 17
    },
    {
-    "name": "Benny-knd",
-    "value": 14
-   },
-   {
-    "name": "Kouukii",
-    "value": 14
-   },
-   {
     "name": "Richesse",
-    "value": 12
+    "value": 13
    },
    {
     "name": "-Oranges-",
