@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T15:48:58+00:00",
+ "updated": "2026-11-30T15:51:27+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -45,7 +45,7 @@
    },
    {
     "name": "Lovepanda",
-    "value": 53
+    "value": 54
    },
    {
     "name": "Astreu",
@@ -274,6 +274,10 @@
     "value": 2
    },
    {
+    "name": "Lovepanda",
+    "value": 2
+   },
+   {
     "name": "Pantheon_",
     "value": 2
    },
@@ -296,10 +300,6 @@
    {
     "name": "LorenzoVisconti",
     "value": 1
-   },
-   {
-    "name": "Lovepanda",
-    "value": 1
    }
   ]
  },
@@ -307,7 +307,7 @@
   "total": [
    {
     "name": "Padre",
-    "value": 3990
+    "value": 3992
    },
    {
     "name": "habbo-160-3",
@@ -339,7 +339,7 @@
    },
    {
     "name": "apo4020",
-    "value": 1279
+    "value": 1281
    },
    {
     "name": "halos34",
@@ -371,7 +371,7 @@
    },
    {
     "name": "Lovepanda",
-    "value": 860
+    "value": 861
    },
    {
     "name": "habbo22t",
@@ -458,12 +458,12 @@
     "value": 324
    },
    {
-    "name": "Non-Non",
-    "value": 319
+    "name": "L.Chevalier30",
+    "value": 320
    },
    {
-    "name": "L.Chevalier30",
-    "value": 318
+    "name": "Non-Non",
+    "value": 319
    },
    {
     "name": "Vyp",
@@ -509,15 +509,15 @@
   "week": [
    {
     "name": "Padre",
-    "value": 331
+    "value": 333
    },
    {
     "name": "apo4020",
-    "value": 244
+    "value": 246
    },
    {
     "name": "L.Chevalier30",
-    "value": 236
+    "value": 238
    },
    {
     "name": "Zebra-",
@@ -622,6 +622,10 @@
    {
     "name": "-Winterfell",
     "value": 2
+   },
+   {
+    "name": "Lovepanda",
+    "value": 1
    }
   ]
  }
