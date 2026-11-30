@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T21:48:30+00:00",
+ "updated": "2026-11-30T21:51:01+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -69,7 +69,7 @@
    },
    {
     "name": "Padre",
-    "value": 44
+    "value": 45
    },
    {
     "name": "flo578",
@@ -113,7 +113,7 @@
    },
    {
     "name": "dadou07",
-    "value": 24
+    "value": 25
    },
    {
     "name": "sami75.19",
@@ -206,11 +206,11 @@
   ],
   "week": [
    {
-    "name": "apo4020",
-    "value": 11
+    "name": "Padre",
+    "value": 12
    },
    {
-    "name": "Padre",
+    "name": "apo4020",
     "value": 11
    },
    {
@@ -278,6 +278,10 @@
     "value": 3
    },
    {
+    "name": "dadou07",
+    "value": 3
+   },
+   {
     "name": "leMr.IVAR",
     "value": 3
    },
@@ -303,10 +307,6 @@
    },
    {
     "name": "AndyBread_92",
-    "value": 2
-   },
-   {
-    "name": "dadou07",
     "value": 2
    },
    {
@@ -375,7 +375,7 @@
   "total": [
    {
     "name": "Padre",
-    "value": 4235
+    "value": 4236
    },
    {
     "name": "habbo-160-3",
@@ -411,7 +411,7 @@
    },
    {
     "name": "dadou07",
-    "value": 1204
+    "value": 1205
    },
    {
     "name": "halos34",
@@ -499,7 +499,7 @@
    },
    {
     "name": "Zebra-",
-    "value": 389
+    "value": 391
    },
    {
     "name": "Kouukii",
@@ -547,7 +547,7 @@
    },
    {
     "name": "fixy94",
-    "value": 252
+    "value": 254
    },
    {
     "name": "Piingouin.",
@@ -577,11 +577,11 @@
   "week": [
    {
     "name": "Padre",
-    "value": 577
+    "value": 578
    },
    {
     "name": "Zebra-",
-    "value": 362
+    "value": 364
    },
    {
     "name": "L.Chevalier30",
@@ -605,7 +605,7 @@
    },
    {
     "name": "dadou07",
-    "value": 135
+    "value": 136
    },
    {
     "name": "Proxymore",
@@ -613,7 +613,7 @@
    },
    {
     "name": "fixy94",
-    "value": 123
+    "value": 125
    },
    {
     "name": "Thomaaas28",
@@ -724,6 +724,10 @@
     "value": 6
    },
    {
+    "name": "LouunaS",
+    "value": 5
+   },
+   {
     "name": "Monsieur-RF",
     "value": 5
    },
@@ -745,10 +749,6 @@
    },
    {
     "name": "iakzkkdd",
-    "value": 3
-   },
-   {
-    "name": "LouunaS",
     "value": 3
    },
    {
