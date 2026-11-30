@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T14:43:57+00:00",
+ "updated": "2026-11-30T14:46:59+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -299,7 +299,7 @@
   "total": [
    {
     "name": "Padre",
-    "value": 3927
+    "value": 3930
    },
    {
     "name": "habbo-160-3",
@@ -307,7 +307,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 1908
+    "value": 1910
    },
    {
     "name": "BiBiCHarBo",
@@ -379,7 +379,7 @@
    },
    {
     "name": ".Libellule",
-    "value": 720
+    "value": 723
    },
    {
     "name": "Astreu",
@@ -459,7 +459,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 262
+    "value": 265
    },
    {
     "name": "MagicalArt",
@@ -487,7 +487,7 @@
    },
    {
     "name": "Zebra-",
-    "value": 215
+    "value": 217
    },
    {
     "name": "Piingouin.",
@@ -495,13 +495,13 @@
    },
    {
     "name": "fixy94",
-    "value": 183
+    "value": 186
    }
   ],
   "week": [
    {
     "name": "Padre",
-    "value": 268
+    "value": 271
    },
    {
     "name": "apo4020",
@@ -509,11 +509,11 @@
    },
    {
     "name": "Zebra-",
-    "value": 188
+    "value": 190
    },
    {
     "name": "L.Chevalier30",
-    "value": 180
+    "value": 183
    },
    {
     "name": "Proxymore",
@@ -536,12 +536,12 @@
     "value": 62
    },
    {
-    "name": "LorenzoVisconti",
+    "name": "fixy94",
     "value": 57
    },
    {
-    "name": "fixy94",
-    "value": 54
+    "name": "LorenzoVisconti",
+    "value": 57
    },
    {
     "name": "tiff34",
@@ -560,16 +560,16 @@
     "value": 23
    },
    {
+    "name": "Pantheon_",
+    "value": 19
+   },
+   {
     "name": "Libertian",
     "value": 18
    },
    {
-    "name": "Pantheon_",
-    "value": 17
-   },
-   {
     "name": ".Libellule",
-    "value": 13
+    "value": 16
    },
    {
     "name": "Lewddon",
