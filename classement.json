@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T14:13:28+00:00",
+ "updated": "2026-11-30T14:16:58+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -230,6 +230,14 @@
     "value": 4
    },
    {
+    "name": "leMr.IVAR",
+    "value": 3
+   },
+   {
+    "name": "Mednv.",
+    "value": 3
+   },
+   {
     "name": "Proxymore",
     "value": 3
    },
@@ -251,14 +259,6 @@
    },
    {
     "name": "Kouukii",
-    "value": 2
-   },
-   {
-    "name": "leMr.IVAR",
-    "value": 2
-   },
-   {
-    "name": "Mednv.",
     "value": 2
    },
    {
@@ -339,7 +339,7 @@
    },
    {
     "name": "tiff34",
-    "value": 980
+    "value": 981
    },
    {
     "name": "Shizuku",
@@ -455,7 +455,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 245
+    "value": 248
    },
    {
     "name": "sami75.19",
@@ -505,7 +505,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 163
+    "value": 166
    },
    {
     "name": "Proxymore",
@@ -541,7 +541,7 @@
    },
    {
     "name": "tiff34",
-    "value": 24
+    "value": 25
    },
    {
     "name": "Hectorr",
