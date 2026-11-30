@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T15:03:59+00:00",
+ "updated": "2026-11-30T15:07:27+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -299,7 +299,7 @@
   "total": [
    {
     "name": "Padre",
-    "value": 3947
+    "value": 3950
    },
    {
     "name": "habbo-160-3",
@@ -307,7 +307,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 1927
+    "value": 1931
    },
    {
     "name": "BiBiCHarBo",
@@ -379,7 +379,7 @@
    },
    {
     "name": ".Libellule",
-    "value": 739
+    "value": 742
    },
    {
     "name": "Astreu",
@@ -459,7 +459,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 273
+    "value": 277
    },
    {
     "name": "MagicalArt",
@@ -501,7 +501,7 @@
   "week": [
    {
     "name": "Padre",
-    "value": 288
+    "value": 291
    },
    {
     "name": "apo4020",
@@ -509,7 +509,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 191
+    "value": 195
    },
    {
     "name": "Zebra-",
@@ -545,15 +545,15 @@
    },
    {
     "name": "Pantheon_",
-    "value": 36
+    "value": 40
+   },
+   {
+    "name": ".Libellule",
+    "value": 35
    },
    {
     "name": "tiff34",
     "value": 33
-   },
-   {
-    "name": ".Libellule",
-    "value": 32
    },
    {
     "name": "Mednv.",
