@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T18:15:29+00:00",
+ "updated": "2026-11-30T18:18:59+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -343,19 +343,19 @@
   "total": [
    {
     "name": "Padre",
-    "value": 4079
+    "value": 4081
    },
    {
     "name": "habbo-160-3",
-    "value": 3278
+    "value": 3281
    },
    {
     "name": "Pantheon_",
-    "value": 2020
+    "value": 2023
    },
    {
     "name": "BiBiCHarBo",
-    "value": 1903
+    "value": 1906
    },
    {
     "name": "marinadrk",
@@ -383,7 +383,7 @@
    },
    {
     "name": "dadou07",
-    "value": 1135
+    "value": 1138
    },
    {
     "name": "tiff34",
@@ -535,7 +535,7 @@
    },
    {
     "name": "Piingouin.",
-    "value": 195
+    "value": 198
    },
    {
     "name": "fixy94",
@@ -545,7 +545,7 @@
   "week": [
    {
     "name": "Padre",
-    "value": 421
+    "value": 423
    },
    {
     "name": "apo4020",
@@ -560,12 +560,12 @@
     "value": 240
    },
    {
-    "name": "Proxymore",
+    "name": "Pantheon_",
     "value": 132
    },
    {
-    "name": "Pantheon_",
-    "value": 129
+    "name": "Proxymore",
+    "value": 132
    },
    {
     "name": "leMr.IVAR",
@@ -573,7 +573,7 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 111
+    "value": 114
    },
    {
     "name": "horacepoutine",
@@ -581,7 +581,7 @@
    },
    {
     "name": "dadou07",
-    "value": 66
+    "value": 69
    },
    {
     "name": "girly12",
@@ -620,16 +620,16 @@
     "value": 30
    },
    {
+    "name": "BiBiCHarBo",
+    "value": 27
+   },
+   {
     "name": "Libertian",
     "value": 27
    },
    {
-    "name": "BiBiCHarBo",
-    "value": 24
-   },
-   {
     "name": "juju141nam",
-    "value": 19
+    "value": 22
    },
    {
     "name": ".Dylan.",
@@ -657,6 +657,10 @@
    },
    {
     "name": "habbo-7101",
+    "value": 4
+   },
+   {
+    "name": "Piingouin.",
     "value": 4
    },
    {
@@ -694,10 +698,6 @@
    {
     "name": "Seew-",
     "value": 2
-   },
-   {
-    "name": "Piingouin.",
-    "value": 1
    }
   ]
  }
