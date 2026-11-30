@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T17:40:59+00:00",
+ "updated": "2026-11-30T17:44:29+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -331,7 +331,7 @@
   "total": [
    {
     "name": "Padre",
-    "value": 4047
+    "value": 4049
    },
    {
     "name": "habbo-160-3",
@@ -343,7 +343,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 1888
+    "value": 1891
    },
    {
     "name": "marinadrk",
@@ -371,7 +371,7 @@
    },
    {
     "name": "dadou07",
-    "value": 1106
+    "value": 1107
    },
    {
     "name": "tiff34",
@@ -423,7 +423,7 @@
    },
    {
     "name": "girly12",
-    "value": 638
+    "value": 640
    },
    {
     "name": "charlie-XCX123",
@@ -533,7 +533,7 @@
   "week": [
    {
     "name": "Padre",
-    "value": 389
+    "value": 391
    },
    {
     "name": "apo4020",
@@ -572,16 +572,16 @@
     "value": 63
    },
    {
+    "name": "girly12",
+    "value": 63
+   },
+   {
     "name": "Thomaaas28",
     "value": 62
    },
    {
     "name": "tiff34",
     "value": 62
-   },
-   {
-    "name": "girly12",
-    "value": 61
    },
    {
     "name": "LorenzoVisconti",
@@ -597,7 +597,7 @@
    },
    {
     "name": "dadou07",
-    "value": 37
+    "value": 38
    },
    {
     "name": "Mednv.",
@@ -613,18 +613,18 @@
    },
    {
     "name": ".Dylan.",
-    "value": 13
+    "value": 16
    },
    {
     "name": "Lewddon",
     "value": 13
    },
    {
-    "name": "-Oranges-",
-    "value": 9
+    "name": "BiBiCHarBo",
+    "value": 12
    },
    {
-    "name": "BiBiCHarBo",
+    "name": "-Oranges-",
     "value": 9
    },
    {
@@ -670,6 +670,10 @@
    {
     "name": "Seew-",
     "value": 2
+   },
+   {
+    "name": "-sarah.bz-",
+    "value": 1
    }
   ]
  }
