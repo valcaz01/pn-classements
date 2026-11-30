@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T21:53:29+00:00",
+ "updated": "2026-11-30T21:56:00+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -375,7 +375,7 @@
   "total": [
    {
     "name": "Padre",
-    "value": 4239
+    "value": 4241
    },
    {
     "name": "habbo-160-3",
@@ -411,7 +411,7 @@
    },
    {
     "name": "dadou07",
-    "value": 1208
+    "value": 1209
    },
    {
     "name": "halos34",
@@ -419,7 +419,7 @@
    },
    {
     "name": "tiff34",
-    "value": 1018
+    "value": 1019
    },
    {
     "name": "-Massimo-",
@@ -494,11 +494,11 @@
     "value": 454
    },
    {
-    "name": "Richesse",
-    "value": 394
+    "name": "Zebra-",
+    "value": 395
    },
    {
-    "name": "Zebra-",
+    "name": "Richesse",
     "value": 394
    },
    {
@@ -577,11 +577,11 @@
   "week": [
    {
     "name": "Padre",
-    "value": 581
+    "value": 583
    },
    {
     "name": "Zebra-",
-    "value": 367
+    "value": 368
    },
    {
     "name": "L.Chevalier30",
@@ -600,12 +600,12 @@
     "value": 169
    },
    {
-    "name": "habbo-160-3",
+    "name": "dadou07",
     "value": 140
    },
    {
-    "name": "dadou07",
-    "value": 139
+    "name": "habbo-160-3",
+    "value": 140
    },
    {
     "name": "Proxymore",
@@ -629,7 +629,7 @@
    },
    {
     "name": "tiff34",
-    "value": 62
+    "value": 63
    },
    {
     "name": "BiBiCHarBo",
@@ -700,15 +700,15 @@
     "value": 13
    },
    {
+    "name": "LouunaS",
+    "value": 10
+   },
+   {
     "name": "-Oranges-",
     "value": 9
    },
    {
     "name": "fym",
-    "value": 8
-   },
-   {
-    "name": "LouunaS",
     "value": 8
    },
    {
