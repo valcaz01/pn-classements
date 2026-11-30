@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T15:37:59+00:00",
+ "updated": "2026-11-30T15:40:27+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -299,7 +299,7 @@
   "total": [
    {
     "name": "Padre",
-    "value": 3981
+    "value": 3983
    },
    {
     "name": "habbo-160-3",
@@ -307,7 +307,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 1961
+    "value": 1963
    },
    {
     "name": "BiBiCHarBo",
@@ -331,7 +331,7 @@
    },
    {
     "name": "apo4020",
-    "value": 1268
+    "value": 1271
    },
    {
     "name": "halos34",
@@ -339,7 +339,7 @@
    },
    {
     "name": "dadou07",
-    "value": 1072
+    "value": 1074
    },
    {
     "name": "-Massimo-",
@@ -455,7 +455,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 307
+    "value": 309
    },
    {
     "name": "Vyp",
@@ -501,15 +501,15 @@
   "week": [
    {
     "name": "Padre",
-    "value": 322
+    "value": 324
    },
    {
     "name": "apo4020",
-    "value": 233
+    "value": 236
    },
    {
     "name": "L.Chevalier30",
-    "value": 225
+    "value": 227
    },
    {
     "name": "Zebra-",
@@ -533,7 +533,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 70
+    "value": 72
    },
    {
     "name": "fixy94",
@@ -584,6 +584,10 @@
     "value": 5
    },
    {
+    "name": "dadou07",
+    "value": 4
+   },
+   {
     "name": "Astreu",
     "value": 3
    },
@@ -605,10 +609,6 @@
    },
    {
     "name": "-Winterfell",
-    "value": 2
-   },
-   {
-    "name": "dadou07",
     "value": 2
    }
   ]
