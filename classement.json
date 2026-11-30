@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T14:35:29+00:00",
+ "updated": "2026-11-30T14:38:29+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -17,7 +17,7 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 86
+    "value": 88
    },
    {
     "name": "BiBiCHarBo",
@@ -77,7 +77,7 @@
    },
    {
     "name": "Padre",
-    "value": 35
+    "value": 36
    },
    {
     "name": "Kouukii",
@@ -238,7 +238,15 @@
     "value": 3
    },
    {
+    "name": "fixy94",
+    "value": 3
+   },
+   {
     "name": "leMr.IVAR",
+    "value": 3
+   },
+   {
+    "name": "Padre",
     "value": 3
    },
    {
@@ -250,7 +258,7 @@
     "value": 3
    },
    {
-    "name": "fixy94",
+    "name": "habbo-160-3",
     "value": 2
    },
    {
@@ -263,10 +271,6 @@
    },
    {
     "name": "Kouukii",
-    "value": 2
-   },
-   {
-    "name": "Padre",
     "value": 2
    },
    {
@@ -295,7 +299,7 @@
   "total": [
    {
     "name": "Padre",
-    "value": 3920
+    "value": 3922
    },
    {
     "name": "habbo-160-3",
@@ -303,7 +307,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 1903
+    "value": 1906
    },
    {
     "name": "BiBiCHarBo",
@@ -375,7 +379,7 @@
    },
    {
     "name": ".Libellule",
-    "value": 713
+    "value": 716
    },
    {
     "name": "Astreu",
@@ -411,7 +415,7 @@
    },
    {
     "name": "leMr.IVAR",
-    "value": 403
+    "value": 406
    },
    {
     "name": "xX_Reiina_Xx",
@@ -459,7 +463,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 254
+    "value": 257
    },
    {
     "name": "sami75.19",
@@ -497,7 +501,7 @@
   "week": [
    {
     "name": "Padre",
-    "value": 261
+    "value": 263
    },
    {
     "name": "apo4020",
@@ -509,7 +513,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 172
+    "value": 175
    },
    {
     "name": "Proxymore",
@@ -517,7 +521,7 @@
    },
    {
     "name": "leMr.IVAR",
-    "value": 115
+    "value": 118
    },
    {
     "name": "horacepoutine",
@@ -548,11 +552,11 @@
     "value": 30
    },
    {
-    "name": "Hectorr",
-    "value": 23
+    "name": "Mednv.",
+    "value": 26
    },
    {
-    "name": "Mednv.",
+    "name": "Hectorr",
     "value": 23
    },
    {
@@ -560,12 +564,12 @@
     "value": 18
    },
    {
-    "name": "Lewddon",
-    "value": 13
+    "name": "Pantheon_",
+    "value": 15
    },
    {
-    "name": "Pantheon_",
-    "value": 12
+    "name": "Lewddon",
+    "value": 13
    },
    {
     "name": "-Oranges-",
@@ -573,7 +577,7 @@
    },
    {
     "name": ".Libellule",
-    "value": 6
+    "value": 9
    },
    {
     "name": "Shizuku",
