@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T20:54:28+00:00",
+ "updated": "2026-11-30T20:57:29+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -32,11 +32,11 @@
     "value": 66
    },
    {
-    "name": "Pantheon_",
-    "value": 63
+    "name": "Shizuku",
+    "value": 64
    },
    {
-    "name": "Shizuku",
+    "name": "Pantheon_",
     "value": 63
    },
    {
@@ -338,6 +338,10 @@
     "value": 2
    },
    {
+    "name": "Shizuku",
+    "value": 2
+   },
+   {
     "name": "Thomaaas28",
     "value": 2
    },
@@ -352,10 +356,6 @@
    {
     "name": "LorenzoVisconti",
     "value": 1
-   },
-   {
-    "name": "Shizuku",
-    "value": 1
    }
   ]
  },
@@ -363,7 +363,7 @@
   "total": [
    {
     "name": "Padre",
-    "value": 4189
+    "value": 4191
    },
    {
     "name": "habbo-160-3",
@@ -391,7 +391,7 @@
    },
    {
     "name": "fym",
-    "value": 1330
+    "value": 1333
    },
    {
     "name": "apo4020",
@@ -431,7 +431,7 @@
    },
    {
     "name": "Lewddon",
-    "value": 811
+    "value": 814
    },
    {
     "name": "habbo22t",
@@ -467,7 +467,7 @@
    },
    {
     "name": "leMr.IVAR",
-    "value": 492
+    "value": 495
    },
    {
     "name": "Postillon",
@@ -503,7 +503,7 @@
    },
    {
     "name": "Zebra-",
-    "value": 354
+    "value": 355
    },
    {
     "name": "Seew-",
@@ -565,11 +565,11 @@
   "week": [
    {
     "name": "Padre",
-    "value": 531
+    "value": 533
    },
    {
     "name": "Zebra-",
-    "value": 327
+    "value": 328
    },
    {
     "name": "L.Chevalier30",
@@ -581,7 +581,7 @@
    },
    {
     "name": "leMr.IVAR",
-    "value": 204
+    "value": 207
    },
    {
     "name": "Pantheon_",
@@ -605,7 +605,7 @@
    },
    {
     "name": "Thomaaas28",
-    "value": 114
+    "value": 117
    },
    {
     "name": "horacepoutine",
@@ -649,7 +649,7 @@
    },
    {
     "name": "Lewddon",
-    "value": 30
+    "value": 33
    },
    {
     "name": "Mednv.",
@@ -660,12 +660,12 @@
     "value": 30
    },
    {
-    "name": "Libertian",
+    "name": "Benny-knd",
     "value": 27
    },
    {
-    "name": "Benny-knd",
-    "value": 24
+    "name": "Libertian",
+    "value": 27
    },
    {
     "name": "Kouukii",
@@ -692,6 +692,10 @@
     "value": 9
    },
    {
+    "name": "fym",
+    "value": 7
+   },
+   {
     "name": "Shizuku",
     "value": 7
    },
@@ -709,10 +713,6 @@
    },
    {
     "name": "Edri",
-    "value": 4
-   },
-   {
-    "name": "fym",
     "value": 4
    },
    {
