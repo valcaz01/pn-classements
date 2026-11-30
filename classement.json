@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T17:30:59+00:00",
+ "updated": "2026-11-30T17:34:32+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -104,11 +104,11 @@
     "value": 29
    },
    {
-    "name": "girly12",
-    "value": 26
+    "name": "Seew-",
+    "value": 28
    },
    {
-    "name": "Seew-",
+    "name": "girly12",
     "value": 26
    },
    {
@@ -310,6 +310,10 @@
     "value": 2
    },
    {
+    "name": "Seew-",
+    "value": 2
+   },
+   {
     "name": "Thomaaas28",
     "value": 2
    },
@@ -339,7 +343,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 1879
+    "value": 1882
    },
    {
     "name": "marinadrk",
@@ -367,15 +371,15 @@
    },
    {
     "name": "dadou07",
-    "value": 1103
+    "value": 1107
+   },
+   {
+    "name": "tiff34",
+    "value": 1011
    },
    {
     "name": "-Massimo-",
     "value": 1009
-   },
-   {
-    "name": "tiff34",
-    "value": 1008
    },
    {
     "name": "Shizuku",
@@ -423,7 +427,7 @@
    },
    {
     "name": "girly12",
-    "value": 628
+    "value": 632
    },
    {
     "name": "Mi,hermano",
@@ -466,11 +470,11 @@
     "value": 339
    },
    {
-    "name": "Fleabag",
-    "value": 333
+    "name": "Seew-",
+    "value": 334
    },
    {
-    "name": "Seew-",
+    "name": "Fleabag",
     "value": 333
    },
    {
@@ -495,7 +499,7 @@
    },
    {
     "name": "Zebra-",
-    "value": 253
+    "value": 256
    },
    {
     "name": "sami75.19",
@@ -541,7 +545,7 @@
    },
    {
     "name": "Zebra-",
-    "value": 226
+    "value": 229
    },
    {
     "name": "Proxymore",
@@ -576,16 +580,16 @@
     "value": 57
    },
    {
-    "name": ".Libellule",
-    "value": 54
+    "name": "girly12",
+    "value": 55
    },
    {
     "name": "tiff34",
-    "value": 52
+    "value": 55
    },
    {
-    "name": "girly12",
-    "value": 51
+    "name": ".Libellule",
+    "value": 54
    },
    {
     "name": "Hectorr",
@@ -593,7 +597,7 @@
    },
    {
     "name": "dadou07",
-    "value": 33
+    "value": 37
    },
    {
     "name": "Mednv.",
@@ -616,6 +620,10 @@
     "value": 9
    },
    {
+    "name": ".Dylan.",
+    "value": 7
+   },
+   {
     "name": "habbo22t",
     "value": 6
    },
@@ -624,11 +632,11 @@
     "value": 5
    },
    {
-    "name": ".Dylan.",
+    "name": "Astreu",
     "value": 3
    },
    {
-    "name": "Astreu",
+    "name": "BiBiCHarBo",
     "value": 3
    },
    {
@@ -658,6 +666,10 @@
    {
     "name": "-Winterfell",
     "value": 2
+   },
+   {
+    "name": "Seew-",
+    "value": 1
    }
   ]
  }
