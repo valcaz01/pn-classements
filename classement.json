@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T19:57:00+00:00",
+ "updated": "2026-12-01T19:59:32+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -85,7 +85,7 @@
    },
    {
     "name": "Kouukii",
-    "value": 39
+    "value": 40
    },
    {
     "name": "habbo22t",
@@ -258,6 +258,10 @@
     "value": 8
    },
    {
+    "name": "Kouukii",
+    "value": 8
+   },
+   {
     "name": "Proxymore",
     "value": 8
    },
@@ -271,10 +275,6 @@
    },
    {
     "name": "dadou07",
-    "value": 7
-   },
-   {
-    "name": "Kouukii",
     "value": 7
    },
    {
@@ -479,7 +479,7 @@
    },
    {
     "name": "Lewddon",
-    "value": 846
+    "value": 849
    },
    {
     "name": "girly12",
@@ -487,7 +487,7 @@
    },
    {
     "name": "habbo22t",
-    "value": 818
+    "value": 820
    },
    {
     "name": "Monsieur-RF",
@@ -531,7 +531,11 @@
    },
    {
     "name": "Kouukii",
-    "value": 466
+    "value": 467
+   },
+   {
+    "name": "L.Chevalier30",
+    "value": 455
    },
    {
     "name": "_.Flora._",
@@ -540,10 +544,6 @@
    {
     "name": "flo578",
     "value": 454
-   },
-   {
-    "name": "L.Chevalier30",
-    "value": 452
    },
    {
     "name": "xX_Reiina_Xx",
@@ -621,7 +621,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 370
+    "value": 373
    },
    {
     "name": "habbo-160-3",
@@ -677,7 +677,7 @@
    },
    {
     "name": "Kouukii",
-    "value": 99
+    "value": 100
    },
    {
     "name": "andrew16a",
@@ -701,7 +701,7 @@
    },
    {
     "name": "Lewddon",
-    "value": 65
+    "value": 68
    },
    {
     "name": "juju141nam",
@@ -741,7 +741,7 @@
    },
    {
     "name": "habbo22t",
-    "value": 23
+    "value": 25
    },
    {
     "name": "---Jayden---",
