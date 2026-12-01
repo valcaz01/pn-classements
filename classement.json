@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T13:30:01+00:00",
+ "updated": "2026-12-01T13:33:29+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -81,7 +81,7 @@
    },
    {
     "name": "Mi,hermano",
-    "value": 40
+    "value": 41
    },
    {
     "name": "Kouukii",
@@ -250,6 +250,10 @@
     "value": 7
    },
    {
+    "name": "Mi,hermano",
+    "value": 7
+   },
+   {
     "name": "halos34",
     "value": 6
    },
@@ -259,10 +263,6 @@
    },
    {
     "name": "Kouukii",
-    "value": 6
-   },
-   {
-    "name": "Mi,hermano",
     "value": 6
    },
    {
@@ -395,7 +395,7 @@
   "total": [
    {
     "name": "Padre",
-    "value": 4510
+    "value": 4513
    },
    {
     "name": "habbo-160-3",
@@ -431,7 +431,7 @@
    },
    {
     "name": "dadou07",
-    "value": 1256
+    "value": 1259
    },
    {
     "name": "halos34",
@@ -597,7 +597,7 @@
   "week": [
    {
     "name": "Padre",
-    "value": 852
+    "value": 855
    },
    {
     "name": "Zebra-",
@@ -637,7 +637,7 @@
    },
    {
     "name": "dadou07",
-    "value": 187
+    "value": 190
    },
    {
     "name": "tiff34",
@@ -649,7 +649,7 @@
    },
    {
     "name": "Gogoettiti",
-    "value": 122
+    "value": 125
    },
    {
     "name": "Kouukii",
@@ -756,6 +756,10 @@
     "value": 8
    },
    {
+    "name": "Pierre.Langlet",
+    "value": 8
+   },
+   {
     "name": "L-eote.",
     "value": 7
    },
@@ -769,10 +773,6 @@
    },
    {
     "name": "Monsieur-RF",
-    "value": 5
-   },
-   {
-    "name": "Pierre.Langlet",
     "value": 5
    },
    {
