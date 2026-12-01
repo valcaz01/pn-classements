@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T12:30:29+00:00",
+ "updated": "2026-12-01T12:34:00+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -395,7 +395,7 @@
   "total": [
    {
     "name": "Padre",
-    "value": 4474
+    "value": 4477
    },
    {
     "name": "habbo-160-3",
@@ -435,7 +435,7 @@
    },
    {
     "name": "halos34",
-    "value": 1167
+    "value": 1170
    },
    {
     "name": "tiff34",
@@ -487,7 +487,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 685
+    "value": 689
    },
    {
     "name": "charlie-XCX123",
@@ -503,7 +503,7 @@
    },
    {
     "name": "Zebra-",
-    "value": 505
+    "value": 508
    },
    {
     "name": "Postillon",
@@ -535,7 +535,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 362
+    "value": 366
    },
    {
     "name": "Seew-",
@@ -597,11 +597,11 @@
   "week": [
    {
     "name": "Padre",
-    "value": 816
+    "value": 819
    },
    {
     "name": "Zebra-",
-    "value": 478
+    "value": 481
    },
    {
     "name": "habbo-160-3",
@@ -609,7 +609,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 280
+    "value": 284
    },
    {
     "name": "apo4020",
@@ -665,15 +665,15 @@
    },
    {
     "name": "Gogoettiti",
-    "value": 66
+    "value": 70
+   },
+   {
+    "name": "Hectorr",
+    "value": 63
    },
    {
     "name": "BiBiCHarBo",
     "value": 60
-   },
-   {
-    "name": "Hectorr",
-    "value": 59
    },
    {
     "name": ".Libellule",
@@ -740,6 +740,10 @@
     "value": 11
    },
    {
+    "name": "halos34",
+    "value": 11
+   },
+   {
     "name": "-Oranges-",
     "value": 9
    },
@@ -749,10 +753,6 @@
    },
    {
     "name": "habbo8-907",
-    "value": 8
-   },
-   {
-    "name": "halos34",
     "value": 8
    },
    {
