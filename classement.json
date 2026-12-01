@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T23:05:32+00:00",
+ "updated": "2026-12-01T23:08:01+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -443,7 +443,7 @@
    },
    {
     "name": "dadou07",
-    "value": 1302
+    "value": 1304
    },
    {
     "name": "apo4020",
@@ -467,7 +467,7 @@
    },
    {
     "name": "Shizuku",
-    "value": 1023
+    "value": 1026
    },
    {
     "name": "Proxymore",
@@ -649,7 +649,7 @@
    },
    {
     "name": "dadou07",
-    "value": 233
+    "value": 235
    },
    {
     "name": "leMr.IVAR",
@@ -708,15 +708,15 @@
     "value": 71
    },
    {
+    "name": "Shizuku",
+    "value": 55
+   },
+   {
     "name": "juju141nam",
     "value": 53
    },
    {
     "name": "---Jayden---",
-    "value": 52
-   },
-   {
-    "name": "Shizuku",
     "value": 52
    },
    {
