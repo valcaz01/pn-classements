@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T20:07:30+00:00",
+ "updated": "2026-12-01T20:11:00+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -479,11 +479,11 @@
    },
    {
     "name": "Lewddon",
-    "value": 857
+    "value": 860
    },
    {
     "name": "habbo22t",
-    "value": 828
+    "value": 832
    },
    {
     "name": "girly12",
@@ -526,16 +526,16 @@
     "value": 490
    },
    {
+    "name": "Kouukii",
+    "value": 479
+   },
+   {
     "name": "Richesse",
     "value": 478
    },
    {
-    "name": "Kouukii",
-    "value": 475
-   },
-   {
     "name": "L.Chevalier30",
-    "value": 463
+    "value": 464
    },
    {
     "name": "_.Flora._",
@@ -621,7 +621,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 381
+    "value": 382
    },
    {
     "name": "habbo-160-3",
@@ -677,7 +677,7 @@
    },
    {
     "name": "Kouukii",
-    "value": 108
+    "value": 112
    },
    {
     "name": "andrew16a",
@@ -693,7 +693,7 @@
    },
    {
     "name": "Lewddon",
-    "value": 76
+    "value": 79
    },
    {
     "name": "LorenzoVisconti",
@@ -716,6 +716,10 @@
     "value": 45
    },
    {
+    "name": "habbo22t",
+    "value": 37
+   },
+   {
     "name": "Shizuku",
     "value": 36
    },
@@ -725,10 +729,6 @@
    },
    {
     "name": "Benny-knd",
-    "value": 33
-   },
-   {
-    "name": "habbo22t",
     "value": 33
    },
    {
