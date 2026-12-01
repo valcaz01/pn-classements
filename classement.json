@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T19:17:31+00:00",
+ "updated": "2026-12-01T19:21:00+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -33,7 +33,7 @@
    },
    {
     "name": "tiff34",
-    "value": 68
+    "value": 70
    },
    {
     "name": "halos34",
@@ -218,16 +218,16 @@
     "value": 15
    },
    {
+    "name": "tiff34",
+    "value": 15
+   },
+   {
     "name": "apo4020",
     "value": 14
    },
    {
     "name": "girly12",
     "value": 14
-   },
-   {
-    "name": "tiff34",
-    "value": 13
    },
    {
     "name": "Pantheon_",
@@ -370,6 +370,10 @@
     "value": 2
    },
    {
+    "name": "L-Hood",
+    "value": 2
+   },
+   {
     "name": "LesdixGaga",
     "value": 2
    },
@@ -399,10 +403,6 @@
    },
    {
     "name": "Mr.Dino",
-    "value": 1
-   },
-   {
-    "name": "OnlyOneGuest",
     "value": 1
    }
   ]
@@ -459,7 +459,7 @@
    },
    {
     "name": "-Massimo-",
-    "value": 1012
+    "value": 1015
    },
    {
     "name": "Shizuku",
@@ -543,7 +543,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 423
+    "value": 426
    },
    {
     "name": "xX_Reiina_Xx",
@@ -579,7 +579,7 @@
    },
    {
     "name": "fixy94",
-    "value": 302
+    "value": 303
    },
    {
     "name": "Thomaaas28",
@@ -625,7 +625,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 341
+    "value": 344
    },
    {
     "name": "Thomaaas28",
@@ -661,7 +661,7 @@
    },
    {
     "name": "fixy94",
-    "value": 174
+    "value": 175
    },
    {
     "name": "Gogoettiti",
@@ -804,12 +804,12 @@
     "value": 7
    },
    {
-    "name": "-sarah.bz-",
+    "name": "-Massimo-",
     "value": 6
    },
    {
-    "name": "Edri",
-    "value": 5
+    "name": "-sarah.bz-",
+    "value": 6
    }
   ]
  }
