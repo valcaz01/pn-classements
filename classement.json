@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T06:27:59+00:00",
+ "updated": "2026-12-01T06:31:29+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -507,7 +507,7 @@
    },
    {
     "name": "Richesse",
-    "value": 473
+    "value": 475
    },
    {
     "name": "Kouukii",
@@ -652,11 +652,11 @@
     "value": 98
    },
    {
-    "name": "horacepoutine",
-    "value": 92
+    "name": "Richesse",
+    "value": 94
    },
    {
-    "name": "Richesse",
+    "name": "horacepoutine",
     "value": 92
    },
    {
