@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T18:29:30+00:00",
+ "updated": "2026-12-01T18:33:03+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -423,7 +423,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 1982
+    "value": 1985
    },
    {
     "name": "marinadrk",
@@ -673,7 +673,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 103
+    "value": 106
    },
    {
     "name": "Kouukii",
@@ -772,6 +772,10 @@
     "value": 11
    },
    {
+    "name": "L-Hood",
+    "value": 11
+   },
+   {
     "name": "-Oranges-",
     "value": 9
    },
@@ -793,10 +797,6 @@
    },
    {
     "name": "L-eote.",
-    "value": 7
-   },
-   {
-    "name": "L-Hood",
     "value": 7
    },
    {
