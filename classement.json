@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T18:33:03+00:00",
+ "updated": "2026-12-01T18:36:31+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -423,7 +423,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 1985
+    "value": 1989
    },
    {
     "name": "marinadrk",
@@ -673,7 +673,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 106
+    "value": 110
    },
    {
     "name": "Kouukii",
@@ -760,6 +760,10 @@
     "value": 17
    },
    {
+    "name": "L-Hood",
+    "value": 14
+   },
+   {
     "name": "Pierre.Langlet",
     "value": 13
    },
@@ -769,10 +773,6 @@
    },
    {
     "name": "halos34",
-    "value": 11
-   },
-   {
-    "name": "L-Hood",
     "value": 11
    },
    {
