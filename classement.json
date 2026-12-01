@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T18:09:31+00:00",
+ "updated": "2026-12-01T18:13:00+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -149,7 +149,7 @@
    },
    {
     "name": ".Dylan.",
-    "value": 15
+    "value": 17
    },
    {
     "name": "Bestsabrina77",
@@ -298,6 +298,10 @@
     "value": 5
    },
    {
+    "name": ".Dylan.",
+    "value": 4
+   },
+   {
     "name": "LorenzoVisconti",
     "value": 4
    },
@@ -328,10 +332,6 @@
    {
     "name": "toutoune-09",
     "value": 3
-   },
-   {
-    "name": ".Dylan.",
-    "value": 2
    },
    {
     "name": "AndyBread_92",
@@ -423,7 +423,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 1962
+    "value": 1965
    },
    {
     "name": "marinadrk",
@@ -499,7 +499,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 734
+    "value": 738
    },
    {
     "name": "Astreu",
@@ -547,7 +547,7 @@
    },
    {
     "name": "xX_Reiina_Xx",
-    "value": 400
+    "value": 403
    },
    {
     "name": "LorenzoVisconti",
@@ -591,7 +591,7 @@
    },
    {
     "name": "---Jayden---",
-    "value": 243
+    "value": 246
    },
    {
     "name": "Piingouin.",
@@ -669,7 +669,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 108
+    "value": 112
    },
    {
     "name": "Kouukii",
@@ -689,7 +689,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 83
+    "value": 86
    },
    {
     "name": "LorenzoVisconti",
@@ -736,6 +736,10 @@
     "value": 27
    },
    {
+    "name": "---Jayden---",
+    "value": 18
+   },
+   {
     "name": "Fays.4",
     "value": 18
    },
@@ -752,12 +756,8 @@
     "value": 17
    },
    {
-    "name": "---Jayden---",
-    "value": 15
-   },
-   {
     "name": "xX_Reiina_Xx",
-    "value": 14
+    "value": 17
    },
    {
     "name": "Pierre.Langlet",
