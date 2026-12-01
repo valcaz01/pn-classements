@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T11:03:00+00:00",
+ "updated": "2026-12-01T11:06:28+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -563,7 +563,7 @@
    },
    {
     "name": "fixy94",
-    "value": 294
+    "value": 297
    },
    {
     "name": "MagicalArt",
@@ -645,7 +645,7 @@
    },
    {
     "name": "fixy94",
-    "value": 166
+    "value": 169
    },
    {
     "name": "Kouukii",
@@ -732,6 +732,10 @@
     "value": 12
    },
    {
+    "name": "Gogoettiti",
+    "value": 11
+   },
+   {
     "name": "guest-4-5-9-6",
     "value": 11
    },
@@ -741,10 +745,6 @@
    },
    {
     "name": "fym",
-    "value": 8
-   },
-   {
-    "name": "Gogoettiti",
     "value": 8
    },
    {
