@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T22:21:30+00:00",
+ "updated": "2026-12-01T22:25:01+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -57,18 +57,18 @@
    },
    {
     "name": "Padre",
-    "value": 54
+    "value": 55
    },
    {
     "name": "fym",
     "value": 51
    },
    {
-    "name": "apo4020",
-    "value": 49
+    "name": "Mr.Dino",
+    "value": 50
    },
    {
-    "name": "Mr.Dino",
+    "name": "apo4020",
     "value": 49
    },
    {
@@ -207,7 +207,7 @@
   "week": [
    {
     "name": "Padre",
-    "value": 21
+    "value": 22
    },
    {
     "name": "pevanq640",
@@ -386,6 +386,10 @@
     "value": 2
    },
    {
+    "name": "Mr.Dino",
+    "value": 2
+   },
+   {
     "name": "Seew-",
     "value": 2
    },
@@ -400,10 +404,6 @@
    {
     "name": "irysse",
     "value": 1
-   },
-   {
-    "name": "Lewddon",
-    "value": 1
    }
   ]
  },
@@ -411,7 +411,7 @@
   "total": [
    {
     "name": "Padre",
-    "value": 4564
+    "value": 4565
    },
    {
     "name": "habbo-160-3",
@@ -431,7 +431,7 @@
    },
    {
     "name": "Mr.Dino",
-    "value": 1558
+    "value": 1559
    },
    {
     "name": "Icarem",
@@ -451,7 +451,7 @@
    },
    {
     "name": "tiff34",
-    "value": 1188
+    "value": 1190
    },
    {
     "name": "halos34",
@@ -587,7 +587,7 @@
    },
    {
     "name": "---Jayden---",
-    "value": 279
+    "value": 280
    },
    {
     "name": "MagicalArt",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Padre",
-    "value": 906
+    "value": 907
    },
    {
     "name": "Zebra-",
@@ -645,7 +645,7 @@
    },
    {
     "name": "tiff34",
-    "value": 232
+    "value": 234
    },
    {
     "name": "leMr.IVAR",
@@ -705,7 +705,7 @@
    },
    {
     "name": "Mr.Dino",
-    "value": 67
+    "value": 68
    },
    {
     "name": "juju141nam",
@@ -713,7 +713,7 @@
    },
    {
     "name": "---Jayden---",
-    "value": 51
+    "value": 52
    },
    {
     "name": "Piingouin.",
