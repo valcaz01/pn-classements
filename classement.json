@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T19:02:01+00:00",
+ "updated": "2026-12-01T19:05:04+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -463,7 +463,7 @@
    },
    {
     "name": "Shizuku",
-    "value": 1002
+    "value": 1003
    },
    {
     "name": "andrew16a",
@@ -487,7 +487,7 @@
    },
    {
     "name": "habbo22t",
-    "value": 802
+    "value": 804
    },
    {
     "name": "Monsieur-RF",
@@ -499,7 +499,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 757
+    "value": 760
    },
    {
     "name": "Astreu",
@@ -547,7 +547,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 408
+    "value": 411
    },
    {
     "name": "LorenzoVisconti",
@@ -625,7 +625,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 326
+    "value": 329
    },
    {
     "name": "Thomaaas28",
@@ -669,7 +669,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 131
+    "value": 134
    },
    {
     "name": "BiBiCHarBo",
@@ -725,7 +725,7 @@
    },
    {
     "name": "Shizuku",
-    "value": 31
+    "value": 32
    },
    {
     "name": "Mednv.",
@@ -784,6 +784,10 @@
     "value": 9
    },
    {
+    "name": "habbo22t",
+    "value": 9
+   },
+   {
     "name": "Icarem",
     "value": 9
    },
@@ -794,10 +798,6 @@
    {
     "name": "habbo8-907",
     "value": 8
-   },
-   {
-    "name": "habbo22t",
-    "value": 7
    },
    {
     "name": "L-eote.",
