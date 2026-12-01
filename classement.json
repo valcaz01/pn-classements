@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T13:02:30+00:00",
+ "updated": "2026-12-01T13:04:58+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -652,12 +652,12 @@
     "value": 98
    },
    {
-    "name": "Richesse",
+    "name": "Gogoettiti",
     "value": 97
    },
    {
-    "name": "Gogoettiti",
-    "value": 95
+    "name": "Richesse",
+    "value": 97
    },
    {
     "name": "horacepoutine",
