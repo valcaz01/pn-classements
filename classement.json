@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T20:39:31+00:00",
+ "updated": "2026-12-01T20:43:00+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -302,6 +302,10 @@
     "value": 5
    },
    {
+    "name": "Thomaaas28",
+    "value": 5
+   },
+   {
     "name": "habbo22t",
     "value": 4
    },
@@ -311,10 +315,6 @@
    },
    {
     "name": "Shizuku",
-    "value": 4
-   },
-   {
-    "name": "Thomaaas28",
     "value": 4
    },
    {
@@ -431,7 +431,7 @@
    },
    {
     "name": "Mr.Dino",
-    "value": 1538
+    "value": 1541
    },
    {
     "name": "Icarem",
@@ -583,7 +583,7 @@
    },
    {
     "name": "Thomaaas28",
-    "value": 279
+    "value": 282
    },
    {
     "name": "MagicalArt",
@@ -629,7 +629,7 @@
    },
    {
     "name": "Thomaaas28",
-    "value": 267
+    "value": 270
    },
    {
     "name": "apo4020",
@@ -709,7 +709,7 @@
    },
    {
     "name": "Mr.Dino",
-    "value": 47
+    "value": 50
    },
    {
     "name": "Piingouin.",
