@@ -141,7 +141,7 @@
   "grade": null,
   "humeur": "",
   "pseudo": "-Cash.Money",
-  "verifie": "2026-11-30T21:19:29+00:00"
+  "verifie": "2026-12-01T00:21:29+00:00"
  },
  "110997": {
   "alertes": {},
@@ -237,7 +237,7 @@
   "grade": null,
   "humeur": "",
   "pseudo": "unitela93",
-  "verifie": "2026-11-30T21:19:29+00:00"
+  "verifie": "2026-12-01T00:21:29+00:00"
  },
  "11702486": {
   "alertes": {},
@@ -805,7 +805,7 @@
   "grade": null,
   "humeur": "[F.B.I] Recrue",
   "pseudo": "Masterjuju2",
-  "verifie": "2026-11-30T21:19:29+00:00"
+  "verifie": "2026-12-01T00:21:29+00:00"
  },
  "14823592": {
   "alertes": {},
@@ -1045,7 +1045,7 @@
   "grade": null,
   "humeur": "SAMHAIN",
   "pseudo": "LHETO",
-  "verifie": "2026-11-30T21:19:29+00:00"
+  "verifie": "2026-12-01T00:21:29+00:00"
  },
  "1603684": {
   "alertes": {},
@@ -1101,7 +1101,7 @@
   "grade": null,
   "humeur": "Famiglia Ferruli : ù Sottucapu",
   "pseudo": "Lurenzu.Ferruli",
-  "verifie": "2026-11-30T21:19:29+00:00"
+  "verifie": "2026-12-01T00:21:29+00:00"
  },
  "16212047": {
   "alertes": {},
@@ -1109,7 +1109,7 @@
   "grade": null,
   "humeur": "Blabla..#R|",
   "pseudo": "Koana-29",
-  "verifie": "2026-11-30T21:19:29+00:00"
+  "verifie": "2026-12-01T00:21:29+00:00"
  },
  "16215782": {
   "alertes": {},
@@ -1125,7 +1125,7 @@
   "grade": null,
   "humeur": "[PN] Recrue",
   "pseudo": "fefe11",
-  "verifie": "2026-11-30T21:19:29+00:00"
+  "verifie": "2026-12-01T00:21:29+00:00"
  },
  "16272411": {
   "alertes": {},
@@ -1309,7 +1309,7 @@
   "grade": null,
   "humeur": "Famiglia Genovese",
   "pseudo": "Vito.Genovese",
-  "verifie": "2026-11-30T21:19:29+00:00"
+  "verifie": "2026-12-01T00:21:29+00:00"
  },
  "1708899": {
   "alertes": {},
@@ -1477,7 +1477,7 @@
   "grade": null,
   "humeur": "[R.F] Glandeur #soso forever",
   "pseudo": "rmkd3426",
-  "verifie": "2026-11-30T21:19:29+00:00"
+  "verifie": "2026-12-01T00:21:29+00:00"
  },
  "17954985": {
   "alertes": {},
@@ -1525,7 +1525,7 @@
   "grade": null,
   "humeur": "tout va tres bien!",
   "pseudo": "yanea",
-  "verifie": "2026-11-30T21:19:29+00:00"
+  "verifie": "2026-12-01T00:21:29+00:00"
  },
  "18266068": {
   "alertes": {},
@@ -3338,6 +3338,14 @@
   "pseudo": "Heezia",
   "verifie": "2026-11-30T23:24:59+00:00"
  },
+ "23570318": {
+  "alertes": {},
+  "depuis": null,
+  "grade": null,
+  "humeur": "",
+  "pseudo": "thomas8536",
+  "verifie": "2026-12-01T00:21:29+00:00"
+ },
  "23571304": {
   "alertes": {},
   "depuis": null,
@@ -3514,7 +3522,7 @@
   "grade": null,
   "humeur": "",
   "pseudo": "ProxymoreV.2",
-  "verifie": "2026-11-30T21:19:29+00:00"
+  "verifie": "2026-12-01T00:21:29+00:00"
  },
  "23778711": {
   "alertes": {},
@@ -3818,7 +3826,7 @@
   "grade": null,
   "humeur": "810",
   "pseudo": "mayliss_",
-  "verifie": "2026-11-30T21:19:29+00:00"
+  "verifie": "2026-12-01T00:21:29+00:00"
  },
  "24030684": {
   "alertes": {},
@@ -4250,7 +4258,7 @@
   "grade": null,
   "humeur": "Recrue du F.B.I",
   "pseudo": "Paulogino",
-  "verifie": "2026-11-30T21:19:29+00:00"
+  "verifie": "2026-12-01T00:21:29+00:00"
  },
  "24244313": {
   "alertes": {},
@@ -4266,7 +4274,7 @@
   "grade": null,
   "humeur": "",
   "pseudo": "Eztitxug64",
-  "verifie": "2026-11-30T21:19:29+00:00"
+  "verifie": "2026-12-01T00:21:29+00:00"
  },
  "24249616": {
   "alertes": {},
@@ -4330,7 +4338,7 @@
   "grade": null,
   "humeur": "enfoiré",
   "pseudo": "pmeliq65",
-  "verifie": "2026-11-30T21:19:29+00:00"
+  "verifie": "2026-12-01T00:21:29+00:00"
  },
  "24292634": {
   "alertes": {},
@@ -4606,7 +4614,7 @@
   "grade": null,
   "humeur": "#Team chance",
   "pseudo": "rugomgirl",
-  "verifie": "2026-11-30T21:19:29+00:00"
+  "verifie": "2026-12-01T00:21:29+00:00"
  },
  "24421588": {
   "alertes": {},
@@ -5748,7 +5756,7 @@
   "grade": null,
   "humeur": "",
   "pseudo": "jenn29",
-  "verifie": "2026-11-30T21:19:29+00:00"
+  "verifie": "2026-12-01T00:21:29+00:00"
  },
  "24969829": {
   "alertes": {},
@@ -5996,7 +6004,7 @@
   "grade": null,
   "humeur": "[PN] Recrue",
   "pseudo": "Gunna.",
-  "verifie": "2026-11-30T21:19:29+00:00"
+  "verifie": "2026-12-01T00:21:29+00:00"
  },
  "25125278": {
   "alertes": {},
@@ -6324,7 +6332,7 @@
   "grade": null,
   "humeur": "[PN] Recrue",
   "pseudo": "Trakeuur",
-  "verifie": "2026-11-30T21:19:29+00:00"
+  "verifie": "2026-12-01T00:21:29+00:00"
  },
  "25245250": {
   "alertes": {},
@@ -6588,7 +6596,7 @@
   "grade": null,
   "humeur": "",
   "pseudo": "NoHook",
-  "verifie": "2026-11-30T21:19:29+00:00"
+  "verifie": "2026-12-01T00:21:29+00:00"
  },
  "25318968": {
   "alertes": {},
@@ -6742,6 +6750,14 @@
   "pseudo": "LeBeaugosseRF",
   "verifie": "2026-11-30T22:32:00+00:00"
  },
+ "25389982": {
+  "alertes": {},
+  "depuis": null,
+  "grade": null,
+  "humeur": " Recrue du F.B.I",
+  "pseudo": "guest-4-5-9-6",
+  "verifie": "2026-12-01T00:21:29+00:00"
+ },
  "25394071": {
   "alertes": {},
   "depuis": null,
@@ -6876,7 +6892,7 @@
   "grade": null,
   "humeur": "cc mes puces",
   "pseudo": "loulout309",
-  "verifie": "2026-11-30T21:19:29+00:00"
+  "verifie": "2026-12-01T00:21:29+00:00"
  },
  "25430866": {
   "alertes": {},
@@ -7204,7 +7220,7 @@
   "grade": null,
   "humeur": "",
   "pseudo": "Mrmomo",
-  "verifie": "2026-11-30T21:19:29+00:00"
+  "verifie": "2026-12-01T00:21:29+00:00"
  },
  "25517730": {
   "alertes": {},
@@ -7293,6 +7309,14 @@
   "humeur": "(R.F) Policière",
   "pseudo": "lrysse=mute",
   "verifie": "2026-11-17T12:46:10+00:00"
+ },
+ "25534859": {
+  "alertes": {},
+  "depuis": null,
+  "grade": null,
+  "humeur": "le mal dominant",
+  "pseudo": "Adler",
+  "verifie": "2026-12-01T00:21:29+00:00"
  },
  "25542220": {
   "alertes": {},
@@ -7396,7 +7420,7 @@
   "grade": null,
   "humeur": "One day or another we will have it",
   "pseudo": "q3s",
-  "verifie": "2026-11-30T21:19:29+00:00"
+  "verifie": "2026-12-01T00:21:29+00:00"
  },
  "25570107": {
   "alertes": {},
@@ -7412,7 +7436,7 @@
   "grade": null,
   "humeur": "[PN] Gardien de la paix",
   "pseudo": "guest-3806",
-  "verifie": "2026-11-30T21:19:29+00:00"
+  "verifie": "2026-12-01T00:21:29+00:00"
  },
  "25574341": {
   "alertes": {},
@@ -7444,7 +7468,7 @@
   "grade": null,
   "humeur": "igo j'px pas m'peta ça nxke mon cardio",
   "pseudo": "Impulsif",
-  "verifie": "2026-11-30T21:19:29+00:00"
+  "verifie": "2026-12-01T00:21:29+00:00"
  },
  "25577795": {
   "alertes": {},
@@ -8000,7 +8024,7 @@
   "grade": null,
   "humeur": "[P.M] Ministre de la Défense",
   "pseudo": "Sylvain06",
-  "verifie": "2026-11-30T21:19:29+00:00"
+  "verifie": "2026-12-01T00:21:29+00:00"
  },
  "25691324": {
   "alertes": {},
@@ -8496,7 +8520,7 @@
   "grade": null,
   "humeur": "1-2-3 Hardi's",
   "pseudo": "SanchoFafs",
-  "verifie": "2026-11-30T21:19:29+00:00"
+  "verifie": "2026-12-01T00:21:29+00:00"
  },
  "25748384": {
   "alertes": {},
@@ -8672,7 +8696,7 @@
   "grade": null,
   "humeur": "[C.I.A.] Agent-Elite",
   "pseudo": "Athena.Nova",
-  "verifie": "2026-11-30T21:19:29+00:00"
+  "verifie": "2026-12-01T00:21:29+00:00"
  },
  "25774771": {
   "alertes": {},
@@ -8980,7 +9004,7 @@
   "grade": null,
   "humeur": "Since 2009",
   "pseudo": "Great",
-  "verifie": "2026-11-30T21:19:29+00:00"
+  "verifie": "2026-12-01T00:21:29+00:00"
  },
  "25844830": {
   "alertes": {
@@ -9040,7 +9064,7 @@
   "grade": null,
   "humeur": "",
   "pseudo": "Chuut",
-  "verifie": "2026-11-30T21:19:29+00:00"
+  "verifie": "2026-12-01T00:21:29+00:00"
  },
  "25848359": {
   "alertes": {},
@@ -9424,7 +9448,7 @@
   "grade": null,
   "humeur": "",
   "pseudo": "X-Bobby-X1",
-  "verifie": "2026-11-30T21:19:29+00:00"
+  "verifie": "2026-12-01T00:21:29+00:00"
  },
  "25887968": {
   "alertes": {},
@@ -9656,7 +9680,7 @@
   "grade": null,
   "humeur": "[C.I.A.] Directrice juridique Adjointe",
   "pseudo": "MayssaDevis",
-  "verifie": "2026-11-30T21:19:29+00:00"
+  "verifie": "2026-12-01T00:21:29+00:00"
  },
  "25904718": {
   "alertes": {},
@@ -10474,7 +10498,7 @@
   "grade": null,
   "humeur": "[F.B.I] Portière",
   "pseudo": "hekatonchire",
-  "verifie": "2026-11-30T21:19:29+00:00"
+  "verifie": "2026-12-01T00:21:29+00:00"
  },
  "25955183": {
   "alertes": {},
@@ -11154,7 +11178,7 @@
   "grade": null,
   "humeur": "Jusqu'ici tout va bien",
   "pseudo": "Locachicahere",
-  "verifie": "2026-11-30T21:19:29+00:00"
+  "verifie": "2026-12-01T00:21:29+00:00"
  },
  "25978746": {
   "alertes": {},
@@ -11670,7 +11694,7 @@
   "grade": null,
   "humeur": "",
   "pseudo": "Saaaam1915",
-  "verifie": "2026-11-30T21:19:29+00:00"
+  "verifie": "2026-12-01T00:21:29+00:00"
  },
  "25993385": {
   "alertes": {},
@@ -12366,7 +12390,7 @@
   "grade": null,
   "humeur": "",
   "pseudo": "Iron-wooman",
-  "verifie": "2026-11-30T21:19:29+00:00"
+  "verifie": "2026-12-01T00:21:29+00:00"
  },
  "26011830": {
   "alertes": {},
@@ -12546,7 +12570,7 @@
   "grade": null,
   "humeur": "la vie est belle",
   "pseudo": "bzooo34",
-  "verifie": "2026-11-30T21:19:29+00:00"
+  "verifie": "2026-12-01T00:21:29+00:00"
  },
  "26015284": {
   "alertes": {},
@@ -12966,7 +12990,7 @@
   "grade": null,
   "humeur": "",
   "pseudo": "IIl",
-  "verifie": "2026-11-30T21:19:29+00:00"
+  "verifie": "2026-12-01T00:21:29+00:00"
  },
  "26024903": {
   "alertes": {},
@@ -13058,7 +13082,7 @@
   "grade": null,
   "humeur": "Escucha Y Mira",
   "pseudo": "Classic94",
-  "verifie": "2026-11-30T21:19:29+00:00"
+  "verifie": "2026-12-01T00:21:29+00:00"
  },
  "26026489": {
   "alertes": {},
@@ -13190,7 +13214,7 @@
   "grade": null,
   "humeur": "",
   "pseudo": "ReignsTheOTC",
-  "verifie": "2026-11-30T21:19:29+00:00"
+  "verifie": "2026-12-01T00:21:29+00:00"
  },
  "26029345": {
   "alertes": {},
@@ -13254,7 +13278,7 @@
   "grade": null,
   "humeur": "boss",
   "pseudo": "Vrai_jamal",
-  "verifie": "2026-11-30T21:19:29+00:00"
+  "verifie": "2026-12-01T00:21:29+00:00"
  },
  "26030183": {
   "alertes": {},
@@ -13578,7 +13602,7 @@
   "grade": null,
   "humeur": "[C.I.A.] Agent [DAE] #Sfeenj®",
   "pseudo": "Sfeenj",
-  "verifie": "2026-11-30T21:19:29+00:00"
+  "verifie": "2026-12-01T00:21:29+00:00"
  },
  "26035359": {
   "alertes": {},
@@ -13782,7 +13806,7 @@
   "grade": null,
   "humeur": "",
   "pseudo": "Simon69latrik",
-  "verifie": "2026-11-30T21:19:29+00:00"
+  "verifie": "2026-12-01T00:21:29+00:00"
  },
  "26038615": {
   "alertes": {},
@@ -13862,11 +13886,11 @@
     "xp": true
    }
   },
-  "depuis": "2026-11-25T23:00:00+00:00",
-  "grade": "cadet",
+  "depuis": null,
+  "grade": null,
   "humeur": "le ptit que perso l aimee",
   "pseudo": "leMr.IVAR",
-  "verifie": "2026-12-01T00:15:30+00:00"
+  "verifie": "2026-12-01T00:21:29+00:00"
  },
  "26039729": {
   "alertes": {},
@@ -13906,7 +13930,7 @@
   "grade": null,
   "humeur": "Eh Toi vien la ??? Ta la ref",
   "pseudo": "R833",
-  "verifie": "2026-11-30T21:19:29+00:00"
+  "verifie": "2026-12-01T00:21:29+00:00"
  },
  "26040436": {
   "alertes": {},
@@ -14200,9 +14224,9 @@
   "alertes": {},
   "depuis": null,
   "grade": null,
-  "humeur": "Just a little trouble",
+  "humeur": "Just a little trouble - GangGang",
   "pseudo": "NEMESIS!",
-  "verifie": "2026-11-30T21:19:29+00:00"
+  "verifie": "2026-12-01T00:21:29+00:00"
  },
  "26042109": {
   "alertes": {},
@@ -14243,6 +14267,14 @@
   "humeur": "",
   "pseudo": "Ayshou,",
   "verifie": "2026-11-30T23:52:59+00:00"
+ },
+ "26042184": {
+  "alertes": {},
+  "depuis": null,
+  "grade": null,
+  "humeur": "",
+  "pseudo": "Roman.Casalesi",
+  "verifie": "2026-12-01T00:21:29+00:00"
  },
  "26042190": {
   "alertes": {},
@@ -14582,7 +14614,7 @@
   "grade": null,
   "humeur": "",
   "pseudo": "habbo1-p-96",
-  "verifie": "2026-11-30T21:19:29+00:00"
+  "verifie": "2026-12-01T00:21:29+00:00"
  },
  "26042627": {
   "alertes": {},
@@ -15630,7 +15662,7 @@
   "grade": null,
   "humeur": "gsg",
   "pseudo": "raretrade558",
-  "verifie": "2026-11-30T21:19:29+00:00"
+  "verifie": "2026-12-01T00:21:29+00:00"
  },
  "26043478": {
   "alertes": {},
@@ -15670,7 +15702,7 @@
   "grade": null,
   "humeur": "",
   "pseudo": "Max83760",
-  "verifie": "2026-11-30T21:19:29+00:00"
+  "verifie": "2026-12-01T00:21:29+00:00"
  },
  "26043514": {
   "alertes": {},
@@ -15718,7 +15750,7 @@
   "grade": null,
   "humeur": "",
   "pseudo": "Kitchy_bike",
-  "verifie": "2026-11-30T21:19:29+00:00"
+  "verifie": "2026-12-01T00:21:29+00:00"
  },
  "26043541": {
   "alertes": {},
@@ -15840,7 +15872,7 @@
   "grade": null,
   "humeur": "",
   "pseudo": "MerciD3",
-  "verifie": "2026-11-30T21:19:29+00:00"
+  "verifie": "2026-12-01T00:21:29+00:00"
  },
  "26043665": {
   "alertes": {},
@@ -15856,7 +15888,7 @@
   "grade": null,
   "humeur": "[PN] Recrue",
   "pseudo": "OliMayE",
-  "verifie": "2026-11-30T21:19:29+00:00"
+  "verifie": "2026-12-01T00:21:29+00:00"
  },
  "26043683": {
   "alertes": {},
@@ -16824,7 +16856,7 @@
   "grade": null,
   "humeur": "bobba ?",
   "pseudo": "narutofan",
-  "verifie": "2026-11-30T21:19:29+00:00"
+  "verifie": "2026-12-01T00:21:29+00:00"
  },
  "4134195": {
   "alertes": {},
@@ -17024,7 +17056,7 @@
   "grade": null,
   "humeur": "Famiglia Ferrùli : Sgarristu [L.F]",
   "pseudo": "Basti.Ferruli",
-  "verifie": "2026-11-30T21:19:29+00:00"
+  "verifie": "2026-12-01T00:21:29+00:00"
  },
  "5455083": {
   "alertes": {},
@@ -17360,7 +17392,7 @@
   "grade": null,
   "humeur": "",
   "pseudo": "tuturou94470",
-  "verifie": "2026-11-30T21:19:29+00:00"
+  "verifie": "2026-12-01T00:21:29+00:00"
  },
  "8125270": {
   "alertes": {},
@@ -17624,7 +17656,7 @@
   "grade": null,
   "humeur": "",
   "pseudo": "94-alexandre-94",
-  "verifie": "2026-11-30T21:19:29+00:00"
+  "verifie": "2026-12-01T00:21:29+00:00"
  },
  "9773261": {
   "alertes": {},
