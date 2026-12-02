@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T18:43:33+00:00",
+ "updated": "2026-12-02T18:47:03+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -9,7 +9,7 @@
    },
    {
     "name": "Icarem",
-    "value": 111
+    "value": 114
    },
    {
     "name": "habbo-160-3",
@@ -53,7 +53,7 @@
    },
    {
     "name": "Padre",
-    "value": 59
+    "value": 60
    },
    {
     "name": "andrew16a",
@@ -207,7 +207,7 @@
   "week": [
    {
     "name": "Padre",
-    "value": 26
+    "value": 27
    },
    {
     "name": "girly12",
@@ -234,6 +234,10 @@
     "value": 19
    },
    {
+    "name": "Icarem",
+    "value": 16
+   },
+   {
     "name": "Zebra-",
     "value": 16
    },
@@ -244,10 +248,6 @@
    {
     "name": "Astreu",
     "value": 15
-   },
-   {
-    "name": "Icarem",
-    "value": 13
    },
    {
     "name": "BiBiCHarBo",
@@ -411,7 +411,7 @@
   "total": [
    {
     "name": "Padre",
-    "value": 4820
+    "value": 4822
    },
    {
     "name": "habbo-160-3",
@@ -423,7 +423,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 2017
+    "value": 2021
    },
    {
     "name": "Mr.Dino",
@@ -435,19 +435,19 @@
    },
    {
     "name": "Icarem",
-    "value": 1382
+    "value": 1383
    },
    {
     "name": "dadou07",
     "value": 1339
    },
    {
-    "name": "fym",
-    "value": 1336
+    "name": "-Massimo-",
+    "value": 1338
    },
    {
-    "name": "-Massimo-",
-    "value": 1335
+    "name": "fym",
+    "value": 1336
    },
    {
     "name": "apo4020",
@@ -511,7 +511,7 @@
    },
    {
     "name": "Thomaaas28",
-    "value": 630
+    "value": 633
    },
    {
     "name": "Mi,hermano",
@@ -519,7 +519,7 @@
    },
    {
     "name": "Zebra-",
-    "value": 591
+    "value": 594
    },
    {
     "name": "Kouukii",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Padre",
-    "value": 1162
+    "value": 1164
    },
    {
     "name": "girly12",
@@ -621,11 +621,11 @@
    },
    {
     "name": "Thomaaas28",
-    "value": 618
+    "value": 621
    },
    {
     "name": "Zebra-",
-    "value": 564
+    "value": 567
    },
    {
     "name": "habbo-160-3",
@@ -641,7 +641,7 @@
    },
    {
     "name": "-Massimo-",
-    "value": 328
+    "value": 331
    },
    {
     "name": "tiff34",
@@ -680,16 +680,16 @@
     "value": 161
    },
    {
+    "name": "BiBiCHarBo",
+    "value": 142
+   },
+   {
     "name": "Hectorr",
     "value": 142
    },
    {
     "name": "---Jayden---",
     "value": 141
-   },
-   {
-    "name": "BiBiCHarBo",
-    "value": 138
    },
    {
     "name": "Mr.Dino",
@@ -793,7 +793,7 @@
    },
    {
     "name": "Icarem",
-    "value": 15
+    "value": 16
    },
    {
     "name": "Pierre.Langlet",
