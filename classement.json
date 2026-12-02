@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T20:50:32+00:00",
+ "updated": "2026-12-02T20:54:01+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -29,7 +29,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 82
+    "value": 84
    },
    {
     "name": "tiff34",
@@ -214,12 +214,12 @@
     "value": 27
    },
    {
-    "name": "tiff34",
+    "name": "Pantheon_",
     "value": 24
    },
    {
-    "name": "Pantheon_",
-    "value": 22
+    "name": "tiff34",
+    "value": 24
    },
    {
     "name": "pevanq640",
@@ -330,6 +330,10 @@
     "value": 5
    },
    {
+    "name": "lovetiso009",
+    "value": 5
+   },
+   {
     "name": "Mednv.",
     "value": 5
    },
@@ -370,10 +374,6 @@
     "value": 3
    },
    {
-    "name": "lovetiso009",
-    "value": 3
-   },
-   {
     "name": "Monsieur-RF",
     "value": 3
    },
@@ -411,7 +411,7 @@
   "total": [
    {
     "name": "Padre",
-    "value": 4857
+    "value": 4859
    },
    {
     "name": "habbo-160-3",
@@ -427,7 +427,7 @@
    },
    {
     "name": "Mr.Dino",
-    "value": 1626
+    "value": 1630
    },
    {
     "name": "marinadrk",
@@ -435,7 +435,7 @@
    },
    {
     "name": "Icarem",
-    "value": 1406
+    "value": 1409
    },
    {
     "name": "-Massimo-",
@@ -507,7 +507,7 @@
    },
    {
     "name": "Thomaaas28",
-    "value": 682
+    "value": 686
    },
    {
     "name": "charlie-XCX123",
@@ -603,7 +603,7 @@
    },
    {
     "name": "sami75.19",
-    "value": 245
+    "value": 246
    },
    {
     "name": "Weavem",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Padre",
-    "value": 1200
+    "value": 1202
    },
    {
     "name": "girly12",
@@ -621,7 +621,7 @@
    },
    {
     "name": "Thomaaas28",
-    "value": 670
+    "value": 674
    },
    {
     "name": "Zebra-",
@@ -693,7 +693,7 @@
    },
    {
     "name": "Mr.Dino",
-    "value": 135
+    "value": 139
    },
    {
     "name": "Richesse",
@@ -753,7 +753,7 @@
    },
    {
     "name": "Icarem",
-    "value": 39
+    "value": 42
    },
    {
     "name": "LouunaS",
