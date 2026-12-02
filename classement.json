@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T15:05:32+00:00",
+ "updated": "2026-12-02T15:09:02+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -17,7 +17,7 @@
    },
    {
     "name": "charlie-XCX123",
-    "value": 101
+    "value": 102
    },
    {
     "name": "BiBiCHarBo",
@@ -61,7 +61,7 @@
    },
    {
     "name": "apo4020",
-    "value": 53
+    "value": 54
    },
    {
     "name": "fym",
@@ -222,12 +222,12 @@
     "value": 20
    },
    {
-    "name": "pevanq640",
+    "name": "apo4020",
     "value": 19
    },
    {
-    "name": "apo4020",
-    "value": 18
+    "name": "pevanq640",
+    "value": 19
    },
    {
     "name": "Pantheon_",
@@ -286,11 +286,11 @@
     "value": 9
    },
    {
-    "name": "andrew16a",
-    "value": 7
+    "name": "charlie-XCX123",
+    "value": 8
    },
    {
-    "name": "charlie-XCX123",
+    "name": "andrew16a",
     "value": 7
    },
    {
@@ -419,7 +419,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 2172
+    "value": 2176
    },
    {
     "name": "BiBiCHarBo",
@@ -491,7 +491,7 @@
    },
    {
     "name": "Monsieur-RF",
-    "value": 797
+    "value": 799
    },
    {
     "name": ".Libellule",
@@ -539,7 +539,7 @@
    },
    {
     "name": "Thomaaas28",
-    "value": 471
+    "value": 475
    },
    {
     "name": "_.Flora._",
@@ -629,7 +629,7 @@
    },
    {
     "name": "Thomaaas28",
-    "value": 459
+    "value": 463
    },
    {
     "name": "L.Chevalier30",
@@ -640,12 +640,12 @@
     "value": 319
    },
    {
-    "name": "Gogoettiti",
-    "value": 284
+    "name": "Pantheon_",
+    "value": 285
    },
    {
-    "name": "Pantheon_",
-    "value": 281
+    "name": "Gogoettiti",
+    "value": 284
    },
    {
     "name": "dadou07",
@@ -761,11 +761,11 @@
    },
    {
     "name": "Monsieur-RF",
-    "value": 23
+    "value": 25
    },
    {
     "name": "xhabbox3-s",
-    "value": 20
+    "value": 22
    },
    {
     "name": "Fays.4",
