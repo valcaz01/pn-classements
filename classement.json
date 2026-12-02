@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T12:41:03+00:00",
+ "updated": "2026-12-02T12:44:31+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -411,7 +411,7 @@
   "total": [
    {
     "name": "Padre",
-    "value": 4751
+    "value": 4755
    },
    {
     "name": "habbo-160-3",
@@ -491,7 +491,7 @@
    },
    {
     "name": "Monsieur-RF",
-    "value": 783
+    "value": 787
    },
    {
     "name": ".Libellule",
@@ -523,7 +523,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 529
+    "value": 532
    },
    {
     "name": "leMr.IVAR",
@@ -606,14 +606,14 @@
     "value": 233
    },
    {
-    "name": "-Tsukiri-",
-    "value": 228
+    "name": "Gogoettiti",
+    "value": 229
    }
   ],
   "week": [
    {
     "name": "Padre",
-    "value": 1093
+    "value": 1097
    },
    {
     "name": "girly12",
@@ -629,7 +629,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 447
+    "value": 450
    },
    {
     "name": "Thomaaas28",
@@ -652,12 +652,12 @@
     "value": 251
    },
    {
-    "name": "leMr.IVAR",
-    "value": 227
+    "name": "Gogoettiti",
+    "value": 229
    },
    {
-    "name": "Gogoettiti",
-    "value": 225
+    "name": "leMr.IVAR",
+    "value": 227
    },
    {
     "name": "Proxymore",
@@ -780,6 +780,10 @@
     "value": 16
    },
    {
+    "name": "Monsieur-RF",
+    "value": 13
+   },
+   {
     "name": "Pierre.Langlet",
     "value": 13
    },
@@ -805,10 +809,6 @@
    },
    {
     "name": "Lovepanda",
-    "value": 9
-   },
-   {
-    "name": "Monsieur-RF",
     "value": 9
    }
   ]
