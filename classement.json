@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T12:54:32+00:00",
+ "updated": "2026-12-02T12:57:59+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -411,7 +411,7 @@
   "total": [
    {
     "name": "Padre",
-    "value": 4763
+    "value": 4767
    },
    {
     "name": "habbo-160-3",
@@ -594,16 +594,16 @@
     "value": 258
    },
    {
+    "name": "Gogoettiti",
+    "value": 240
+   },
+   {
     "name": "Piingouin.",
     "value": 239
    },
    {
     "name": "sami75.19",
     "value": 238
-   },
-   {
-    "name": "Gogoettiti",
-    "value": 237
    },
    {
     "name": "Weavem",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Padre",
-    "value": 1105
+    "value": 1109
    },
    {
     "name": "girly12",
@@ -653,7 +653,7 @@
    },
    {
     "name": "Gogoettiti",
-    "value": 237
+    "value": 240
    },
    {
     "name": "leMr.IVAR",
