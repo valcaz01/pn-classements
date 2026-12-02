@@ -8025,8 +8025,8 @@
  },
  "25598496": {
   "alertes": {},
-  "depuis": null,
-  "grade": null,
+  "depuis": "2026-12-01T23:00:00+00:00",
+  "grade": "cadet",
   "humeur": "[PN] Cadet",
   "pseudo": "L-Hood",
   "verifie": "2026-12-02T14:38:29+00:00"

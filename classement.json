@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T16:58:29+00:00",
+ "updated": "2026-12-02T17:01:02+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -342,6 +342,10 @@
     "value": 3
    },
    {
+    "name": "juju141nam",
+    "value": 3
+   },
+   {
     "name": "L-Hood",
     "value": 3
    },
@@ -382,7 +386,7 @@
     "value": 2
    },
    {
-    "name": "juju141nam",
+    "name": "kouage32",
     "value": 2
    },
    {
@@ -400,10 +404,6 @@
    {
     "name": "xhabbox3-s",
     "value": 2
-   },
-   {
-    "name": "-Massimo-",
-    "value": 1
    }
   ]
  },
@@ -459,7 +459,7 @@
    },
    {
     "name": "-Massimo-",
-    "value": 1253
+    "value": 1254
    },
    {
     "name": "halos34",
@@ -527,7 +527,7 @@
    },
    {
     "name": "Thomaaas28",
-    "value": 530
+    "value": 532
    },
    {
     "name": "leMr.IVAR",
@@ -625,7 +625,7 @@
    },
    {
     "name": "Thomaaas28",
-    "value": 518
+    "value": 520
    },
    {
     "name": "habbo-160-3",
@@ -657,7 +657,7 @@
    },
    {
     "name": "-Massimo-",
-    "value": 246
+    "value": 247
    },
    {
     "name": "leMr.IVAR",
@@ -724,12 +724,12 @@
     "value": 70
    },
    {
-    "name": "xhabbox3-s",
+    "name": "juju141nam",
     "value": 62
    },
    {
-    "name": "juju141nam",
-    "value": 61
+    "name": "xhabbox3-s",
+    "value": 62
    },
    {
     "name": "L-Hood",
@@ -737,7 +737,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 46
+    "value": 48
    },
    {
     "name": "Piingouin.",
