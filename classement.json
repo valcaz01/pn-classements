@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T20:54:01+00:00",
+ "updated": "2026-12-02T20:57:35+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -64,15 +64,15 @@
     "value": 55
    },
    {
+    "name": "Mr.Dino",
+    "value": 52
+   },
+   {
     "name": "Proxymore",
     "value": 52
    },
    {
     "name": "fym",
-    "value": 51
-   },
-   {
-    "name": "Mr.Dino",
     "value": 51
    },
    {
@@ -350,6 +350,10 @@
     "value": 4
    },
    {
+    "name": "Mr.Dino",
+    "value": 4
+   },
+   {
     "name": "thomas09249",
     "value": 4
    },
@@ -375,10 +379,6 @@
    },
    {
     "name": "Monsieur-RF",
-    "value": 3
-   },
-   {
-    "name": "Mr.Dino",
     "value": 3
    },
    {
@@ -411,7 +411,7 @@
   "total": [
    {
     "name": "Padre",
-    "value": 4859
+    "value": 4863
    },
    {
     "name": "habbo-160-3",
@@ -427,7 +427,7 @@
    },
    {
     "name": "Mr.Dino",
-    "value": 1630
+    "value": 1631
    },
    {
     "name": "marinadrk",
@@ -435,7 +435,7 @@
    },
    {
     "name": "Icarem",
-    "value": 1409
+    "value": 1413
    },
    {
     "name": "-Massimo-",
@@ -507,7 +507,7 @@
    },
    {
     "name": "Thomaaas28",
-    "value": 686
+    "value": 689
    },
    {
     "name": "charlie-XCX123",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Padre",
-    "value": 1202
+    "value": 1206
    },
    {
     "name": "girly12",
@@ -621,7 +621,7 @@
    },
    {
     "name": "Thomaaas28",
-    "value": 674
+    "value": 677
    },
    {
     "name": "Zebra-",
@@ -693,7 +693,7 @@
    },
    {
     "name": "Mr.Dino",
-    "value": 139
+    "value": 140
    },
    {
     "name": "Richesse",
@@ -753,7 +753,7 @@
    },
    {
     "name": "Icarem",
-    "value": 42
+    "value": 46
    },
    {
     "name": "LouunaS",
