@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T07:20:30+00:00",
+ "updated": "2026-12-02T07:23:00+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -89,7 +89,7 @@
    },
    {
     "name": "girly12",
-    "value": 40
+    "value": 41
    },
    {
     "name": "habbo22t",
@@ -210,16 +210,16 @@
     "value": 25
    },
    {
+    "name": "girly12",
+    "value": 20
+   },
+   {
     "name": "habbo-160-3",
     "value": 20
    },
    {
     "name": "tiff34",
     "value": 20
-   },
-   {
-    "name": "girly12",
-    "value": 19
    },
    {
     "name": "apo4020",
@@ -459,7 +459,7 @@
    },
    {
     "name": "girly12",
-    "value": 1129
+    "value": 1130
    },
    {
     "name": "-Massimo-",
@@ -617,7 +617,7 @@
    },
    {
     "name": "girly12",
-    "value": 552
+    "value": 553
    },
    {
     "name": "Zebra-",
