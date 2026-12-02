@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T18:47:03+00:00",
+ "updated": "2026-12-02T18:50:33+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
    {
     "name": "pevanq640",
-    "value": 120
+    "value": 122
    },
    {
     "name": "Icarem",
@@ -222,15 +222,15 @@
     "value": 21
    },
    {
+    "name": "pevanq640",
+    "value": 21
+   },
+   {
     "name": "habbo-160-3",
     "value": 20
    },
    {
     "name": "apo4020",
-    "value": 19
-   },
-   {
-    "name": "pevanq640",
     "value": 19
    },
    {
@@ -411,7 +411,7 @@
   "total": [
    {
     "name": "Padre",
-    "value": 4822
+    "value": 4826
    },
    {
     "name": "habbo-160-3",
@@ -423,7 +423,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 2021
+    "value": 2024
    },
    {
     "name": "Mr.Dino",
@@ -435,15 +435,15 @@
    },
    {
     "name": "Icarem",
-    "value": 1383
+    "value": 1385
+   },
+   {
+    "name": "-Massimo-",
+    "value": 1342
    },
    {
     "name": "dadou07",
     "value": 1339
-   },
-   {
-    "name": "-Massimo-",
-    "value": 1338
    },
    {
     "name": "fym",
@@ -511,7 +511,7 @@
    },
    {
     "name": "Thomaaas28",
-    "value": 633
+    "value": 636
    },
    {
     "name": "Mi,hermano",
@@ -519,7 +519,7 @@
    },
    {
     "name": "Zebra-",
-    "value": 594
+    "value": 598
    },
    {
     "name": "Kouukii",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Padre",
-    "value": 1164
+    "value": 1168
    },
    {
     "name": "girly12",
@@ -621,11 +621,11 @@
    },
    {
     "name": "Thomaaas28",
-    "value": 621
+    "value": 624
    },
    {
     "name": "Zebra-",
-    "value": 567
+    "value": 571
    },
    {
     "name": "habbo-160-3",
@@ -641,7 +641,7 @@
    },
    {
     "name": "-Massimo-",
-    "value": 331
+    "value": 335
    },
    {
     "name": "tiff34",
@@ -681,7 +681,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 142
+    "value": 145
    },
    {
     "name": "Hectorr",
@@ -776,6 +776,10 @@
     "value": 18
    },
    {
+    "name": "Icarem",
+    "value": 18
+   },
+   {
     "name": ".Dylan.",
     "value": 17
    },
@@ -789,10 +793,6 @@
    },
    {
     "name": "BOuclette.13",
-    "value": 16
-   },
-   {
-    "name": "Icarem",
     "value": 16
    },
    {
