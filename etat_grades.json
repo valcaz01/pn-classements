@@ -1301,7 +1301,7 @@
   "grade": null,
   "humeur": "AIE !!! Clique moins fort stp :(",
   "pseudo": ".Yukii.",
-  "verifie": "2026-12-02T12:51:33+00:00"
+  "verifie": "2026-12-02T15:53:31+00:00"
  },
  "16720394": {
   "alertes": {},
@@ -1974,6 +1974,14 @@
   "humeur": "",
   "pseudo": "El_ixir",
   "verifie": "2026-12-02T13:20:31+00:00"
+ },
+ "20021375": {
+  "alertes": {},
+  "depuis": null,
+  "grade": null,
+  "humeur": "Die with a smile :)",
+  "pseudo": ".:Yumi:.",
+  "verifie": "2026-12-02T15:53:31+00:00"
  },
  "20021442": {
   "alertes": {},
@@ -3715,7 +3723,7 @@
   "grade": null,
   "humeur": "[R.F] Adjudant-chef [Titi']",
   "pseudo": "FireKnight21123",
-  "verifie": "2026-12-02T12:48:06+00:00"
+  "verifie": "2026-12-02T15:53:31+00:00"
  },
  "23756048": {
   "alertes": {},
@@ -4383,11 +4391,11 @@
  },
  "24198681": {
   "alertes": {},
-  "depuis": null,
-  "grade": null,
-  "humeur": "[R.F] Général de corps d'armée (saph')",
+  "depuis": "2026-12-01T23:00:00+00:00",
+  "grade": "cadet",
+  "humeur": "[PN] Recrue",
   "pseudo": "thomas09249",
-  "verifie": "2026-12-02T14:38:29+00:00"
+  "verifie": "2026-12-02T15:53:31+00:00"
  },
  "24200316": {
   "alertes": {},
@@ -7517,7 +7525,7 @@
   "grade": null,
   "humeur": "Nuuut nuut",
   "pseudo": "Shweeps",
-  "verifie": "2026-12-02T12:51:33+00:00"
+  "verifie": "2026-12-02T15:53:31+00:00"
  },
  "25486577": {
   "alertes": {},
@@ -13817,7 +13825,7 @@
   "grade": null,
   "humeur": "Sharp is his knife, he'll end yourlife",
   "pseudo": "SanctusDiaboli",
-  "verifie": "2026-12-02T12:51:33+00:00"
+  "verifie": "2026-12-02T15:53:31+00:00"
  },
  "26026571": {
   "alertes": {},
@@ -13965,7 +13973,7 @@
   "grade": null,
   "humeur": "",
   "pseudo": "Aelyra",
-  "verifie": "2026-12-02T12:51:33+00:00"
+  "verifie": "2026-12-02T15:53:31+00:00"
  },
  "26029689": {
   "alertes": {},
@@ -15181,7 +15189,7 @@
   "grade": null,
   "humeur": "",
   "pseudo": "cecila_07",
-  "verifie": "2026-12-02T12:51:33+00:00"
+  "verifie": "2026-12-02T15:53:31+00:00"
  },
  "26042325": {
   "alertes": {},
@@ -17559,7 +17567,7 @@
   "grade": null,
   "humeur": "",
   "pseudo": "Traducteur",
-  "verifie": "2026-12-02T12:51:33+00:00"
+  "verifie": "2026-12-02T15:53:31+00:00"
  },
  "26044610": {
   "alertes": {},
