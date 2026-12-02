@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T19:14:03+00:00",
+ "updated": "2026-12-02T19:17:03+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -64,16 +64,16 @@
     "value": 54
    },
    {
+    "name": "Proxymore",
+    "value": 52
+   },
+   {
     "name": "fym",
     "value": 51
    },
    {
     "name": "Mr.Dino",
     "value": 51
-   },
-   {
-    "name": "Proxymore",
-    "value": 50
    },
    {
     "name": "Mi,hermano",
@@ -85,7 +85,7 @@
    },
    {
     "name": "Kouukii",
-    "value": 42
+    "value": 44
    },
    {
     "name": "flo578",
@@ -250,7 +250,15 @@
     "value": 15
    },
    {
+    "name": "Proxymore",
+    "value": 14
+   },
+   {
     "name": "BiBiCHarBo",
+    "value": 12
+   },
+   {
+    "name": "Kouukii",
     "value": 12
    },
    {
@@ -259,10 +267,6 @@
    },
    {
     "name": "Mi,hermano",
-    "value": 12
-   },
-   {
-    "name": "Proxymore",
     "value": 12
    },
    {
@@ -279,10 +283,6 @@
    },
    {
     "name": "halos34",
-    "value": 10
-   },
-   {
-    "name": "Kouukii",
     "value": 10
    },
    {
@@ -435,11 +435,11 @@
    },
    {
     "name": "Icarem",
-    "value": 1395
+    "value": 1396
    },
    {
     "name": "-Massimo-",
-    "value": 1362
+    "value": 1364
    },
    {
     "name": "dadou07",
@@ -491,7 +491,7 @@
    },
    {
     "name": "Monsieur-RF",
-    "value": 828
+    "value": 831
    },
    {
     "name": ".Libellule",
@@ -519,7 +519,7 @@
    },
    {
     "name": "Zebra-",
-    "value": 611
+    "value": 614
    },
    {
     "name": "Kouukii",
@@ -625,7 +625,7 @@
    },
    {
     "name": "Zebra-",
-    "value": 584
+    "value": 587
    },
    {
     "name": "habbo-160-3",
@@ -641,7 +641,7 @@
    },
    {
     "name": "-Massimo-",
-    "value": 355
+    "value": 357
    },
    {
     "name": "tiff34",
@@ -736,15 +736,15 @@
     "value": 62
    },
    {
+    "name": "Monsieur-RF",
+    "value": 57
+   },
+   {
     "name": "L-Hood",
     "value": 55
    },
    {
     "name": "habbo22t",
-    "value": 54
-   },
-   {
-    "name": "Monsieur-RF",
     "value": 54
    },
    {
@@ -765,7 +765,7 @@
    },
    {
     "name": "Icarem",
-    "value": 28
+    "value": 29
    },
    {
     "name": "Libertian",
