@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T16:44:59+00:00",
+ "updated": "2026-12-02T16:48:32+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -419,7 +419,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 2251
+    "value": 2253
    },
    {
     "name": "BiBiCHarBo",
@@ -435,7 +435,7 @@
    },
    {
     "name": "Icarem",
-    "value": 1377
+    "value": 1380
    },
    {
     "name": "dadou07",
@@ -459,7 +459,7 @@
    },
    {
     "name": "-Massimo-",
-    "value": 1248
+    "value": 1252
    },
    {
     "name": "halos34",
@@ -471,7 +471,7 @@
    },
    {
     "name": "Shizuku",
-    "value": 1061
+    "value": 1064
    },
    {
     "name": "Proxymore",
@@ -491,7 +491,7 @@
    },
    {
     "name": ".Libellule",
-    "value": 805
+    "value": 809
    },
    {
     "name": "Monsieur-RF",
@@ -527,7 +527,7 @@
    },
    {
     "name": "Thomaaas28",
-    "value": 516
+    "value": 520
    },
    {
     "name": "leMr.IVAR",
@@ -625,7 +625,7 @@
    },
    {
     "name": "Thomaaas28",
-    "value": 504
+    "value": 508
    },
    {
     "name": "habbo-160-3",
@@ -637,7 +637,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 360
+    "value": 362
    },
    {
     "name": "tiff34",
@@ -657,7 +657,7 @@
    },
    {
     "name": "-Massimo-",
-    "value": 241
+    "value": 245
    },
    {
     "name": "leMr.IVAR",
@@ -700,20 +700,20 @@
     "value": 113
    },
    {
+    "name": ".Libellule",
+    "value": 102
+   },
+   {
     "name": "Lewddon",
     "value": 100
    },
    {
-    "name": ".Libellule",
-    "value": 98
+    "name": "Shizuku",
+    "value": 93
    },
    {
     "name": "horacepoutine",
     "value": 92
-   },
-   {
-    "name": "Shizuku",
-    "value": 90
    },
    {
     "name": "LorenzoVisconti",
@@ -725,7 +725,7 @@
    },
    {
     "name": "xhabbox3-s",
-    "value": 61
+    "value": 62
    },
    {
     "name": "L-Hood",
@@ -744,12 +744,12 @@
     "value": 40
    },
    {
-    "name": "LouunaS",
-    "value": 35
+    "name": "thomas09249",
+    "value": 36
    },
    {
-    "name": "thomas09249",
-    "value": 34
+    "name": "LouunaS",
+    "value": 35
    },
    {
     "name": "Benny-knd",
@@ -792,6 +792,10 @@
     "value": 16
    },
    {
+    "name": "Icarem",
+    "value": 13
+   },
+   {
     "name": "Pierre.Langlet",
     "value": 13
    },
@@ -805,10 +809,6 @@
    },
    {
     "name": "fym",
-    "value": 10
-   },
-   {
-    "name": "Icarem",
     "value": 10
    }
   ]
