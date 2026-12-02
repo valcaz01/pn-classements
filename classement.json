@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T12:37:29+00:00",
+ "updated": "2026-12-02T12:41:03+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -411,7 +411,7 @@
   "total": [
    {
     "name": "Padre",
-    "value": 4748
+    "value": 4751
    },
    {
     "name": "habbo-160-3",
@@ -491,7 +491,7 @@
    },
    {
     "name": "Monsieur-RF",
-    "value": 780
+    "value": 783
    },
    {
     "name": ".Libellule",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Padre",
-    "value": 1090
+    "value": 1093
    },
    {
     "name": "girly12",
@@ -657,7 +657,7 @@
    },
    {
     "name": "Gogoettiti",
-    "value": 222
+    "value": 225
    },
    {
     "name": "Proxymore",
@@ -808,8 +808,8 @@
     "value": 9
    },
    {
-    "name": "habbo8-907",
-    "value": 8
+    "name": "Monsieur-RF",
+    "value": 9
    }
   ]
  }
