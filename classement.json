@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T18:05:33+00:00",
+ "updated": "2026-12-02T18:09:03+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -419,7 +419,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 2316
+    "value": 2318
    },
    {
     "name": "BiBiCHarBo",
@@ -447,7 +447,7 @@
    },
    {
     "name": "-Massimo-",
-    "value": 1299
+    "value": 1303
    },
    {
     "name": "apo4020",
@@ -495,7 +495,7 @@
    },
    {
     "name": "Monsieur-RF",
-    "value": 801
+    "value": 804
    },
    {
     "name": "Hectorr",
@@ -515,7 +515,7 @@
    },
    {
     "name": "Thomaaas28",
-    "value": 595
+    "value": 598
    },
    {
     "name": "Zebra-",
@@ -599,7 +599,7 @@
    },
    {
     "name": "Piingouin.",
-    "value": 247
+    "value": 251
    },
    {
     "name": "sami75.19",
@@ -621,7 +621,7 @@
    },
    {
     "name": "Thomaaas28",
-    "value": 583
+    "value": 586
    },
    {
     "name": "Zebra-",
@@ -637,7 +637,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 425
+    "value": 427
    },
    {
     "name": "tiff34",
@@ -645,7 +645,7 @@
    },
    {
     "name": "-Massimo-",
-    "value": 292
+    "value": 296
    },
    {
     "name": "Gogoettiti",
@@ -704,12 +704,12 @@
     "value": 107
    },
    {
-    "name": "Lewddon",
-    "value": 100
+    "name": "juju141nam",
+    "value": 101
    },
    {
-    "name": "juju141nam",
-    "value": 99
+    "name": "Lewddon",
+    "value": 100
    },
    {
     "name": "Shizuku",
@@ -732,12 +732,12 @@
     "value": 62
    },
    {
-    "name": "L-Hood",
-    "value": 55
+    "name": "Piingouin.",
+    "value": 57
    },
    {
-    "name": "Piingouin.",
-    "value": 53
+    "name": "L-Hood",
+    "value": 55
    },
    {
     "name": "thomas09249",
@@ -760,11 +760,11 @@
     "value": 30
    },
    {
-    "name": "Libertian",
-    "value": 27
+    "name": "Monsieur-RF",
+    "value": 30
    },
    {
-    "name": "Monsieur-RF",
+    "name": "Libertian",
     "value": 27
    },
    {
@@ -800,16 +800,16 @@
     "value": 13
    },
    {
+    "name": "-sarah.bz-",
+    "value": 11
+   },
+   {
     "name": "guest-4-5-9-6",
     "value": 11
    },
    {
     "name": "YliesQuartz",
     "value": 11
-   },
-   {
-    "name": "-sarah.bz-",
-    "value": 10
    }
   ]
  }
