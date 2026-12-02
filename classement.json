@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T21:59:34+00:00",
+ "updated": "2026-12-02T22:03:03+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -64,15 +64,15 @@
     "value": 55
    },
    {
-    "name": "Proxymore",
-    "value": 54
+    "name": "fym",
+    "value": 52
    },
    {
     "name": "Mr.Dino",
-    "value": 53
+    "value": 52
    },
    {
-    "name": "fym",
+    "name": "Proxymore",
     "value": 52
    },
    {
@@ -180,16 +180,16 @@
     "value": 15
    },
    {
-    "name": "fixy94",
-    "value": 14
-   },
-   {
     "name": "Hectorr",
     "value": 14
    },
    {
     "name": "Thomaaas28",
     "value": 13
+   },
+   {
+    "name": "fixy94",
+    "value": 12
    },
    {
     "name": "marinadrk",
@@ -411,7 +411,7 @@
   "total": [
    {
     "name": "Padre",
-    "value": 4914
+    "value": 4917
    },
    {
     "name": "habbo-160-3",
@@ -427,7 +427,7 @@
    },
    {
     "name": "Mr.Dino",
-    "value": 1636
+    "value": 1635
    },
    {
     "name": "marinadrk",
@@ -443,11 +443,11 @@
    },
    {
     "name": "dadou07",
-    "value": 1346
+    "value": 1349
    },
    {
     "name": "fym",
-    "value": 1338
+    "value": 1341
    },
    {
     "name": "girly12",
@@ -475,7 +475,7 @@
    },
    {
     "name": "Proxymore",
-    "value": 1017
+    "value": 1015
    },
    {
     "name": "habbo22t",
@@ -499,7 +499,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 790
+    "value": 793
    },
    {
     "name": "Thomaaas28",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Padre",
-    "value": 1257
+    "value": 1260
    },
    {
     "name": "girly12",
@@ -653,7 +653,7 @@
    },
    {
     "name": "dadou07",
-    "value": 277
+    "value": 280
    },
    {
     "name": "apo4020",
@@ -681,7 +681,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 164
+    "value": 167
    },
    {
     "name": "andrew16a",
@@ -804,12 +804,12 @@
     "value": 17
    },
    {
-    "name": "Pierre.Langlet",
-    "value": 13
+    "name": "fym",
+    "value": 15
    },
    {
-    "name": "fym",
-    "value": 12
+    "name": "Pierre.Langlet",
+    "value": 13
    }
   ]
  }
