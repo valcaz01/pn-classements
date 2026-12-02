@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T08:39:59+00:00",
+ "updated": "2026-12-02T08:43:31+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -338,6 +338,10 @@
     "value": 3
    },
    {
+    "name": "L-Hood",
+    "value": 3
+   },
+   {
     "name": "leMr.IVAR",
     "value": 3
    },
@@ -375,10 +379,6 @@
    },
    {
     "name": "juju141nam",
-    "value": 2
-   },
-   {
-    "name": "L-Hood",
     "value": 2
    },
    {
