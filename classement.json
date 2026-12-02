@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T14:48:00+00:00",
+ "updated": "2026-12-02T14:51:30+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -419,7 +419,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 2155
+    "value": 2159
    },
    {
     "name": "BiBiCHarBo",
@@ -459,7 +459,7 @@
    },
    {
     "name": "girly12",
-    "value": 1211
+    "value": 1214
    },
    {
     "name": "-Massimo-",
@@ -495,7 +495,7 @@
    },
    {
     "name": ".Libellule",
-    "value": 778
+    "value": 780
    },
    {
     "name": "Hectorr",
@@ -538,15 +538,15 @@
     "value": 479
    },
    {
+    "name": "Thomaaas28",
+    "value": 458
+   },
+   {
     "name": "_.Flora._",
     "value": 454
    },
    {
     "name": "flo578",
-    "value": 454
-   },
-   {
-    "name": "Thomaaas28",
     "value": 454
    },
    {
@@ -617,7 +617,7 @@
    },
    {
     "name": "girly12",
-    "value": 634
+    "value": 637
    },
    {
     "name": "Zebra-",
@@ -633,7 +633,7 @@
    },
    {
     "name": "Thomaaas28",
-    "value": 442
+    "value": 446
    },
    {
     "name": "tiff34",
@@ -649,7 +649,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 264
+    "value": 268
    },
    {
     "name": "apo4020",
@@ -713,7 +713,7 @@
    },
    {
     "name": ".Libellule",
-    "value": 71
+    "value": 73
    },
    {
     "name": "halos34",
@@ -788,6 +788,10 @@
     "value": 13
    },
    {
+    "name": "xhabbox3-s",
+    "value": 12
+   },
+   {
     "name": "guest-4-5-9-6",
     "value": 11
    },
@@ -805,10 +809,6 @@
    },
    {
     "name": "Icarem",
-    "value": 9
-   },
-   {
-    "name": "Lovepanda",
     "value": 9
    }
   ]
