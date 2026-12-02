@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T19:23:04+00:00",
+ "updated": "2026-12-02T19:26:34+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -487,11 +487,11 @@
    },
    {
     "name": "habbo22t",
-    "value": 853
+    "value": 857
    },
    {
     "name": "Monsieur-RF",
-    "value": 836
+    "value": 837
    },
    {
     "name": ".Libellule",
@@ -519,7 +519,7 @@
    },
    {
     "name": "Zebra-",
-    "value": 620
+    "value": 623
    },
    {
     "name": "Kouukii",
@@ -625,7 +625,7 @@
    },
    {
     "name": "Zebra-",
-    "value": 593
+    "value": 596
    },
    {
     "name": "habbo-160-3",
@@ -733,15 +733,15 @@
    },
    {
     "name": "Monsieur-RF",
+    "value": 63
+   },
+   {
+    "name": "habbo22t",
     "value": 62
    },
    {
     "name": "xhabbox3-s",
     "value": 62
-   },
-   {
-    "name": "habbo22t",
-    "value": 58
    },
    {
     "name": "L-Hood",
