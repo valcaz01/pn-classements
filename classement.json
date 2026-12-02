@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T14:13:30+00:00",
+ "updated": "2026-12-02T14:17:02+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -25,7 +25,7 @@
    },
    {
     "name": ".Libellule",
-    "value": 79
+    "value": 81
    },
    {
     "name": "tiff34",
@@ -238,6 +238,10 @@
     "value": 13
    },
    {
+    "name": ".Libellule",
+    "value": 12
+   },
+   {
     "name": "Mi,hermano",
     "value": 12
    },
@@ -248,10 +252,6 @@
    {
     "name": "Pantheon_",
     "value": 11
-   },
-   {
-    "name": ".Libellule",
-    "value": 10
    },
    {
     "name": "Astreu",
@@ -411,7 +411,7 @@
   "total": [
    {
     "name": "Padre",
-    "value": 4770
+    "value": 4774
    },
    {
     "name": "habbo-160-3",
@@ -459,11 +459,11 @@
    },
    {
     "name": "girly12",
-    "value": 1180
+    "value": 1184
    },
    {
     "name": "-Massimo-",
-    "value": 1160
+    "value": 1162
    },
    {
     "name": "andrew16a",
@@ -547,7 +547,7 @@
    },
    {
     "name": "Thomaaas28",
-    "value": 420
+    "value": 423
    },
    {
     "name": "xX_Reiina_Xx",
@@ -613,11 +613,11 @@
   "week": [
    {
     "name": "Padre",
-    "value": 1112
+    "value": 1116
    },
    {
     "name": "girly12",
-    "value": 603
+    "value": 607
    },
    {
     "name": "Zebra-",
@@ -633,7 +633,7 @@
    },
    {
     "name": "Thomaaas28",
-    "value": 408
+    "value": 411
    },
    {
     "name": "tiff34",
@@ -677,7 +677,7 @@
    },
    {
     "name": "-Massimo-",
-    "value": 152
+    "value": 154
    },
    {
     "name": "Hectorr",
