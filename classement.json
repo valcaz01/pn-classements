@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T19:04:03+00:00",
+ "updated": "2026-12-02T19:07:03+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -411,7 +411,7 @@
   "total": [
    {
     "name": "Padre",
-    "value": 4838
+    "value": 4840
    },
    {
     "name": "habbo-160-3",
@@ -439,7 +439,7 @@
    },
    {
     "name": "-Massimo-",
-    "value": 1354
+    "value": 1357
    },
    {
     "name": "dadou07",
@@ -487,11 +487,11 @@
    },
    {
     "name": "habbo22t",
-    "value": 842
+    "value": 845
    },
    {
     "name": "Monsieur-RF",
-    "value": 819
+    "value": 821
    },
    {
     "name": ".Libellule",
@@ -507,7 +507,7 @@
    },
    {
     "name": "Thomaaas28",
-    "value": 650
+    "value": 651
    },
    {
     "name": "charlie-XCX123",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Padre",
-    "value": 1180
+    "value": 1182
    },
    {
     "name": "girly12",
@@ -621,7 +621,7 @@
    },
    {
     "name": "Thomaaas28",
-    "value": 638
+    "value": 639
    },
    {
     "name": "Zebra-",
@@ -641,7 +641,7 @@
    },
    {
     "name": "-Massimo-",
-    "value": 347
+    "value": 350
    },
    {
     "name": "tiff34",
@@ -740,16 +740,16 @@
     "value": 55
    },
    {
+    "name": "habbo22t",
+    "value": 50
+   },
+   {
     "name": "thomas09249",
     "value": 49
    },
    {
-    "name": "habbo22t",
-    "value": 47
-   },
-   {
     "name": "Monsieur-RF",
-    "value": 45
+    "value": 47
    },
    {
     "name": "LouunaS",
