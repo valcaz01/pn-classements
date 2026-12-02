@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T08:27:31+00:00",
+ "updated": "2026-12-02T08:30:31+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -776,6 +776,10 @@
     "value": 13
    },
    {
+    "name": "BOuclette.13",
+    "value": 11
+   },
+   {
     "name": "guest-4-5-9-6",
     "value": 11
    },
@@ -802,10 +806,6 @@
    {
     "name": "Lovepanda",
     "value": 9
-   },
-   {
-    "name": "BOuclette.13",
-    "value": 8
    },
    {
     "name": "habbo8-907",
