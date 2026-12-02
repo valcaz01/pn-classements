@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T21:49:33+00:00",
+ "updated": "2026-12-02T21:53:04+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -164,11 +164,11 @@
     "value": 17
    },
    {
-    "name": "Richesse",
-    "value": 16
+    "name": "toutoune-09",
+    "value": 17
    },
    {
-    "name": "toutoune-09",
+    "name": "Richesse",
     "value": 16
    },
    {
@@ -181,7 +181,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 13
+    "value": 14
    },
    {
     "name": "L.Chevalier30",
@@ -322,11 +322,15 @@
     "value": 6
    },
    {
-    "name": ".Dylan.",
-    "value": 5
+    "name": "Hectorr",
+    "value": 6
    },
    {
-    "name": "Hectorr",
+    "name": "toutoune-09",
+    "value": 6
+   },
+   {
+    "name": ".Dylan.",
     "value": 5
    },
    {
@@ -335,10 +339,6 @@
    },
    {
     "name": "Mednv.",
-    "value": 5
-   },
-   {
-    "name": "toutoune-09",
     "value": 5
    },
    {
@@ -411,7 +411,7 @@
   "total": [
    {
     "name": "Padre",
-    "value": 4904
+    "value": 4907
    },
    {
     "name": "habbo-160-3",
@@ -443,7 +443,7 @@
    },
    {
     "name": "dadou07",
-    "value": 1339
+    "value": 1340
    },
    {
     "name": "fym",
@@ -499,11 +499,11 @@
    },
    {
     "name": "Hectorr",
-    "value": 782
+    "value": 783
    },
    {
     "name": "Thomaaas28",
-    "value": 715
+    "value": 716
    },
    {
     "name": "Astreu",
@@ -527,7 +527,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 548
+    "value": 550
    },
    {
     "name": "leMr.IVAR",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Padre",
-    "value": 1247
+    "value": 1250
    },
    {
     "name": "girly12",
@@ -621,7 +621,7 @@
    },
    {
     "name": "Thomaaas28",
-    "value": 703
+    "value": 704
    },
    {
     "name": "Zebra-",
@@ -633,7 +633,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 466
+    "value": 468
    },
    {
     "name": "Pantheon_",
@@ -653,7 +653,7 @@
    },
    {
     "name": "dadou07",
-    "value": 270
+    "value": 271
    },
    {
     "name": "apo4020",
@@ -685,7 +685,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 156
+    "value": 157
    },
    {
     "name": "Mr.Dino",
@@ -765,7 +765,7 @@
    },
    {
     "name": "lovetiso009",
-    "value": 31
+    "value": 32
    },
    {
     "name": "Mednv.",
@@ -781,7 +781,7 @@
    },
    {
     "name": "BOuclette.13",
-    "value": 22
+    "value": 24
    },
    {
     "name": "sami75.19",
