@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T14:09:01+00:00",
+ "updated": "2026-12-03T14:12:32+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -21,7 +21,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 93
+    "value": 95
    },
    {
     "name": "Pantheon_",
@@ -258,6 +258,10 @@
     "value": 16
    },
    {
+    "name": "BiBiCHarBo",
+    "value": 15
+   },
+   {
     "name": "dadou07",
     "value": 15
    },
@@ -272,10 +276,6 @@
    {
     "name": "halos34",
     "value": 14
-   },
-   {
-    "name": "BiBiCHarBo",
-    "value": 13
    },
    {
     "name": "charlie-XCX123",
@@ -411,7 +411,7 @@
   "total": [
    {
     "name": "Padre",
-    "value": 4985
+    "value": 4989
    },
    {
     "name": "habbo-160-3",
@@ -419,11 +419,11 @@
    },
    {
     "name": "Pantheon_",
-    "value": 2374
+    "value": 2377
    },
    {
     "name": "BiBiCHarBo",
-    "value": 2059
+    "value": 2060
    },
    {
     "name": "Mr.Dino",
@@ -519,7 +519,7 @@
    },
    {
     "name": "Kouukii",
-    "value": 636
+    "value": 639
    },
    {
     "name": "Mi,hermano",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Padre",
-    "value": 1328
+    "value": 1332
    },
    {
     "name": "girly12",
@@ -641,7 +641,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 483
+    "value": 486
    },
    {
     "name": "tiff34",
@@ -657,7 +657,7 @@
    },
    {
     "name": "Kouukii",
-    "value": 269
+    "value": 272
    },
    {
     "name": "apo4020",
@@ -681,7 +681,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 180
+    "value": 181
    },
    {
     "name": "---Jayden---",
