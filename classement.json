@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T22:36:12+00:00",
+ "updated": "2026-12-03T22:40:44+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -450,12 +450,12 @@
     "value": 1431
    },
    {
-    "name": "fym",
-    "value": 1341
+    "name": "tiff34",
+    "value": 1342
    },
    {
-    "name": "tiff34",
-    "value": 1337
+    "name": "fym",
+    "value": 1341
    },
    {
     "name": "apo4020",
@@ -507,7 +507,7 @@
    },
    {
     "name": "Zebra-",
-    "value": 732
+    "value": 734
    },
    {
     "name": "Astreu",
@@ -519,7 +519,7 @@
    },
    {
     "name": "charlie-XCX123",
-    "value": 657
+    "value": 661
    },
    {
     "name": "L.Chevalier30",
@@ -599,7 +599,7 @@
    },
    {
     "name": "MagicalArt",
-    "value": 269
+    "value": 273
    },
    {
     "name": "sami75.19",
@@ -629,7 +629,7 @@
    },
    {
     "name": "Zebra-",
-    "value": 705
+    "value": 707
    },
    {
     "name": "-Massimo-",
@@ -649,7 +649,7 @@
    },
    {
     "name": "tiff34",
-    "value": 381
+    "value": 386
    },
    {
     "name": "Kouukii",
@@ -784,6 +784,10 @@
     "value": 26
    },
    {
+    "name": "charlie-XCX123",
+    "value": 25
+   },
+   {
     "name": ".Dylan.",
     "value": 24
    },
@@ -792,12 +796,12 @@
     "value": 24
    },
    {
-    "name": "charlie-XCX123",
+    "name": "sami75.19",
     "value": 21
    },
    {
-    "name": "sami75.19",
-    "value": 21
+    "name": "Lilith_C",
+    "value": 20
    },
    {
     "name": "CovidJr",
@@ -806,10 +810,6 @@
    {
     "name": "Fays.4",
     "value": 18
-   },
-   {
-    "name": "Mi,hermano",
-    "value": 17
    }
   ]
  }
