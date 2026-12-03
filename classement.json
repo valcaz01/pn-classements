@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T23:01:13+00:00",
+ "updated": "2026-12-03T23:05:12+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -411,7 +411,7 @@
   "total": [
    {
     "name": "Padre",
-    "value": 5152
+    "value": 5156
    },
    {
     "name": "habbo-160-3",
@@ -447,7 +447,7 @@
    },
    {
     "name": "Icarem",
-    "value": 1440
+    "value": 1444
    },
    {
     "name": "tiff34",
@@ -595,7 +595,7 @@
    },
    {
     "name": "MagicalArt",
-    "value": 293
+    "value": 297
    },
    {
     "name": "Gogoettiti",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Padre",
-    "value": 1496
+    "value": 1500
    },
    {
     "name": "Thomaaas28",
@@ -753,7 +753,7 @@
    },
    {
     "name": "Icarem",
-    "value": 73
+    "value": 77
    },
    {
     "name": "halos34",
@@ -761,14 +761,14 @@
    },
    {
     "name": "Lilith_C",
-    "value": 37
-   },
-   {
-    "name": "LouunaS",
-    "value": 35
+    "value": 41
    },
    {
     "name": "MagicalArt",
+    "value": 39
+   },
+   {
+    "name": "LouunaS",
     "value": 35
    },
    {
