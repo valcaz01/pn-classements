@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T16:58:32+00:00",
+ "updated": "2026-12-03T17:02:03+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -49,7 +49,7 @@
    },
    {
     "name": "Lovepanda",
-    "value": 64
+    "value": 66
    },
    {
     "name": "Padre",
@@ -278,6 +278,10 @@
     "value": 14
    },
    {
+    "name": "Lovepanda",
+    "value": 14
+   },
+   {
     "name": "charlie-XCX123",
     "value": 13
    },
@@ -292,10 +296,6 @@
    {
     "name": "Thomaaas28",
     "value": 13
-   },
-   {
-    "name": "Lovepanda",
-    "value": 12
    },
    {
     "name": "fixy94",
@@ -415,15 +415,15 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 3719
+    "value": 3722
    },
    {
     "name": "Pantheon_",
-    "value": 2496
+    "value": 2500
    },
    {
     "name": "BiBiCHarBo",
-    "value": 2148
+    "value": 2151
    },
    {
     "name": "Mr.Dino",
@@ -479,11 +479,11 @@
    },
    {
     "name": ".Libellule",
-    "value": 912
+    "value": 915
    },
    {
     "name": "Lewddon",
-    "value": 905
+    "value": 908
    },
    {
     "name": "habbo22t",
@@ -499,7 +499,7 @@
    },
    {
     "name": "Thomaaas28",
-    "value": 833
+    "value": 837
    },
    {
     "name": "Hectorr",
@@ -551,7 +551,7 @@
    },
    {
     "name": "---Jayden---",
-    "value": 414
+    "value": 415
    },
    {
     "name": "xX_Reiina_Xx",
@@ -621,7 +621,7 @@
    },
    {
     "name": "Thomaaas28",
-    "value": 821
+    "value": 825
    },
    {
     "name": "Zebra-",
@@ -629,11 +629,11 @@
    },
    {
     "name": "Pantheon_",
-    "value": 605
+    "value": 609
    },
    {
     "name": "habbo-160-3",
-    "value": 552
+    "value": 555
    },
    {
     "name": "L.Chevalier30",
@@ -661,7 +661,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 269
+    "value": 272
    },
    {
     "name": "apo4020",
@@ -677,19 +677,19 @@
    },
    {
     "name": ".Libellule",
-    "value": 205
+    "value": 208
    },
    {
     "name": "horacepoutine",
     "value": 197
    },
    {
-    "name": "fixy94",
+    "name": "---Jayden---",
     "value": 188
    },
    {
-    "name": "---Jayden---",
-    "value": 187
+    "name": "fixy94",
+    "value": 188
    },
    {
     "name": "Hectorr",
@@ -708,12 +708,12 @@
     "value": 138
    },
    {
-    "name": "Shizuku",
-    "value": 126
+    "name": "Lewddon",
+    "value": 127
    },
    {
-    "name": "Lewddon",
-    "value": 124
+    "name": "Shizuku",
+    "value": 126
    },
    {
     "name": "juju141nam",
