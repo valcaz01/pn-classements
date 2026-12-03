@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T23:12:41+00:00",
+ "updated": "2026-12-03T23:16:41+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -447,7 +447,7 @@
    },
    {
     "name": "Icarem",
-    "value": 1452
+    "value": 1456
    },
    {
     "name": "tiff34",
@@ -590,12 +590,12 @@
     "value": 314
    },
    {
-    "name": "Vyp",
-    "value": 307
+    "name": "MagicalArt",
+    "value": 309
    },
    {
-    "name": "MagicalArt",
-    "value": 305
+    "name": "Vyp",
+    "value": 307
    },
    {
     "name": "Gogoettiti",
@@ -749,7 +749,7 @@
    },
    {
     "name": "Icarem",
-    "value": 85
+    "value": 89
    },
    {
     "name": "LorenzoVisconti",
@@ -761,11 +761,11 @@
    },
    {
     "name": "MagicalArt",
-    "value": 47
+    "value": 51
    },
    {
     "name": "Lilith_C",
-    "value": 45
+    "value": 48
    },
    {
     "name": "LouunaS",
