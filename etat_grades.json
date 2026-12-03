@@ -6653,7 +6653,7 @@
   "grade": null,
   "humeur": "je suis gay",
   "pseudo": "Reyzou.",
-  "verifie": "2026-12-03T10:48:34+00:00"
+  "verifie": "2026-12-03T13:49:02+00:00"
  },
  "25146369": {
   "alertes": {},
@@ -9175,11 +9175,21 @@
   "alertes": {
    "cadet": "2026-12-02T23:02:02+00:00"
   },
-  "depuis": "2026-11-30T23:00:00+00:00",
-  "grade": "cadet",
+  "badge": {
+   "cadet": {
+    "habbo": "Pantheon_",
+    "habbo_id": "24917362",
+    "le": "2026-12-03T14:48:08+01:00",
+    "par": "Pantheon_",
+    "par_id": "340051395799416844",
+    "xp": true
+   }
+  },
+  "depuis": null,
+  "grade": null,
   "humeur": "[PN] Cadet",
   "pseudo": "Thomaaas28",
-  "verifie": "2026-12-03T11:05:03+00:00"
+  "verifie": "2026-12-03T13:49:02+00:00"
  },
  "25741954": {
   "alertes": {},
