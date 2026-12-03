@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T18:48:02+00:00",
+ "updated": "2026-12-03T18:51:33+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -57,7 +57,7 @@
    },
    {
     "name": "Proxymore",
-    "value": 62
+    "value": 64
    },
    {
     "name": "apo4020",
@@ -222,12 +222,12 @@
     "value": 28
    },
    {
-    "name": "tiff34",
+    "name": "Proxymore",
     "value": 28
    },
    {
-    "name": "Proxymore",
-    "value": 26
+    "name": "tiff34",
+    "value": 28
    },
    {
     "name": "pevanq640",
@@ -411,7 +411,7 @@
   "total": [
    {
     "name": "Padre",
-    "value": 5055
+    "value": 5058
    },
    {
     "name": "habbo-160-3",
@@ -419,7 +419,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 2589
+    "value": 2592
    },
    {
     "name": "BiBiCHarBo",
@@ -435,7 +435,7 @@
    },
    {
     "name": "-Massimo-",
-    "value": 1551
+    "value": 1554
    },
    {
     "name": "girly12",
@@ -479,7 +479,7 @@
    },
    {
     "name": "Thomaaas28",
-    "value": 934
+    "value": 937
    },
    {
     "name": ".Libellule",
@@ -491,7 +491,7 @@
    },
    {
     "name": "habbo22t",
-    "value": 896
+    "value": 900
    },
    {
     "name": "Monsieur-RF",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Padre",
-    "value": 1398
+    "value": 1401
    },
    {
     "name": "girly12",
@@ -621,11 +621,11 @@
    },
    {
     "name": "Thomaaas28",
-    "value": 922
+    "value": 925
    },
    {
     "name": "Pantheon_",
-    "value": 698
+    "value": 701
    },
    {
     "name": "Zebra-",
@@ -637,7 +637,7 @@
    },
    {
     "name": "-Massimo-",
-    "value": 544
+    "value": 547
    },
    {
     "name": "L.Chevalier30",
@@ -720,16 +720,16 @@
     "value": 123
    },
    {
+    "name": "habbo22t",
+    "value": 105
+   },
+   {
     "name": "juju141nam",
     "value": 105
    },
    {
     "name": "Monsieur-RF",
     "value": 104
-   },
-   {
-    "name": "habbo22t",
-    "value": 101
    },
    {
     "name": "thomas09249",
@@ -784,6 +784,10 @@
     "value": 24
    },
    {
+    "name": ".:Theo.:-",
+    "value": 22
+   },
+   {
     "name": "sami75.19",
     "value": 21
    },
@@ -794,10 +798,6 @@
    {
     "name": "CovidJr",
     "value": 19
-   },
-   {
-    "name": ".:Theo.:-",
-    "value": 18
    },
    {
     "name": "Fays.4",
