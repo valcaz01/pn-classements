@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T09:55:33+00:00",
+ "updated": "2026-12-03T09:59:02+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -100,11 +100,11 @@
     "value": 39
    },
    {
-    "name": "dadou07",
-    "value": 37
+    "name": "Monsieur-RF",
+    "value": 38
    },
    {
-    "name": "Monsieur-RF",
+    "name": "dadou07",
     "value": 37
    },
    {
@@ -318,6 +318,10 @@
     "value": 7
    },
    {
+    "name": "Monsieur-RF",
+    "value": 7
+   },
+   {
     "name": "Piingouin.",
     "value": 7
    },
@@ -327,10 +331,6 @@
    },
    {
     "name": "Hectorr",
-    "value": 6
-   },
-   {
-    "name": "Monsieur-RF",
     "value": 6
    },
    {
@@ -491,7 +491,7 @@
    },
    {
     "name": "Monsieur-RF",
-    "value": 854
+    "value": 855
    },
    {
     "name": ".Libellule",
@@ -733,7 +733,7 @@
    },
    {
     "name": "Monsieur-RF",
-    "value": 80
+    "value": 81
    },
    {
     "name": "halos34",
