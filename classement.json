@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T22:45:13+00:00",
+ "updated": "2026-12-03T22:49:13+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -40,12 +40,12 @@
     "value": 74
    },
    {
-    "name": "Shizuku",
+    "name": "Padre",
     "value": 70
    },
    {
-    "name": "Padre",
-    "value": 68
+    "name": "Shizuku",
+    "value": 70
    },
    {
     "name": "Astreu",
@@ -206,15 +206,15 @@
   ],
   "week": [
    {
+    "name": "Padre",
+    "value": 37
+   },
+   {
     "name": "Pantheon_",
     "value": 36
    },
    {
     "name": "girly12",
-    "value": 35
-   },
-   {
-    "name": "Padre",
     "value": 35
    },
    {
@@ -451,7 +451,7 @@
    },
    {
     "name": "tiff34",
-    "value": 1346
+    "value": 1348
    },
    {
     "name": "fym",
@@ -507,7 +507,7 @@
    },
    {
     "name": "Zebra-",
-    "value": 739
+    "value": 741
    },
    {
     "name": "Astreu",
@@ -599,7 +599,7 @@
    },
    {
     "name": "MagicalArt",
-    "value": 277
+    "value": 281
    },
    {
     "name": "sami75.19",
@@ -625,7 +625,7 @@
    },
    {
     "name": "Zebra-",
-    "value": 712
+    "value": 714
    },
    {
     "name": "Pantheon_",
@@ -649,7 +649,7 @@
    },
    {
     "name": "tiff34",
-    "value": 390
+    "value": 392
    },
    {
     "name": "Kouukii",
@@ -780,6 +780,10 @@
     "value": 27
    },
    {
+    "name": "Lilith_C",
+    "value": 26
+   },
+   {
     "name": "xX_Reiina_Xx",
     "value": 26
    },
@@ -796,7 +800,7 @@
     "value": 24
    },
    {
-    "name": "Lilith_C",
+    "name": "MagicalArt",
     "value": 23
    },
    {
@@ -805,10 +809,6 @@
    },
    {
     "name": "CovidJr",
-    "value": 19
-   },
-   {
-    "name": "MagicalArt",
     "value": 19
    }
   ]
