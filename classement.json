@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T13:58:32+00:00",
+ "updated": "2026-12-03T14:02:05+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -25,7 +25,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 88
+    "value": 89
    },
    {
     "name": ".Libellule",
@@ -37,7 +37,7 @@
    },
    {
     "name": "halos34",
-    "value": 70
+    "value": 73
    },
    {
     "name": "Shizuku",
@@ -53,7 +53,7 @@
    },
    {
     "name": "Padre",
-    "value": 61
+    "value": 62
    },
    {
     "name": "Proxymore",
@@ -160,15 +160,15 @@
     "value": 18
    },
    {
+    "name": "LesdixGaga",
+    "value": 18
+   },
+   {
     "name": "guest77145",
     "value": 17
    },
    {
     "name": "horacepoutine",
-    "value": 17
-   },
-   {
-    "name": "LesdixGaga",
     "value": 17
    },
    {
@@ -211,11 +211,11 @@
    },
    {
     "name": "Padre",
-    "value": 28
+    "value": 29
    },
    {
     "name": "Pantheon_",
-    "value": 28
+    "value": 29
    },
    {
     "name": "tiff34",
@@ -278,6 +278,10 @@
     "value": 13
    },
    {
+    "name": "halos34",
+    "value": 13
+   },
+   {
     "name": "horacepoutine",
     "value": 13
    },
@@ -292,10 +296,6 @@
    {
     "name": "fixy94",
     "value": 11
-   },
-   {
-    "name": "halos34",
-    "value": 10
    },
    {
     "name": "Thomaaas28",
@@ -342,6 +342,10 @@
     "value": 5
    },
    {
+    "name": "LesdixGaga",
+    "value": 5
+   },
+   {
     "name": "lovetiso009",
     "value": 5
    },
@@ -363,10 +367,6 @@
    },
    {
     "name": "juju141nam",
-    "value": 4
-   },
-   {
-    "name": "LesdixGaga",
     "value": 4
    },
    {
@@ -419,7 +419,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 2364
+    "value": 2367
    },
    {
     "name": "BiBiCHarBo",
@@ -439,7 +439,7 @@
    },
    {
     "name": "-Massimo-",
-    "value": 1493
+    "value": 1496
    },
    {
     "name": "Icarem",
@@ -519,7 +519,7 @@
    },
    {
     "name": "Kouukii",
-    "value": 625
+    "value": 629
    },
    {
     "name": "Mi,hermano",
@@ -637,11 +637,11 @@
    },
    {
     "name": "-Massimo-",
-    "value": 486
+    "value": 489
    },
    {
     "name": "Pantheon_",
-    "value": 473
+    "value": 476
    },
    {
     "name": "tiff34",
@@ -661,7 +661,7 @@
    },
    {
     "name": "Kouukii",
-    "value": 258
+    "value": 262
    },
    {
     "name": "Proxymore",
