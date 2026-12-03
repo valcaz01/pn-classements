@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T01:35:03+00:00",
+ "updated": "2026-12-03T01:38:33+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -101,7 +101,7 @@
    },
    {
     "name": "LorenzoVisconti",
-    "value": 35
+    "value": 37
    },
    {
     "name": "Monsieur-RF",
@@ -298,6 +298,10 @@
     "value": 9
    },
    {
+    "name": "LorenzoVisconti",
+    "value": 9
+   },
+   {
     "name": "Richesse",
     "value": 9
    },
@@ -307,10 +311,6 @@
    },
    {
     "name": "andrew16a",
-    "value": 7
-   },
-   {
-    "name": "LorenzoVisconti",
     "value": 7
    },
    {
