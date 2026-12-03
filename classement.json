@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T22:40:44+00:00",
+ "updated": "2026-12-03T22:45:13+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -451,7 +451,7 @@
    },
    {
     "name": "tiff34",
-    "value": 1342
+    "value": 1346
    },
    {
     "name": "fym",
@@ -507,7 +507,7 @@
    },
    {
     "name": "Zebra-",
-    "value": 734
+    "value": 739
    },
    {
     "name": "Astreu",
@@ -599,7 +599,7 @@
    },
    {
     "name": "MagicalArt",
-    "value": 273
+    "value": 277
    },
    {
     "name": "sami75.19",
@@ -624,12 +624,12 @@
     "value": 976
    },
    {
-    "name": "Pantheon_",
-    "value": 709
+    "name": "Zebra-",
+    "value": 712
    },
    {
-    "name": "Zebra-",
-    "value": 707
+    "name": "Pantheon_",
+    "value": 709
    },
    {
     "name": "-Massimo-",
@@ -649,7 +649,7 @@
    },
    {
     "name": "tiff34",
-    "value": 386
+    "value": 390
    },
    {
     "name": "Kouukii",
@@ -796,20 +796,20 @@
     "value": 24
    },
    {
-    "name": "sami75.19",
-    "value": 21
+    "name": "Lilith_C",
+    "value": 23
    },
    {
-    "name": "Lilith_C",
-    "value": 20
+    "name": "sami75.19",
+    "value": 21
    },
    {
     "name": "CovidJr",
     "value": 19
    },
    {
-    "name": "Fays.4",
-    "value": 18
+    "name": "MagicalArt",
+    "value": 19
    }
   ]
  }
