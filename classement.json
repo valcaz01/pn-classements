@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T00:03:33+00:00",
+ "updated": "2026-12-03T00:07:03+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -108,12 +108,12 @@
     "value": 34
    },
    {
-    "name": ".:Krustiz:.",
+    "name": "---Jayden---",
     "value": 29
    },
    {
-    "name": "---Jayden---",
-    "value": 28
+    "name": ".:Krustiz:.",
+    "value": 29
    },
    {
     "name": "Piingouin.",
@@ -298,12 +298,12 @@
     "value": 9
    },
    {
-    "name": "Shizuku",
+    "name": "---Jayden---",
     "value": 8
    },
    {
-    "name": "---Jayden---",
-    "value": 7
+    "name": "Shizuku",
+    "value": 8
    },
    {
     "name": "andrew16a",
@@ -334,6 +334,10 @@
     "value": 5
    },
    {
+    "name": "horacepoutine",
+    "value": 5
+   },
+   {
     "name": "lovetiso009",
     "value": 5
    },
@@ -351,10 +355,6 @@
    },
    {
     "name": "Edri",
-    "value": 4
-   },
-   {
-    "name": "horacepoutine",
     "value": 4
    },
    {
@@ -447,7 +447,7 @@
    },
    {
     "name": "girly12",
-    "value": 1372
+    "value": 1376
    },
    {
     "name": "fym",
@@ -555,7 +555,7 @@
    },
    {
     "name": "---Jayden---",
-    "value": 385
+    "value": 386
    },
    {
     "name": "LorenzoVisconti",
@@ -617,7 +617,7 @@
    },
    {
     "name": "girly12",
-    "value": 795
+    "value": 799
    },
    {
     "name": "Thomaaas28",
@@ -689,7 +689,7 @@
    },
    {
     "name": "---Jayden---",
-    "value": 158
+    "value": 159
    },
    {
     "name": "Mr.Dino",
@@ -705,7 +705,7 @@
    },
    {
     "name": "horacepoutine",
-    "value": 109
+    "value": 111
    },
    {
     "name": ".Libellule",
