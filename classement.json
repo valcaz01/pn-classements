@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T20:19:01+00:00",
+ "updated": "2026-12-03T20:22:02+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -88,6 +88,10 @@
     "value": 49
    },
    {
+    "name": "dadou07",
+    "value": 41
+   },
+   {
     "name": "flo578",
     "value": 41
    },
@@ -98,10 +102,6 @@
    {
     "name": "LorenzoVisconti",
     "value": 41
-   },
-   {
-    "name": "dadou07",
-    "value": 40
    },
    {
     "name": "Monsieur-RF",
@@ -164,6 +164,10 @@
     "value": 18
    },
    {
+    "name": "Richesse",
+    "value": 18
+   },
+   {
     "name": "guest77145",
     "value": 17
    },
@@ -181,10 +185,6 @@
    },
    {
     "name": "Hectorr",
-    "value": 16
-   },
-   {
-    "name": "Richesse",
     "value": 16
    },
    {
@@ -255,7 +255,7 @@
    },
    {
     "name": "dadou07",
-    "value": 18
+    "value": 19
    },
    {
     "name": "Astreu",
@@ -302,6 +302,10 @@
     "value": 11
    },
    {
+    "name": "Richesse",
+    "value": 11
+   },
+   {
     "name": "---Jayden---",
     "value": 10
    },
@@ -312,10 +316,6 @@
    {
     "name": "thomas09249",
     "value": 10
-   },
-   {
-    "name": "Richesse",
-    "value": 9
    },
    {
     "name": "habbo22t",
@@ -443,7 +443,7 @@
    },
    {
     "name": "dadou07",
-    "value": 1426
+    "value": 1427
    },
    {
     "name": "Icarem",
@@ -649,7 +649,7 @@
    },
    {
     "name": "dadou07",
-    "value": 357
+    "value": 358
    },
    {
     "name": "Kouukii",
