@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T22:57:12+00:00",
+ "updated": "2026-12-03T23:01:13+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -33,7 +33,7 @@
    },
    {
     "name": "tiff34",
-    "value": 83
+    "value": 84
    },
    {
     "name": "halos34",
@@ -218,15 +218,15 @@
     "value": 35
    },
    {
+    "name": "tiff34",
+    "value": 29
+   },
+   {
     "name": "habbo-160-3",
     "value": 28
    },
    {
     "name": "Proxymore",
-    "value": 28
-   },
-   {
-    "name": "tiff34",
     "value": 28
    },
    {
@@ -447,7 +447,7 @@
    },
    {
     "name": "Icarem",
-    "value": 1436
+    "value": 1440
    },
    {
     "name": "tiff34",
@@ -594,12 +594,12 @@
     "value": 307
    },
    {
-    "name": "Gogoettiti",
-    "value": 292
+    "name": "MagicalArt",
+    "value": 293
    },
    {
-    "name": "MagicalArt",
-    "value": 289
+    "name": "Gogoettiti",
+    "value": 292
    },
    {
     "name": "sami75.19",
@@ -752,28 +752,28 @@
     "value": 84
    },
    {
+    "name": "Icarem",
+    "value": 73
+   },
+   {
     "name": "halos34",
     "value": 70
    },
    {
-    "name": "Icarem",
-    "value": 69
+    "name": "Lilith_C",
+    "value": 37
    },
    {
     "name": "LouunaS",
     "value": 35
    },
    {
+    "name": "MagicalArt",
+    "value": 35
+   },
+   {
     "name": "Benny-knd",
     "value": 33
-   },
-   {
-    "name": "Lilith_C",
-    "value": 33
-   },
-   {
-    "name": "MagicalArt",
-    "value": 31
    },
    {
     "name": "Mednv.",
