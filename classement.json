@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T06:29:03+00:00",
+ "updated": "2026-12-03T06:32:33+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -128,12 +128,12 @@
     "value": 23
    },
    {
-    "name": "Postillon",
+    "name": "gotica",
     "value": 23
    },
    {
-    "name": "gotica",
-    "value": 22
+    "name": "Postillon",
+    "value": 23
    },
    {
     "name": "sami75.19",
@@ -435,7 +435,7 @@
    },
    {
     "name": "girly12",
-    "value": 1534
+    "value": 1536
    },
    {
     "name": "Icarem",
@@ -523,7 +523,7 @@
    },
    {
     "name": "Kouukii",
-    "value": 566
+    "value": 569
    },
    {
     "name": "L.Chevalier30",
@@ -617,7 +617,7 @@
    },
    {
     "name": "girly12",
-    "value": 957
+    "value": 959
    },
    {
     "name": "Thomaaas28",
@@ -669,7 +669,7 @@
    },
    {
     "name": "Kouukii",
-    "value": 199
+    "value": 202
    },
    {
     "name": "horacepoutine",
