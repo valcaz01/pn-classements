@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T08:24:35+00:00",
+ "updated": "2026-12-03T08:28:00+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -81,7 +81,7 @@
    },
    {
     "name": "Kouukii",
-    "value": 49
+    "value": 50
    },
    {
     "name": "Mi,hermano",
@@ -140,11 +140,11 @@
     "value": 22
    },
    {
-    "name": "Non-Non",
-    "value": 21
+    "name": "Zebra-",
+    "value": 22
    },
    {
-    "name": "Zebra-",
+    "name": "Non-Non",
     "value": 21
    },
    {
@@ -239,6 +239,10 @@
    },
    {
     "name": "Kouukii",
+    "value": 18
+   },
+   {
+    "name": "Zebra-",
     "value": 17
    },
    {
@@ -247,10 +251,6 @@
    },
    {
     "name": "Icarem",
-    "value": 16
-   },
-   {
-    "name": "Zebra-",
     "value": 16
    },
    {
@@ -523,7 +523,7 @@
    },
    {
     "name": "Kouukii",
-    "value": 578
+    "value": 581
    },
    {
     "name": "L.Chevalier30",
@@ -669,7 +669,7 @@
    },
    {
     "name": "Kouukii",
-    "value": 211
+    "value": 214
    },
    {
     "name": "horacepoutine",
@@ -744,11 +744,11 @@
     "value": 63
    },
    {
-    "name": "Icarem",
-    "value": 57
+    "name": "L-Hood",
+    "value": 59
    },
    {
-    "name": "L-Hood",
+    "name": "Icarem",
     "value": 57
    },
    {
