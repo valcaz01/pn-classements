@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T08:28:00+00:00",
+ "updated": "2026-12-03T08:31:02+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -128,6 +128,10 @@
     "value": 25
    },
    {
+    "name": "Zebra-",
+    "value": 25
+   },
+   {
     "name": "_.Flora._",
     "value": 23
    },
@@ -137,10 +141,6 @@
    },
    {
     "name": "sami75.19",
-    "value": 22
-   },
-   {
-    "name": "Zebra-",
     "value": 22
    },
    {
@@ -238,12 +238,12 @@
     "value": 21
    },
    {
-    "name": "Kouukii",
-    "value": 18
+    "name": "Zebra-",
+    "value": 20
    },
    {
-    "name": "Zebra-",
-    "value": 17
+    "name": "Kouukii",
+    "value": 18
    },
    {
     "name": "Astreu",
@@ -523,7 +523,7 @@
    },
    {
     "name": "Kouukii",
-    "value": 581
+    "value": 584
    },
    {
     "name": "L.Chevalier30",
@@ -669,7 +669,7 @@
    },
    {
     "name": "Kouukii",
-    "value": 214
+    "value": 217
    },
    {
     "name": "horacepoutine",
