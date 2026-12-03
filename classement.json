@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T20:56:33+00:00",
+ "updated": "2026-12-03T21:00:02+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -17,7 +17,7 @@
    },
    {
     "name": "charlie-XCX123",
-    "value": 109
+    "value": 112
    },
    {
     "name": "BiBiCHarBo",
@@ -262,16 +262,16 @@
     "value": 19
    },
    {
+    "name": "charlie-XCX123",
+    "value": 18
+   },
+   {
     "name": "Astreu",
     "value": 16
    },
    {
     "name": "L.Chevalier30",
     "value": 16
-   },
-   {
-    "name": "charlie-XCX123",
-    "value": 15
    },
    {
     "name": "Lovepanda",
@@ -443,11 +443,11 @@
    },
    {
     "name": "dadou07",
-    "value": 1450
+    "value": 1453
    },
    {
     "name": "Icarem",
-    "value": 1428
+    "value": 1431
    },
    {
     "name": "fym",
@@ -531,7 +531,7 @@
    },
    {
     "name": "Richesse",
-    "value": 546
+    "value": 548
    },
    {
     "name": "leMr.IVAR",
@@ -645,7 +645,7 @@
    },
    {
     "name": "dadou07",
-    "value": 383
+    "value": 386
    },
    {
     "name": "tiff34",
@@ -697,7 +697,7 @@
    },
    {
     "name": "Richesse",
-    "value": 165
+    "value": 167
    },
    {
     "name": "Mr.Dino",
@@ -741,7 +741,7 @@
    },
    {
     "name": "xhabbox3-s",
-    "value": 88
+    "value": 90
    },
    {
     "name": "LorenzoVisconti",
@@ -753,7 +753,11 @@
    },
    {
     "name": "Icarem",
-    "value": 61
+    "value": 64
+   },
+   {
+    "name": "lovetiso009",
+    "value": 36
    },
    {
     "name": "LouunaS",
@@ -762,10 +766,6 @@
    {
     "name": "Benny-knd",
     "value": 33
-   },
-   {
-    "name": "lovetiso009",
-    "value": 32
    },
    {
     "name": "Mednv.",
