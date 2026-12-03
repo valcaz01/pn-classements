@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T14:22:02+00:00",
+ "updated": "2026-12-03T14:25:02+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -318,6 +318,10 @@
     "value": 7
    },
    {
+    "name": "lovetiso009",
+    "value": 7
+   },
+   {
     "name": "Monsieur-RF",
     "value": 7
    },
@@ -334,6 +338,10 @@
     "value": 6
    },
    {
+    "name": "thomas09249",
+    "value": 6
+   },
+   {
     "name": "toutoune-09",
     "value": 6
    },
@@ -346,19 +354,11 @@
     "value": 5
    },
    {
-    "name": "lovetiso009",
-    "value": 5
-   },
-   {
     "name": "Mednv.",
     "value": 5
    },
    {
     "name": "Mr.Dino",
-    "value": 5
-   },
-   {
-    "name": "thomas09249",
     "value": 5
    },
    {
@@ -411,7 +411,7 @@
   "total": [
    {
     "name": "Padre",
-    "value": 4996
+    "value": 4999
    },
    {
     "name": "habbo-160-3",
@@ -419,11 +419,11 @@
    },
    {
     "name": "Pantheon_",
-    "value": 2385
+    "value": 2388
    },
    {
     "name": "BiBiCHarBo",
-    "value": 2069
+    "value": 2072
    },
    {
     "name": "Mr.Dino",
@@ -495,7 +495,7 @@
    },
    {
     "name": ".Libellule",
-    "value": 820
+    "value": 823
    },
    {
     "name": "Hectorr",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Padre",
-    "value": 1339
+    "value": 1342
    },
    {
     "name": "girly12",
@@ -637,7 +637,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 494
+    "value": 497
    },
    {
     "name": "-Massimo-",
@@ -677,7 +677,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 190
+    "value": 193
    },
    {
     "name": "fixy94",
@@ -709,7 +709,7 @@
    },
    {
     "name": ".Libellule",
-    "value": 113
+    "value": 116
    },
    {
     "name": "Lewddon",
