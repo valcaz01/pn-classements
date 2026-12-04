@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T16:38:35+00:00",
+ "updated": "2026-12-04T16:42:04+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -164,6 +164,10 @@
     "value": 20
    },
    {
+    "name": "MagicalArt",
+    "value": 20
+   },
+   {
     "name": "horacepoutine",
     "value": 19
    },
@@ -177,10 +181,6 @@
    },
    {
     "name": "Hectorr",
-    "value": 18
-   },
-   {
-    "name": "MagicalArt",
     "value": 18
    },
    {
@@ -330,12 +330,12 @@
     "value": 10
    },
    {
-    "name": "Piingouin.",
+    "name": "MagicalArt",
     "value": 10
    },
    {
-    "name": "MagicalArt",
-    "value": 8
+    "name": "Piingouin.",
+    "value": 10
    },
    {
     "name": ".Dylan.",
@@ -427,7 +427,7 @@
    },
    {
     "name": "-Massimo-",
-    "value": 1799
+    "value": 1801
    },
    {
     "name": "Mr.Dino",
@@ -451,7 +451,7 @@
    },
    {
     "name": "tiff34",
-    "value": 1451
+    "value": 1454
    },
    {
     "name": "fym",
@@ -503,7 +503,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 860
+    "value": 862
    },
    {
     "name": "Zebra-",
@@ -543,7 +543,7 @@
    },
    {
     "name": "---Jayden---",
-    "value": 456
+    "value": 457
    },
    {
     "name": "_.Flora._",
@@ -625,7 +625,7 @@
    },
    {
     "name": "-Massimo-",
-    "value": 792
+    "value": 794
    },
    {
     "name": "Zebra-",
@@ -645,7 +645,7 @@
    },
    {
     "name": "tiff34",
-    "value": 495
+    "value": 498
    },
    {
     "name": "Gogoettiti",
@@ -673,11 +673,11 @@
    },
    {
     "name": "Hectorr",
-    "value": 234
+    "value": 236
    },
    {
     "name": "---Jayden---",
-    "value": 230
+    "value": 231
    },
    {
     "name": "leMr.IVAR",
@@ -713,7 +713,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 167
+    "value": 171
    },
    {
     "name": "andrew16a",
