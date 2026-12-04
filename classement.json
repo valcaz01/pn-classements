@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T11:11:34+00:00",
+ "updated": "2026-12-04T11:15:05+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -61,7 +61,7 @@
    },
    {
     "name": "apo4020",
-    "value": 58
+    "value": 60
    },
    {
     "name": "andrew16a",
@@ -76,11 +76,11 @@
     "value": 55
    },
    {
-    "name": "fym",
-    "value": 52
+    "name": "Mr.Dino",
+    "value": 53
    },
    {
-    "name": "Mr.Dino",
+    "name": "fym",
     "value": 52
    },
    {
@@ -234,12 +234,12 @@
     "value": 29
    },
    {
-    "name": "Zebra-",
+    "name": "apo4020",
     "value": 25
    },
    {
-    "name": "apo4020",
-    "value": 23
+    "name": "Zebra-",
+    "value": 25
    },
    {
     "name": "Kouukii",
@@ -350,6 +350,10 @@
     "value": 6
    },
    {
+    "name": "Mr.Dino",
+    "value": 6
+   },
+   {
     "name": "toutoune-09",
     "value": 6
    },
@@ -367,10 +371,6 @@
    },
    {
     "name": "Mednv.",
-    "value": 5
-   },
-   {
-    "name": "Mr.Dino",
     "value": 5
    },
    {
@@ -427,11 +427,11 @@
    },
    {
     "name": "Mr.Dino",
-    "value": 1663
+    "value": 1665
    },
    {
     "name": "-Massimo-",
-    "value": 1651
+    "value": 1654
    },
    {
     "name": "marinadrk",
@@ -567,7 +567,7 @@
    },
    {
     "name": "Gogoettiti",
-    "value": 364
+    "value": 367
    },
    {
     "name": "Seew-",
@@ -637,7 +637,7 @@
    },
    {
     "name": "-Massimo-",
-    "value": 644
+    "value": 647
    },
    {
     "name": "L.Chevalier30",
@@ -653,7 +653,7 @@
    },
    {
     "name": "Gogoettiti",
-    "value": 364
+    "value": 367
    },
    {
     "name": "Kouukii",
@@ -705,7 +705,7 @@
    },
    {
     "name": "Mr.Dino",
-    "value": 173
+    "value": 175
    },
    {
     "name": "andrew16a",
