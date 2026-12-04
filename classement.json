@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-04T10:31:04+00:00",
+ "updated": "2026-12-04T10:34:04+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
    {
     "name": "pevanq640",
-    "value": 128
+    "value": 130
    },
    {
     "name": "Icarem",
@@ -37,7 +37,7 @@
    },
    {
     "name": "halos34",
-    "value": 74
+    "value": 75
    },
    {
     "name": "Padre",
@@ -231,7 +231,7 @@
    },
    {
     "name": "pevanq640",
-    "value": 27
+    "value": 29
    },
    {
     "name": "Zebra-",
@@ -278,6 +278,10 @@
     "value": 16
    },
    {
+    "name": "halos34",
+    "value": 15
+   },
+   {
     "name": "horacepoutine",
     "value": 15
    },
@@ -288,10 +292,6 @@
    {
     "name": "Mi,hermano",
     "value": 15
-   },
-   {
-    "name": "halos34",
-    "value": 14
    },
    {
     "name": "Thomaaas28",
@@ -587,7 +587,7 @@
    },
    {
     "name": "Gogoettiti",
-    "value": 324
+    "value": 327
    },
    {
     "name": "Non-Non",
@@ -652,12 +652,12 @@
     "value": 393
    },
    {
-    "name": "Kouukii",
+    "name": "Gogoettiti",
     "value": 327
    },
    {
-    "name": "Gogoettiti",
-    "value": 324
+    "name": "Kouukii",
+    "value": 327
    },
    {
     "name": "BiBiCHarBo",
@@ -776,12 +776,12 @@
     "value": 57
    },
    {
-    "name": "Freminet",
-    "value": 37
+    "name": "BOuclette.13",
+    "value": 38
    },
    {
-    "name": "BOuclette.13",
-    "value": 35
+    "name": "Freminet",
+    "value": 37
    },
    {
     "name": "LouunaS",
