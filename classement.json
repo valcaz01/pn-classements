@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T09:05:04+00:00",
+ "updated": "2026-12-04T09:08:35+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -156,16 +156,16 @@
     "value": 20
    },
    {
+    "name": ".Dylan.",
+    "value": 19
+   },
+   {
     "name": "horacepoutine",
     "value": 19
    },
    {
     "name": "irysse",
     "value": 19
-   },
-   {
-    "name": ".Dylan.",
-    "value": 18
    },
    {
     "name": "LesdixGaga",
@@ -342,6 +342,10 @@
     "value": 7
    },
    {
+    "name": ".Dylan.",
+    "value": 6
+   },
+   {
     "name": "MagicalArt",
     "value": 6
    },
@@ -351,10 +355,6 @@
    },
    {
     "name": "-Massimo-",
-    "value": 5
-   },
-   {
-    "name": ".Dylan.",
     "value": 5
    },
    {
@@ -796,12 +796,12 @@
     "value": 27
    },
    {
-    "name": "Libertian",
+    "name": ".Dylan.",
     "value": 27
    },
    {
-    "name": ".Dylan.",
-    "value": 26
+    "name": "Libertian",
+    "value": 27
    },
    {
     "name": "xX_Reiina_Xx",
