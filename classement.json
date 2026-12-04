@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T14:03:07+00:00",
+ "updated": "2026-12-04T14:07:05+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -145,7 +145,7 @@
    },
    {
     "name": "Richesse",
-    "value": 22
+    "value": 23
    },
    {
     "name": "sami75.19",
@@ -160,6 +160,10 @@
     "value": 20
    },
    {
+    "name": "LesdixGaga",
+    "value": 20
+   },
+   {
     "name": "horacepoutine",
     "value": 19
    },
@@ -170,10 +174,6 @@
    {
     "name": "Thomaaas28",
     "value": 19
-   },
-   {
-    "name": "LesdixGaga",
-    "value": 18
    },
    {
     "name": "MagicalArt",
@@ -278,6 +278,10 @@
     "value": 16
    },
    {
+    "name": "Richesse",
+    "value": 16
+   },
+   {
     "name": "halos34",
     "value": 15
    },
@@ -291,10 +295,6 @@
    },
    {
     "name": "Mi,hermano",
-    "value": 15
-   },
-   {
-    "name": "Richesse",
     "value": 15
    },
    {
@@ -346,6 +346,10 @@
     "value": 7
    },
    {
+    "name": "LesdixGaga",
+    "value": 7
+   },
+   {
     "name": "Monsieur-RF",
     "value": 7
    },
@@ -363,10 +367,6 @@
    },
    {
     "name": "gotica",
-    "value": 5
-   },
-   {
-    "name": "LesdixGaga",
     "value": 5
    },
    {
@@ -451,7 +451,7 @@
    },
    {
     "name": "tiff34",
-    "value": 1437
+    "value": 1441
    },
    {
     "name": "fym",
@@ -467,7 +467,7 @@
    },
    {
     "name": "Thomaaas28",
-    "value": 1122
+    "value": 1125
    },
    {
     "name": "Shizuku",
@@ -531,7 +531,7 @@
    },
    {
     "name": "Richesse",
-    "value": 577
+    "value": 580
    },
    {
     "name": "leMr.IVAR",
@@ -617,7 +617,7 @@
    },
    {
     "name": "Thomaaas28",
-    "value": 1110
+    "value": 1113
    },
    {
     "name": "girly12",
@@ -645,7 +645,7 @@
    },
    {
     "name": "tiff34",
-    "value": 481
+    "value": 485
    },
    {
     "name": "Gogoettiti",
@@ -697,7 +697,7 @@
    },
    {
     "name": "Richesse",
-    "value": 196
+    "value": 199
    },
    {
     "name": "fixy94",
