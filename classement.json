@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T18:16:36+00:00",
+ "updated": "2026-12-04T18:20:04+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -21,7 +21,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 99
+    "value": 101
    },
    {
     "name": "Pantheon_",
@@ -258,16 +258,16 @@
     "value": 21
    },
    {
+    "name": "BiBiCHarBo",
+    "value": 21
+   },
+   {
     "name": "charlie-XCX123",
     "value": 20
    },
    {
     "name": "L.Chevalier30",
     "value": 20
-   },
-   {
-    "name": "BiBiCHarBo",
-    "value": 19
    },
    {
     "name": "halos34",
@@ -411,7 +411,7 @@
   "total": [
    {
     "name": "Padre",
-    "value": 5422
+    "value": 5426
    },
    {
     "name": "habbo-160-3",
@@ -419,7 +419,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 2617
+    "value": 2619
    },
    {
     "name": "BiBiCHarBo",
@@ -519,7 +519,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 670
+    "value": 674
    },
    {
     "name": "charlie-XCX123",
@@ -538,12 +538,12 @@
     "value": 513
    },
    {
-    "name": "Postillon",
-    "value": 490
+    "name": "MagicalArt",
+    "value": 492
    },
    {
-    "name": "MagicalArt",
-    "value": 489
+    "name": "Postillon",
+    "value": 490
    },
    {
     "name": "---Jayden---",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Padre",
-    "value": 1766
+    "value": 1770
    },
    {
     "name": "Thomaaas28",
@@ -633,7 +633,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 726
+    "value": 728
    },
    {
     "name": "habbo-160-3",
@@ -641,7 +641,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 588
+    "value": 592
    },
    {
     "name": "tiff34",
@@ -676,11 +676,11 @@
     "value": 248
    },
    {
-    "name": "---Jayden---",
-    "value": 231
+    "name": "MagicalArt",
+    "value": 234
    },
    {
-    "name": "MagicalArt",
+    "name": "---Jayden---",
     "value": 231
    },
    {
@@ -741,7 +741,7 @@
    },
    {
     "name": "juju141nam",
-    "value": 107
+    "value": 110
    },
    {
     "name": "Monsieur-RF",
@@ -756,11 +756,11 @@
     "value": 94
    },
    {
-    "name": "L-Hood",
-    "value": 90
+    "name": "Lilith_C",
+    "value": 91
    },
    {
-    "name": "Lilith_C",
+    "name": "L-Hood",
     "value": 90
    },
    {
