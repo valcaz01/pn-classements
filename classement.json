@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T19:20:35+00:00",
+ "updated": "2026-12-04T19:24:04+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -419,7 +419,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 2676
+    "value": 2679
    },
    {
     "name": "BiBiCHarBo",
@@ -471,7 +471,7 @@
    },
    {
     "name": "Shizuku",
-    "value": 1097
+    "value": 1099
    },
    {
     "name": "andrew16a",
@@ -603,7 +603,7 @@
    },
    {
     "name": "juju141nam",
-    "value": 267
+    "value": 271
    },
    {
     "name": "sami75.19",
@@ -629,7 +629,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 785
+    "value": 788
    },
    {
     "name": "Zebra-",
@@ -725,7 +725,7 @@
    },
    {
     "name": "juju141nam",
-    "value": 156
+    "value": 160
    },
    {
     "name": "Piingouin.",
@@ -737,7 +737,7 @@
    },
    {
     "name": "Shizuku",
-    "value": 126
+    "value": 128
    },
    {
     "name": "Monsieur-RF",
@@ -796,6 +796,10 @@
     "value": 30
    },
    {
+    "name": "toutoune-09",
+    "value": 30
+   },
+   {
     "name": ".:Theo.:-",
     "value": 27
    },
@@ -806,10 +810,6 @@
    {
     "name": "Libertian",
     "value": 27
-   },
-   {
-    "name": "toutoune-09",
-    "value": 26
    }
   ]
  }
