@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T02:28:44+00:00",
+ "updated": "2026-12-04T02:32:14+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -88,11 +88,11 @@
     "value": 49
    },
    {
-    "name": "dadou07",
-    "value": 43
+    "name": "LorenzoVisconti",
+    "value": 45
    },
    {
-    "name": "LorenzoVisconti",
+    "name": "dadou07",
     "value": 43
    },
    {
@@ -266,6 +266,10 @@
     "value": 19
    },
    {
+    "name": "LorenzoVisconti",
+    "value": 17
+   },
+   {
     "name": "Astreu",
     "value": 16
    },
@@ -275,10 +279,6 @@
    },
    {
     "name": "horacepoutine",
-    "value": 15
-   },
-   {
-    "name": "LorenzoVisconti",
     "value": 15
    },
    {
@@ -411,7 +411,7 @@
   "total": [
    {
     "name": "Padre",
-    "value": 5326
+    "value": 5329
    },
    {
     "name": "habbo-160-3",
@@ -467,7 +467,7 @@
    },
    {
     "name": "Thomaaas28",
-    "value": 1098
+    "value": 1102
    },
    {
     "name": "Shizuku",
@@ -613,11 +613,11 @@
   "week": [
    {
     "name": "Padre",
-    "value": 1670
+    "value": 1673
    },
    {
     "name": "Thomaaas28",
-    "value": 1086
+    "value": 1090
    },
    {
     "name": "girly12",
@@ -692,12 +692,12 @@
     "value": 188
    },
    {
-    "name": "Hectorr",
-    "value": 186
+    "name": "VA2S",
+    "value": 187
    },
    {
-    "name": "VA2S",
-    "value": 185
+    "name": "Hectorr",
+    "value": 186
    },
    {
     "name": "Richesse",
