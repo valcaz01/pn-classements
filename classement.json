@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T11:47:34+00:00",
+ "updated": "2026-12-04T11:50:35+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -559,15 +559,15 @@
    },
    {
     "name": "Gogoettiti",
-    "value": 399
+    "value": 401
+   },
+   {
+    "name": "MagicalArt",
+    "value": 386
    },
    {
     "name": "LorenzoVisconti",
     "value": 385
-   },
-   {
-    "name": "MagicalArt",
-    "value": 384
    },
    {
     "name": "Seew-",
@@ -653,7 +653,7 @@
    },
    {
     "name": "Gogoettiti",
-    "value": 399
+    "value": 401
    },
    {
     "name": "Kouukii",
@@ -721,7 +721,7 @@
    },
    {
     "name": "MagicalArt",
-    "value": 126
+    "value": 128
    },
    {
     "name": "Shizuku",
