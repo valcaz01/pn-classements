@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T18:43:32+00:00",
+ "updated": "2026-12-04T18:46:34+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -172,6 +172,10 @@
     "value": 20
    },
    {
+    "name": "toutoune-09",
+    "value": 20
+   },
+   {
     "name": "Hectorr",
     "value": 19
    },
@@ -181,10 +185,6 @@
    },
    {
     "name": "Thomaaas28",
-    "value": 19
-   },
-   {
-    "name": "toutoune-09",
     "value": 19
    },
    {
@@ -339,7 +339,7 @@
    },
    {
     "name": "toutoune-09",
-    "value": 8
+    "value": 9
    },
    {
     "name": ".Dylan.",
@@ -419,7 +419,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 2641
+    "value": 2644
    },
    {
     "name": "BiBiCHarBo",
@@ -510,12 +510,12 @@
     "value": 759
    },
    {
-    "name": "Astreu",
-    "value": 713
+    "name": "Kouukii",
+    "value": 714
    },
    {
-    "name": "Kouukii",
-    "value": 711
+    "name": "Astreu",
+    "value": 713
    },
    {
     "name": "L.Chevalier30",
@@ -534,11 +534,11 @@
     "value": 602
    },
    {
-    "name": "leMr.IVAR",
-    "value": 513
+    "name": "MagicalArt",
+    "value": 515
    },
    {
-    "name": "MagicalArt",
+    "name": "leMr.IVAR",
     "value": 513
    },
    {
@@ -607,7 +607,7 @@
    },
    {
     "name": "juju141nam",
-    "value": 243
+    "value": 245
    }
   ],
   "week": [
@@ -629,7 +629,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 750
+    "value": 753
    },
    {
     "name": "Zebra-",
@@ -657,7 +657,7 @@
    },
    {
     "name": "Kouukii",
-    "value": 344
+    "value": 347
    },
    {
     "name": "BiBiCHarBo",
@@ -673,7 +673,7 @@
    },
    {
     "name": "MagicalArt",
-    "value": 255
+    "value": 257
    },
    {
     "name": "Proxymore",
@@ -728,12 +728,12 @@
     "value": 153
    },
    {
-    "name": "Lewddon",
+    "name": "juju141nam",
     "value": 134
    },
    {
-    "name": "juju141nam",
-    "value": 132
+    "name": "Lewddon",
+    "value": 134
    },
    {
     "name": "Shizuku",
