@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T19:09:35+00:00",
+ "updated": "2026-12-04T19:13:07+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -9,7 +9,7 @@
    },
    {
     "name": "Icarem",
-    "value": 121
+    "value": 122
    },
    {
     "name": "habbo-160-3",
@@ -246,15 +246,15 @@
     "value": 25
    },
    {
+    "name": "Icarem",
+    "value": 24
+   },
+   {
     "name": "BiBiCHarBo",
     "value": 23
    },
    {
     "name": "dadou07",
-    "value": 23
-   },
-   {
-    "name": "Icarem",
     "value": 23
    },
    {
@@ -350,6 +350,10 @@
     "value": 7
    },
    {
+    "name": "juju141nam",
+    "value": 7
+   },
+   {
     "name": "LesdixGaga",
     "value": 7
    },
@@ -367,10 +371,6 @@
    },
    {
     "name": "gotica",
-    "value": 5
-   },
-   {
-    "name": "juju141nam",
     "value": 5
    },
    {
@@ -419,7 +419,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 2665
+    "value": 2668
    },
    {
     "name": "BiBiCHarBo",
@@ -443,7 +443,7 @@
    },
    {
     "name": "Icarem",
-    "value": 1481
+    "value": 1483
    },
    {
     "name": "dadou07",
@@ -629,7 +629,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 774
+    "value": 777
    },
    {
     "name": "Zebra-",
@@ -749,7 +749,7 @@
    },
    {
     "name": "Icarem",
-    "value": 114
+    "value": 116
    },
    {
     "name": "lovetiso009",
