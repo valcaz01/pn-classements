@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T06:56:35+00:00",
+ "updated": "2026-12-04T07:00:03+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -188,16 +188,16 @@
     "value": 16
    },
    {
+    "name": "MagicalArt",
+    "value": 16
+   },
+   {
     "name": "Bestsabrina77",
     "value": 15
    },
    {
     "name": "Fleabag",
     "value": 15
-   },
-   {
-    "name": "MagicalArt",
-    "value": 14
    },
    {
     "name": "fixy94",
@@ -342,6 +342,10 @@
     "value": 7
    },
    {
+    "name": "MagicalArt",
+    "value": 6
+   },
+   {
     "name": "toutoune-09",
     "value": 6
    },
@@ -379,10 +383,6 @@
    },
    {
     "name": "juju141nam",
-    "value": 4
-   },
-   {
-    "name": "MagicalArt",
     "value": 4
    },
    {
