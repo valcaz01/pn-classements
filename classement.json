@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T22:52:05+00:00",
+ "updated": "2026-12-04T22:55:34+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -124,11 +124,11 @@
     "value": 29
    },
    {
-    "name": "gotica",
-    "value": 27
+    "name": "L.Chevalier30",
+    "value": 28
    },
    {
-    "name": "L.Chevalier30",
+    "name": "gotica",
     "value": 27
    },
    {
@@ -258,11 +258,11 @@
     "value": 24
    },
    {
-    "name": "BiBiCHarBo",
-    "value": 23
+    "name": "L.Chevalier30",
+    "value": 24
    },
    {
-    "name": "L.Chevalier30",
+    "name": "BiBiCHarBo",
     "value": 23
    },
    {
@@ -350,6 +350,10 @@
     "value": 10
    },
    {
+    "name": "-Massimo-",
+    "value": 7
+   },
+   {
     "name": ".Dylan.",
     "value": 7
    },
@@ -364,10 +368,6 @@
    {
     "name": "Monsieur-RF",
     "value": 7
-   },
-   {
-    "name": "-Massimo-",
-    "value": 6
    },
    {
     "name": "gotica",
@@ -427,7 +427,7 @@
    },
    {
     "name": "-Massimo-",
-    "value": 1866
+    "value": 1868
    },
    {
     "name": "Mr.Dino",
@@ -467,7 +467,7 @@
    },
    {
     "name": "Thomaaas28",
-    "value": 1220
+    "value": 1223
    },
    {
     "name": "Shizuku",
@@ -535,7 +535,7 @@
    },
    {
     "name": "MagicalArt",
-    "value": 532
+    "value": 535
    },
    {
     "name": "leMr.IVAR",
@@ -617,7 +617,7 @@
    },
    {
     "name": "Thomaaas28",
-    "value": 1208
+    "value": 1211
    },
    {
     "name": "girly12",
@@ -625,7 +625,7 @@
    },
    {
     "name": "-Massimo-",
-    "value": 859
+    "value": 861
    },
    {
     "name": "Pantheon_",
@@ -660,16 +660,16 @@
     "value": 350
    },
    {
+    "name": "MagicalArt",
+    "value": 277
+   },
+   {
     "name": "BiBiCHarBo",
     "value": 276
    },
    {
     "name": "Richesse",
     "value": 276
-   },
-   {
-    "name": "MagicalArt",
-    "value": 274
    },
    {
     "name": "apo4020",
