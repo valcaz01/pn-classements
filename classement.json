@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T10:37:35+00:00",
+ "updated": "2026-12-04T10:41:05+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -578,16 +578,16 @@
     "value": 339
    },
    {
+    "name": "Gogoettiti",
+    "value": 334
+   },
+   {
     "name": "Fleabag",
     "value": 333
    },
    {
     "name": "gotica",
     "value": 333
-   },
-   {
-    "name": "Gogoettiti",
-    "value": 330
    },
    {
     "name": "Non-Non",
@@ -653,7 +653,7 @@
    },
    {
     "name": "Gogoettiti",
-    "value": 330
+    "value": 334
    },
    {
     "name": "Kouukii",
