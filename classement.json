@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T18:59:04+00:00",
+ "updated": "2026-12-04T19:02:36+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -76,16 +76,16 @@
     "value": 56
    },
    {
+    "name": "Mi,hermano",
+    "value": 53
+   },
+   {
     "name": "Mr.Dino",
     "value": 53
    },
    {
     "name": "fym",
     "value": 52
-   },
-   {
-    "name": "Mi,hermano",
-    "value": 51
    },
    {
     "name": "dadou07",
@@ -108,12 +108,12 @@
     "value": 38
    },
    {
-    "name": "---Jayden---",
-    "value": 33
+    "name": "Piingouin.",
+    "value": 34
    },
    {
-    "name": "Piingouin.",
-    "value": 32
+    "name": "---Jayden---",
+    "value": 33
    },
    {
     "name": "Zebra-",
@@ -160,6 +160,10 @@
     "value": 21
    },
    {
+    "name": "toutoune-09",
+    "value": 21
+   },
+   {
     "name": ".Dylan.",
     "value": 20
    },
@@ -169,10 +173,6 @@
    },
    {
     "name": "MagicalArt",
-    "value": 20
-   },
-   {
-    "name": "toutoune-09",
     "value": 20
    },
    {
@@ -270,6 +270,10 @@
     "value": 20
    },
    {
+    "name": "Mi,hermano",
+    "value": 19
+   },
+   {
     "name": "halos34",
     "value": 18
    },
@@ -279,10 +283,6 @@
    },
    {
     "name": "LorenzoVisconti",
-    "value": 17
-   },
-   {
-    "name": "Mi,hermano",
     "value": 17
    },
    {
@@ -302,15 +302,15 @@
     "value": 15
    },
    {
+    "name": "Piingouin.",
+    "value": 14
+   },
+   {
     "name": "thomas09249",
     "value": 13
    },
    {
     "name": "---Jayden---",
-    "value": 12
-   },
-   {
-    "name": "Piingouin.",
     "value": 12
    },
    {
@@ -339,7 +339,7 @@
    },
    {
     "name": "toutoune-09",
-    "value": 9
+    "value": 10
    },
    {
     "name": ".Dylan.",
@@ -419,7 +419,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 2654
+    "value": 2658
    },
    {
     "name": "BiBiCHarBo",
@@ -447,7 +447,7 @@
    },
    {
     "name": "Icarem",
-    "value": 1471
+    "value": 1474
    },
    {
     "name": "tiff34",
@@ -499,7 +499,7 @@
    },
    {
     "name": "Monsieur-RF",
-    "value": 887
+    "value": 889
    },
    {
     "name": "Lovepanda",
@@ -535,7 +535,7 @@
    },
    {
     "name": "MagicalArt",
-    "value": 525
+    "value": 528
    },
    {
     "name": "leMr.IVAR",
@@ -575,7 +575,7 @@
    },
    {
     "name": "Piingouin.",
-    "value": 347
+    "value": 348
    },
    {
     "name": "Bestsabrina77",
@@ -602,12 +602,12 @@
     "value": 307
    },
    {
-    "name": "sami75.19",
+    "name": "juju141nam",
     "value": 257
    },
    {
-    "name": "juju141nam",
-    "value": 254
+    "name": "sami75.19",
+    "value": 257
    }
   ],
   "week": [
@@ -629,7 +629,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 763
+    "value": 767
    },
    {
     "name": "Zebra-",
@@ -665,7 +665,7 @@
    },
    {
     "name": "MagicalArt",
-    "value": 267
+    "value": 270
    },
    {
     "name": "apo4020",
@@ -725,11 +725,11 @@
    },
    {
     "name": "Piingouin.",
-    "value": 153
+    "value": 154
    },
    {
     "name": "juju141nam",
-    "value": 143
+    "value": 146
    },
    {
     "name": "Lewddon",
@@ -745,11 +745,11 @@
    },
    {
     "name": "Monsieur-RF",
-    "value": 113
+    "value": 115
    },
    {
     "name": "Icarem",
-    "value": 104
+    "value": 107
    },
    {
     "name": "lovetiso009",
