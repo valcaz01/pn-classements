@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T15:06:36+00:00",
+ "updated": "2026-12-04T15:10:04+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -136,15 +136,15 @@
     "value": 24
    },
    {
+    "name": "Richesse",
+    "value": 24
+   },
+   {
     "name": "_.Flora._",
     "value": 23
    },
    {
     "name": "Postillon",
-    "value": 23
-   },
-   {
-    "name": "Richesse",
     "value": 23
    },
    {
@@ -274,11 +274,11 @@
     "value": 17
    },
    {
-    "name": "Astreu",
-    "value": 16
+    "name": "Richesse",
+    "value": 17
    },
    {
-    "name": "Richesse",
+    "name": "Astreu",
     "value": 16
    },
    {
@@ -427,7 +427,7 @@
    },
    {
     "name": "-Massimo-",
-    "value": 1720
+    "value": 1723
    },
    {
     "name": "Mr.Dino",
@@ -467,7 +467,7 @@
    },
    {
     "name": "Thomaaas28",
-    "value": 1184
+    "value": 1187
    },
    {
     "name": "Shizuku",
@@ -617,7 +617,7 @@
    },
    {
     "name": "Thomaaas28",
-    "value": 1172
+    "value": 1175
    },
    {
     "name": "girly12",
@@ -628,12 +628,12 @@
     "value": 732
    },
    {
-    "name": "habbo-160-3",
-    "value": 715
+    "name": "-Massimo-",
+    "value": 716
    },
    {
-    "name": "-Massimo-",
-    "value": 713
+    "name": "habbo-160-3",
+    "value": 715
    },
    {
     "name": "Pantheon_",
