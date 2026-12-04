@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T18:06:04+00:00",
+ "updated": "2026-12-04T18:09:36+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -515,7 +515,7 @@
    },
    {
     "name": "Kouukii",
-    "value": 700
+    "value": 701
    },
    {
     "name": "L.Chevalier30",
@@ -543,7 +543,7 @@
    },
    {
     "name": "MagicalArt",
-    "value": 478
+    "value": 482
    },
    {
     "name": "---Jayden---",
@@ -657,7 +657,7 @@
    },
    {
     "name": "Kouukii",
-    "value": 333
+    "value": 334
    },
    {
     "name": "BiBiCHarBo",
@@ -684,16 +684,16 @@
     "value": 227
    },
    {
+    "name": "MagicalArt",
+    "value": 224
+   },
+   {
     "name": ".Libellule",
     "value": 222
    },
    {
     "name": "Richesse",
     "value": 221
-   },
-   {
-    "name": "MagicalArt",
-    "value": 220
    },
    {
     "name": "horacepoutine",
