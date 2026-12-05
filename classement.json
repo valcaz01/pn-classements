@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T01:28:36+00:00",
+ "updated": "2026-12-05T01:32:38+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -88,12 +88,12 @@
     "value": 52
    },
    {
-    "name": "dadou07",
-    "value": 46
+    "name": "LorenzoVisconti",
+    "value": 47
    },
    {
-    "name": "LorenzoVisconti",
-    "value": 45
+    "name": "dadou07",
+    "value": 46
    },
    {
     "name": "habbo22t",
@@ -270,6 +270,10 @@
     "value": 21
    },
    {
+    "name": "LorenzoVisconti",
+    "value": 19
+   },
+   {
     "name": "Mi,hermano",
     "value": 19
    },
@@ -287,10 +291,6 @@
    },
    {
     "name": "horacepoutine",
-    "value": 17
-   },
-   {
-    "name": "LorenzoVisconti",
     "value": 17
    },
    {
