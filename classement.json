@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T10:19:09+00:00",
+ "updated": "2026-12-05T10:22:38+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -37,7 +37,7 @@
    },
    {
     "name": "halos34",
-    "value": 78
+    "value": 80
    },
    {
     "name": "Shizuku",
@@ -270,6 +270,10 @@
     "value": 21
    },
    {
+    "name": "halos34",
+    "value": 20
+   },
+   {
     "name": "Richesse",
     "value": 20
    },
@@ -284,10 +288,6 @@
    {
     "name": "Thomaaas28",
     "value": 19
-   },
-   {
-    "name": "halos34",
-    "value": 18
    },
    {
     "name": "horacepoutine",
@@ -443,7 +443,7 @@
    },
    {
     "name": "dadou07",
-    "value": 1555
+    "value": 1557
    },
    {
     "name": "tiff34",
@@ -649,7 +649,7 @@
    },
    {
     "name": "dadou07",
-    "value": 488
+    "value": 490
    },
    {
     "name": "Gogoettiti",
