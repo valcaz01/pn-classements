@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T17:04:07+00:00",
+ "updated": "2026-12-05T17:09:06+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -136,12 +136,12 @@
     "value": 27
    },
    {
-    "name": "Seew-",
+    "name": "MagicalArt",
     "value": 26
    },
    {
-    "name": "MagicalArt",
-    "value": 25
+    "name": "Seew-",
+    "value": 26
    },
    {
     "name": "_.Flora._",
@@ -302,6 +302,10 @@
     "value": 16
    },
    {
+    "name": "MagicalArt",
+    "value": 16
+   },
+   {
     "name": "Shizuku",
     "value": 16
    },
@@ -311,10 +315,6 @@
    },
    {
     "name": "Lovepanda",
-    "value": 15
-   },
-   {
-    "name": "MagicalArt",
     "value": 15
    },
    {
@@ -487,7 +487,7 @@
    },
    {
     "name": "habbo22t",
-    "value": 969
+    "value": 974
    },
    {
     "name": "Lewddon",
@@ -535,7 +535,7 @@
    },
    {
     "name": "MagicalArt",
-    "value": 616
+    "value": 617
    },
    {
     "name": "flo578",
@@ -607,7 +607,7 @@
    },
    {
     "name": "VA2S",
-    "value": 276
+    "value": 278
    }
   ],
   "week": [
@@ -657,7 +657,7 @@
    },
    {
     "name": "MagicalArt",
-    "value": 358
+    "value": 359
    },
    {
     "name": "Kouukii",
@@ -672,15 +672,15 @@
     "value": 294
    },
    {
+    "name": "VA2S",
+    "value": 278
+   },
+   {
     "name": "BiBiCHarBo",
     "value": 276
    },
    {
     "name": "Richesse",
-    "value": 276
-   },
-   {
-    "name": "VA2S",
     "value": 276
    },
    {
@@ -725,7 +725,7 @@
    },
    {
     "name": "habbo22t",
-    "value": 174
+    "value": 179
    },
    {
     "name": "_Rivens_",
