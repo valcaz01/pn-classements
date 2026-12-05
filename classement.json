@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T15:21:08+00:00",
+ "updated": "2026-12-05T15:24:06+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -45,7 +45,7 @@
    },
    {
     "name": "Padre",
-    "value": 75
+    "value": 76
    },
    {
     "name": "Proxymore",
@@ -210,12 +210,12 @@
     "value": 44
    },
    {
-    "name": "tiff34",
+    "name": "Padre",
     "value": 43
    },
    {
-    "name": "Padre",
-    "value": 42
+    "name": "tiff34",
+    "value": 43
    },
    {
     "name": "girly12",
@@ -411,7 +411,7 @@
   "total": [
    {
     "name": "Padre",
-    "value": 5478
+    "value": 5480
    },
    {
     "name": "habbo-160-3",
@@ -419,7 +419,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 2816
+    "value": 2819
    },
    {
     "name": "BiBiCHarBo",
@@ -483,7 +483,7 @@
    },
    {
     "name": ".Libellule",
-    "value": 977
+    "value": 980
    },
    {
     "name": "habbo22t",
@@ -547,7 +547,7 @@
    },
    {
     "name": "flo578",
-    "value": 505
+    "value": 508
    },
    {
     "name": "Postillon",
@@ -599,7 +599,7 @@
    },
    {
     "name": "juju141nam",
-    "value": 309
+    "value": 311
    },
    {
     "name": "Vyp",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Padre",
-    "value": 1822
+    "value": 1824
    },
    {
     "name": "Thomaaas28",
@@ -625,7 +625,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 925
+    "value": 928
    },
    {
     "name": "-Massimo-",
@@ -677,7 +677,7 @@
    },
    {
     "name": ".Libellule",
-    "value": 270
+    "value": 273
    },
    {
     "name": "apo4020",
@@ -700,6 +700,10 @@
     "value": 227
    },
    {
+    "name": "thomas09249",
+    "value": 217
+   },
+   {
     "name": "andrew16a",
     "value": 214
    },
@@ -708,12 +712,8 @@
     "value": 214
    },
    {
-    "name": "thomas09249",
-    "value": 214
-   },
-   {
     "name": "juju141nam",
-    "value": 198
+    "value": 200
    },
    {
     "name": "fixy94",
@@ -780,12 +780,12 @@
     "value": 59
    },
    {
-    "name": "BOuclette.13",
-    "value": 53
+    "name": "flo578",
+    "value": 54
    },
    {
-    "name": "flo578",
-    "value": 51
+    "name": "BOuclette.13",
+    "value": 53
    },
    {
     "name": "Freminet",
