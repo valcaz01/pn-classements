@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T19:05:08+00:00",
+ "updated": "2026-12-05T19:09:07+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -423,7 +423,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 2183
+    "value": 2186
    },
    {
     "name": "-Massimo-",
@@ -471,7 +471,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 1145
+    "value": 1148
    },
    {
     "name": "Shizuku",
@@ -495,7 +495,7 @@
    },
    {
     "name": "Monsieur-RF",
-    "value": 905
+    "value": 909
    },
    {
     "name": "Hectorr",
@@ -507,7 +507,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 782
+    "value": 786
    },
    {
     "name": "Zebra-",
@@ -535,7 +535,7 @@
    },
    {
     "name": "Mi,hermano",
-    "value": 636
+    "value": 640
    },
    {
     "name": "flo578",
@@ -641,7 +641,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 700
+    "value": 704
    },
    {
     "name": "tiff34",
@@ -669,7 +669,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 304
+    "value": 307
    },
    {
     "name": ".Libellule",
@@ -705,7 +705,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 241
+    "value": 244
    },
    {
     "name": "---Jayden---",
@@ -740,15 +740,15 @@
     "value": 145
    },
    {
+    "name": "Monsieur-RF",
+    "value": 135
+   },
+   {
     "name": "Lewddon",
     "value": 134
    },
    {
     "name": "LorenzoVisconti",
-    "value": 131
-   },
-   {
-    "name": "Monsieur-RF",
     "value": 131
    },
    {
@@ -804,12 +804,12 @@
     "value": 33
    },
    {
-    "name": "Mednv.",
-    "value": 30
+    "name": "Mi,hermano",
+    "value": 33
    },
    {
-    "name": "Mi,hermano",
-    "value": 29
+    "name": "Mednv.",
+    "value": 30
    }
   ]
  }
