@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T02:41:36+00:00",
+ "updated": "2026-12-05T02:45:36+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -692,12 +692,12 @@
     "value": 227
    },
    {
-    "name": ".Libellule",
-    "value": 222
+    "name": "VA2S",
+    "value": 225
    },
    {
-    "name": "VA2S",
-    "value": 221
+    "name": ".Libellule",
+    "value": 222
    },
    {
     "name": "horacepoutine",
