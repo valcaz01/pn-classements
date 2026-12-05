@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T12:08:08+00:00",
+ "updated": "2026-12-05T12:11:36+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -29,7 +29,7 @@
    },
    {
     "name": "tiff34",
-    "value": 95
+    "value": 98
    },
    {
     "name": ".Libellule",
@@ -210,12 +210,12 @@
     "value": 43
    },
    {
-    "name": "Padre",
-    "value": 42
+    "name": "tiff34",
+    "value": 43
    },
    {
-    "name": "tiff34",
-    "value": 40
+    "name": "Padre",
+    "value": 42
    },
    {
     "name": "girly12",
