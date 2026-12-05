@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T15:00:08+00:00",
+ "updated": "2026-12-05T15:03:37+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -33,7 +33,7 @@
    },
    {
     "name": ".Libellule",
-    "value": 94
+    "value": 96
    },
    {
     "name": "halos34",
@@ -105,7 +105,7 @@
    },
    {
     "name": "Monsieur-RF",
-    "value": 38
+    "value": 39
    },
    {
     "name": "Piingouin.",
@@ -246,6 +246,10 @@
     "value": 28
    },
    {
+    "name": ".Libellule",
+    "value": 27
+   },
+   {
     "name": "dadou07",
     "value": 27
    },
@@ -256,10 +260,6 @@
    {
     "name": "L.Chevalier30",
     "value": 26
-   },
-   {
-    "name": ".Libellule",
-    "value": 25
    },
    {
     "name": "charlie-XCX123",
@@ -354,6 +354,10 @@
     "value": 8
    },
    {
+    "name": "Monsieur-RF",
+    "value": 8
+   },
+   {
     "name": "-Massimo-",
     "value": 7
    },
@@ -367,10 +371,6 @@
    },
    {
     "name": "LesdixGaga",
-    "value": 7
-   },
-   {
-    "name": "Monsieur-RF",
     "value": 7
    },
    {
@@ -419,7 +419,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 2798
+    "value": 2801
    },
    {
     "name": "BiBiCHarBo",
@@ -551,7 +551,7 @@
    },
    {
     "name": "flo578",
-    "value": 484
+    "value": 488
    },
    {
     "name": "---Jayden---",
@@ -603,7 +603,7 @@
    },
    {
     "name": "juju141nam",
-    "value": 289
+    "value": 293
    },
    {
     "name": "sami75.19",
@@ -625,7 +625,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 907
+    "value": 910
    },
    {
     "name": "-Massimo-",
@@ -709,7 +709,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 204
+    "value": 205
    },
    {
     "name": "fixy94",
@@ -721,7 +721,7 @@
    },
    {
     "name": "juju141nam",
-    "value": 178
+    "value": 182
    },
    {
     "name": "habbo22t",
@@ -792,16 +792,16 @@
     "value": 35
    },
    {
+    "name": "flo578",
+    "value": 34
+   },
+   {
     "name": ".:Theo.:-",
     "value": 33
    },
    {
     "name": "Benny-knd",
     "value": 33
-   },
-   {
-    "name": "flo578",
-    "value": 30
    },
    {
     "name": "Mednv.",
