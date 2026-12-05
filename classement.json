@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T18:53:39+00:00",
+ "updated": "2026-12-05T18:57:37+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -81,7 +81,7 @@
    },
    {
     "name": "Mi,hermano",
-    "value": 53
+    "value": 55
    },
    {
     "name": "fym",
@@ -278,11 +278,11 @@
     "value": 22
    },
    {
-    "name": "LorenzoVisconti",
-    "value": 19
+    "name": "Mi,hermano",
+    "value": 21
    },
    {
-    "name": "Mi,hermano",
+    "name": "LorenzoVisconti",
     "value": 19
    },
    {
@@ -386,15 +386,15 @@
     "value": 5
    },
    {
+    "name": "kouage32",
+    "value": 5
+   },
+   {
     "name": "Mednv.",
     "value": 5
    },
    {
     "name": "Fleabag",
-    "value": 4
-   },
-   {
-    "name": "kouage32",
     "value": 4
    },
    {
@@ -423,7 +423,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 2172
+    "value": 2176
    },
    {
     "name": "-Massimo-",
@@ -431,7 +431,7 @@
    },
    {
     "name": "Mr.Dino",
-    "value": 1675
+    "value": 1679
    },
    {
     "name": "dadou07",
@@ -495,7 +495,7 @@
    },
    {
     "name": "Monsieur-RF",
-    "value": 899
+    "value": 903
    },
    {
     "name": "Hectorr",
@@ -507,7 +507,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 774
+    "value": 778
    },
    {
     "name": "Zebra-",
@@ -523,7 +523,7 @@
    },
    {
     "name": "MagicalArt",
-    "value": 698
+    "value": 702
    },
    {
     "name": "Richesse",
@@ -641,7 +641,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 692
+    "value": 696
    },
    {
     "name": "tiff34",
@@ -657,7 +657,7 @@
    },
    {
     "name": "MagicalArt",
-    "value": 440
+    "value": 444
    },
    {
     "name": "Kouukii",
@@ -668,12 +668,12 @@
     "value": 316
    },
    {
-    "name": ".Libellule",
-    "value": 294
+    "name": "BiBiCHarBo",
+    "value": 297
    },
    {
-    "name": "BiBiCHarBo",
-    "value": 293
+    "name": ".Libellule",
+    "value": 294
    },
    {
     "name": "Richesse",
@@ -720,16 +720,16 @@
     "value": 214
    },
    {
+    "name": "Mr.Dino",
+    "value": 189
+   },
+   {
     "name": "fixy94",
     "value": 188
    },
    {
-    "name": "Mr.Dino",
-    "value": 185
-   },
-   {
     "name": "_Rivens_",
-    "value": 168
+    "value": 172
    },
    {
     "name": "Piingouin.",
@@ -749,7 +749,7 @@
    },
    {
     "name": "Monsieur-RF",
-    "value": 125
+    "value": 129
    },
    {
     "name": "Icarem",
