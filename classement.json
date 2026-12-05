@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T02:05:07+00:00",
+ "updated": "2026-12-05T02:08:35+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -390,6 +390,10 @@
     "value": 4
    },
    {
+    "name": "VA2S",
+    "value": 4
+   },
+   {
     "name": "xhabbox3-s",
     "value": 4
    },
@@ -399,10 +403,6 @@
    },
    {
     "name": "guest77145",
-    "value": 3
-   },
-   {
-    "name": "L-Hood",
     "value": 3
    }
   ]
@@ -567,7 +567,7 @@
    },
    {
     "name": "LorenzoVisconti",
-    "value": 387
+    "value": 391
    },
    {
     "name": "Seew-",
@@ -705,7 +705,7 @@
    },
    {
     "name": "VA2S",
-    "value": 201
+    "value": 204
    },
    {
     "name": "fixy94",
@@ -765,7 +765,7 @@
    },
    {
     "name": "LorenzoVisconti",
-    "value": 86
+    "value": 90
    },
    {
     "name": "halos34",
