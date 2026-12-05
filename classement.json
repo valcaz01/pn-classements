@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T08:23:07+00:00",
+ "updated": "2026-12-05T08:26:38+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -370,16 +370,16 @@
     "value": 7
    },
    {
+    "name": "Edri",
+    "value": 5
+   },
+   {
     "name": "gotica",
     "value": 5
    },
    {
     "name": "Mednv.",
     "value": 5
-   },
-   {
-    "name": "Edri",
-    "value": 4
    },
    {
     "name": "Fleabag",
