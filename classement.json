@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T02:15:38+00:00",
+ "updated": "2026-12-05T02:19:35+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -133,7 +133,7 @@
    },
    {
     "name": "Richesse",
-    "value": 26
+    "value": 27
    },
    {
     "name": "Seew-",
@@ -270,15 +270,15 @@
     "value": 21
    },
    {
+    "name": "Richesse",
+    "value": 20
+   },
+   {
     "name": "LorenzoVisconti",
     "value": 19
    },
    {
     "name": "Mi,hermano",
-    "value": 19
-   },
-   {
-    "name": "Richesse",
     "value": 19
    },
    {
@@ -701,7 +701,7 @@
    },
    {
     "name": "VA2S",
-    "value": 205
+    "value": 207
    },
    {
     "name": "andrew16a",
