@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T18:11:36+00:00",
+ "updated": "2026-12-05T18:15:37+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -93,7 +93,7 @@
    },
    {
     "name": "habbo22t",
-    "value": 48
+    "value": 49
    },
    {
     "name": "LorenzoVisconti",
@@ -109,7 +109,7 @@
    },
    {
     "name": "---Jayden---",
-    "value": 34
+    "value": 35
    },
    {
     "name": "Piingouin.",
@@ -302,16 +302,16 @@
     "value": 16
    },
    {
+    "name": "habbo22t",
+    "value": 16
+   },
+   {
     "name": "MagicalArt",
     "value": 16
    },
    {
     "name": "Shizuku",
     "value": 16
-   },
-   {
-    "name": "habbo22t",
-    "value": 15
    },
    {
     "name": "Lovepanda",
@@ -322,12 +322,12 @@
     "value": 15
    },
    {
-    "name": "Piingouin.",
+    "name": "---Jayden---",
     "value": 14
    },
    {
-    "name": "---Jayden---",
-    "value": 13
+    "name": "Piingouin.",
+    "value": 14
    },
    {
     "name": "lovetiso009",
@@ -415,7 +415,7 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 3911
+    "value": 3913
    },
    {
     "name": "Pantheon_",
@@ -423,7 +423,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 2155
+    "value": 2159
    },
    {
     "name": "-Massimo-",
@@ -447,7 +447,7 @@
    },
    {
     "name": "tiff34",
-    "value": 1529
+    "value": 1532
    },
    {
     "name": "Icarem",
@@ -483,7 +483,7 @@
    },
    {
     "name": "habbo22t",
-    "value": 1033
+    "value": 1035
    },
    {
     "name": ".Libellule",
@@ -523,7 +523,7 @@
    },
    {
     "name": "MagicalArt",
-    "value": 675
+    "value": 678
    },
    {
     "name": "charlie-XCX123",
@@ -633,7 +633,7 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 744
+    "value": 746
    },
    {
     "name": "Zebra-",
@@ -645,7 +645,7 @@
    },
    {
     "name": "tiff34",
-    "value": 573
+    "value": 576
    },
    {
     "name": "dadou07",
@@ -657,7 +657,7 @@
    },
    {
     "name": "MagicalArt",
-    "value": 417
+    "value": 420
    },
    {
     "name": "Kouukii",
@@ -672,12 +672,12 @@
     "value": 294
    },
    {
-    "name": "VA2S",
-    "value": 278
+    "name": "BiBiCHarBo",
+    "value": 280
    },
    {
-    "name": "BiBiCHarBo",
-    "value": 276
+    "name": "VA2S",
+    "value": 278
    },
    {
     "name": "Richesse",
@@ -700,11 +700,11 @@
     "value": 250
    },
    {
-    "name": "andrew16a",
-    "value": 238
+    "name": "habbo22t",
+    "value": 240
    },
    {
-    "name": "habbo22t",
+    "name": "andrew16a",
     "value": 238
    },
    {
