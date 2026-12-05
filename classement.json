@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T20:21:38+00:00",
+ "updated": "2026-12-05T20:25:37+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -96,12 +96,12 @@
     "value": 49
    },
    {
-    "name": "LorenzoVisconti",
-    "value": 47
+    "name": "flo578",
+    "value": 48
    },
    {
-    "name": "flo578",
-    "value": 46
+    "name": "LorenzoVisconti",
+    "value": 47
    },
    {
     "name": "Monsieur-RF",
@@ -366,6 +366,10 @@
     "value": 7
    },
    {
+    "name": "flo578",
+    "value": 7
+   },
+   {
     "name": "Gogoettiti",
     "value": 7
    },
@@ -380,10 +384,6 @@
    {
     "name": "Edri",
     "value": 6
-   },
-   {
-    "name": "flo578",
-    "value": 5
    },
    {
     "name": "gotica",
