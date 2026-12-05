@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T19:27:38+00:00",
+ "updated": "2026-12-05T19:31:37+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -411,7 +411,7 @@
   "total": [
    {
     "name": "Padre",
-    "value": 5510
+    "value": 5511
    },
    {
     "name": "habbo-160-3",
@@ -507,7 +507,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 800
+    "value": 803
    },
    {
     "name": "Zebra-",
@@ -535,7 +535,7 @@
    },
    {
     "name": "Mi,hermano",
-    "value": 655
+    "value": 657
    },
    {
     "name": "flo578",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Padre",
-    "value": 1854
+    "value": 1855
    },
    {
     "name": "Thomaaas28",
@@ -641,7 +641,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 718
+    "value": 721
    },
    {
     "name": "tiff34",
@@ -776,12 +776,12 @@
     "value": 70
    },
    {
-    "name": "Cabeleira",
-    "value": 61
+    "name": "toutoune-09",
+    "value": 62
    },
    {
-    "name": "toutoune-09",
-    "value": 59
+    "name": "Cabeleira",
+    "value": 61
    },
    {
     "name": "BOuclette.13",
@@ -789,11 +789,15 @@
    },
    {
     "name": "Mi,hermano",
-    "value": 48
+    "value": 50
    },
    {
     "name": "Freminet",
     "value": 37
+   },
+   {
+    "name": "kouage32",
+    "value": 36
    },
    {
     "name": "LouunaS",
@@ -806,10 +810,6 @@
    {
     "name": "Benny-knd",
     "value": 33
-   },
-   {
-    "name": "kouage32",
-    "value": 32
    }
   ]
  }
