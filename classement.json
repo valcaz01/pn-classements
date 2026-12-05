@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T20:25:37+00:00",
+ "updated": "2026-12-05T20:29:06+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -451,7 +451,7 @@
    },
    {
     "name": "Icarem",
-    "value": 1496
+    "value": 1498
    },
    {
     "name": "fym",
@@ -748,12 +748,12 @@
     "value": 134
    },
    {
-    "name": "LorenzoVisconti",
+    "name": "Icarem",
     "value": 131
    },
    {
-    "name": "Icarem",
-    "value": 129
+    "name": "LorenzoVisconti",
+    "value": 131
    },
    {
     "name": "xhabbox3-s",
@@ -789,7 +789,7 @@
    },
    {
     "name": "kouage32",
-    "value": 56
+    "value": 57
    },
    {
     "name": "BOuclette.13",
