@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T23:03:39+00:00",
+ "updated": "2026-12-06T23:07:40+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -242,7 +242,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 1590
+    "value": 1594
    },
    {
     "name": "girly12",
@@ -274,7 +274,7 @@
    },
    {
     "name": "Proxymore",
-    "value": 1165
+    "value": 1168
    },
    {
     "name": "Shizuku",
@@ -294,11 +294,11 @@
    },
    {
     "name": "Lewddon",
-    "value": 954
+    "value": 958
    },
    {
     "name": "Hectorr",
-    "value": 928
+    "value": 929
    },
    {
     "name": "Lovepanda",
@@ -412,18 +412,26 @@
   "week": [
    {
     "name": "andrew16a",
-    "value": 4
+    "value": 8
    },
    {
     "name": "Lewddon",
-    "value": 2
+    "value": 6
+   },
+   {
+    "name": "Enqueteur",
+    "value": 5
+   },
+   {
+    "name": "Proxymore",
+    "value": 3
    },
    {
     "name": "toutoune-09",
     "value": 2
    },
    {
-    "name": "Enqueteur",
+    "name": "Hectorr",
     "value": 1
    }
   ]
