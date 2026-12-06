@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T13:07:10+00:00",
+ "updated": "2026-12-06T13:11:09+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -101,7 +101,7 @@
    },
    {
     "name": "flo578",
-    "value": 48
+    "value": 49
    },
    {
     "name": "Monsieur-RF",
@@ -354,6 +354,10 @@
     "value": 10
    },
    {
+    "name": "flo578",
+    "value": 8
+   },
+   {
     "name": "juju141nam",
     "value": 8
    },
@@ -366,7 +370,7 @@
     "value": 7
    },
    {
-    "name": "flo578",
+    "name": "Edri",
     "value": 7
    },
    {
@@ -380,10 +384,6 @@
    {
     "name": "LesdixGaga",
     "value": 7
-   },
-   {
-    "name": "Edri",
-    "value": 6
    },
    {
     "name": "gotica",
@@ -435,7 +435,7 @@
    },
    {
     "name": "dadou07",
-    "value": 1659
+    "value": 1663
    },
    {
     "name": "marinadrk",
@@ -645,7 +645,7 @@
    },
    {
     "name": "dadou07",
-    "value": 592
+    "value": 596
    },
    {
     "name": "tiff34",
