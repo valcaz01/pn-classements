@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T22:19:41+00:00",
+ "updated": "2026-12-06T22:23:38+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -29,7 +29,7 @@
    },
    {
     "name": "tiff34",
-    "value": 103
+    "value": 106
    },
    {
     "name": ".Libellule",
@@ -41,7 +41,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 81
+    "value": 82
    },
    {
     "name": "Shizuku",
@@ -206,11 +206,11 @@
   ],
   "week": [
    {
-    "name": "Pantheon_",
-    "value": 48
+    "name": "tiff34",
+    "value": 51
    },
    {
-    "name": "tiff34",
+    "name": "Pantheon_",
     "value": 48
    },
    {
@@ -243,7 +243,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 32
+    "value": 33
    },
    {
     "name": "apo4020",
@@ -447,7 +447,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 1552
+    "value": 1555
    },
    {
     "name": "tiff34",
@@ -649,7 +649,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 649
+    "value": 652
    },
    {
     "name": "tiff34",
@@ -789,7 +789,7 @@
    },
    {
     "name": "toutoune-09",
-    "value": 76
+    "value": 80
    },
    {
     "name": "Cabeleira",
