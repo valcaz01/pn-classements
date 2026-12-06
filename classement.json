@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-06T21:08:09+00:00",
+ "updated": "2026-12-06T21:12:09+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
    {
     "name": "pevanq640",
-    "value": 138
+    "value": 141
    },
    {
     "name": "Icarem",
@@ -101,7 +101,7 @@
    },
    {
     "name": "dadou07",
-    "value": 50
+    "value": 51
    },
    {
     "name": "Monsieur-RF",
@@ -222,16 +222,16 @@
     "value": 42
    },
    {
+    "name": "pevanq640",
+    "value": 40
+   },
+   {
     "name": "girly12",
     "value": 39
    },
    {
     "name": "Proxymore",
     "value": 38
-   },
-   {
-    "name": "pevanq640",
-    "value": 37
    },
    {
     "name": "Kouukii",
@@ -266,15 +266,15 @@
     "value": 30
    },
    {
+    "name": "dadou07",
+    "value": 29
+   },
+   {
     "name": "Zebra-",
     "value": 29
    },
    {
     "name": ".Libellule",
-    "value": 28
-   },
-   {
-    "name": "dadou07",
     "value": 28
    },
    {
@@ -431,11 +431,11 @@
    },
    {
     "name": "Mr.Dino",
-    "value": 1737
+    "value": 1740
    },
    {
     "name": "dadou07",
-    "value": 1714
+    "value": 1717
    },
    {
     "name": "marinadrk",
@@ -455,7 +455,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 1492
+    "value": 1496
    },
    {
     "name": "fym",
@@ -499,7 +499,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 927
+    "value": 928
    },
    {
     "name": "Lovepanda",
@@ -531,7 +531,7 @@
    },
    {
     "name": "charlie-XCX123",
-    "value": 672
+    "value": 674
    },
    {
     "name": "Richesse",
@@ -645,11 +645,11 @@
    },
    {
     "name": "dadou07",
-    "value": 647
+    "value": 650
    },
    {
     "name": "andrew16a",
-    "value": 589
+    "value": 593
    },
    {
     "name": "tiff34",
@@ -685,7 +685,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 301
+    "value": 302
    },
    {
     "name": ".Libellule",
@@ -717,7 +717,7 @@
    },
    {
     "name": "Mr.Dino",
-    "value": 247
+    "value": 250
    },
    {
     "name": "Monsieur-RF",
@@ -773,7 +773,7 @@
    },
    {
     "name": "elena6868",
-    "value": 92
+    "value": 94
    },
    {
     "name": "Lilith_C",
@@ -808,8 +808,8 @@
     "value": 48
    },
    {
-    "name": "Freminet",
-    "value": 37
+    "name": "charlie-XCX123",
+    "value": 38
    }
   ]
  }
