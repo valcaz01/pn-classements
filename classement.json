@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T15:17:39+00:00",
+ "updated": "2026-12-06T15:21:38+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -471,7 +471,7 @@
    },
    {
     "name": "halos34",
-    "value": 1230
+    "value": 1234
    },
    {
     "name": "Shizuku",
@@ -587,7 +587,7 @@
    },
    {
     "name": "VA2S",
-    "value": 334
+    "value": 338
    },
    {
     "name": "Fleabag",
@@ -599,7 +599,7 @@
    },
    {
     "name": "fixy94",
-    "value": 327
+    "value": 329
    },
    {
     "name": "Non-Non",
@@ -668,12 +668,12 @@
     "value": 383
    },
    {
-    "name": "Proxymore",
-    "value": 336
+    "name": "VA2S",
+    "value": 338
    },
    {
-    "name": "VA2S",
-    "value": 334
+    "name": "Proxymore",
+    "value": 336
    },
    {
     "name": "thomas09249",
@@ -733,7 +733,7 @@
    },
    {
     "name": "fixy94",
-    "value": 201
+    "value": 203
    },
    {
     "name": "_Rivens_",
@@ -765,7 +765,7 @@
    },
    {
     "name": "L-Hood",
-    "value": 97
+    "value": 101
    },
    {
     "name": "Lilith_C",
@@ -776,8 +776,12 @@
     "value": 87
    },
    {
+    "name": "halos34",
+    "value": 75
+   },
+   {
     "name": "elena6868",
-    "value": 73
+    "value": 74
    },
    {
     "name": "toutoune-09",
@@ -786,10 +790,6 @@
    {
     "name": "Mi,hermano",
     "value": 72
-   },
-   {
-    "name": "halos34",
-    "value": 71
    },
    {
     "name": "Cabeleira",
