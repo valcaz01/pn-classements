@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T21:48:11+00:00",
+ "updated": "2026-12-06T21:51:37+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -80,12 +80,12 @@
     "value": 60
    },
    {
-    "name": "LorenzoVisconti",
-    "value": 59
+    "name": "Mi,hermano",
+    "value": 60
    },
    {
-    "name": "Mi,hermano",
-    "value": 57
+    "name": "LorenzoVisconti",
+    "value": 59
    },
    {
     "name": "flo578",
@@ -278,6 +278,10 @@
     "value": 28
    },
    {
+    "name": "Mi,hermano",
+    "value": 26
+   },
+   {
     "name": "MagicalArt",
     "value": 24
    },
@@ -287,10 +291,6 @@
    },
    {
     "name": "halos34",
-    "value": 23
-   },
-   {
-    "name": "Mi,hermano",
     "value": 23
    },
    {
@@ -430,11 +430,11 @@
     "value": 1871
    },
    {
-    "name": "dadou07",
-    "value": 1740
+    "name": "Mr.Dino",
+    "value": 1741
    },
    {
-    "name": "Mr.Dino",
+    "name": "dadou07",
     "value": 1740
    },
    {
@@ -450,12 +450,12 @@
     "value": 1533
    },
    {
-    "name": "Icarem",
-    "value": 1527
+    "name": "andrew16a",
+    "value": 1528
    },
    {
-    "name": "andrew16a",
-    "value": 1526
+    "name": "Icarem",
+    "value": 1527
    },
    {
     "name": "fym",
@@ -649,7 +649,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 623
+    "value": 625
    },
    {
     "name": "tiff34",
@@ -717,7 +717,7 @@
    },
    {
     "name": "Mr.Dino",
-    "value": 250
+    "value": 251
    },
    {
     "name": "Monsieur-RF",
