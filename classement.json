@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T23:35:09+00:00",
+ "updated": "2026-12-06T23:39:08+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -283,7 +283,7 @@
    },
    {
     "name": "Proxymore",
-    "value": 1194
+    "value": 1198
    },
    {
     "name": "Shizuku",
@@ -391,7 +391,7 @@
    },
    {
     "name": "VA2S",
-    "value": 374
+    "value": 378
    },
    {
     "name": "Piingouin.",
@@ -420,16 +420,20 @@
   ],
   "week": [
    {
-    "name": "Enqueteur",
-    "value": 29
+    "name": "Proxymore",
+    "value": 33
    },
    {
-    "name": "Proxymore",
-    "value": 29
+    "name": "Enqueteur",
+    "value": 30
    },
    {
     "name": "andrew16a",
     "value": 21
+   },
+   {
+    "name": "VA2S",
+    "value": 12
    },
    {
     "name": "kouage32",
@@ -437,10 +441,6 @@
    },
    {
     "name": "tiff34",
-    "value": 8
-   },
-   {
-    "name": "VA2S",
     "value": 8
    },
    {
@@ -452,12 +452,12 @@
     "value": 5
    },
    {
-    "name": "OMGCoucOasis",
-    "value": 4
+    "name": "toutoune-09",
+    "value": 5
    },
    {
-    "name": "toutoune-09",
-    "value": 3
+    "name": "OMGCoucOasis",
+    "value": 4
    }
   ]
  }
