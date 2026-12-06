@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T23:59:08+00:00",
+ "updated": "2026-12-06T00:03:09+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -41,7 +41,7 @@
    },
    {
     "name": "Shizuku",
-    "value": 78
+    "value": 79
    },
    {
     "name": "Padre",
@@ -310,15 +310,15 @@
     "value": 17
    },
    {
+    "name": "Shizuku",
+    "value": 17
+   },
+   {
     "name": "Astreu",
     "value": 16
    },
    {
     "name": "habbo22t",
-    "value": 16
-   },
-   {
-    "name": "Shizuku",
     "value": 16
    },
    {
@@ -475,7 +475,7 @@
    },
    {
     "name": "Shizuku",
-    "value": 1117
+    "value": 1119
    },
    {
     "name": "Proxymore",
@@ -753,7 +753,7 @@
    },
    {
     "name": "Shizuku",
-    "value": 146
+    "value": 148
    },
    {
     "name": "LorenzoVisconti",
