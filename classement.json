@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T23:39:08+00:00",
+ "updated": "2026-12-06T23:43:08+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -283,7 +283,7 @@
    },
    {
     "name": "Proxymore",
-    "value": 1198
+    "value": 1200
    },
    {
     "name": "Shizuku",
@@ -391,7 +391,7 @@
    },
    {
     "name": "VA2S",
-    "value": 378
+    "value": 381
    },
    {
     "name": "Piingouin.",
@@ -421,7 +421,7 @@
   "week": [
    {
     "name": "Proxymore",
-    "value": 33
+    "value": 35
    },
    {
     "name": "Enqueteur",
@@ -433,7 +433,7 @@
    },
    {
     "name": "VA2S",
-    "value": 12
+    "value": 15
    },
    {
     "name": "kouage32",
