@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T17:39:09+00:00",
+ "updated": "2026-12-06T17:42:41+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -105,7 +105,7 @@
    },
    {
     "name": "Monsieur-RF",
-    "value": 41
+    "value": 43
    },
    {
     "name": "L.Chevalier30",
@@ -125,7 +125,7 @@
    },
    {
     "name": "MagicalArt",
-    "value": 31
+    "value": 33
    },
    {
     "name": "Richesse",
@@ -286,12 +286,12 @@
     "value": 23
    },
    {
-    "name": "Mi,hermano",
+    "name": "MagicalArt",
     "value": 23
    },
    {
-    "name": "MagicalArt",
-    "value": 21
+    "name": "Mi,hermano",
+    "value": 23
    },
    {
     "name": "_Rivens_",
@@ -346,6 +346,10 @@
     "value": 12
    },
    {
+    "name": "Monsieur-RF",
+    "value": 12
+   },
+   {
     "name": "toutoune-09",
     "value": 12
    },
@@ -359,10 +363,6 @@
    },
    {
     "name": "Gogoettiti",
-    "value": 10
-   },
-   {
-    "name": "Monsieur-RF",
     "value": 10
    },
    {
@@ -777,7 +777,7 @@
    },
    {
     "name": "elena6868",
-    "value": 87
+    "value": 89
    },
    {
     "name": "halos34",
