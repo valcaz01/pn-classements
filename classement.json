@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T23:43:08+00:00",
+ "updated": "2026-12-06T23:47:11+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -60,15 +60,15 @@
     "value": 71
    },
    {
+    "name": "Astreu",
+    "value": 68
+   },
+   {
     "name": "Kouukii",
     "value": 68
    },
    {
     "name": "apo4020",
-    "value": 67
-   },
-   {
-    "name": "Astreu",
     "value": 67
    },
    {
@@ -129,7 +129,7 @@
    },
    {
     "name": "Richesse",
-    "value": 31
+    "value": 32
    },
    {
     "name": ".:Krustiz:.",
@@ -206,7 +206,15 @@
   ],
   "week": [
    {
+    "name": "Astreu",
+    "value": 1
+   },
+   {
     "name": "Lewddon",
+    "value": 1
+   },
+   {
+    "name": "Richesse",
     "value": 1
    },
    {
@@ -259,7 +267,7 @@
    },
    {
     "name": "tiff34",
-    "value": 1541
+    "value": 1542
    },
    {
     "name": "Icarem",
@@ -283,7 +291,7 @@
    },
    {
     "name": "Proxymore",
-    "value": 1200
+    "value": 1202
    },
    {
     "name": "Shizuku",
@@ -386,11 +394,11 @@
     "value": 384
    },
    {
-    "name": "fixy94",
-    "value": 381
+    "name": "VA2S",
+    "value": 382
    },
    {
-    "name": "VA2S",
+    "name": "fixy94",
     "value": 381
    },
    {
@@ -421,7 +429,7 @@
   "week": [
    {
     "name": "Proxymore",
-    "value": 35
+    "value": 37
    },
    {
     "name": "Enqueteur",
@@ -433,7 +441,7 @@
    },
    {
     "name": "VA2S",
-    "value": 15
+    "value": 16
    },
    {
     "name": "kouage32",
@@ -441,7 +449,7 @@
    },
    {
     "name": "tiff34",
-    "value": 8
+    "value": 9
    },
    {
     "name": "Lewddon",
@@ -458,6 +466,10 @@
    {
     "name": "OMGCoucOasis",
     "value": 4
+   },
+   {
+    "name": "habbo8-907",
+    "value": 1
    }
   ]
  }
