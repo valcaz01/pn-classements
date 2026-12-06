@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T13:30:42+00:00",
+ "updated": "2026-12-06T13:34:39+00:00",
  "week_start": "2026-11-30",
  "xp": {
   "total": [
@@ -80,12 +80,12 @@
     "value": 60
    },
    {
-    "name": "Mi,hermano",
+    "name": "LorenzoVisconti",
     "value": 57
    },
    {
-    "name": "LorenzoVisconti",
-    "value": 55
+    "name": "Mi,hermano",
+    "value": 57
    },
    {
     "name": "fym",
@@ -254,6 +254,10 @@
     "value": 29
    },
    {
+    "name": "LorenzoVisconti",
+    "value": 29
+   },
+   {
     "name": "Zebra-",
     "value": 29
    },
@@ -263,10 +267,6 @@
    },
    {
     "name": "dadou07",
-    "value": 27
-   },
-   {
-    "name": "LorenzoVisconti",
     "value": 27
    },
    {
@@ -435,7 +435,7 @@
    },
    {
     "name": "dadou07",
-    "value": 1677
+    "value": 1681
    },
    {
     "name": "marinadrk",
@@ -645,7 +645,7 @@
    },
    {
     "name": "dadou07",
-    "value": 610
+    "value": 614
    },
    {
     "name": "tiff34",
