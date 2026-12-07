@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T21:35:42+00:00",
+ "updated": "2026-12-07T21:39:40+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -262,6 +262,10 @@
     "value": 4
    },
    {
+    "name": "Gogoettiti",
+    "value": 4
+   },
+   {
     "name": "habbo-160-3",
     "value": 4
    },
@@ -279,10 +283,6 @@
    },
    {
     "name": "Fleabag",
-    "value": 3
-   },
-   {
-    "name": "Gogoettiti",
     "value": 3
    },
    {
@@ -383,7 +383,7 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 3947
+    "value": 3949
    },
    {
     "name": "Pantheon_",
@@ -391,19 +391,19 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 2311
+    "value": 2315
    },
    {
     "name": "-Massimo-",
     "value": 1879
    },
    {
-    "name": "Mr.Dino",
-    "value": 1784
+    "name": "andrew16a",
+    "value": 1786
    },
    {
-    "name": "andrew16a",
-    "value": 1782
+    "name": "Mr.Dino",
+    "value": 1784
    },
    {
     "name": "dadou07",
@@ -471,7 +471,7 @@
    },
    {
     "name": "Lewddon",
-    "value": 971
+    "value": 975
    },
    {
     "name": "Lovepanda",
@@ -593,7 +593,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 196
+    "value": 200
    },
    {
     "name": "Systex",
@@ -616,12 +616,12 @@
     "value": 138
    },
    {
-    "name": "Pantheon_",
-    "value": 94
+    "name": "BiBiCHarBo",
+    "value": 96
    },
    {
-    "name": "BiBiCHarBo",
-    "value": 92
+    "name": "Pantheon_",
+    "value": 94
    },
    {
     "name": "xX_Reiina_Xx",
@@ -632,12 +632,12 @@
     "value": 83
    },
    {
-    "name": ".Libellule",
-    "value": 80
+    "name": "elena6868",
+    "value": 81
    },
    {
-    "name": "elena6868",
-    "value": 78
+    "name": ".Libellule",
+    "value": 80
    },
    {
     "name": "Liberty.City",
@@ -664,12 +664,12 @@
     "value": 31
    },
    {
-    "name": "Gogoettiti",
-    "value": 28
+    "name": "habbo-160-3",
+    "value": 29
    },
    {
-    "name": "habbo-160-3",
-    "value": 27
+    "name": "Gogoettiti",
+    "value": 28
    },
    {
     "name": "Shizuku",
@@ -677,7 +677,7 @@
    },
    {
     "name": "Lewddon",
-    "value": 19
+    "value": 23
    },
    {
     "name": "habbo8-907",
