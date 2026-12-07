@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T14:53:10+00:00",
+ "updated": "2026-12-07T14:57:08+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -331,7 +331,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 2953
+    "value": 2957
    },
    {
     "name": "BiBiCHarBo",
@@ -371,7 +371,7 @@
    },
    {
     "name": "apo4020",
-    "value": 1481
+    "value": 1485
    },
    {
     "name": "Proxymore",
@@ -402,12 +402,12 @@
     "value": 1076
    },
    {
-    "name": "Monsieur-RF",
-    "value": 1010
+    "name": ".Libellule",
+    "value": 1011
    },
    {
-    "name": ".Libellule",
-    "value": 1007
+    "name": "Monsieur-RF",
+    "value": 1010
    },
    {
     "name": "Lewddon",
@@ -510,11 +510,11 @@
     "value": 339
    },
    {
-    "name": "Fleabag",
-    "value": 333
+    "name": "gotica",
+    "value": 335
    },
    {
-    "name": "gotica",
+    "name": "Fleabag",
     "value": 333
    },
    {
@@ -529,7 +529,7 @@
    },
    {
     "name": "apo4020",
-    "value": 182
+    "value": 186
    },
    {
     "name": "Hectorr",
@@ -541,7 +541,7 @@
    },
    {
     "name": "Systex",
-    "value": 71
+    "value": 75
    },
    {
     "name": "BiBiCHarBo",
@@ -561,7 +561,7 @@
    },
    {
     "name": "Enqueteur",
-    "value": 44
+    "value": 48
    },
    {
     "name": "tiff34",
@@ -569,7 +569,7 @@
    },
    {
     "name": "Zebigboss13140",
-    "value": 35
+    "value": 39
    },
    {
     "name": "girly12",
@@ -584,11 +584,11 @@
     "value": 27
    },
    {
-    "name": "habbo8-907",
-    "value": 18
+    "name": "Pantheon_",
+    "value": 22
    },
    {
-    "name": "Pantheon_",
+    "name": "habbo8-907",
     "value": 18
    },
    {
@@ -602,6 +602,10 @@
    {
     "name": "thomas09249",
     "value": 12
+   },
+   {
+    "name": ".Libellule",
+    "value": 10
    },
    {
     "name": "kouage32",
@@ -624,10 +628,6 @@
     "value": 7
    },
    {
-    "name": ".Libellule",
-    "value": 6
-   },
-   {
     "name": "toutoune-09",
     "value": 5
    },
@@ -638,6 +638,10 @@
    {
     "name": "Thomaaas28",
     "value": 4
+   },
+   {
+    "name": "gotica",
+    "value": 2
    },
    {
     "name": "Kouukii",
