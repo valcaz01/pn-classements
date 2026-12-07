@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T18:47:41+00:00",
+ "updated": "2026-12-07T18:51:41+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -21,7 +21,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 113
+    "value": 115
    },
    {
     "name": "tiff34",
@@ -238,6 +238,10 @@
     "value": 4
    },
    {
+    "name": "BiBiCHarBo",
+    "value": 4
+   },
+   {
     "name": "habbo-160-3",
     "value": 4
    },
@@ -302,10 +306,6 @@
     "value": 2
    },
    {
-    "name": "BiBiCHarBo",
-    "value": 2
-   },
-   {
     "name": "girly12",
     "value": 2
    },
@@ -359,7 +359,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 2987
+    "value": 2991
    },
    {
     "name": "BiBiCHarBo",
@@ -419,19 +419,19 @@
    },
    {
     "name": "Hectorr",
-    "value": 1149
+    "value": 1153
    },
    {
     "name": "Shizuku",
     "value": 1144
    },
    {
-    "name": ".Libellule",
-    "value": 1081
+    "name": "habbo22t",
+    "value": 1084
    },
    {
-    "name": "habbo22t",
-    "value": 1080
+    "name": ".Libellule",
+    "value": 1081
    },
    {
     "name": "Monsieur-RF",
@@ -439,7 +439,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 996
+    "value": 1000
    },
    {
     "name": "Lewddon",
@@ -515,7 +515,7 @@
    },
    {
     "name": "VA2S",
-    "value": 428
+    "value": 432
    },
    {
     "name": "juju141nam",
@@ -557,7 +557,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 221
+    "value": 225
    },
    {
     "name": "apo4020",
@@ -581,7 +581,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 102
+    "value": 106
    },
    {
     "name": ".Libellule",
@@ -592,6 +592,10 @@
     "value": 77
    },
    {
+    "name": "VA2S",
+    "value": 66
+   },
+   {
     "name": "tiff34",
     "value": 65
    },
@@ -600,16 +604,12 @@
     "value": 62
    },
    {
-    "name": "VA2S",
-    "value": 62
-   },
-   {
     "name": "Liberty.City",
     "value": 60
    },
    {
     "name": "Pantheon_",
-    "value": 52
+    "value": 56
    },
    {
     "name": "thomas09249",
@@ -674,6 +674,10 @@
    {
     "name": "toutoune-09",
     "value": 5
+   },
+   {
+    "name": "habbo22t",
+    "value": 4
    },
    {
     "name": "OMGCoucOasis",
