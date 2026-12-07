@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T22:39:11+00:00",
+ "updated": "2026-12-07T22:43:11+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -600,12 +600,12 @@
     "value": 205
    },
    {
-    "name": "Systex",
-    "value": 194
+    "name": "Enqueteur",
+    "value": 195
    },
    {
-    "name": "Enqueteur",
-    "value": 191
+    "name": "Systex",
+    "value": 194
    },
    {
     "name": "VA2S",
@@ -685,7 +685,7 @@
    },
    {
     "name": "OMGCoucOasis",
-    "value": 21
+    "value": 23
    },
    {
     "name": "toutoune-09",
