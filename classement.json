@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T14:17:12+00:00",
+ "updated": "2026-12-07T14:21:09+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -29,7 +29,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 109
+    "value": 110
    },
    {
     "name": ".Libellule",
@@ -258,6 +258,10 @@
     "value": 2
    },
    {
+    "name": "Pantheon_",
+    "value": 2
+   },
+   {
     "name": "Systex",
     "value": 2
    },
@@ -286,10 +290,6 @@
     "value": 1
    },
    {
-    "name": "Pantheon_",
-    "value": 1
-   },
-   {
     "name": "Richesse",
     "value": 1
    },
@@ -315,7 +315,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 2935
+    "value": 2938
    },
    {
     "name": "BiBiCHarBo",
@@ -355,7 +355,7 @@
    },
    {
     "name": "apo4020",
-    "value": 1449
+    "value": 1453
    },
    {
     "name": "Proxymore",
@@ -513,7 +513,7 @@
    },
    {
     "name": "apo4020",
-    "value": 150
+    "value": 154
    },
    {
     "name": "Hectorr",
@@ -541,7 +541,7 @@
    },
    {
     "name": "Systex",
-    "value": 39
+    "value": 42
    },
    {
     "name": "tiff34",
@@ -600,6 +600,10 @@
     "value": 5
    },
    {
+    "name": "Zebigboss13140",
+    "value": 5
+   },
+   {
     "name": "OMGCoucOasis",
     "value": 4
    },
@@ -608,11 +612,11 @@
     "value": 4
    },
    {
-    "name": "Kouukii",
-    "value": 2
+    "name": "Pantheon_",
+    "value": 3
    },
    {
-    "name": "Zebigboss13140",
+    "name": "Kouukii",
     "value": 2
    }
   ]
