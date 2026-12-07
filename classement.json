@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T13:34:09+00:00",
+ "updated": "2026-12-07T13:38:09+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -347,7 +347,7 @@
    },
    {
     "name": "apo4020",
-    "value": 1431
+    "value": 1435
    },
    {
     "name": "Proxymore",
@@ -391,7 +391,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 937
+    "value": 940
    },
    {
     "name": "Lovepanda",
@@ -431,7 +431,7 @@
    },
    {
     "name": "Gogoettiti",
-    "value": 539
+    "value": 543
    },
    {
     "name": "leMr.IVAR",
@@ -454,12 +454,12 @@
     "value": 432
    },
    {
-    "name": "VA2S",
-    "value": 419
+    "name": "xX_Reiina_Xx",
+    "value": 420
    },
    {
-    "name": "xX_Reiina_Xx",
-    "value": 416
+    "name": "VA2S",
+    "value": 419
    },
    {
     "name": "juju141nam",
@@ -509,7 +509,7 @@
    },
    {
     "name": "apo4020",
-    "value": 132
+    "value": 136
    },
    {
     "name": "andrew16a",
@@ -529,7 +529,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 43
+    "value": 46
    },
    {
     "name": "tiff34",
@@ -549,15 +549,15 @@
    },
    {
     "name": "Systex",
-    "value": 21
+    "value": 23
+   },
+   {
+    "name": "Gogoettiti",
+    "value": 20
    },
    {
     "name": "habbo8-907",
     "value": 18
-   },
-   {
-    "name": "Gogoettiti",
-    "value": 16
    },
    {
     "name": "Mr.Dino",
@@ -580,6 +580,10 @@
     "value": 8
    },
    {
+    "name": "xX_Reiina_Xx",
+    "value": 8
+   },
+   {
     "name": "Richesse",
     "value": 7
    },
@@ -596,8 +600,8 @@
     "value": 4
    },
    {
-    "name": "xX_Reiina_Xx",
-    "value": 4
+    "name": "Zebigboss13140",
+    "value": 2
    },
    {
     "name": "Kouukii",
