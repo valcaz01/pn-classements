@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T10:20:10+00:00",
+ "updated": "2026-12-07T10:24:10+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -36,6 +36,10 @@
     "value": 97
    },
    {
+    "name": "Proxymore",
+    "value": 84
+   },
+   {
     "name": "andrew16a",
     "value": 83
    },
@@ -46,10 +50,6 @@
    {
     "name": "Shizuku",
     "value": 83
-   },
-   {
-    "name": "Proxymore",
-    "value": 82
    },
    {
     "name": "Padre",
@@ -109,7 +109,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 37
+    "value": 41
    },
    {
     "name": "Piingouin.",
@@ -145,7 +145,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 24
+    "value": 25
    },
    {
     "name": "Thomaaas28",
@@ -207,10 +207,18 @@
   "week": [
    {
     "name": "Proxymore",
-    "value": 8
+    "value": 10
+   },
+   {
+    "name": "L.Chevalier30",
+    "value": 5
    },
    {
     "name": "habbo-160-3",
+    "value": 4
+   },
+   {
+    "name": "Hectorr",
     "value": 4
    },
    {
@@ -219,10 +227,6 @@
    },
    {
     "name": "apo4020",
-    "value": 3
-   },
-   {
-    "name": "Hectorr",
     "value": 3
    },
    {
@@ -247,10 +251,6 @@
    },
    {
     "name": "charlie-XCX123",
-    "value": 1
-   },
-   {
-    "name": "L.Chevalier30",
     "value": 1
    },
    {
@@ -327,11 +327,11 @@
    },
    {
     "name": "Proxymore",
-    "value": 1401
+    "value": 1403
    },
    {
     "name": "apo4020",
-    "value": 1365
+    "value": 1369
    },
    {
     "name": "fym",
@@ -355,7 +355,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 1040
+    "value": 1041
    },
    {
     "name": "Monsieur-RF",
@@ -375,7 +375,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 894
+    "value": 895
    },
    {
     "name": "Kouukii",
@@ -481,15 +481,15 @@
   "week": [
    {
     "name": "Proxymore",
-    "value": 236
+    "value": 238
    },
    {
     "name": "Hectorr",
-    "value": 112
+    "value": 113
    },
    {
     "name": "apo4020",
-    "value": 66
+    "value": 70
    },
    {
     "name": "BiBiCHarBo",
@@ -558,6 +558,10 @@
    {
     "name": "Thomaaas28",
     "value": 4
+   },
+   {
+    "name": "L.Chevalier30",
+    "value": 1
    }
   ]
  }
