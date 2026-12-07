@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T19:19:39+00:00",
+ "updated": "2026-12-07T19:23:41+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -363,11 +363,11 @@
    },
    {
     "name": "Pantheon_",
-    "value": 3015
+    "value": 3019
    },
    {
     "name": "BiBiCHarBo",
-    "value": 2290
+    "value": 2294
    },
    {
     "name": "-Massimo-",
@@ -423,7 +423,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 1179
+    "value": 1182
    },
    {
     "name": "Shizuku",
@@ -439,7 +439,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 1025
+    "value": 1029
    },
    {
     "name": "Monsieur-RF",
@@ -511,7 +511,7 @@
    },
    {
     "name": "VA2S",
-    "value": 448
+    "value": 451
    },
    {
     "name": "thomas09249",
@@ -557,7 +557,7 @@
   "week": [
    {
     "name": "Hectorr",
-    "value": 251
+    "value": 254
    },
    {
     "name": "Proxymore",
@@ -581,7 +581,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 131
+    "value": 135
    },
    {
     "name": "Enqueteur",
@@ -589,14 +589,14 @@
    },
    {
     "name": "VA2S",
-    "value": 82
-   },
-   {
-    "name": ".Libellule",
-    "value": 80
+    "value": 85
    },
    {
     "name": "Pantheon_",
+    "value": 84
+   },
+   {
+    "name": ".Libellule",
     "value": 80
    },
    {
@@ -605,7 +605,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 71
+    "value": 75
    },
    {
     "name": "tiff34",
