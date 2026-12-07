@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T18:36:13+00:00",
+ "updated": "2026-12-07T18:40:09+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -13,7 +13,7 @@
    },
    {
     "name": "charlie-XCX123",
-    "value": 129
+    "value": 131
    },
    {
     "name": "Icarem",
@@ -254,6 +254,10 @@
     "value": 3
    },
    {
+    "name": "charlie-XCX123",
+    "value": 3
+   },
+   {
     "name": "Enqueteur",
     "value": 3
    },
@@ -324,10 +328,6 @@
    {
     "name": "VA2S",
     "value": 2
-   },
-   {
-    "name": "charlie-XCX123",
-    "value": 1
    },
    {
     "name": "landy23",
@@ -439,7 +439,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 988
+    "value": 990
    },
    {
     "name": "Lewddon",
@@ -515,7 +515,7 @@
    },
    {
     "name": "VA2S",
-    "value": 419
+    "value": 421
    },
    {
     "name": "juju141nam",
@@ -581,7 +581,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 94
+    "value": 96
    },
    {
     "name": ".Libellule",
@@ -605,7 +605,7 @@
    },
    {
     "name": "VA2S",
-    "value": 53
+    "value": 55
    },
    {
     "name": "thomas09249",
