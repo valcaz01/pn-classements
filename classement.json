@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T14:33:09+00:00",
+ "updated": "2026-12-07T14:37:10+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -37,7 +37,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 87
+    "value": 88
    },
    {
     "name": "halos34",
@@ -137,7 +137,7 @@
    },
    {
     "name": "gotica",
-    "value": 27
+    "value": 29
    },
    {
     "name": "Hectorr",
@@ -218,16 +218,16 @@
     "value": 6
    },
    {
+    "name": "andrew16a",
+    "value": 5
+   },
+   {
     "name": "apo4020",
     "value": 5
    },
    {
     "name": "L.Chevalier30",
     "value": 5
-   },
-   {
-    "name": "andrew16a",
-    "value": 4
    },
    {
     "name": "habbo-160-3",
@@ -254,6 +254,10 @@
     "value": 2
    },
    {
+    "name": "gotica",
+    "value": 2
+   },
+   {
     "name": "Liberty.City",
     "value": 2
    },
@@ -275,6 +279,10 @@
    },
    {
     "name": "charlie-XCX123",
+    "value": 1
+   },
+   {
+    "name": "Enqueteur",
     "value": 1
    },
    {
@@ -359,7 +367,7 @@
    },
    {
     "name": "apo4020",
-    "value": 1463
+    "value": 1466
    },
    {
     "name": "Proxymore",
@@ -474,12 +482,12 @@
     "value": 419
    },
    {
-    "name": "juju141nam",
-    "value": 389
+    "name": "thomas09249",
+    "value": 391
    },
    {
-    "name": "thomas09249",
-    "value": 388
+    "name": "juju141nam",
+    "value": 389
    },
    {
     "name": "fixy94",
@@ -517,7 +525,7 @@
    },
    {
     "name": "apo4020",
-    "value": 164
+    "value": 167
    },
    {
     "name": "Hectorr",
@@ -541,7 +549,7 @@
    },
    {
     "name": "Systex",
-    "value": 53
+    "value": 57
    },
    {
     "name": "VA2S",
@@ -568,12 +576,12 @@
     "value": 27
    },
    {
-    "name": "habbo8-907",
-    "value": 18
+    "name": "Zebigboss13140",
+    "value": 21
    },
    {
-    "name": "Zebigboss13140",
-    "value": 17
+    "name": "habbo8-907",
+    "value": 18
    },
    {
     "name": "Mr.Dino",
@@ -604,6 +612,10 @@
     "value": 7
    },
    {
+    "name": "thomas09249",
+    "value": 7
+   },
+   {
     "name": "Pantheon_",
     "value": 5
    },
@@ -617,10 +629,6 @@
    },
    {
     "name": "Thomaaas28",
-    "value": 4
-   },
-   {
-    "name": "thomas09249",
     "value": 4
    },
    {
