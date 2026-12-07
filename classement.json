@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T00:23:10+00:00",
+ "updated": "2026-12-07T00:27:09+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -279,7 +279,7 @@
    },
    {
     "name": "girly12",
-    "value": 1600
+    "value": 1604
    },
    {
     "name": "tiff34",
@@ -456,16 +456,16 @@
     "value": 21
    },
    {
+    "name": "girly12",
+    "value": 19
+   },
+   {
     "name": "habbo8-907",
     "value": 18
    },
    {
     "name": "VA2S",
     "value": 16
-   },
-   {
-    "name": "girly12",
-    "value": 15
    },
    {
     "name": "Lewddon",
@@ -500,12 +500,12 @@
     "value": 5
    },
    {
-    "name": "OMGCoucOasis",
+    "name": "Liberty.City",
     "value": 4
    },
    {
-    "name": "Liberty.City",
-    "value": 1
+    "name": "OMGCoucOasis",
+    "value": 4
    }
   ]
  }
