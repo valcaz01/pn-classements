@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T17:16:40+00:00",
+ "updated": "2026-12-07T17:20:11+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -45,7 +45,7 @@
    },
    {
     "name": "Shizuku",
-    "value": 85
+    "value": 86
    },
    {
     "name": "Proxymore",
@@ -112,15 +112,15 @@
     "value": 41
    },
    {
+    "name": "Zebra-",
+    "value": 38
+   },
+   {
     "name": "Piingouin.",
     "value": 36
    },
    {
     "name": "---Jayden---",
-    "value": 35
-   },
-   {
-    "name": "Zebra-",
     "value": 35
    },
    {
@@ -234,7 +234,15 @@
     "value": 4
    },
    {
+    "name": "Shizuku",
+    "value": 4
+   },
+   {
     "name": "tiff34",
+    "value": 4
+   },
+   {
+    "name": "Zebra-",
     "value": 4
    },
    {
@@ -263,10 +271,6 @@
    },
    {
     "name": "Kouukii",
-    "value": 3
-   },
-   {
-    "name": "Shizuku",
     "value": 3
    },
    {
@@ -326,7 +330,7 @@
     "value": 1
    },
    {
-    "name": "Zebra-",
+    "name": "xX_Reiina_Xx",
     "value": 1
    }
   ]
@@ -363,7 +367,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 1711
+    "value": 1714
    },
    {
     "name": "marinadrk",
@@ -415,7 +419,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 1076
+    "value": 1079
    },
    {
     "name": "Monsieur-RF",
@@ -427,7 +431,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 952
+    "value": 953
    },
    {
     "name": "Lovepanda",
@@ -439,7 +443,7 @@
    },
    {
     "name": "Zebra-",
-    "value": 760
+    "value": 761
    },
    {
     "name": "MagicalArt",
@@ -549,19 +553,19 @@
    },
    {
     "name": "Hectorr",
-    "value": 148
+    "value": 151
    },
    {
     "name": "andrew16a",
-    "value": 125
+    "value": 128
+   },
+   {
+    "name": "Zebigboss13140",
+    "value": 117
    },
    {
     "name": "Enqueteur",
     "value": 115
-   },
-   {
-    "name": "Zebigboss13140",
-    "value": 114
    },
    {
     "name": ".Libellule",
@@ -576,12 +580,12 @@
     "value": 60
    },
    {
-    "name": "xX_Reiina_Xx",
+    "name": "L.Chevalier30",
     "value": 59
    },
    {
-    "name": "L.Chevalier30",
-    "value": 58
+    "name": "xX_Reiina_Xx",
+    "value": 59
    },
    {
     "name": "VA2S",
@@ -666,6 +670,10 @@
    {
     "name": "Kouukii",
     "value": 2
+   },
+   {
+    "name": "Zebra-",
+    "value": 1
    }
   ]
  }
