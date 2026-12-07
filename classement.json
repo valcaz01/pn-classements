@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T19:07:41+00:00",
+ "updated": "2026-12-07T19:11:41+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -104,12 +104,12 @@
     "value": 51
    },
    {
-    "name": "Monsieur-RF",
+    "name": "L.Chevalier30",
     "value": 46
    },
    {
-    "name": "L.Chevalier30",
-    "value": 45
+    "name": "Monsieur-RF",
+    "value": 46
    },
    {
     "name": "Zebra-",
@@ -206,15 +206,15 @@
   ],
   "week": [
    {
+    "name": "L.Chevalier30",
+    "value": 10
+   },
+   {
     "name": "Proxymore",
     "value": 10
    },
    {
     "name": "Hectorr",
-    "value": 9
-   },
-   {
-    "name": "L.Chevalier30",
     "value": 9
    },
    {
@@ -363,7 +363,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 3003
+    "value": 3007
    },
    {
     "name": "BiBiCHarBo",
@@ -423,7 +423,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 1167
+    "value": 1171
    },
    {
     "name": "Shizuku",
@@ -431,7 +431,7 @@
    },
    {
     "name": "habbo22t",
-    "value": 1100
+    "value": 1098
    },
    {
     "name": ".Libellule",
@@ -439,7 +439,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 1014
+    "value": 1017
    },
    {
     "name": "Monsieur-RF",
@@ -556,12 +556,12 @@
   ],
   "week": [
    {
-    "name": "Proxymore",
-    "value": 240
+    "name": "Hectorr",
+    "value": 243
    },
    {
-    "name": "Hectorr",
-    "value": 239
+    "name": "Proxymore",
+    "value": 240
    },
    {
     "name": "apo4020",
@@ -581,7 +581,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 120
+    "value": 123
    },
    {
     "name": "Enqueteur",
@@ -600,12 +600,12 @@
     "value": 78
    },
    {
-    "name": "BiBiCHarBo",
-    "value": 71
+    "name": "Pantheon_",
+    "value": 72
    },
    {
-    "name": "Pantheon_",
-    "value": 68
+    "name": "BiBiCHarBo",
+    "value": 71
    },
    {
     "name": "tiff34",
