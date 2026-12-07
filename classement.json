@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T13:22:09+00:00",
+ "updated": "2026-12-07T13:26:07+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -347,7 +347,7 @@
    },
    {
     "name": "apo4020",
-    "value": 1423
+    "value": 1425
    },
    {
     "name": "Proxymore",
@@ -391,7 +391,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 934
+    "value": 937
    },
    {
     "name": "Lovepanda",
@@ -431,7 +431,7 @@
    },
    {
     "name": "Gogoettiti",
-    "value": 527
+    "value": 531
    },
    {
     "name": "leMr.IVAR",
@@ -509,7 +509,7 @@
    },
    {
     "name": "apo4020",
-    "value": 124
+    "value": 126
    },
    {
     "name": "andrew16a",
@@ -529,7 +529,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 40
+    "value": 43
    },
    {
     "name": "tiff34",
@@ -560,11 +560,11 @@
     "value": 15
    },
    {
-    "name": "kouage32",
-    "value": 10
+    "name": "Systex",
+    "value": 14
    },
    {
-    "name": "Systex",
+    "name": "kouage32",
     "value": 10
    },
    {
@@ -576,16 +576,16 @@
     "value": 8
    },
    {
+    "name": "Gogoettiti",
+    "value": 8
+   },
+   {
     "name": "Richesse",
     "value": 7
    },
    {
     "name": "toutoune-09",
     "value": 5
-   },
-   {
-    "name": "Gogoettiti",
-    "value": 4
    },
    {
     "name": "OMGCoucOasis",
