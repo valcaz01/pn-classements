@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T21:23:10+00:00",
+ "updated": "2026-12-07T21:27:10+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -391,7 +391,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 2298
+    "value": 2302
    },
    {
     "name": "-Massimo-",
@@ -403,7 +403,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 1770
+    "value": 1774
    },
    {
     "name": "dadou07",
@@ -597,11 +597,11 @@
    },
    {
     "name": "andrew16a",
-    "value": 184
+    "value": 188
    },
    {
     "name": "Enqueteur",
-    "value": 172
+    "value": 176
    },
    {
     "name": "Zebigboss13140",
@@ -624,6 +624,10 @@
     "value": 87
    },
    {
+    "name": "BiBiCHarBo",
+    "value": 83
+   },
+   {
     "name": "tiff34",
     "value": 83
    },
@@ -632,12 +636,8 @@
     "value": 80
    },
    {
-    "name": "BiBiCHarBo",
-    "value": 79
-   },
-   {
     "name": "elena6868",
-    "value": 67
+    "value": 69
    },
    {
     "name": "Liberty.City",
