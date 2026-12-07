@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T14:29:08+00:00",
+ "updated": "2026-12-07T14:33:09+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -184,6 +184,10 @@
     "value": 20
    },
    {
+    "name": "thomas09249",
+    "value": 20
+   },
+   {
     "name": "_Rivens_",
     "value": 19
    },
@@ -193,10 +197,6 @@
    },
    {
     "name": "irysse",
-    "value": 19
-   },
-   {
-    "name": "thomas09249",
     "value": 19
    },
    {
@@ -300,6 +300,10 @@
    {
     "name": "Thomaaas28",
     "value": 1
+   },
+   {
+    "name": "thomas09249",
+    "value": 1
    }
   ]
  },
@@ -355,7 +359,7 @@
    },
    {
     "name": "apo4020",
-    "value": 1461
+    "value": 1463
    },
    {
     "name": "Proxymore",
@@ -475,7 +479,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 384
+    "value": 388
    },
    {
     "name": "fixy94",
@@ -513,7 +517,7 @@
    },
    {
     "name": "apo4020",
-    "value": 162
+    "value": 164
    },
    {
     "name": "Hectorr",
@@ -536,12 +540,12 @@
     "value": 58
    },
    {
-    "name": "VA2S",
+    "name": "Systex",
     "value": 53
    },
    {
-    "name": "Systex",
-    "value": 49
+    "name": "VA2S",
+    "value": 53
    },
    {
     "name": "tiff34",
@@ -568,16 +572,16 @@
     "value": 18
    },
    {
+    "name": "Zebigboss13140",
+    "value": 17
+   },
+   {
     "name": "Mr.Dino",
     "value": 16
    },
    {
     "name": "Lewddon",
     "value": 15
-   },
-   {
-    "name": "Zebigboss13140",
-    "value": 13
    },
    {
     "name": "kouage32",
@@ -613,6 +617,10 @@
    },
    {
     "name": "Thomaaas28",
+    "value": 4
+   },
+   {
+    "name": "thomas09249",
     "value": 4
    },
    {
