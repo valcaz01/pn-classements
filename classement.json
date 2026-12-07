@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T02:05:40+00:00",
+ "updated": "2026-12-07T02:09:39+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -271,7 +271,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 2219
+    "value": 2222
    },
    {
     "name": "-Massimo-",
@@ -526,6 +526,10 @@
    {
     "name": "OMGCoucOasis",
     "value": 4
+   },
+   {
+    "name": "BiBiCHarBo",
+    "value": 3
    }
   ]
  }
