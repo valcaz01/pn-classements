@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T12:42:11+00:00",
+ "updated": "2026-12-07T12:46:10+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -351,7 +351,7 @@
    },
    {
     "name": "apo4020",
-    "value": 1393
+    "value": 1397
    },
    {
     "name": "fym",
@@ -395,7 +395,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 895
+    "value": 899
    },
    {
     "name": "Kouukii",
@@ -509,7 +509,7 @@
    },
    {
     "name": "apo4020",
-    "value": 94
+    "value": 98
    },
    {
     "name": "andrew16a",
@@ -572,6 +572,10 @@
     "value": 7
    },
    {
+    "name": "L.Chevalier30",
+    "value": 5
+   },
+   {
     "name": "toutoune-09",
     "value": 5
    },
@@ -585,10 +589,6 @@
    },
    {
     "name": "Kouukii",
-    "value": 1
-   },
-   {
-    "name": "L.Chevalier30",
     "value": 1
    }
   ]
