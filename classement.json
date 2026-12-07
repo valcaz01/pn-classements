@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T17:44:10+00:00",
+ "updated": "2026-12-07T17:48:11+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -88,11 +88,11 @@
     "value": 60
    },
    {
-    "name": "flo578",
-    "value": 53
+    "name": "habbo22t",
+    "value": 54
    },
    {
-    "name": "habbo22t",
+    "name": "flo578",
     "value": 53
    },
    {
@@ -314,6 +314,10 @@
     "value": 1
    },
    {
+    "name": "habbo22t",
+    "value": 1
+   },
+   {
     "name": "landy23",
     "value": 1
    },
@@ -379,7 +383,7 @@
    },
    {
     "name": "tiff34",
-    "value": 1591
+    "value": 1595
    },
    {
     "name": "Icarem",
@@ -411,7 +415,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 1096
+    "value": 1098
    },
    {
     "name": ".Libellule",
@@ -427,7 +431,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 974
+    "value": 975
    },
    {
     "name": "Lewddon",
@@ -553,26 +557,26 @@
    },
    {
     "name": "Hectorr",
-    "value": 168
+    "value": 170
+   },
+   {
+    "name": "Zebigboss13140",
+    "value": 138
    },
    {
     "name": "andrew16a",
     "value": 135
    },
    {
-    "name": "Zebigboss13140",
-    "value": 134
-   },
-   {
     "name": "Enqueteur",
     "value": 115
    },
    {
-    "name": ".Libellule",
-    "value": 80
+    "name": "L.Chevalier30",
+    "value": 81
    },
    {
-    "name": "L.Chevalier30",
+    "name": ".Libellule",
     "value": 80
    },
    {
@@ -584,12 +588,12 @@
     "value": 62
    },
    {
-    "name": "Liberty.City",
-    "value": 60
+    "name": "tiff34",
+    "value": 62
    },
    {
-    "name": "tiff34",
-    "value": 58
+    "name": "Liberty.City",
+    "value": 60
    },
    {
     "name": "VA2S",
