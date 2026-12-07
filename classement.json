@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T20:31:11+00:00",
+ "updated": "2026-12-07T20:35:12+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -93,7 +93,7 @@
    },
    {
     "name": "flo578",
-    "value": 53
+    "value": 54
    },
    {
     "name": "fym",
@@ -342,6 +342,10 @@
     "value": 1
    },
    {
+    "name": "flo578",
+    "value": 1
+   },
+   {
     "name": "fym",
     "value": 1
    },
@@ -391,7 +395,7 @@
    },
    {
     "name": "Mr.Dino",
-    "value": 1772
+    "value": 1776
    },
    {
     "name": "dadou07",
@@ -399,7 +403,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 1721
+    "value": 1724
    },
    {
     "name": "marinadrk",
@@ -411,7 +415,7 @@
    },
    {
     "name": "tiff34",
-    "value": 1604
+    "value": 1608
    },
    {
     "name": "Icarem",
@@ -447,7 +451,7 @@
    },
    {
     "name": "habbo22t",
-    "value": 1108
+    "value": 1112
    },
    {
     "name": ".Libellule",
@@ -597,15 +601,15 @@
    },
    {
     "name": "andrew16a",
-    "value": 135
+    "value": 138
+   },
+   {
+    "name": "Enqueteur",
+    "value": 130
    },
    {
     "name": "VA2S",
     "value": 128
-   },
-   {
-    "name": "Enqueteur",
-    "value": 126
    },
    {
     "name": "Pantheon_",
@@ -625,7 +629,7 @@
    },
    {
     "name": "tiff34",
-    "value": 71
+    "value": 75
    },
    {
     "name": "Liberty.City",
@@ -636,16 +640,16 @@
     "value": 51
    },
    {
+    "name": "habbo22t",
+    "value": 34
+   },
+   {
     "name": "girly12",
     "value": 33
    },
    {
     "name": "L-Hood",
     "value": 31
-   },
-   {
-    "name": "habbo22t",
-    "value": 30
    },
    {
     "name": "Gogoettiti",
@@ -656,20 +660,20 @@
     "value": 27
    },
    {
+    "name": "Mr.Dino",
+    "value": 26
+   },
+   {
     "name": "Shizuku",
     "value": 25
    },
    {
-    "name": "Mr.Dino",
-    "value": 22
+    "name": "elena6868",
+    "value": 20
    },
    {
     "name": "habbo8-907",
     "value": 18
-   },
-   {
-    "name": "elena6868",
-    "value": 17
    },
    {
     "name": "charlie-XCX123",
