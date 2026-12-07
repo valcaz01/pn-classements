@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T17:20:11+00:00",
+ "updated": "2026-12-07T17:24:11+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -367,7 +367,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 1714
+    "value": 1718
    },
    {
     "name": "marinadrk",
@@ -379,7 +379,7 @@
    },
    {
     "name": "tiff34",
-    "value": 1572
+    "value": 1573
    },
    {
     "name": "Icarem",
@@ -414,12 +414,12 @@
     "value": 1081
    },
    {
-    "name": "habbo22t",
-    "value": 1080
+    "name": "Hectorr",
+    "value": 1081
    },
    {
-    "name": "Hectorr",
-    "value": 1079
+    "name": "habbo22t",
+    "value": 1080
    },
    {
     "name": "Monsieur-RF",
@@ -431,7 +431,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 953
+    "value": 956
    },
    {
     "name": "Lovepanda",
@@ -443,7 +443,7 @@
    },
    {
     "name": "Zebra-",
-    "value": 761
+    "value": 763
    },
    {
     "name": "MagicalArt",
@@ -483,7 +483,7 @@
    },
    {
     "name": "xX_Reiina_Xx",
-    "value": 471
+    "value": 475
    },
    {
     "name": "---Jayden---",
@@ -549,19 +549,19 @@
    },
    {
     "name": "Systex",
-    "value": 193
+    "value": 194
    },
    {
     "name": "Hectorr",
-    "value": 151
+    "value": 153
    },
    {
     "name": "andrew16a",
-    "value": 128
+    "value": 132
    },
    {
     "name": "Zebigboss13140",
-    "value": 117
+    "value": 121
    },
    {
     "name": "Enqueteur",
@@ -572,20 +572,20 @@
     "value": 80
    },
    {
+    "name": "xX_Reiina_Xx",
+    "value": 63
+   },
+   {
     "name": "BiBiCHarBo",
+    "value": 62
+   },
+   {
+    "name": "L.Chevalier30",
     "value": 62
    },
    {
     "name": "Liberty.City",
     "value": 60
-   },
-   {
-    "name": "L.Chevalier30",
-    "value": 59
-   },
-   {
-    "name": "xX_Reiina_Xx",
-    "value": 59
    },
    {
     "name": "VA2S",
@@ -601,7 +601,7 @@
    },
    {
     "name": "tiff34",
-    "value": 39
+    "value": 40
    },
    {
     "name": "girly12",
@@ -668,12 +668,12 @@
     "value": 4
    },
    {
-    "name": "Kouukii",
-    "value": 2
+    "name": "Zebra-",
+    "value": 3
    },
    {
-    "name": "Zebra-",
-    "value": 1
+    "name": "Kouukii",
+    "value": 2
    }
   ]
  }
