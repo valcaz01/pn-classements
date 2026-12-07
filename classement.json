@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T22:11:13+00:00",
+ "updated": "2026-12-07T22:15:11+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -523,7 +523,7 @@
    },
    {
     "name": "VA2S",
-    "value": 508
+    "value": 512
    },
    {
     "name": "xX_Reiina_Xx",
@@ -608,16 +608,16 @@
     "value": 177
    },
    {
+    "name": "VA2S",
+    "value": 146
+   },
+   {
     "name": "Zebigboss13140",
     "value": 146
    },
    {
     "name": "L.Chevalier30",
     "value": 144
-   },
-   {
-    "name": "VA2S",
-    "value": 142
    },
    {
     "name": "BiBiCHarBo",
@@ -641,7 +641,7 @@
    },
    {
     "name": "Liberty.City",
-    "value": 83
+    "value": 84
    },
    {
     "name": ".Libellule",
