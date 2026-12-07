@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T16:00:38+00:00",
+ "updated": "2026-12-07T16:04:39+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -391,7 +391,7 @@
    },
    {
     "name": "Shizuku",
-    "value": 1143
+    "value": 1144
    },
    {
     "name": "habbo22t",
@@ -403,7 +403,7 @@
    },
    {
     "name": ".Libellule",
-    "value": 1061
+    "value": 1064
    },
    {
     "name": "Monsieur-RF",
@@ -487,7 +487,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 401
+    "value": 404
    },
    {
     "name": "juju141nam",
@@ -541,7 +541,7 @@
    },
    {
     "name": "Zebigboss13140",
-    "value": 99
+    "value": 97
    },
    {
     "name": "andrew16a",
@@ -549,15 +549,15 @@
    },
    {
     "name": "Enqueteur",
-    "value": 72
+    "value": 74
+   },
+   {
+    "name": ".Libellule",
+    "value": 63
    },
    {
     "name": "BiBiCHarBo",
     "value": 62
-   },
-   {
-    "name": ".Libellule",
-    "value": 60
    },
    {
     "name": "Liberty.City",
@@ -593,15 +593,15 @@
    },
    {
     "name": "Shizuku",
-    "value": 24
+    "value": 25
+   },
+   {
+    "name": "thomas09249",
+    "value": 20
    },
    {
     "name": "habbo8-907",
     "value": 18
-   },
-   {
-    "name": "thomas09249",
-    "value": 17
    },
    {
     "name": "Mr.Dino",
