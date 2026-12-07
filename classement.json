@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T23:35:11+00:00",
+ "updated": "2026-12-07T23:38:39+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -391,7 +391,7 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 3963
+    "value": 3966
    },
    {
     "name": "Pantheon_",
@@ -439,7 +439,7 @@
    },
    {
     "name": "Proxymore",
-    "value": 1426
+    "value": 1429
    },
    {
     "name": "fym",
@@ -519,7 +519,7 @@
    },
    {
     "name": "VA2S",
-    "value": 555
+    "value": 559
    },
    {
     "name": "Gogoettiti",
@@ -593,7 +593,7 @@
    },
    {
     "name": "Proxymore",
-    "value": 261
+    "value": 264
    },
    {
     "name": "andrew16a",
@@ -613,7 +613,7 @@
    },
    {
     "name": "VA2S",
-    "value": 189
+    "value": 193
    },
    {
     "name": "Zebigboss13140",
@@ -660,12 +660,12 @@
     "value": 57
    },
    {
-    "name": "Lewddon",
-    "value": 44
+    "name": "habbo-160-3",
+    "value": 46
    },
    {
-    "name": "habbo-160-3",
-    "value": 43
+    "name": "Lewddon",
+    "value": 44
    },
    {
     "name": "Mr.Dino",
@@ -748,6 +748,10 @@
     "value": 5
    },
    {
+    "name": "DjMoussToff",
+    "value": 4
+   },
+   {
     "name": "Monsieur-RF",
     "value": 4
    },
@@ -762,10 +766,6 @@
    {
     "name": "Zebra-",
     "value": 3
-   },
-   {
-    "name": "DjMoussToff",
-    "value": 2
    },
    {
     "name": "CovidJr",
