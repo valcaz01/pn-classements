@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T14:41:09+00:00",
+ "updated": "2026-12-07T14:45:09+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -33,7 +33,7 @@
    },
    {
     "name": ".Libellule",
-    "value": 97
+    "value": 98
    },
    {
     "name": "andrew16a",
@@ -278,6 +278,10 @@
     "value": 2
    },
    {
+    "name": ".Libellule",
+    "value": 1
+   },
+   {
     "name": "Astreu",
     "value": 1
    },
@@ -327,7 +331,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 2942
+    "value": 2945
    },
    {
     "name": "BiBiCHarBo",
@@ -347,7 +351,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 1675
+    "value": 1678
    },
    {
     "name": "marinadrk",
@@ -367,7 +371,7 @@
    },
    {
     "name": "apo4020",
-    "value": 1470
+    "value": 1474
    },
    {
     "name": "Proxymore",
@@ -483,7 +487,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 394
+    "value": 396
    },
    {
     "name": "juju141nam",
@@ -525,7 +529,7 @@
    },
    {
     "name": "apo4020",
-    "value": 171
+    "value": 175
    },
    {
     "name": "Hectorr",
@@ -533,15 +537,15 @@
    },
    {
     "name": "andrew16a",
-    "value": 89
+    "value": 92
+   },
+   {
+    "name": "Systex",
+    "value": 64
    },
    {
     "name": "BiBiCHarBo",
     "value": 62
-   },
-   {
-    "name": "Systex",
-    "value": 61
    },
    {
     "name": "Liberty.City",
@@ -560,12 +564,12 @@
     "value": 39
    },
    {
-    "name": "girly12",
-    "value": 33
+    "name": "Enqueteur",
+    "value": 36
    },
    {
-    "name": "Enqueteur",
-    "value": 32
+    "name": "girly12",
+    "value": 33
    },
    {
     "name": "Gogoettiti",
@@ -577,7 +581,7 @@
    },
    {
     "name": "Zebigboss13140",
-    "value": 25
+    "value": 27
    },
    {
     "name": "habbo8-907",
@@ -592,11 +596,15 @@
     "value": 15
    },
    {
+    "name": "thomas09249",
+    "value": 12
+   },
+   {
     "name": "kouage32",
     "value": 10
    },
    {
-    "name": "thomas09249",
+    "name": "Pantheon_",
     "value": 10
    },
    {
@@ -610,10 +618,6 @@
    {
     "name": "-Massimo-",
     "value": 8
-   },
-   {
-    "name": "Pantheon_",
-    "value": 7
    },
    {
     "name": "Richesse",
