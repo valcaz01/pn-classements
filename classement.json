@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T00:07:08+00:00",
+ "updated": "2026-12-07T00:11:09+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -251,7 +251,7 @@
    },
    {
     "name": "-Massimo-",
-    "value": 1875
+    "value": 1879
    },
    {
     "name": "Mr.Dino",
@@ -271,7 +271,7 @@
    },
    {
     "name": "girly12",
-    "value": 1588
+    "value": 1592
    },
    {
     "name": "tiff34",
@@ -359,7 +359,7 @@
    },
    {
     "name": "Richesse",
-    "value": 673
+    "value": 676
    },
    {
     "name": "flo578",
@@ -472,6 +472,18 @@
     "value": 9
    },
    {
+    "name": "-Massimo-",
+    "value": 8
+   },
+   {
+    "name": "girly12",
+    "value": 7
+   },
+   {
+    "name": "Richesse",
+    "value": 7
+   },
+   {
     "name": "Hectorr",
     "value": 5
    },
@@ -480,20 +492,8 @@
     "value": 5
    },
    {
-    "name": "-Massimo-",
-    "value": 4
-   },
-   {
     "name": "OMGCoucOasis",
     "value": 4
-   },
-   {
-    "name": "Richesse",
-    "value": 4
-   },
-   {
-    "name": "girly12",
-    "value": 3
    }
   ]
  }
