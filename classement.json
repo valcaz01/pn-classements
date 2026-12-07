@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T11:12:09+00:00",
+ "updated": "2026-12-07T11:16:09+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -307,7 +307,7 @@
    },
    {
     "name": "Mr.Dino",
-    "value": 1758
+    "value": 1762
    },
    {
     "name": "dadou07",
@@ -319,7 +319,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 1623
+    "value": 1625
    },
    {
     "name": "girly12",
@@ -512,12 +512,12 @@
     "value": 47
    },
    {
-    "name": "tiff34",
+    "name": "andrew16a",
     "value": 39
    },
    {
-    "name": "andrew16a",
-    "value": 37
+    "name": "tiff34",
+    "value": 39
    },
    {
     "name": "girly12",
@@ -540,6 +540,10 @@
     "value": 15
    },
    {
+    "name": "Mr.Dino",
+    "value": 12
+   },
+   {
     "name": "kouage32",
     "value": 10
    },
@@ -549,10 +553,6 @@
    },
    {
     "name": "-Massimo-",
-    "value": 8
-   },
-   {
-    "name": "Mr.Dino",
     "value": 8
    },
    {
