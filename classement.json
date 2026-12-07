@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T22:35:12+00:00",
+ "updated": "2026-12-07T22:39:11+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -605,7 +605,7 @@
    },
    {
     "name": "Enqueteur",
-    "value": 187
+    "value": 191
    },
    {
     "name": "VA2S",
@@ -684,6 +684,10 @@
     "value": 25
    },
    {
+    "name": "OMGCoucOasis",
+    "value": 21
+   },
+   {
     "name": "toutoune-09",
     "value": 21
    },
@@ -694,10 +698,6 @@
    {
     "name": "kouage32",
     "value": 18
-   },
-   {
-    "name": "OMGCoucOasis",
-    "value": 17
    },
    {
     "name": "Richesse",
