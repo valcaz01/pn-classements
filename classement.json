@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T15:52:39+00:00",
+ "updated": "2026-12-07T15:56:38+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -57,7 +57,7 @@
    },
    {
     "name": "apo4020",
-    "value": 73
+    "value": 74
    },
    {
     "name": "Kouukii",
@@ -180,11 +180,11 @@
     "value": 21
    },
    {
-    "name": ".Dylan.",
-    "value": 20
+    "name": "thomas09249",
+    "value": 21
    },
    {
-    "name": "thomas09249",
+    "name": ".Dylan.",
     "value": 20
    },
    {
@@ -210,12 +210,12 @@
     "value": 10
    },
    {
-    "name": "Hectorr",
+    "name": "apo4020",
     "value": 7
    },
    {
-    "name": "apo4020",
-    "value": 6
+    "name": "Hectorr",
+    "value": 7
    },
    {
     "name": "LorenzoVisconti",
@@ -282,6 +282,10 @@
     "value": 2
    },
    {
+    "name": "thomas09249",
+    "value": 2
+   },
+   {
     "name": "VA2S",
     "value": 2
    },
@@ -311,10 +315,6 @@
    },
    {
     "name": "Thomaaas28",
-    "value": 1
-   },
-   {
-    "name": "thomas09249",
     "value": 1
    }
   ]
@@ -403,7 +403,7 @@
    },
    {
     "name": ".Libellule",
-    "value": 1055
+    "value": 1059
    },
    {
     "name": "Monsieur-RF",
@@ -487,7 +487,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 396
+    "value": 398
    },
    {
     "name": "juju141nam",
@@ -537,19 +537,19 @@
    },
    {
     "name": "Systex",
-    "value": 126
+    "value": 130
+   },
+   {
+    "name": "Zebigboss13140",
+    "value": 95
    },
    {
     "name": "andrew16a",
     "value": 92
    },
    {
-    "name": "Zebigboss13140",
-    "value": 91
-   },
-   {
     "name": "Enqueteur",
-    "value": 65
+    "value": 69
    },
    {
     "name": "BiBiCHarBo",
@@ -560,12 +560,12 @@
     "value": 60
    },
    {
-    "name": "L.Chevalier30",
+    "name": ".Libellule",
     "value": 58
    },
    {
-    "name": ".Libellule",
-    "value": 54
+    "name": "L.Chevalier30",
+    "value": 58
    },
    {
     "name": "VA2S",
@@ -609,7 +609,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 12
+    "value": 14
    },
    {
     "name": "kouage32",
