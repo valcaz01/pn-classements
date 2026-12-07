@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T00:15:09+00:00",
+ "updated": "2026-12-07T00:19:11+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -53,7 +53,7 @@
    },
    {
     "name": "Proxymore",
-    "value": 74
+    "value": 76
    },
    {
     "name": "Lovepanda",
@@ -210,6 +210,14 @@
     "value": 2
    },
    {
+    "name": "Liberty.City",
+    "value": 2
+   },
+   {
+    "name": "Proxymore",
+    "value": 2
+   },
+   {
     "name": "Astreu",
     "value": 1
    },
@@ -271,7 +279,7 @@
    },
    {
     "name": "girly12",
-    "value": 1596
+    "value": 1597
    },
    {
     "name": "tiff34",
@@ -461,7 +469,7 @@
    },
    {
     "name": "girly12",
-    "value": 11
+    "value": 12
    },
    {
     "name": "kouage32",
