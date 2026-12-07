@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T23:03:12+00:00",
+ "updated": "2026-12-07T23:07:12+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -72,12 +72,12 @@
     "value": 71
    },
    {
-    "name": "Mr.Dino",
-    "value": 66
+    "name": "LorenzoVisconti",
+    "value": 67
    },
    {
-    "name": "LorenzoVisconti",
-    "value": 65
+    "name": "Mr.Dino",
+    "value": 66
    },
    {
     "name": "girly12",
@@ -226,6 +226,10 @@
     "value": 8
    },
    {
+    "name": "LorenzoVisconti",
+    "value": 8
+   },
+   {
     "name": "apo4020",
     "value": 7
    },
@@ -235,10 +239,6 @@
    },
    {
     "name": "charlie-XCX123",
-    "value": 6
-   },
-   {
-    "name": "LorenzoVisconti",
     "value": 6
    },
    {
@@ -435,7 +435,7 @@
    },
    {
     "name": "Proxymore",
-    "value": 1413
+    "value": 1417
    },
    {
     "name": "fym",
@@ -451,7 +451,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 1205
+    "value": 1209
    },
    {
     "name": "Shizuku",
@@ -519,7 +519,7 @@
    },
    {
     "name": "VA2S",
-    "value": 539
+    "value": 542
    },
    {
     "name": "leMr.IVAR",
@@ -585,11 +585,11 @@
   "week": [
    {
     "name": "Hectorr",
-    "value": 277
+    "value": 281
    },
    {
     "name": "Proxymore",
-    "value": 248
+    "value": 252
    },
    {
     "name": "andrew16a",
@@ -609,7 +609,7 @@
    },
    {
     "name": "VA2S",
-    "value": 173
+    "value": 176
    },
    {
     "name": "Zebigboss13140",
