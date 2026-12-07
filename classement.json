@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T18:59:42+00:00",
+ "updated": "2026-12-07T19:03:42+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -359,11 +359,11 @@
    },
    {
     "name": "Pantheon_",
-    "value": 2998
+    "value": 2999
    },
    {
     "name": "BiBiCHarBo",
-    "value": 2286
+    "value": 2290
    },
    {
     "name": "-Massimo-",
@@ -419,7 +419,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 1161
+    "value": 1165
    },
    {
     "name": "Shizuku",
@@ -427,19 +427,19 @@
    },
    {
     "name": "habbo22t",
-    "value": 1092
+    "value": 1096
    },
    {
     "name": ".Libellule",
     "value": 1081
    },
    {
-    "name": "Monsieur-RF",
-    "value": 1010
+    "name": "L.Chevalier30",
+    "value": 1011
    },
    {
-    "name": "L.Chevalier30",
-    "value": 1007
+    "name": "Monsieur-RF",
+    "value": 1010
    },
    {
     "name": "Lewddon",
@@ -507,7 +507,7 @@
    },
    {
     "name": "VA2S",
-    "value": 440
+    "value": 444
    },
    {
     "name": "thomas09249",
@@ -557,7 +557,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 233
+    "value": 237
    },
    {
     "name": "apo4020",
@@ -576,12 +576,12 @@
     "value": 135
    },
    {
-    "name": "Enqueteur",
-    "value": 115
+    "name": "L.Chevalier30",
+    "value": 117
    },
    {
-    "name": "L.Chevalier30",
-    "value": 113
+    "name": "Enqueteur",
+    "value": 115
    },
    {
     "name": ".Libellule",
@@ -593,11 +593,11 @@
    },
    {
     "name": "VA2S",
-    "value": 74
+    "value": 78
    },
    {
     "name": "BiBiCHarBo",
-    "value": 67
+    "value": 71
    },
    {
     "name": "tiff34",
@@ -605,7 +605,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 63
+    "value": 64
    },
    {
     "name": "Liberty.City",
@@ -640,6 +640,10 @@
     "value": 18
    },
    {
+    "name": "habbo22t",
+    "value": 16
+   },
+   {
     "name": "Mr.Dino",
     "value": 16
    },
@@ -653,10 +657,6 @@
    },
    {
     "name": ".Dylan.",
-    "value": 12
-   },
-   {
-    "name": "habbo22t",
     "value": 12
    },
    {
