@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T11:51:39+00:00",
+ "updated": "2026-12-07T11:55:38+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -258,6 +258,10 @@
     "value": 2
    },
    {
+    "name": "VA2S",
+    "value": 2
+   },
+   {
     "name": "Astreu",
     "value": 1
    },
@@ -287,10 +291,6 @@
    },
    {
     "name": "Thomaaas28",
-    "value": 1
-   },
-   {
-    "name": "VA2S",
     "value": 1
    }
   ]
@@ -327,7 +327,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 1660
+    "value": 1663
    },
    {
     "name": "marinadrk",
@@ -513,7 +513,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 74
+    "value": 77
    },
    {
     "name": "BiBiCHarBo",
