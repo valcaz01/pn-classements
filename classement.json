@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T04:47:39+00:00",
+ "updated": "2026-12-07T04:51:36+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -144,6 +144,10 @@
     "value": 26
    },
    {
+    "name": "Thomaaas28",
+    "value": 24
+   },
+   {
     "name": "toutoune-09",
     "value": 24
    },
@@ -153,10 +157,6 @@
    },
    {
     "name": "Postillon",
-    "value": 23
-   },
-   {
-    "name": "Thomaaas28",
     "value": 23
    },
    {
@@ -254,6 +254,10 @@
     "value": 1
    },
    {
+    "name": "Thomaaas28",
+    "value": 1
+   },
+   {
     "name": "VA2S",
     "value": 1
    }
@@ -319,11 +323,11 @@
    },
    {
     "name": "Thomaaas28",
-    "value": 1272
+    "value": 1273
    },
    {
     "name": "Proxymore",
-    "value": 1268
+    "value": 1272
    },
    {
     "name": "halos34",
@@ -465,7 +469,7 @@
   "week": [
    {
     "name": "Proxymore",
-    "value": 103
+    "value": 107
    },
    {
     "name": "BiBiCHarBo",
@@ -534,6 +538,10 @@
    {
     "name": "OMGCoucOasis",
     "value": 4
+   },
+   {
+    "name": "Thomaaas28",
+    "value": 1
    }
   ]
  }
