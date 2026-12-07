@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T01:33:41+00:00",
+ "updated": "2026-12-07T01:37:37+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -259,7 +259,7 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 3934
+    "value": 3938
    },
    {
     "name": "Pantheon_",
@@ -314,12 +314,12 @@
     "value": 1272
    },
    {
-    "name": "halos34",
-    "value": 1239
+    "name": "Proxymore",
+    "value": 1240
    },
    {
-    "name": "Proxymore",
-    "value": 1238
+    "name": "halos34",
+    "value": 1239
    },
    {
     "name": "Shizuku",
@@ -457,7 +457,7 @@
   "week": [
    {
     "name": "Proxymore",
-    "value": 73
+    "value": 75
    },
    {
     "name": "Liberty.City",
@@ -484,16 +484,16 @@
     "value": 21
    },
    {
+    "name": "habbo-160-3",
+    "value": 18
+   },
+   {
     "name": "habbo8-907",
     "value": 18
    },
    {
     "name": "Lewddon",
     "value": 15
-   },
-   {
-    "name": "habbo-160-3",
-    "value": 14
    },
    {
     "name": "kouage32",
