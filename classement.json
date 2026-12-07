@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T11:40:10+00:00",
+ "updated": "2026-12-07T11:43:41+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -77,7 +77,7 @@
    },
    {
     "name": "LorenzoVisconti",
-    "value": 63
+    "value": 65
    },
    {
     "name": "girly12",
@@ -210,6 +210,10 @@
     "value": 10
    },
    {
+    "name": "LorenzoVisconti",
+    "value": 6
+   },
+   {
     "name": "L.Chevalier30",
     "value": 5
    },
@@ -227,10 +231,6 @@
    },
    {
     "name": "Hectorr",
-    "value": 4
-   },
-   {
-    "name": "LorenzoVisconti",
     "value": 4
    },
    {
@@ -331,7 +331,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 1649
+    "value": 1653
    },
    {
     "name": "girly12",
@@ -513,7 +513,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 63
+    "value": 67
    },
    {
     "name": "BiBiCHarBo",
