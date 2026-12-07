@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T19:55:39+00:00",
+ "updated": "2026-12-07T19:59:41+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -97,7 +97,7 @@
    },
    {
     "name": "fym",
-    "value": 52
+    "value": 53
    },
    {
     "name": "dadou07",
@@ -188,15 +188,15 @@
     "value": 21
    },
    {
+    "name": "fixy94",
+    "value": 20
+   },
+   {
     "name": "Fleabag",
     "value": 20
    },
    {
     "name": "_Rivens_",
-    "value": 19
-   },
-   {
-    "name": "fixy94",
     "value": 19
    },
    {
@@ -330,6 +330,14 @@
     "value": 2
    },
    {
+    "name": "fixy94",
+    "value": 1
+   },
+   {
+    "name": "fym",
+    "value": 1
+   },
+   {
     "name": "K0K0nuts",
     "value": 1
    },
@@ -419,7 +427,7 @@
    },
    {
     "name": "halos34",
-    "value": 1241
+    "value": 1245
    },
    {
     "name": "Hectorr",
@@ -495,7 +503,7 @@
    },
    {
     "name": "xX_Reiina_Xx",
-    "value": 498
+    "value": 499
    },
    {
     "name": "Postillon",
@@ -503,7 +511,7 @@
    },
    {
     "name": "VA2S",
-    "value": 480
+    "value": 481
    },
    {
     "name": "---Jayden---",
@@ -527,7 +535,7 @@
    },
    {
     "name": "fixy94",
-    "value": 383
+    "value": 385
    },
    {
     "name": "Piingouin.",
@@ -585,11 +593,11 @@
    },
    {
     "name": "Enqueteur",
-    "value": 121
+    "value": 123
    },
    {
     "name": "VA2S",
-    "value": 114
+    "value": 115
    },
    {
     "name": "Pantheon_",
@@ -597,7 +605,7 @@
    },
    {
     "name": "xX_Reiina_Xx",
-    "value": 86
+    "value": 87
    },
    {
     "name": ".Libellule",
@@ -680,8 +688,20 @@
     "value": 8
    },
    {
+    "name": "halos34",
+    "value": 6
+   },
+   {
+    "name": "elena6868",
+    "value": 5
+   },
+   {
     "name": "toutoune-09",
     "value": 5
+   },
+   {
+    "name": "fixy94",
+    "value": 4
    },
    {
     "name": "OMGCoucOasis",
@@ -696,23 +716,11 @@
     "value": 3
    },
    {
-    "name": "fixy94",
-    "value": 2
-   },
-   {
-    "name": "halos34",
-    "value": 2
-   },
-   {
     "name": "Kouukii",
     "value": 2
    },
    {
     "name": "CovidJr",
-    "value": 1
-   },
-   {
-    "name": "elena6868",
     "value": 1
    }
   ]
