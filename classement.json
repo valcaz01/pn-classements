@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T18:16:10+00:00",
+ "updated": "2026-12-07T18:20:11+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -60,16 +60,16 @@
     "value": 74
    },
    {
+    "name": "Astreu",
+    "value": 71
+   },
+   {
     "name": "Kouukii",
     "value": 71
    },
    {
     "name": "Lovepanda",
     "value": 71
-   },
-   {
-    "name": "Astreu",
-    "value": 69
    },
    {
     "name": "Mr.Dino",
@@ -109,7 +109,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 41
+    "value": 43
    },
    {
     "name": "Zebra-",
@@ -222,16 +222,20 @@
     "value": 7
    },
    {
+    "name": "L.Chevalier30",
+    "value": 7
+   },
+   {
     "name": "LorenzoVisconti",
     "value": 6
    },
    {
-    "name": "L.Chevalier30",
+    "name": "tiff34",
     "value": 5
    },
    {
-    "name": "tiff34",
-    "value": 5
+    "name": "Astreu",
+    "value": 4
    },
    {
     "name": "habbo-160-3",
@@ -287,10 +291,6 @@
    },
    {
     "name": ".Dylan.",
-    "value": 2
-   },
-   {
-    "name": "Astreu",
     "value": 2
    },
    {
@@ -423,7 +423,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 1123
+    "value": 1127
    },
    {
     "name": ".Libellule",
@@ -561,7 +561,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 195
+    "value": 199
    },
    {
     "name": "Systex",
