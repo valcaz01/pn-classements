@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T19:15:42+00:00",
+ "updated": "2026-12-07T19:19:39+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -363,7 +363,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 3011
+    "value": 3015
    },
    {
     "name": "BiBiCHarBo",
@@ -423,7 +423,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 1175
+    "value": 1179
    },
    {
     "name": "Shizuku",
@@ -439,7 +439,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 1021
+    "value": 1025
    },
    {
     "name": "Monsieur-RF",
@@ -511,7 +511,7 @@
    },
    {
     "name": "VA2S",
-    "value": 444
+    "value": 448
    },
    {
     "name": "thomas09249",
@@ -557,7 +557,7 @@
   "week": [
    {
     "name": "Hectorr",
-    "value": 247
+    "value": 251
    },
    {
     "name": "Proxymore",
@@ -581,27 +581,27 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 127
+    "value": 131
    },
    {
     "name": "Enqueteur",
     "value": 115
    },
    {
+    "name": "VA2S",
+    "value": 82
+   },
+   {
     "name": ".Libellule",
+    "value": 80
+   },
+   {
+    "name": "Pantheon_",
     "value": 80
    },
    {
     "name": "xX_Reiina_Xx",
     "value": 80
-   },
-   {
-    "name": "VA2S",
-    "value": 78
-   },
-   {
-    "name": "Pantheon_",
-    "value": 76
    },
    {
     "name": "BiBiCHarBo",
