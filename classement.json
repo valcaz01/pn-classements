@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T00:27:09+00:00",
+ "updated": "2026-12-07T00:31:10+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -274,12 +274,12 @@
     "value": 1655
    },
    {
-    "name": "andrew16a",
-    "value": 1607
+    "name": "girly12",
+    "value": 1608
    },
    {
-    "name": "girly12",
-    "value": 1604
+    "name": "andrew16a",
+    "value": 1607
    },
    {
     "name": "tiff34",
@@ -452,12 +452,12 @@
     "value": 30
    },
    {
-    "name": "andrew16a",
-    "value": 21
+    "name": "girly12",
+    "value": 23
    },
    {
-    "name": "girly12",
-    "value": 19
+    "name": "andrew16a",
+    "value": 21
    },
    {
     "name": "habbo8-907",
@@ -488,6 +488,10 @@
     "value": 8
    },
    {
+    "name": "Liberty.City",
+    "value": 8
+   },
+   {
     "name": "Richesse",
     "value": 7
    },
@@ -498,10 +502,6 @@
    {
     "name": "toutoune-09",
     "value": 5
-   },
-   {
-    "name": "Liberty.City",
-    "value": 4
    },
    {
     "name": "OMGCoucOasis",
