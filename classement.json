@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T01:13:39+00:00",
+ "updated": "2026-12-07T01:17:38+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -8,15 +8,15 @@
     "value": 141
    },
    {
+    "name": "habbo-160-3",
+    "value": 130
+   },
+   {
     "name": "Icarem",
     "value": 129
    },
    {
     "name": "charlie-XCX123",
-    "value": 128
-   },
-   {
-    "name": "habbo-160-3",
     "value": 128
    },
    {
@@ -53,7 +53,7 @@
    },
    {
     "name": "Proxymore",
-    "value": 76
+    "value": 77
    },
    {
     "name": "Lovepanda",
@@ -210,15 +210,19 @@
     "value": 4
    },
    {
+    "name": "Proxymore",
+    "value": 3
+   },
+   {
     "name": "girly12",
     "value": 2
    },
    {
-    "name": "Liberty.City",
+    "name": "habbo-160-3",
     "value": 2
    },
    {
-    "name": "Proxymore",
+    "name": "Liberty.City",
     "value": 2
    },
    {
@@ -291,7 +295,7 @@
    },
    {
     "name": "tiff34",
-    "value": 1564
+    "value": 1568
    },
    {
     "name": "Icarem",
@@ -315,7 +319,7 @@
    },
    {
     "name": "Proxymore",
-    "value": 1226
+    "value": 1229
    },
    {
     "name": "Shizuku",
@@ -453,23 +457,23 @@
   "week": [
    {
     "name": "Proxymore",
-    "value": 61
+    "value": 64
    },
    {
     "name": "Liberty.City",
-    "value": 50
+    "value": 54
    },
    {
     "name": "VA2S",
     "value": 47
    },
    {
-    "name": "girly12",
-    "value": 33
+    "name": "tiff34",
+    "value": 35
    },
    {
-    "name": "tiff34",
-    "value": 31
+    "name": "girly12",
+    "value": 33
    },
    {
     "name": "Enqueteur",
