@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T11:36:09+00:00",
+ "updated": "2026-12-07T11:40:10+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -331,7 +331,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 1645
+    "value": 1649
    },
    {
     "name": "girly12",
@@ -512,16 +512,16 @@
     "value": 88
    },
    {
+    "name": "andrew16a",
+    "value": 63
+   },
+   {
     "name": "BiBiCHarBo",
     "value": 62
    },
    {
     "name": "Liberty.City",
     "value": 60
-   },
-   {
-    "name": "andrew16a",
-    "value": 59
    },
    {
     "name": "VA2S",
