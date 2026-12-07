@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T19:31:42+00:00",
+ "updated": "2026-12-07T19:35:41+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -363,7 +363,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 3027
+    "value": 3029
    },
    {
     "name": "BiBiCHarBo",
@@ -423,7 +423,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 1190
+    "value": 1194
    },
    {
     "name": "Shizuku",
@@ -507,7 +507,7 @@
    },
    {
     "name": "VA2S",
-    "value": 459
+    "value": 463
    },
    {
     "name": "_.Flora._",
@@ -557,7 +557,7 @@
   "week": [
    {
     "name": "Hectorr",
-    "value": 262
+    "value": 266
    },
    {
     "name": "Proxymore",
@@ -589,11 +589,11 @@
    },
    {
     "name": "VA2S",
-    "value": 93
+    "value": 97
    },
    {
     "name": "Pantheon_",
-    "value": 92
+    "value": 94
    },
    {
     "name": ".Libellule",
