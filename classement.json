@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T23:55:08+00:00",
+ "updated": "2026-12-06T23:59:08+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -291,7 +291,7 @@
    },
    {
     "name": "Proxymore",
-    "value": 1210
+    "value": 1214
    },
    {
     "name": "Shizuku",
@@ -311,7 +311,7 @@
    },
    {
     "name": "Lewddon",
-    "value": 959
+    "value": 962
    },
    {
     "name": "Hectorr",
@@ -371,7 +371,7 @@
    },
    {
     "name": "---Jayden---",
-    "value": 460
+    "value": 463
    },
    {
     "name": "_.Flora._",
@@ -429,7 +429,7 @@
   "week": [
    {
     "name": "Proxymore",
-    "value": 45
+    "value": 49
    },
    {
     "name": "Enqueteur",
@@ -445,19 +445,19 @@
    },
    {
     "name": "habbo8-907",
-    "value": 9
+    "value": 13
    },
    {
     "name": "kouage32",
-    "value": 9
+    "value": 10
+   },
+   {
+    "name": "Lewddon",
+    "value": 10
    },
    {
     "name": "tiff34",
     "value": 9
-   },
-   {
-    "name": "Lewddon",
-    "value": 7
    },
    {
     "name": "Hectorr",
@@ -470,6 +470,10 @@
    {
     "name": "OMGCoucOasis",
     "value": 4
+   },
+   {
+    "name": "---Jayden---",
+    "value": 3
    }
   ]
  }
