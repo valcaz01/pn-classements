@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T16:40:40+00:00",
+ "updated": "2026-12-07T16:44:39+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -129,7 +129,7 @@
    },
    {
     "name": "Richesse",
-    "value": 32
+    "value": 33
    },
    {
     "name": "gotica",
@@ -282,6 +282,10 @@
     "value": 2
    },
    {
+    "name": "Richesse",
+    "value": 2
+   },
+   {
     "name": "Shizuku",
     "value": 2
    },
@@ -311,10 +315,6 @@
    },
    {
     "name": "Mr.Dino",
-    "value": 1
-   },
-   {
-    "name": "Richesse",
     "value": 1
    },
    {
@@ -451,7 +451,7 @@
    },
    {
     "name": "Richesse",
-    "value": 676
+    "value": 678
    },
    {
     "name": "flo578",
@@ -479,7 +479,7 @@
    },
    {
     "name": "xX_Reiina_Xx",
-    "value": 442
+    "value": 446
    },
    {
     "name": "LorenzoVisconti",
@@ -487,7 +487,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 428
+    "value": 431
    },
    {
     "name": "VA2S",
@@ -537,7 +537,7 @@
    },
    {
     "name": "Systex",
-    "value": 163
+    "value": 167
    },
    {
     "name": "Hectorr",
@@ -548,12 +548,12 @@
     "value": 108
    },
    {
-    "name": "Zebigboss13140",
+    "name": "Enqueteur",
     "value": 102
    },
    {
-    "name": "Enqueteur",
-    "value": 101
+    "name": "Zebigboss13140",
+    "value": 102
    },
    {
     "name": ".Libellule",
@@ -581,19 +581,19 @@
    },
    {
     "name": "thomas09249",
-    "value": 44
+    "value": 47
    },
    {
     "name": "tiff34",
     "value": 39
    },
    {
-    "name": "girly12",
-    "value": 33
+    "name": "xX_Reiina_Xx",
+    "value": 34
    },
    {
-    "name": "xX_Reiina_Xx",
-    "value": 30
+    "name": "girly12",
+    "value": 33
    },
    {
     "name": "Gogoettiti",
@@ -620,6 +620,10 @@
     "value": 15
    },
    {
+    "name": "L-Hood",
+    "value": 12
+   },
+   {
     "name": "kouage32",
     "value": 10
    },
@@ -628,7 +632,7 @@
     "value": 9
    },
    {
-    "name": "L-Hood",
+    "name": "Richesse",
     "value": 9
    },
    {
@@ -638,10 +642,6 @@
    {
     "name": "gotica",
     "value": 8
-   },
-   {
-    "name": "Richesse",
-    "value": 7
    },
    {
     "name": "toutoune-09",
