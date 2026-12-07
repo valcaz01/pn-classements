@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T20:15:40+00:00",
+ "updated": "2026-12-07T20:19:40+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -9,7 +9,7 @@
    },
    {
     "name": "charlie-XCX123",
-    "value": 133
+    "value": 134
    },
    {
     "name": "habbo-160-3",
@@ -64,11 +64,11 @@
     "value": 74
    },
    {
-    "name": "Astreu",
-    "value": 71
+    "name": "Kouukii",
+    "value": 72
    },
    {
-    "name": "Kouukii",
+    "name": "Astreu",
     "value": 71
    },
    {
@@ -230,16 +230,16 @@
     "value": 6
    },
    {
+    "name": "charlie-XCX123",
+    "value": 6
+   },
+   {
     "name": "LorenzoVisconti",
     "value": 6
    },
    {
     "name": "Shizuku",
     "value": 6
-   },
-   {
-    "name": "charlie-XCX123",
-    "value": 5
    },
    {
     "name": "Pantheon_",
@@ -254,7 +254,15 @@
     "value": 4
    },
    {
+    "name": "Enqueteur",
+    "value": 4
+   },
+   {
     "name": "habbo-160-3",
+    "value": 4
+   },
+   {
+    "name": "Kouukii",
     "value": 4
    },
    {
@@ -263,10 +271,6 @@
    },
    {
     "name": ".Libellule",
-    "value": 3
-   },
-   {
-    "name": "Enqueteur",
     "value": 3
    },
    {
@@ -287,10 +291,6 @@
    },
    {
     "name": "halos34",
-    "value": 3
-   },
-   {
-    "name": "Kouukii",
     "value": 3
    },
    {
@@ -336,6 +336,10 @@
    {
     "name": "thomas09249",
     "value": 2
+   },
+   {
+    "name": "elena6868",
+    "value": 1
    },
    {
     "name": "fym",
@@ -487,7 +491,7 @@
    },
    {
     "name": "charlie-XCX123",
-    "value": 692
+    "value": 695
    },
    {
     "name": "Richesse",
@@ -511,7 +515,7 @@
    },
    {
     "name": "VA2S",
-    "value": 491
+    "value": 494
    },
    {
     "name": "Postillon",
@@ -597,7 +601,7 @@
    },
    {
     "name": "VA2S",
-    "value": 125
+    "value": 128
    },
    {
     "name": "Enqueteur",
@@ -668,6 +672,10 @@
     "value": 15
    },
    {
+    "name": "charlie-XCX123",
+    "value": 13
+   },
+   {
     "name": "Richesse",
     "value": 13
    },
@@ -676,7 +684,15 @@
     "value": 12
    },
    {
-    "name": "charlie-XCX123",
+    "name": "GhOst._",
+    "value": 12
+   },
+   {
+    "name": "Daenerys,",
+    "value": 10
+   },
+   {
+    "name": "elena6868",
     "value": 10
    },
    {
@@ -688,15 +704,7 @@
     "value": 9
    },
    {
-    "name": "GhOst._",
-    "value": 9
-   },
-   {
     "name": "-Massimo-",
-    "value": 8
-   },
-   {
-    "name": "elena6868",
     "value": 8
    },
    {
@@ -710,10 +718,6 @@
    {
     "name": "Lovepanda",
     "value": 8
-   },
-   {
-    "name": "Daenerys,",
-    "value": 6
    },
    {
     "name": "fixy94",
