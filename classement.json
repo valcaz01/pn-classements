@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T22:27:11+00:00",
+ "updated": "2026-12-07T22:31:11+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -519,7 +519,7 @@
    },
    {
     "name": "VA2S",
-    "value": 522
+    "value": 525
    },
    {
     "name": "leMr.IVAR",
@@ -605,11 +605,11 @@
    },
    {
     "name": "Enqueteur",
-    "value": 179
+    "value": 183
    },
    {
     "name": "VA2S",
-    "value": 156
+    "value": 159
    },
    {
     "name": "Zebigboss13140",
@@ -704,6 +704,10 @@
     "value": 15
    },
    {
+    "name": "OMGCoucOasis",
+    "value": 13
+   },
+   {
     "name": ".Dylan.",
     "value": 12
    },
@@ -721,10 +725,6 @@
    },
    {
     "name": "---Jayden---",
-    "value": 9
-   },
-   {
-    "name": "OMGCoucOasis",
     "value": 9
    },
    {
