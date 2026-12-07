@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T02:13:40+00:00",
+ "updated": "2026-12-07T02:17:39+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -21,7 +21,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 111
+    "value": 113
    },
    {
     "name": "tiff34",
@@ -218,6 +218,10 @@
     "value": 3
    },
    {
+    "name": "BiBiCHarBo",
+    "value": 2
+   },
+   {
     "name": "girly12",
     "value": 2
    },
@@ -271,7 +275,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 2222
+    "value": 2225
    },
    {
     "name": "-Massimo-",
@@ -516,6 +520,10 @@
     "value": 7
    },
    {
+    "name": "BiBiCHarBo",
+    "value": 6
+   },
+   {
     "name": "Hectorr",
     "value": 5
    },
@@ -526,10 +534,6 @@
    {
     "name": "OMGCoucOasis",
     "value": 4
-   },
-   {
-    "name": "BiBiCHarBo",
-    "value": 3
    }
   ]
  }
