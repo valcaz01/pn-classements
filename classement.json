@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T01:17:38+00:00",
+ "updated": "2026-12-07T01:21:39+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -9,7 +9,7 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 130
+    "value": 132
    },
    {
     "name": "Icarem",
@@ -206,6 +206,10 @@
   ],
   "week": [
    {
+    "name": "habbo-160-3",
+    "value": 4
+   },
+   {
     "name": "LorenzoVisconti",
     "value": 4
    },
@@ -215,10 +219,6 @@
    },
    {
     "name": "girly12",
-    "value": 2
-   },
-   {
-    "name": "habbo-160-3",
     "value": 2
    },
    {
@@ -259,7 +259,7 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 3920
+    "value": 3922
    },
    {
     "name": "Pantheon_",
@@ -295,7 +295,7 @@
    },
    {
     "name": "tiff34",
-    "value": 1568
+    "value": 1572
    },
    {
     "name": "Icarem",
@@ -319,7 +319,7 @@
    },
    {
     "name": "Proxymore",
-    "value": 1229
+    "value": 1233
    },
    {
     "name": "Shizuku",
@@ -457,11 +457,11 @@
   "week": [
    {
     "name": "Proxymore",
-    "value": 64
+    "value": 68
    },
    {
     "name": "Liberty.City",
-    "value": 54
+    "value": 58
    },
    {
     "name": "VA2S",
@@ -469,7 +469,7 @@
    },
    {
     "name": "tiff34",
-    "value": 35
+    "value": 39
    },
    {
     "name": "girly12",
@@ -518,6 +518,10 @@
    {
     "name": "OMGCoucOasis",
     "value": 4
+   },
+   {
+    "name": "habbo-160-3",
+    "value": 2
    }
   ]
  }
