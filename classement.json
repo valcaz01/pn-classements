@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T20:19:40+00:00",
+ "updated": "2026-12-07T20:23:11+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -65,7 +65,7 @@
    },
    {
     "name": "Kouukii",
-    "value": 72
+    "value": 73
    },
    {
     "name": "Astreu",
@@ -242,6 +242,10 @@
     "value": 6
    },
    {
+    "name": "Kouukii",
+    "value": 5
+   },
+   {
     "name": "Pantheon_",
     "value": 5
    },
@@ -259,10 +263,6 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 4
-   },
-   {
-    "name": "Kouukii",
     "value": 4
    },
    {
@@ -447,7 +447,7 @@
    },
    {
     "name": "habbo22t",
-    "value": 1098
+    "value": 1100
    },
    {
     "name": ".Libellule",
@@ -471,7 +471,7 @@
    },
    {
     "name": "Kouukii",
-    "value": 768
+    "value": 769
    },
    {
     "name": "Zebra-",
@@ -491,7 +491,7 @@
    },
    {
     "name": "charlie-XCX123",
-    "value": 695
+    "value": 697
    },
    {
     "name": "Richesse",
@@ -657,7 +657,7 @@
    },
    {
     "name": "habbo22t",
-    "value": 20
+    "value": 22
    },
    {
     "name": "habbo8-907",
@@ -668,11 +668,15 @@
     "value": 16
    },
    {
+    "name": "charlie-XCX123",
+    "value": 15
+   },
+   {
     "name": "Lewddon",
     "value": 15
    },
    {
-    "name": "charlie-XCX123",
+    "name": "elena6868",
     "value": 13
    },
    {
@@ -684,16 +688,12 @@
     "value": 12
    },
    {
-    "name": "GhOst._",
+    "name": "Daenerys,",
     "value": 12
    },
    {
-    "name": "Daenerys,",
-    "value": 10
-   },
-   {
-    "name": "elena6868",
-    "value": 10
+    "name": "GhOst._",
+    "value": 12
    },
    {
     "name": "kouage32",
@@ -736,12 +736,12 @@
     "value": 4
    },
    {
-    "name": "Zebra-",
+    "name": "Kouukii",
     "value": 3
    },
    {
-    "name": "Kouukii",
-    "value": 2
+    "name": "Zebra-",
+    "value": 3
    },
    {
     "name": "CovidJr",
