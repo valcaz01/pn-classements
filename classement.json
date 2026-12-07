@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T14:45:09+00:00",
+ "updated": "2026-12-07T14:49:09+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -33,7 +33,7 @@
    },
    {
     "name": ".Libellule",
-    "value": 98
+    "value": 100
    },
    {
     "name": "andrew16a",
@@ -57,7 +57,7 @@
    },
    {
     "name": "apo4020",
-    "value": 72
+    "value": 73
    },
    {
     "name": "Kouukii",
@@ -214,15 +214,15 @@
     "value": 7
    },
    {
+    "name": "apo4020",
+    "value": 6
+   },
+   {
     "name": "LorenzoVisconti",
     "value": 6
    },
    {
     "name": "andrew16a",
-    "value": 5
-   },
-   {
-    "name": "apo4020",
     "value": 5
    },
    {
@@ -236,6 +236,10 @@
    {
     "name": "tiff34",
     "value": 4
+   },
+   {
+    "name": ".Libellule",
+    "value": 3
    },
    {
     "name": "Enqueteur",
@@ -276,10 +280,6 @@
    {
     "name": "VA2S",
     "value": 2
-   },
-   {
-    "name": ".Libellule",
-    "value": 1
    },
    {
     "name": "Astreu",
@@ -331,7 +331,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 2945
+    "value": 2949
    },
    {
     "name": "BiBiCHarBo",
@@ -371,7 +371,7 @@
    },
    {
     "name": "apo4020",
-    "value": 1474
+    "value": 1478
    },
    {
     "name": "Proxymore",
@@ -407,7 +407,7 @@
    },
    {
     "name": ".Libellule",
-    "value": 1001
+    "value": 1003
    },
    {
     "name": "Lewddon",
@@ -529,7 +529,7 @@
    },
    {
     "name": "apo4020",
-    "value": 175
+    "value": 179
    },
    {
     "name": "Hectorr",
@@ -541,7 +541,7 @@
    },
    {
     "name": "Systex",
-    "value": 64
+    "value": 67
    },
    {
     "name": "BiBiCHarBo",
@@ -560,16 +560,20 @@
     "value": 53
    },
    {
+    "name": "Enqueteur",
+    "value": 40
+   },
+   {
     "name": "tiff34",
     "value": 39
    },
    {
-    "name": "Enqueteur",
-    "value": 36
-   },
-   {
     "name": "girly12",
     "value": 33
+   },
+   {
+    "name": "Zebigboss13140",
+    "value": 31
    },
    {
     "name": "Gogoettiti",
@@ -577,10 +581,6 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 27
-   },
-   {
-    "name": "Zebigboss13140",
     "value": 27
    },
    {
@@ -596,15 +596,15 @@
     "value": 15
    },
    {
+    "name": "Pantheon_",
+    "value": 14
+   },
+   {
     "name": "thomas09249",
     "value": 12
    },
    {
     "name": "kouage32",
-    "value": 10
-   },
-   {
-    "name": "Pantheon_",
     "value": 10
    },
    {
@@ -634,6 +634,10 @@
    {
     "name": "Thomaaas28",
     "value": 4
+   },
+   {
+    "name": ".Libellule",
+    "value": 2
    },
    {
     "name": "Kouukii",
