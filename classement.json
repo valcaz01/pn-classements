@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T01:25:40+00:00",
+ "updated": "2026-12-07T01:29:38+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -259,7 +259,7 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 3926
+    "value": 3930
    },
    {
     "name": "Pantheon_",
@@ -492,6 +492,10 @@
     "value": 15
    },
    {
+    "name": "habbo-160-3",
+    "value": 10
+   },
+   {
     "name": "kouage32",
     "value": 10
    },
@@ -506,10 +510,6 @@
    {
     "name": "Richesse",
     "value": 7
-   },
-   {
-    "name": "habbo-160-3",
-    "value": 6
    },
    {
     "name": "Hectorr",
