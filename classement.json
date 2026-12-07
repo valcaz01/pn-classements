@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T09:12:38+00:00",
+ "updated": "2026-12-07T09:16:39+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -323,7 +323,7 @@
    },
    {
     "name": "Proxymore",
-    "value": 1345
+    "value": 1349
    },
    {
     "name": "fym",
@@ -331,7 +331,7 @@
    },
    {
     "name": "apo4020",
-    "value": 1302
+    "value": 1306
    },
    {
     "name": "Thomaaas28",
@@ -359,7 +359,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 977
+    "value": 981
    },
    {
     "name": "Lewddon",
@@ -477,7 +477,7 @@
   "week": [
    {
     "name": "Proxymore",
-    "value": 180
+    "value": 184
    },
    {
     "name": "BiBiCHarBo",
@@ -489,7 +489,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 49
+    "value": 53
    },
    {
     "name": "VA2S",
@@ -536,6 +536,10 @@
     "value": 8
    },
    {
+    "name": "apo4020",
+    "value": 7
+   },
+   {
     "name": "Richesse",
     "value": 7
    },
@@ -550,10 +554,6 @@
    {
     "name": "Thomaaas28",
     "value": 4
-   },
-   {
-    "name": "apo4020",
-    "value": 3
    }
   ]
  }
