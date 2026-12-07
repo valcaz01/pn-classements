@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T00:11:09+00:00",
+ "updated": "2026-12-07T00:15:09+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -271,7 +271,7 @@
    },
    {
     "name": "girly12",
-    "value": 1592
+    "value": 1596
    },
    {
     "name": "tiff34",
@@ -460,6 +460,10 @@
     "value": 15
    },
    {
+    "name": "girly12",
+    "value": 11
+   },
+   {
     "name": "kouage32",
     "value": 10
    },
@@ -474,10 +478,6 @@
    {
     "name": "-Massimo-",
     "value": 8
-   },
-   {
-    "name": "girly12",
-    "value": 7
    },
    {
     "name": "Richesse",
