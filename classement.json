@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T15:01:10+00:00",
+ "updated": "2026-12-07T15:05:10+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -331,7 +331,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 2961
+    "value": 2965
    },
    {
     "name": "BiBiCHarBo",
@@ -371,7 +371,7 @@
    },
    {
     "name": "apo4020",
-    "value": 1489
+    "value": 1493
    },
    {
     "name": "Proxymore",
@@ -403,7 +403,7 @@
    },
    {
     "name": ".Libellule",
-    "value": 1015
+    "value": 1019
    },
    {
     "name": "Monsieur-RF",
@@ -506,11 +506,11 @@
     "value": 350
    },
    {
-    "name": "Bestsabrina77",
-    "value": 339
+    "name": "gotica",
+    "value": 341
    },
    {
-    "name": "gotica",
+    "name": "Bestsabrina77",
     "value": 339
    },
    {
@@ -529,7 +529,7 @@
    },
    {
     "name": "apo4020",
-    "value": 190
+    "value": 194
    },
    {
     "name": "Hectorr",
@@ -541,7 +541,7 @@
    },
    {
     "name": "Systex",
-    "value": 79
+    "value": 83
    },
    {
     "name": "BiBiCHarBo",
@@ -556,16 +556,16 @@
     "value": 58
    },
    {
+    "name": "Enqueteur",
+    "value": 53
+   },
+   {
     "name": "VA2S",
     "value": 53
    },
    {
-    "name": "Enqueteur",
-    "value": 52
-   },
-   {
     "name": "Zebigboss13140",
-    "value": 43
+    "value": 46
    },
    {
     "name": "tiff34",
@@ -576,6 +576,10 @@
     "value": 33
    },
    {
+    "name": "Pantheon_",
+    "value": 30
+   },
+   {
     "name": "Gogoettiti",
     "value": 28
    },
@@ -584,8 +588,8 @@
     "value": 27
    },
    {
-    "name": "Pantheon_",
-    "value": 26
+    "name": ".Libellule",
+    "value": 18
    },
    {
     "name": "habbo8-907",
@@ -598,10 +602,6 @@
    {
     "name": "Lewddon",
     "value": 15
-   },
-   {
-    "name": ".Libellule",
-    "value": 14
    },
    {
     "name": "thomas09249",
@@ -624,12 +624,12 @@
     "value": 8
    },
    {
-    "name": "Richesse",
-    "value": 7
+    "name": "gotica",
+    "value": 8
    },
    {
-    "name": "gotica",
-    "value": 6
+    "name": "Richesse",
+    "value": 7
    },
    {
     "name": "toutoune-09",
