@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T19:51:41+00:00",
+ "updated": "2026-12-07T19:55:39+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -40,11 +40,11 @@
     "value": 91
    },
    {
-    "name": "halos34",
-    "value": 86
+    "name": "Shizuku",
+    "value": 88
    },
    {
-    "name": "Shizuku",
+    "name": "halos34",
     "value": 86
    },
    {
@@ -234,6 +234,10 @@
     "value": 6
    },
    {
+    "name": "Shizuku",
+    "value": 6
+   },
+   {
     "name": "Pantheon_",
     "value": 5
    },
@@ -251,10 +255,6 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 4
-   },
-   {
-    "name": "Shizuku",
     "value": 4
    },
    {
@@ -419,7 +419,7 @@
    },
    {
     "name": "halos34",
-    "value": 1239
+    "value": 1241
    },
    {
     "name": "Hectorr",
@@ -495,7 +495,7 @@
    },
    {
     "name": "xX_Reiina_Xx",
-    "value": 497
+    "value": 498
    },
    {
     "name": "Postillon",
@@ -503,7 +503,7 @@
    },
    {
     "name": "VA2S",
-    "value": 478
+    "value": 480
    },
    {
     "name": "---Jayden---",
@@ -527,7 +527,7 @@
    },
    {
     "name": "fixy94",
-    "value": 381
+    "value": 383
    },
    {
     "name": "Piingouin.",
@@ -585,11 +585,11 @@
    },
    {
     "name": "Enqueteur",
-    "value": 117
+    "value": 121
    },
    {
     "name": "VA2S",
-    "value": 112
+    "value": 114
    },
    {
     "name": "Pantheon_",
@@ -597,7 +597,7 @@
    },
    {
     "name": "xX_Reiina_Xx",
-    "value": 85
+    "value": 86
    },
    {
     "name": ".Libellule",
@@ -696,11 +696,23 @@
     "value": 3
    },
    {
+    "name": "fixy94",
+    "value": 2
+   },
+   {
+    "name": "halos34",
+    "value": 2
+   },
+   {
     "name": "Kouukii",
     "value": 2
    },
    {
     "name": "CovidJr",
+    "value": 1
+   },
+   {
+    "name": "elena6868",
     "value": 1
    }
   ]
