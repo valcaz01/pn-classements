@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T18:10:14+00:00",
+ "updated": "2026-12-08T18:14:14+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -45,7 +45,7 @@
    },
    {
     "name": "Shizuku",
-    "value": 90
+    "value": 91
    },
    {
     "name": "halos34",
@@ -89,7 +89,7 @@
    },
    {
     "name": "habbo22t",
-    "value": 55
+    "value": 58
    },
    {
     "name": "flo578",
@@ -246,15 +246,15 @@
     "value": 9
    },
    {
+    "name": "Shizuku",
+    "value": 9
+   },
+   {
     "name": "Astreu",
     "value": 8
    },
    {
     "name": "Kouukii",
-    "value": 8
-   },
-   {
-    "name": "Shizuku",
     "value": 8
    },
    {
@@ -283,6 +283,10 @@
    },
    {
     "name": "Gogoettiti",
+    "value": 5
+   },
+   {
+    "name": "habbo22t",
     "value": 5
    },
    {
@@ -350,10 +354,6 @@
     "value": 2
    },
    {
-    "name": "habbo22t",
-    "value": 2
-   },
-   {
     "name": "L-Hood",
     "value": 2
    },
@@ -415,7 +415,7 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 4020
+    "value": 4024
    },
    {
     "name": "Pantheon_",
@@ -475,7 +475,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 1261
+    "value": 1265
    },
    {
     "name": "halos34",
@@ -483,15 +483,15 @@
    },
    {
     "name": "Shizuku",
-    "value": 1154
+    "value": 1155
    },
    {
     "name": "habbo22t",
-    "value": 1136
+    "value": 1137
    },
    {
     "name": "L.Chevalier30",
-    "value": 1102
+    "value": 1104
    },
    {
     "name": ".Libellule",
@@ -543,7 +543,7 @@
    },
    {
     "name": "VA2S",
-    "value": 581
+    "value": 585
    },
    {
     "name": "Gogoettiti",
@@ -625,11 +625,11 @@
    },
    {
     "name": "Hectorr",
-    "value": 333
+    "value": 337
    },
    {
     "name": "Systex",
-    "value": 317
+    "value": 321
    },
    {
     "name": "Enqueteur",
@@ -637,19 +637,19 @@
    },
    {
     "name": "VA2S",
-    "value": 215
+    "value": 219
+   },
+   {
+    "name": "L.Chevalier30",
+    "value": 210
    },
    {
     "name": "BiBiCHarBo",
     "value": 208
    },
    {
-    "name": "L.Chevalier30",
-    "value": 208
-   },
-   {
     "name": "Zebigboss13140",
-    "value": 182
+    "value": 184
    },
    {
     "name": "tiff34",
@@ -669,7 +669,7 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 100
+    "value": 104
    },
    {
     "name": ".Libellule",
@@ -701,7 +701,7 @@
    },
    {
     "name": "habbo22t",
-    "value": 58
+    "value": 59
    },
    {
     "name": ".:Theo.:-",
@@ -716,11 +716,11 @@
     "value": 42
    },
    {
-    "name": "Astreu",
-    "value": 35
+    "name": "Shizuku",
+    "value": 36
    },
    {
-    "name": "Shizuku",
+    "name": "Astreu",
     "value": 35
    },
    {
