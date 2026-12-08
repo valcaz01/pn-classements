@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T15:41:40+00:00",
+ "updated": "2026-12-08T15:45:43+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -152,15 +152,15 @@
     "value": 26
    },
    {
+    "name": "LesdixGaga",
+    "value": 24
+   },
+   {
     "name": "Thomaaas28",
     "value": 24
    },
    {
     "name": "_.Flora._",
-    "value": 23
-   },
-   {
-    "name": "LesdixGaga",
     "value": 23
    },
    {
@@ -346,6 +346,10 @@
     "value": 2
    },
    {
+    "name": "LesdixGaga",
+    "value": 2
+   },
+   {
     "name": "Liberty.City",
     "value": 2
    },
@@ -371,10 +375,6 @@
    },
    {
     "name": "landy23",
-    "value": 1
-   },
-   {
-    "name": "LesdixGaga",
     "value": 1
    },
    {
@@ -443,7 +443,7 @@
    },
    {
     "name": "tiff34",
-    "value": 1675
+    "value": 1678
    },
    {
     "name": "marinadrk",
@@ -625,7 +625,7 @@
    },
    {
     "name": "Enqueteur",
-    "value": 204
+    "value": 207
    },
    {
     "name": "VA2S",
@@ -645,7 +645,7 @@
    },
    {
     "name": "tiff34",
-    "value": 142
+    "value": 145
    },
    {
     "name": "Pantheon_",
