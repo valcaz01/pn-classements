@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T06:01:41+00:00",
+ "updated": "2026-12-08T06:05:41+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -430,12 +430,12 @@
     "value": 1618
    },
    {
-    "name": "Icarem",
-    "value": 1527
+    "name": "Proxymore",
+    "value": 1529
    },
    {
-    "name": "Proxymore",
-    "value": 1525
+    "name": "Icarem",
+    "value": 1527
    },
    {
     "name": "apo4020",
@@ -589,7 +589,7 @@
   "week": [
    {
     "name": "Proxymore",
-    "value": 360
+    "value": 364
    },
    {
     "name": "Hectorr",
