@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T11:45:09+00:00",
+ "updated": "2026-12-08T11:49:11+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -475,7 +475,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 1052
+    "value": 1056
    },
    {
     "name": "Monsieur-RF",
@@ -495,7 +495,7 @@
    },
    {
     "name": "Zebra-",
-    "value": 763
+    "value": 765
    },
    {
     "name": "MagicalArt",
@@ -621,7 +621,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 158
+    "value": 162
    },
    {
     "name": "Zebigboss13140",
@@ -776,6 +776,10 @@
     "value": 5
    },
    {
+    "name": "Zebra-",
+    "value": 5
+   },
+   {
     "name": "DjMoussToff",
     "value": 4
    },
@@ -786,10 +790,6 @@
    {
     "name": "Thomaaas28",
     "value": 4
-   },
-   {
-    "name": "Zebra-",
-    "value": 3
    }
   ]
  }
