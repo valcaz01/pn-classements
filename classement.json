@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T18:14:14+00:00",
+ "updated": "2026-12-08T18:18:12+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -366,6 +366,10 @@
     "value": 2
    },
    {
+    "name": "Zebigboss13140",
+    "value": 2
+   },
+   {
     "name": "Cabeleira",
     "value": 1
    },
@@ -400,10 +404,6 @@
    {
     "name": "Padre",
     "value": 1
-   },
-   {
-    "name": "sami75.19",
-    "value": 1
    }
   ]
  },
@@ -415,7 +415,7 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 4024
+    "value": 4025
    },
    {
     "name": "Pantheon_",
@@ -475,7 +475,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 1265
+    "value": 1269
    },
    {
     "name": "halos34",
@@ -543,7 +543,7 @@
    },
    {
     "name": "VA2S",
-    "value": 585
+    "value": 587
    },
    {
     "name": "Gogoettiti",
@@ -625,11 +625,11 @@
    },
    {
     "name": "Hectorr",
-    "value": 337
+    "value": 341
    },
    {
     "name": "Systex",
-    "value": 321
+    "value": 324
    },
    {
     "name": "Enqueteur",
@@ -637,7 +637,7 @@
    },
    {
     "name": "VA2S",
-    "value": 219
+    "value": 221
    },
    {
     "name": "L.Chevalier30",
@@ -669,7 +669,7 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 104
+    "value": 105
    },
    {
     "name": ".Libellule",
@@ -709,7 +709,7 @@
    },
    {
     "name": "habbo8-907",
-    "value": 48
+    "value": 49
    },
    {
     "name": "Gogoettiti",
