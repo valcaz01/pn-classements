@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T11:53:11+00:00",
+ "updated": "2026-12-08T11:57:10+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -475,7 +475,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 1058
+    "value": 1062
    },
    {
     "name": "Monsieur-RF",
@@ -608,6 +608,10 @@
     "value": 228
    },
    {
+    "name": "Systex",
+    "value": 199
+   },
+   {
     "name": "VA2S",
     "value": 197
    },
@@ -616,12 +620,8 @@
     "value": 195
    },
    {
-    "name": "Systex",
-    "value": 195
-   },
-   {
     "name": "L.Chevalier30",
-    "value": 164
+    "value": 168
    },
    {
     "name": "Zebigboss13140",
