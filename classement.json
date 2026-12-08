@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T18:50:14+00:00",
+ "updated": "2026-12-08T18:52:22+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -254,12 +254,12 @@
     "value": 9
    },
    {
-    "name": "Kouukii",
+    "name": "Gogoettiti",
     "value": 8
    },
    {
-    "name": "Gogoettiti",
-    "value": 7
+    "name": "Kouukii",
+    "value": 8
    },
    {
     "name": "habbo22t",
@@ -483,15 +483,15 @@
    },
    {
     "name": "Shizuku",
-    "value": 1182
+    "value": 1184
    },
    {
     "name": "habbo22t",
-    "value": 1146
+    "value": 1148
    },
    {
     "name": "L.Chevalier30",
-    "value": 1127
+    "value": 1129
    },
    {
     "name": ".Libellule",
@@ -543,7 +543,7 @@
    },
    {
     "name": "VA2S",
-    "value": 599
+    "value": 601
    },
    {
     "name": "Gogoettiti",
@@ -587,7 +587,11 @@
    },
    {
     "name": "Enqueteur",
-    "value": 352
+    "value": 354
+   },
+   {
+    "name": "Systex",
+    "value": 354
    },
    {
     "name": "kouage32",
@@ -595,10 +599,6 @@
    },
    {
     "name": "Piingouin.",
-    "value": 352
-   },
-   {
-    "name": "Systex",
     "value": 352
    },
    {
@@ -625,7 +625,7 @@
    },
    {
     "name": "Systex",
-    "value": 352
+    "value": 354
    },
    {
     "name": "Hectorr",
@@ -633,15 +633,15 @@
    },
    {
     "name": "Enqueteur",
-    "value": 313
+    "value": 315
    },
    {
     "name": "L.Chevalier30",
-    "value": 233
+    "value": 235
    },
    {
     "name": "VA2S",
-    "value": 233
+    "value": 235
    },
    {
     "name": "BiBiCHarBo",
@@ -697,7 +697,7 @@
    },
    {
     "name": "habbo22t",
-    "value": 68
+    "value": 70
    },
    {
     "name": "habbo8-907",
@@ -705,7 +705,7 @@
    },
    {
     "name": "Shizuku",
-    "value": 63
+    "value": 65
    },
    {
     "name": "kouage32",
