@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T11:25:13+00:00",
+ "updated": "2026-12-08T11:29:11+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -52,12 +52,12 @@
     "value": 86
    },
    {
-    "name": "Padre",
+    "name": "apo4020",
     "value": 77
    },
    {
-    "name": "apo4020",
-    "value": 76
+    "name": "Padre",
+    "value": 77
    },
    {
     "name": "Kouukii",
@@ -104,12 +104,12 @@
     "value": 51
    },
    {
-    "name": "Monsieur-RF",
-    "value": 47
+    "name": "L.Chevalier30",
+    "value": 48
    },
    {
-    "name": "L.Chevalier30",
-    "value": 46
+    "name": "Monsieur-RF",
+    "value": 47
    },
    {
     "name": "Zebra-",
@@ -133,7 +133,7 @@
    },
    {
     "name": "gotica",
-    "value": 30
+    "value": 31
    },
    {
     "name": "Hectorr",
@@ -210,24 +210,24 @@
     "value": 20
    },
    {
+    "name": "L.Chevalier30",
+    "value": 12
+   },
+   {
     "name": "tiff34",
     "value": 12
+   },
+   {
+    "name": "apo4020",
+    "value": 10
    },
    {
     "name": "habbo-160-3",
     "value": 10
    },
    {
-    "name": "L.Chevalier30",
-    "value": 10
-   },
-   {
     "name": "LorenzoVisconti",
     "value": 10
-   },
-   {
-    "name": "apo4020",
-    "value": 9
    },
    {
     "name": "Hectorr",
@@ -270,6 +270,10 @@
     "value": 4
    },
    {
+    "name": "gotica",
+    "value": 4
+   },
+   {
     "name": "Zebra-",
     "value": 4
    },
@@ -283,10 +287,6 @@
    },
    {
     "name": "Fleabag",
-    "value": 3
-   },
-   {
-    "name": "gotica",
     "value": 3
    },
    {
@@ -435,7 +435,7 @@
    },
    {
     "name": "apo4020",
-    "value": 1639
+    "value": 1642
    },
    {
     "name": "girly12",
@@ -597,7 +597,7 @@
    },
    {
     "name": "apo4020",
-    "value": 340
+    "value": 343
    },
    {
     "name": "Hectorr",
