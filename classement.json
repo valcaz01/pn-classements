@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T16:17:41+00:00",
+ "updated": "2026-12-08T16:21:43+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -57,7 +57,7 @@
    },
    {
     "name": "Padre",
-    "value": 77
+    "value": 78
    },
    {
     "name": "Kouukii",
@@ -152,6 +152,10 @@
     "value": 26
    },
    {
+    "name": "thomas09249",
+    "value": 25
+   },
+   {
     "name": "LesdixGaga",
     "value": 24
    },
@@ -169,10 +173,6 @@
    },
    {
     "name": "sami75.19",
-    "value": 23
-   },
-   {
-    "name": "thomas09249",
     "value": 23
    },
    {
@@ -266,6 +266,10 @@
     "value": 6
    },
    {
+    "name": "thomas09249",
+    "value": 6
+   },
+   {
     "name": "Zebra-",
     "value": 6
    },
@@ -283,10 +287,6 @@
    },
    {
     "name": "gotica",
-    "value": 4
-   },
-   {
-    "name": "thomas09249",
     "value": 4
    },
    {
@@ -386,6 +386,10 @@
     "value": 1
    },
    {
+    "name": "Padre",
+    "value": 1
+   },
+   {
     "name": "sami75.19",
     "value": 1
    },
@@ -403,7 +407,7 @@
   "total": [
    {
     "name": "Padre",
-    "value": 5636
+    "value": 5639
    },
    {
     "name": "habbo-160-3",
@@ -555,7 +559,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 478
+    "value": 480
    },
    {
     "name": "---Jayden---",
@@ -620,12 +624,12 @@
     "value": 288
    },
    {
-    "name": "Systex",
-    "value": 236
+    "name": "Enqueteur",
+    "value": 238
    },
    {
-    "name": "Enqueteur",
-    "value": 234
+    "name": "Systex",
+    "value": 238
    },
    {
     "name": "VA2S",
@@ -653,7 +657,7 @@
    },
    {
     "name": "Padre",
-    "value": 108
+    "value": 111
    },
    {
     "name": ".Libellule",
@@ -665,7 +669,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 94
+    "value": 96
    },
    {
     "name": "xX_Reiina_Xx",
