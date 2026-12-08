@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T13:01:40+00:00",
+ "updated": "2026-12-08T13:05:43+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -25,7 +25,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 117
+    "value": 119
    },
    {
     "name": "Pantheon_",
@@ -242,16 +242,16 @@
     "value": 8
    },
    {
+    "name": "BiBiCHarBo",
+    "value": 8
+   },
+   {
     "name": "Kouukii",
     "value": 8
    },
    {
     "name": "Pantheon_",
     "value": 7
-   },
-   {
-    "name": "BiBiCHarBo",
-    "value": 6
    },
    {
     "name": "charlie-XCX123",
@@ -399,7 +399,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 3034
+    "value": 3038
    },
    {
     "name": "BiBiCHarBo",
@@ -411,7 +411,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 1857
+    "value": 1861
    },
    {
     "name": "Mr.Dino",
@@ -419,7 +419,7 @@
    },
    {
     "name": "dadou07",
-    "value": 1751
+    "value": 1754
    },
    {
     "name": "Proxymore",
@@ -430,11 +430,11 @@
     "value": 1657
    },
    {
-    "name": "marinadrk",
-    "value": 1655
+    "name": "tiff34",
+    "value": 1656
    },
    {
-    "name": "tiff34",
+    "name": "marinadrk",
     "value": 1655
    },
    {
@@ -605,7 +605,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 271
+    "value": 275
    },
    {
     "name": "Systex",
@@ -629,7 +629,7 @@
    },
    {
     "name": "tiff34",
-    "value": 122
+    "value": 123
    },
    {
     "name": "BiBiCHarBo",
@@ -637,7 +637,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 99
+    "value": 103
    },
    {
     "name": "elena6868",
@@ -736,6 +736,10 @@
     "value": 15
    },
    {
+    "name": "dadou07",
+    "value": 14
+   },
+   {
     "name": ".Dylan.",
     "value": 12
    },
@@ -749,10 +753,6 @@
    },
    {
     "name": ".:Theo.:-",
-    "value": 11
-   },
-   {
-    "name": "dadou07",
     "value": 11
    },
    {
