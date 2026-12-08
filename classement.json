@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T18:34:14+00:00",
+ "updated": "2026-12-08T18:38:13+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -483,7 +483,7 @@
    },
    {
     "name": "Shizuku",
-    "value": 1166
+    "value": 1170
    },
    {
     "name": "habbo22t",
@@ -491,7 +491,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 1114
+    "value": 1117
    },
    {
     "name": ".Libellule",
@@ -499,7 +499,7 @@
    },
    {
     "name": "Lewddon",
-    "value": 1046
+    "value": 1048
    },
    {
     "name": "Monsieur-RF",
@@ -515,7 +515,7 @@
    },
    {
     "name": "MagicalArt",
-    "value": 769
+    "value": 772
    },
    {
     "name": "Zebra-",
@@ -543,7 +543,7 @@
    },
    {
     "name": "VA2S",
-    "value": 596
+    "value": 598
    },
    {
     "name": "Gogoettiti",
@@ -602,12 +602,12 @@
     "value": 343
    },
    {
-    "name": "gotica",
-    "value": 341
+    "name": "Systex",
+    "value": 342
    },
    {
-    "name": "Bestsabrina77",
-    "value": 339
+    "name": "gotica",
+    "value": 341
    }
   ],
   "week": [
@@ -629,7 +629,7 @@
    },
    {
     "name": "Systex",
-    "value": 338
+    "value": 342
    },
    {
     "name": "Enqueteur",
@@ -637,11 +637,11 @@
    },
    {
     "name": "VA2S",
-    "value": 230
+    "value": 232
    },
    {
     "name": "L.Chevalier30",
-    "value": 220
+    "value": 223
    },
    {
     "name": "BiBiCHarBo",
@@ -685,7 +685,7 @@
    },
    {
     "name": "Lewddon",
-    "value": 94
+    "value": 96
    },
    {
     "name": "Liberty.City",
@@ -697,7 +697,7 @@
    },
    {
     "name": "habbo8-907",
-    "value": 63
+    "value": 67
    },
    {
     "name": "kouage32",
@@ -713,7 +713,7 @@
    },
    {
     "name": "Shizuku",
-    "value": 47
+    "value": 51
    },
    {
     "name": "Gogoettiti",
@@ -764,6 +764,10 @@
     "value": 15
    },
    {
+    "name": "MagicalArt",
+    "value": 13
+   },
+   {
     "name": ".Dylan.",
     "value": 12
    },
@@ -778,10 +782,6 @@
    {
     "name": "halos34",
     "value": 11
-   },
-   {
-    "name": "MagicalArt",
-    "value": 10
    },
    {
     "name": "---Jayden---",
