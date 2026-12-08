@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T08:17:40+00:00",
+ "updated": "2026-12-08T08:21:40+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -21,7 +21,7 @@
    },
    {
     "name": "tiff34",
-    "value": 118
+    "value": 120
    },
    {
     "name": "BiBiCHarBo",
@@ -210,6 +210,10 @@
     "value": 20
    },
    {
+    "name": "tiff34",
+    "value": 12
+   },
+   {
     "name": "habbo-160-3",
     "value": 10
    },
@@ -219,10 +223,6 @@
    },
    {
     "name": "LorenzoVisconti",
-    "value": 10
-   },
-   {
-    "name": "tiff34",
     "value": 10
    },
    {
@@ -431,19 +431,19 @@
    },
    {
     "name": "Proxymore",
-    "value": 1633
+    "value": 1637
    },
    {
     "name": "girly12",
     "value": 1618
    },
    {
-    "name": "Icarem",
-    "value": 1527
+    "name": "apo4020",
+    "value": 1530
    },
    {
-    "name": "apo4020",
-    "value": 1526
+    "name": "Icarem",
+    "value": 1527
    },
    {
     "name": "fym",
@@ -593,19 +593,19 @@
   "week": [
    {
     "name": "Proxymore",
-    "value": 468
+    "value": 472
    },
    {
     "name": "Hectorr",
     "value": 288
    },
    {
-    "name": "andrew16a",
-    "value": 228
+    "name": "apo4020",
+    "value": 231
    },
    {
-    "name": "apo4020",
-    "value": 227
+    "name": "andrew16a",
+    "value": 228
    },
    {
     "name": "VA2S",
