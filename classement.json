@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T18:56:43+00:00",
+ "updated": "2026-12-08T19:00:43+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -49,7 +49,7 @@
    },
    {
     "name": "halos34",
-    "value": 87
+    "value": 89
    },
    {
     "name": "apo4020",
@@ -60,11 +60,11 @@
     "value": 78
    },
    {
-    "name": "Astreu",
-    "value": 76
+    "name": "Kouukii",
+    "value": 77
    },
    {
-    "name": "Kouukii",
+    "name": "Astreu",
     "value": 76
    },
    {
@@ -254,11 +254,11 @@
     "value": 9
    },
    {
-    "name": "Gogoettiti",
-    "value": 8
+    "name": "Kouukii",
+    "value": 9
    },
    {
-    "name": "Kouukii",
+    "name": "Gogoettiti",
     "value": 8
    },
    {
@@ -279,6 +279,10 @@
    },
    {
     "name": "Enqueteur",
+    "value": 6
+   },
+   {
+    "name": "halos34",
     "value": 6
    },
    {
@@ -303,10 +307,6 @@
    },
    {
     "name": "gotica",
-    "value": 4
-   },
-   {
-    "name": "halos34",
     "value": 4
    },
    {
@@ -415,7 +415,7 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 4029
+    "value": 4032
    },
    {
     "name": "Pantheon_",
@@ -483,7 +483,7 @@
    },
    {
     "name": "Shizuku",
-    "value": 1184
+    "value": 1185
    },
    {
     "name": "habbo22t",
@@ -491,7 +491,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 1132
+    "value": 1134
    },
    {
     "name": ".Libellule",
@@ -555,7 +555,7 @@
    },
    {
     "name": "xX_Reiina_Xx",
-    "value": 510
+    "value": 511
    },
    {
     "name": "thomas09249",
@@ -587,11 +587,11 @@
    },
    {
     "name": "Enqueteur",
-    "value": 358
+    "value": 362
    },
    {
     "name": "Systex",
-    "value": 358
+    "value": 362
    },
    {
     "name": "kouage32",
@@ -621,7 +621,7 @@
    },
    {
     "name": "Systex",
-    "value": 358
+    "value": 362
    },
    {
     "name": "andrew16a",
@@ -633,15 +633,15 @@
    },
    {
     "name": "Enqueteur",
-    "value": 319
+    "value": 323
+   },
+   {
+    "name": "L.Chevalier30",
+    "value": 240
    },
    {
     "name": "VA2S",
     "value": 239
-   },
-   {
-    "name": "L.Chevalier30",
-    "value": 238
    },
    {
     "name": "BiBiCHarBo",
@@ -669,7 +669,7 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 109
+    "value": 112
    },
    {
     "name": ".Libellule",
@@ -677,7 +677,7 @@
    },
    {
     "name": "xX_Reiina_Xx",
-    "value": 98
+    "value": 99
    },
    {
     "name": "elena6868",
@@ -705,7 +705,7 @@
    },
    {
     "name": "Shizuku",
-    "value": 65
+    "value": 66
    },
    {
     "name": "kouage32",
