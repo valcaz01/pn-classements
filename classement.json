@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T12:57:43+00:00",
+ "updated": "2026-12-08T13:01:40+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -399,7 +399,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 3030
+    "value": 3034
    },
    {
     "name": "BiBiCHarBo",
@@ -411,7 +411,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 1853
+    "value": 1857
    },
    {
     "name": "Mr.Dino",
@@ -419,7 +419,7 @@
    },
    {
     "name": "dadou07",
-    "value": 1747
+    "value": 1751
    },
    {
     "name": "Proxymore",
@@ -435,7 +435,7 @@
    },
    {
     "name": "tiff34",
-    "value": 1652
+    "value": 1655
    },
    {
     "name": "girly12",
@@ -605,7 +605,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 267
+    "value": 271
    },
    {
     "name": "Systex",
@@ -629,19 +629,19 @@
    },
    {
     "name": "tiff34",
-    "value": 119
+    "value": 122
    },
    {
     "name": "BiBiCHarBo",
     "value": 114
    },
    {
-    "name": "elena6868",
-    "value": 96
+    "name": "Pantheon_",
+    "value": 99
    },
    {
-    "name": "Pantheon_",
-    "value": 95
+    "name": "elena6868",
+    "value": 96
    },
    {
     "name": "xX_Reiina_Xx",
@@ -752,6 +752,10 @@
     "value": 11
    },
    {
+    "name": "dadou07",
+    "value": 11
+   },
+   {
     "name": "halos34",
     "value": 11
    },
@@ -770,10 +774,6 @@
    {
     "name": "Lovepanda",
     "value": 8
-   },
-   {
-    "name": "dadou07",
-    "value": 7
    },
    {
     "name": "fixy94",
