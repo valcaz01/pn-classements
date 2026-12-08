@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T18:06:14+00:00",
+ "updated": "2026-12-08T18:10:14+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -415,7 +415,7 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 4016
+    "value": 4020
    },
    {
     "name": "Pantheon_",
@@ -475,7 +475,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 1257
+    "value": 1261
    },
    {
     "name": "halos34",
@@ -483,19 +483,19 @@
    },
    {
     "name": "Shizuku",
-    "value": 1152
+    "value": 1154
    },
    {
     "name": "habbo22t",
     "value": 1136
    },
    {
-    "name": ".Libellule",
-    "value": 1100
+    "name": "L.Chevalier30",
+    "value": 1102
    },
    {
-    "name": "L.Chevalier30",
-    "value": 1098
+    "name": ".Libellule",
+    "value": 1100
    },
    {
     "name": "Lewddon",
@@ -543,7 +543,7 @@
    },
    {
     "name": "VA2S",
-    "value": 578
+    "value": 581
    },
    {
     "name": "Gogoettiti",
@@ -554,12 +554,12 @@
     "value": 513
    },
    {
-    "name": "thomas09249",
-    "value": 507
+    "name": "xX_Reiina_Xx",
+    "value": 510
    },
    {
-    "name": "xX_Reiina_Xx",
-    "value": 506
+    "name": "thomas09249",
+    "value": 507
    },
    {
     "name": "Postillon",
@@ -625,11 +625,11 @@
    },
    {
     "name": "Hectorr",
-    "value": 329
+    "value": 333
    },
    {
     "name": "Systex",
-    "value": 313
+    "value": 317
    },
    {
     "name": "Enqueteur",
@@ -637,7 +637,7 @@
    },
    {
     "name": "VA2S",
-    "value": 212
+    "value": 215
    },
    {
     "name": "BiBiCHarBo",
@@ -645,7 +645,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 204
+    "value": 208
    },
    {
     "name": "Zebigboss13140",
@@ -668,20 +668,20 @@
     "value": 123
    },
    {
+    "name": "habbo-160-3",
+    "value": 100
+   },
+   {
     "name": ".Libellule",
     "value": 99
    },
    {
+    "name": "xX_Reiina_Xx",
+    "value": 98
+   },
+   {
     "name": "elena6868",
     "value": 96
-   },
-   {
-    "name": "habbo-160-3",
-    "value": 96
-   },
-   {
-    "name": "xX_Reiina_Xx",
-    "value": 94
    },
    {
     "name": "Lewddon",
@@ -720,15 +720,15 @@
     "value": 35
    },
    {
+    "name": "Shizuku",
+    "value": 35
+   },
+   {
     "name": "Mr.Dino",
     "value": 34
    },
    {
     "name": "girly12",
-    "value": 33
-   },
-   {
-    "name": "Shizuku",
     "value": 33
    },
    {
