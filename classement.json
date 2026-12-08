@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T03:50:11+00:00",
+ "updated": "2026-12-08T03:54:12+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -73,7 +73,7 @@
    },
    {
     "name": "LorenzoVisconti",
-    "value": 67
+    "value": 69
    },
    {
     "name": "Mr.Dino",
@@ -214,6 +214,10 @@
     "value": 10
    },
    {
+    "name": "LorenzoVisconti",
+    "value": 10
+   },
+   {
     "name": "tiff34",
     "value": 10
    },
@@ -227,10 +231,6 @@
    },
    {
     "name": "Astreu",
-    "value": 8
-   },
-   {
-    "name": "LorenzoVisconti",
     "value": 8
    },
    {
