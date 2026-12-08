@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T22:34:11+00:00",
+ "updated": "2026-12-08T22:38:14+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -37,7 +37,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 100
+    "value": 101
    },
    {
     "name": "Proxymore",
@@ -215,7 +215,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 17
+    "value": 18
    },
    {
     "name": "habbo-160-3",
@@ -282,11 +282,11 @@
     "value": 8
    },
    {
-    "name": ".Libellule",
-    "value": 7
+    "name": "Systex",
+    "value": 8
    },
    {
-    "name": "Systex",
+    "name": ".Libellule",
     "value": 7
    },
    {
@@ -419,15 +419,15 @@
    },
    {
     "name": "Pantheon_",
-    "value": 3182
+    "value": 3185
    },
    {
     "name": "BiBiCHarBo",
-    "value": 2461
+    "value": 2465
    },
    {
     "name": "andrew16a",
-    "value": 2108
+    "value": 2110
    },
    {
     "name": "-Massimo-",
@@ -435,7 +435,7 @@
    },
    {
     "name": "dadou07",
-    "value": 1808
+    "value": 1812
    },
    {
     "name": "Mr.Dino",
@@ -539,7 +539,7 @@
    },
    {
     "name": "VA2S",
-    "value": 665
+    "value": 668
    },
    {
     "name": "flo578",
@@ -617,7 +617,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 522
+    "value": 524
    },
    {
     "name": "Enqueteur",
@@ -641,19 +641,19 @@
    },
    {
     "name": "VA2S",
-    "value": 299
+    "value": 302
    },
    {
     "name": "Pantheon_",
-    "value": 247
+    "value": 250
+   },
+   {
+    "name": "BiBiCHarBo",
+    "value": 246
    },
    {
     "name": "L.Chevalier30",
     "value": 244
-   },
-   {
-    "name": "BiBiCHarBo",
-    "value": 242
    },
    {
     "name": "elena6868",
@@ -705,7 +705,7 @@
    },
    {
     "name": "dadou07",
-    "value": 69
+    "value": 73
    },
    {
     "name": "habbo8-907",
@@ -720,15 +720,15 @@
     "value": 51
    },
    {
+    "name": "OMGCoucOasis",
+    "value": 43
+   },
+   {
     "name": "Gogoettiti",
     "value": 42
    },
    {
     "name": "MagicalArt",
-    "value": 41
-   },
-   {
-    "name": "OMGCoucOasis",
     "value": 41
    },
    {
