@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T01:58:42+00:00",
+ "updated": "2026-12-08T02:02:42+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -423,7 +423,7 @@
    },
    {
     "name": "tiff34",
-    "value": 1646
+    "value": 1649
    },
    {
     "name": "girly12",
@@ -499,7 +499,7 @@
    },
    {
     "name": "Astreu",
-    "value": 714
+    "value": 718
    },
    {
     "name": "Mi,hermano",
@@ -583,7 +583,7 @@
    },
    {
     "name": "kouage32",
-    "value": 325
+    "value": 326
    }
   ],
   "week": [
@@ -624,12 +624,12 @@
     "value": 144
    },
    {
-    "name": "BiBiCHarBo",
-    "value": 114
+    "name": "tiff34",
+    "value": 116
    },
    {
-    "name": "tiff34",
-    "value": 113
+    "name": "BiBiCHarBo",
+    "value": 114
    },
    {
     "name": "elena6868",
@@ -664,16 +664,16 @@
     "value": 57
    },
    {
+    "name": "habbo8-907",
+    "value": 47
+   },
+   {
     "name": "Lewddon",
     "value": 44
    },
    {
-    "name": "habbo8-907",
-    "value": 43
-   },
-   {
     "name": "kouage32",
-    "value": 35
+    "value": 36
    },
    {
     "name": "Mr.Dino",
@@ -750,6 +750,10 @@
    {
     "name": "fixy94",
     "value": 5
+   },
+   {
+    "name": "Astreu",
+    "value": 4
    },
    {
     "name": "DjMoussToff",
