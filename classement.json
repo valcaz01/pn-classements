@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T21:46:14+00:00",
+ "updated": "2026-12-08T21:50:11+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -37,7 +37,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 99
+    "value": 100
    },
    {
     "name": "Proxymore",
@@ -96,16 +96,16 @@
     "value": 55
    },
    {
+    "name": "dadou07",
+    "value": 54
+   },
+   {
     "name": "flo578",
     "value": 54
    },
    {
     "name": "fym",
     "value": 53
-   },
-   {
-    "name": "dadou07",
-    "value": 52
    },
    {
     "name": "Monsieur-RF",
@@ -215,7 +215,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 16
+    "value": 17
    },
    {
     "name": "habbo-160-3",
@@ -330,6 +330,10 @@
     "value": 3
    },
    {
+    "name": "dadou07",
+    "value": 3
+   },
+   {
     "name": "Fleabag",
     "value": 3
    },
@@ -386,10 +390,6 @@
     "value": 1
    },
    {
-    "name": "dadou07",
-    "value": 1
-   },
-   {
     "name": "flo578",
     "value": 1
    },
@@ -419,7 +419,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 3137
+    "value": 3141
    },
    {
     "name": "BiBiCHarBo",
@@ -427,7 +427,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 2063
+    "value": 2065
    },
    {
     "name": "-Massimo-",
@@ -617,7 +617,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 477
+    "value": 479
    },
    {
     "name": "Enqueteur",
@@ -653,7 +653,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 202
+    "value": 206
    },
    {
     "name": "elena6868",
