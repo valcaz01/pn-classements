@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T15:09:41+00:00",
+ "updated": "2026-12-08T15:13:41+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -427,7 +427,7 @@
    },
    {
     "name": "apo4020",
-    "value": 1742
+    "value": 1746
    },
    {
     "name": "Proxymore",
@@ -601,7 +601,7 @@
    },
    {
     "name": "apo4020",
-    "value": 443
+    "value": 447
    },
    {
     "name": "andrew16a",
@@ -692,6 +692,10 @@
     "value": 35
    },
    {
+    "name": "L-Hood",
+    "value": 35
+   },
+   {
     "name": "Mr.Dino",
     "value": 34
    },
@@ -702,10 +706,6 @@
    {
     "name": "habbo-5b1",
     "value": 32
-   },
-   {
-    "name": "L-Hood",
-    "value": 31
    },
    {
     "name": "Gogoettiti",
