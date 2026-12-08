@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T16:01:42+00:00",
+ "updated": "2026-12-08T16:05:42+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -403,7 +403,7 @@
   "total": [
    {
     "name": "Padre",
-    "value": 5622
+    "value": 5626
    },
    {
     "name": "habbo-160-3",
@@ -443,7 +443,7 @@
    },
    {
     "name": "tiff34",
-    "value": 1693
+    "value": 1696
    },
    {
     "name": "marinadrk",
@@ -559,7 +559,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 466
+    "value": 469
    },
    {
     "name": "_.Flora._",
@@ -636,11 +636,11 @@
     "value": 187
    },
    {
-    "name": "BiBiCHarBo",
-    "value": 160
+    "name": "tiff34",
+    "value": 163
    },
    {
-    "name": "tiff34",
+    "name": "BiBiCHarBo",
     "value": 160
    },
    {
@@ -656,16 +656,20 @@
     "value": 99
    },
    {
+    "name": "Padre",
+    "value": 98
+   },
+   {
     "name": "elena6868",
     "value": 96
    },
    {
-    "name": "Padre",
-    "value": 94
-   },
-   {
     "name": "xX_Reiina_Xx",
     "value": 87
+   },
+   {
+    "name": "thomas09249",
+    "value": 85
    },
    {
     "name": "Liberty.City",
@@ -673,10 +677,6 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 82
-   },
-   {
-    "name": "thomas09249",
     "value": 82
    },
    {
