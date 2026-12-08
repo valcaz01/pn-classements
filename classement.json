@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T14:41:41+00:00",
+ "updated": "2026-12-08T14:45:41+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -258,6 +258,10 @@
     "value": 6
    },
    {
+    "name": "Enqueteur",
+    "value": 6
+   },
+   {
     "name": "Shizuku",
     "value": 6
    },
@@ -276,10 +280,6 @@
    {
     "name": "Systex",
     "value": 5
-   },
-   {
-    "name": "Enqueteur",
-    "value": 4
    },
    {
     "name": "gotica",
@@ -411,7 +411,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 1936
+    "value": 1940
    },
    {
     "name": "-Massimo-",
@@ -605,7 +605,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 350
+    "value": 354
    },
    {
     "name": "Hectorr",
@@ -621,7 +621,7 @@
    },
    {
     "name": "Enqueteur",
-    "value": 195
+    "value": 196
    },
    {
     "name": "L.Chevalier30",
