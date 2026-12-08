@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T12:13:42+00:00",
+ "updated": "2026-12-08T12:17:42+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -36,12 +36,12 @@
     "value": 100
    },
    {
-    "name": "Proxymore",
+    "name": "andrew16a",
     "value": 94
    },
    {
-    "name": "andrew16a",
-    "value": 91
+    "name": "Proxymore",
+    "value": 94
    },
    {
     "name": "Shizuku",
@@ -100,11 +100,11 @@
     "value": 53
    },
    {
-    "name": "dadou07",
-    "value": 51
+    "name": "L.Chevalier30",
+    "value": 52
    },
    {
-    "name": "L.Chevalier30",
+    "name": "dadou07",
     "value": 51
    },
    {
@@ -211,11 +211,15 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 15
+    "value": 16
    },
    {
     "name": "tiff34",
     "value": 12
+   },
+   {
+    "name": "andrew16a",
+    "value": 11
    },
    {
     "name": "apo4020",
@@ -232,10 +236,6 @@
    {
     "name": "Hectorr",
     "value": 9
-   },
-   {
-    "name": "andrew16a",
-    "value": 8
    },
    {
     "name": "Astreu",
@@ -267,6 +267,10 @@
    },
    {
     "name": "Pantheon_",
+    "value": 5
+   },
+   {
+    "name": "Systex",
     "value": 5
    },
    {
@@ -303,10 +307,6 @@
    },
    {
     "name": "Richesse",
-    "value": 3
-   },
-   {
-    "name": "Systex",
     "value": 3
    },
    {
@@ -430,12 +430,12 @@
     "value": 1655
    },
    {
-    "name": "tiff34",
+    "name": "apo4020",
     "value": 1649
    },
    {
-    "name": "apo4020",
-    "value": 1645
+    "name": "tiff34",
+    "value": 1649
    },
    {
     "name": "girly12",
@@ -475,7 +475,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 1078
+    "value": 1080
    },
    {
     "name": "Monsieur-RF",
@@ -597,7 +597,7 @@
    },
    {
     "name": "apo4020",
-    "value": 346
+    "value": 350
    },
    {
     "name": "Hectorr",
@@ -609,7 +609,7 @@
    },
    {
     "name": "Systex",
-    "value": 215
+    "value": 217
    },
    {
     "name": "VA2S",
@@ -621,7 +621,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 184
+    "value": 186
    },
    {
     "name": "Zebigboss13140",
