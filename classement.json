@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T11:41:09+00:00",
+ "updated": "2026-12-08T11:45:09+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -113,7 +113,7 @@
    },
    {
     "name": "Zebra-",
-    "value": 38
+    "value": 40
    },
    {
     "name": "Piingouin.",
@@ -258,6 +258,10 @@
     "value": 6
    },
    {
+    "name": "Zebra-",
+    "value": 6
+   },
+   {
     "name": "Gogoettiti",
     "value": 5
    },
@@ -271,10 +275,6 @@
    },
    {
     "name": "gotica",
-    "value": 4
-   },
-   {
-    "name": "Zebra-",
     "value": 4
    },
    {
@@ -475,7 +475,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 1048
+    "value": 1052
    },
    {
     "name": "Monsieur-RF",
@@ -621,7 +621,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 154
+    "value": 158
    },
    {
     "name": "Zebigboss13140",
