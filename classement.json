@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T11:09:11+00:00",
+ "updated": "2026-12-08T11:13:12+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -491,7 +491,7 @@
    },
    {
     "name": "Kouukii",
-    "value": 770
+    "value": 774
    },
    {
     "name": "Zebra-",
@@ -764,6 +764,10 @@
     "value": 8
    },
    {
+    "name": "Kouukii",
+    "value": 8
+   },
+   {
     "name": "Lovepanda",
     "value": 8
    },
@@ -773,10 +777,6 @@
    },
    {
     "name": "DjMoussToff",
-    "value": 4
-   },
-   {
-    "name": "Kouukii",
     "value": 4
    },
    {
