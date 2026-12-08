@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T22:02:14+00:00",
+ "updated": "2026-12-08T22:06:13+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -17,7 +17,7 @@
    },
    {
     "name": "Icarem",
-    "value": 130
+    "value": 132
    },
    {
     "name": "BiBiCHarBo",
@@ -29,7 +29,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 117
+    "value": 118
    },
    {
     "name": ".Libellule",
@@ -250,6 +250,10 @@
     "value": 10
    },
    {
+    "name": "Pantheon_",
+    "value": 10
+   },
+   {
     "name": "Shizuku",
     "value": 10
    },
@@ -259,10 +263,6 @@
    },
    {
     "name": "habbo22t",
-    "value": 9
-   },
-   {
-    "name": "Pantheon_",
     "value": 9
    },
    {
@@ -338,6 +338,10 @@
     "value": 3
    },
    {
+    "name": "Icarem",
+    "value": 3
+   },
+   {
     "name": "Lewddon",
     "value": 3
    },
@@ -398,10 +402,6 @@
     "value": 1
    },
    {
-    "name": "Icarem",
-    "value": 1
-   },
-   {
     "name": "K0K0nuts",
     "value": 1
    }
@@ -419,7 +419,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 3153
+    "value": 3156
    },
    {
     "name": "BiBiCHarBo",
@@ -427,19 +427,19 @@
    },
    {
     "name": "andrew16a",
-    "value": 2077
+    "value": 2081
    },
    {
     "name": "-Massimo-",
     "value": 1879
    },
    {
-    "name": "Mr.Dino",
-    "value": 1784
+    "name": "dadou07",
+    "value": 1786
    },
    {
-    "name": "dadou07",
-    "value": 1783
+    "name": "Mr.Dino",
+    "value": 1784
    },
    {
     "name": "apo4020",
@@ -617,7 +617,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 491
+    "value": 495
    },
    {
     "name": "Enqueteur",
@@ -648,12 +648,12 @@
     "value": 244
    },
    {
-    "name": "BiBiCHarBo",
-    "value": 219
+    "name": "Pantheon_",
+    "value": 221
    },
    {
-    "name": "Pantheon_",
-    "value": 218
+    "name": "BiBiCHarBo",
+    "value": 219
    },
    {
     "name": "elena6868",
@@ -717,7 +717,7 @@
    },
    {
     "name": "dadou07",
-    "value": 44
+    "value": 47
    },
    {
     "name": "Gogoettiti",
@@ -744,12 +744,12 @@
     "value": 33
    },
    {
-    "name": "habbo-5b1",
-    "value": 32
+    "name": "OMGCoucOasis",
+    "value": 33
    },
    {
-    "name": "OMGCoucOasis",
-    "value": 31
+    "name": "habbo-5b1",
+    "value": 32
    },
    {
     "name": "toutoune-09",
