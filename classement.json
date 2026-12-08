@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T17:25:41+00:00",
+ "updated": "2026-12-08T17:29:41+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -129,7 +129,7 @@
    },
    {
     "name": "MagicalArt",
-    "value": 34
+    "value": 35
    },
    {
     "name": "gotica",
@@ -386,6 +386,10 @@
     "value": 1
    },
    {
+    "name": "MagicalArt",
+    "value": 1
+   },
+   {
     "name": "Monsieur-RF",
     "value": 1
    },
@@ -399,10 +403,6 @@
    },
    {
     "name": "sami75.19",
-    "value": 1
-   },
-   {
-    "name": "Thomaaas28",
     "value": 1
    }
   ]
@@ -423,7 +423,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 2415
+    "value": 2418
    },
    {
     "name": "andrew16a",
@@ -479,7 +479,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 1221
+    "value": 1223
    },
    {
     "name": "Shizuku",
@@ -531,7 +531,7 @@
    },
    {
     "name": "Richesse",
-    "value": 700
+    "value": 701
    },
    {
     "name": "charlie-XCX123",
@@ -547,7 +547,7 @@
    },
    {
     "name": "Gogoettiti",
-    "value": 558
+    "value": 562
    },
    {
     "name": "leMr.IVAR",
@@ -607,7 +607,7 @@
    },
    {
     "name": "Enqueteur",
-    "value": 335
+    "value": 338
    }
   ],
   "week": [
@@ -625,23 +625,23 @@
    },
    {
     "name": "Enqueteur",
-    "value": 296
+    "value": 299
    },
    {
     "name": "Hectorr",
-    "value": 293
+    "value": 295
    },
    {
     "name": "Systex",
     "value": 293
    },
    {
-    "name": "VA2S",
-    "value": 197
+    "name": "BiBiCHarBo",
+    "value": 199
    },
    {
-    "name": "BiBiCHarBo",
-    "value": 196
+    "name": "VA2S",
+    "value": 197
    },
    {
     "name": "L.Chevalier30",
@@ -653,7 +653,7 @@
    },
    {
     "name": "Zebigboss13140",
-    "value": 151
+    "value": 154
    },
    {
     "name": "Pantheon_",
@@ -693,7 +693,7 @@
    },
    {
     "name": "L-Hood",
-    "value": 72
+    "value": 73
    },
    {
     "name": "kouage32",
@@ -708,11 +708,11 @@
     "value": 48
    },
    {
-    "name": "Astreu",
-    "value": 35
+    "name": "Gogoettiti",
+    "value": 39
    },
    {
-    "name": "Gogoettiti",
+    "name": "Astreu",
     "value": 35
    },
    {
@@ -724,16 +724,16 @@
     "value": 33
    },
    {
+    "name": ".:Theo.:-",
+    "value": 32
+   },
+   {
     "name": "habbo-5b1",
     "value": 32
    },
    {
     "name": "Richesse",
-    "value": 31
-   },
-   {
-    "name": ".:Theo.:-",
-    "value": 28
+    "value": 32
    },
    {
     "name": "Shizuku",
