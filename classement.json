@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T18:22:13+00:00",
+ "updated": "2026-12-08T18:26:13+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -112,19 +112,19 @@
     "value": 47
    },
    {
+    "name": "MagicalArt",
+    "value": 40
+   },
+   {
     "name": "Zebra-",
     "value": 40
    },
    {
-    "name": "MagicalArt",
+    "name": "Richesse",
     "value": 38
    },
    {
     "name": "Piingouin.",
-    "value": 36
-   },
-   {
-    "name": "Richesse",
     "value": 36
    },
    {
@@ -133,7 +133,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 33
+    "value": 34
    },
    {
     "name": "gotica",
@@ -227,7 +227,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 12
+    "value": 13
    },
    {
     "name": "apo4020",
@@ -262,11 +262,19 @@
     "value": 7
    },
    {
+    "name": "Richesse",
+    "value": 7
+   },
+   {
     "name": "Systex",
     "value": 7
    },
    {
     "name": "Enqueteur",
+    "value": 6
+   },
+   {
+    "name": "MagicalArt",
     "value": 6
    },
    {
@@ -290,15 +298,7 @@
     "value": 5
    },
    {
-    "name": "Richesse",
-    "value": 5
-   },
-   {
     "name": "gotica",
-    "value": 4
-   },
-   {
-    "name": "MagicalArt",
     "value": 4
    },
    {
@@ -483,7 +483,7 @@
    },
    {
     "name": "Shizuku",
-    "value": 1158
+    "value": 1162
    },
    {
     "name": "habbo22t",
@@ -491,7 +491,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 1104
+    "value": 1107
    },
    {
     "name": ".Libellule",
@@ -543,7 +543,7 @@
    },
    {
     "name": "VA2S",
-    "value": 588
+    "value": 591
    },
    {
     "name": "Gogoettiti",
@@ -629,7 +629,7 @@
    },
    {
     "name": "Systex",
-    "value": 328
+    "value": 332
    },
    {
     "name": "Enqueteur",
@@ -637,11 +637,11 @@
    },
    {
     "name": "VA2S",
-    "value": 222
+    "value": 225
    },
    {
     "name": "L.Chevalier30",
-    "value": 210
+    "value": 213
    },
    {
     "name": "BiBiCHarBo",
@@ -649,7 +649,7 @@
    },
    {
     "name": "Zebigboss13140",
-    "value": 184
+    "value": 188
    },
    {
     "name": "tiff34",
@@ -705,19 +705,19 @@
    },
    {
     "name": "habbo8-907",
-    "value": 52
+    "value": 56
    },
    {
     "name": ".:Theo.:-",
     "value": 51
    },
    {
-    "name": "Gogoettiti",
-    "value": 42
+    "name": "Shizuku",
+    "value": 43
    },
    {
-    "name": "Shizuku",
-    "value": 39
+    "name": "Gogoettiti",
+    "value": 42
    },
    {
     "name": "Astreu",
