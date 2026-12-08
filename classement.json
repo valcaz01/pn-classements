@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T22:42:13+00:00",
+ "updated": "2026-12-08T22:46:14+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -21,7 +21,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 125
+    "value": 127
    },
    {
     "name": "tiff34",
@@ -116,12 +116,12 @@
     "value": 42
    },
    {
-    "name": "Zebra-",
+    "name": "Richesse",
     "value": 40
    },
    {
-    "name": "Richesse",
-    "value": 39
+    "name": "Zebra-",
+    "value": 40
    },
    {
     "name": "Piingouin.",
@@ -218,16 +218,16 @@
     "value": 18
    },
    {
+    "name": "BiBiCHarBo",
+    "value": 16
+   },
+   {
     "name": "habbo-160-3",
     "value": 15
    },
    {
     "name": "tiff34",
     "value": 15
-   },
-   {
-    "name": "BiBiCHarBo",
-    "value": 14
    },
    {
     "name": "Hectorr",
@@ -266,6 +266,10 @@
     "value": 9
    },
    {
+    "name": "Richesse",
+    "value": 9
+   },
+   {
     "name": "Enqueteur",
     "value": 8
    },
@@ -275,10 +279,6 @@
    },
    {
     "name": "MagicalArt",
-    "value": 8
-   },
-   {
-    "name": "Richesse",
     "value": 8
    },
    {
@@ -358,6 +358,10 @@
     "value": 3
    },
    {
+    "name": "-:AQUA:-",
+    "value": 2
+   },
+   {
     "name": ".Dylan.",
     "value": 2
    },
@@ -400,10 +404,6 @@
    {
     "name": "fym",
     "value": 1
-   },
-   {
-    "name": "K0K0nuts",
-    "value": 1
    }
   ]
  },
@@ -419,7 +419,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 3189
+    "value": 3193
    },
    {
     "name": "BiBiCHarBo",
@@ -427,7 +427,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 2114
+    "value": 2117
    },
    {
     "name": "-Massimo-",
@@ -435,7 +435,7 @@
    },
    {
     "name": "dadou07",
-    "value": 1816
+    "value": 1820
    },
    {
     "name": "Mr.Dino",
@@ -617,7 +617,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 528
+    "value": 531
    },
    {
     "name": "Enqueteur",
@@ -645,7 +645,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 254
+    "value": 258
    },
    {
     "name": "BiBiCHarBo",
@@ -701,7 +701,7 @@
    },
    {
     "name": "dadou07",
-    "value": 77
+    "value": 81
    },
    {
     "name": "Shizuku",
@@ -721,7 +721,7 @@
    },
    {
     "name": "OMGCoucOasis",
-    "value": 46
+    "value": 49
    },
    {
     "name": "Gogoettiti",
