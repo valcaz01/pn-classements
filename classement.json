@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T17:50:14+00:00",
+ "updated": "2026-12-08T17:54:13+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -9,7 +9,7 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 139
+    "value": 141
    },
    {
     "name": "charlie-XCX123",
@@ -218,6 +218,10 @@
     "value": 14
    },
    {
+    "name": "habbo-160-3",
+    "value": 13
+   },
+   {
     "name": "andrew16a",
     "value": 11
    },
@@ -227,10 +231,6 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 11
-   },
-   {
-    "name": "habbo-160-3",
     "value": 11
    },
    {
@@ -415,7 +415,7 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 4002
+    "value": 4004
    },
    {
     "name": "Pantheon_",
@@ -479,7 +479,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 1242
+    "value": 1245
    },
    {
     "name": "Shizuku",
@@ -495,7 +495,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 1084
+    "value": 1086
    },
    {
     "name": "Lewddon",
@@ -542,11 +542,11 @@
     "value": 604
    },
    {
-    "name": "Gogoettiti",
-    "value": 565
+    "name": "VA2S",
+    "value": 569
    },
    {
-    "name": "VA2S",
+    "name": "Gogoettiti",
     "value": 565
    },
    {
@@ -625,14 +625,14 @@
    },
    {
     "name": "Hectorr",
-    "value": 314
-   },
-   {
-    "name": "Enqueteur",
-    "value": 304
+    "value": 317
    },
    {
     "name": "Systex",
+    "value": 307
+   },
+   {
+    "name": "Enqueteur",
     "value": 304
    },
    {
@@ -641,15 +641,15 @@
    },
    {
     "name": "VA2S",
-    "value": 199
+    "value": 203
    },
    {
     "name": "L.Chevalier30",
-    "value": 190
+    "value": 192
    },
    {
     "name": "Zebigboss13140",
-    "value": 168
+    "value": 172
    },
    {
     "name": "tiff34",
@@ -684,12 +684,12 @@
     "value": 87
    },
    {
-    "name": "Liberty.City",
+    "name": "habbo-160-3",
     "value": 84
    },
    {
-    "name": "habbo-160-3",
-    "value": 82
+    "name": "Liberty.City",
+    "value": 84
    },
    {
     "name": "L-Hood",
