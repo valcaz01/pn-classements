@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T14:49:41+00:00",
+ "updated": "2026-12-08T14:53:40+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -475,7 +475,7 @@
    },
    {
     "name": ".Libellule",
-    "value": 1099
+    "value": 1100
    },
    {
     "name": "L.Chevalier30",
@@ -617,7 +617,7 @@
    },
    {
     "name": "Enqueteur",
-    "value": 200
+    "value": 204
    },
    {
     "name": "VA2S",
@@ -645,7 +645,7 @@
    },
    {
     "name": ".Libellule",
-    "value": 98
+    "value": 99
    },
    {
     "name": "elena6868",
