@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T19:00:43+00:00",
+ "updated": "2026-12-08T19:05:16+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -52,16 +52,16 @@
     "value": 89
    },
    {
+    "name": "Kouukii",
+    "value": 79
+   },
+   {
     "name": "apo4020",
     "value": 78
    },
    {
     "name": "Padre",
     "value": 78
-   },
-   {
-    "name": "Kouukii",
-    "value": 77
    },
    {
     "name": "Astreu",
@@ -238,6 +238,10 @@
     "value": 11
    },
    {
+    "name": "Kouukii",
+    "value": 11
+   },
+   {
     "name": "LorenzoVisconti",
     "value": 10
    },
@@ -251,10 +255,6 @@
    },
    {
     "name": "charlie-XCX123",
-    "value": 9
-   },
-   {
-    "name": "Kouukii",
     "value": 9
    },
    {
@@ -483,7 +483,7 @@
    },
    {
     "name": "Shizuku",
-    "value": 1185
+    "value": 1189
    },
    {
     "name": "habbo22t",
@@ -491,7 +491,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 1134
+    "value": 1138
    },
    {
     "name": ".Libellule",
@@ -511,7 +511,7 @@
    },
    {
     "name": "Kouukii",
-    "value": 782
+    "value": 784
    },
    {
     "name": "MagicalArt",
@@ -550,12 +550,12 @@
     "value": 565
    },
    {
-    "name": "leMr.IVAR",
-    "value": 513
+    "name": "xX_Reiina_Xx",
+    "value": 515
    },
    {
-    "name": "xX_Reiina_Xx",
-    "value": 511
+    "name": "leMr.IVAR",
+    "value": 513
    },
    {
     "name": "thomas09249",
@@ -587,11 +587,11 @@
    },
    {
     "name": "Enqueteur",
-    "value": 362
+    "value": 367
    },
    {
     "name": "Systex",
-    "value": 362
+    "value": 367
    },
    {
     "name": "kouage32",
@@ -621,7 +621,7 @@
    },
    {
     "name": "Systex",
-    "value": 362
+    "value": 367
    },
    {
     "name": "andrew16a",
@@ -633,11 +633,11 @@
    },
    {
     "name": "Enqueteur",
-    "value": 323
+    "value": 328
    },
    {
     "name": "L.Chevalier30",
-    "value": 240
+    "value": 244
    },
    {
     "name": "VA2S",
@@ -672,11 +672,11 @@
     "value": 112
    },
    {
-    "name": ".Libellule",
-    "value": 99
+    "name": "xX_Reiina_Xx",
+    "value": 103
    },
    {
-    "name": "xX_Reiina_Xx",
+    "name": ".Libellule",
     "value": 99
    },
    {
@@ -700,12 +700,12 @@
     "value": 72
    },
    {
-    "name": "habbo8-907",
-    "value": 67
+    "name": "Shizuku",
+    "value": 70
    },
    {
-    "name": "Shizuku",
-    "value": 66
+    "name": "habbo8-907",
+    "value": 67
    },
    {
     "name": "kouage32",
@@ -752,11 +752,11 @@
     "value": 21
    },
    {
-    "name": "Cabeleira",
-    "value": 16
+    "name": "Kouukii",
+    "value": 18
    },
    {
-    "name": "Kouukii",
+    "name": "Cabeleira",
     "value": 16
    },
    {
