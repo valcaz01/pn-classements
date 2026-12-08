@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T17:01:41+00:00",
+ "updated": "2026-12-08T17:05:42+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -124,11 +124,11 @@
     "value": 35
    },
    {
-    "name": "MagicalArt",
-    "value": 34
+    "name": "Richesse",
+    "value": 35
    },
    {
-    "name": "Richesse",
+    "name": "MagicalArt",
     "value": 34
    },
    {
@@ -290,6 +290,10 @@
     "value": 4
    },
    {
+    "name": "Richesse",
+    "value": 4
+   },
+   {
     "name": "fixy94",
     "value": 3
    },
@@ -311,10 +315,6 @@
    },
    {
     "name": "pevanq640",
-    "value": 3
-   },
-   {
-    "name": "Richesse",
     "value": 3
    },
    {
@@ -419,7 +419,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 2401
+    "value": 2403
    },
    {
     "name": "andrew16a",
@@ -495,7 +495,7 @@
    },
    {
     "name": "Lewddon",
-    "value": 1031
+    "value": 1034
    },
    {
     "name": "Monsieur-RF",
@@ -624,12 +624,12 @@
     "value": 288
    },
    {
-    "name": "Systex",
-    "value": 275
+    "name": "Enqueteur",
+    "value": 278
    },
    {
-    "name": "Enqueteur",
-    "value": 274
+    "name": "Systex",
+    "value": 277
    },
    {
     "name": "VA2S",
@@ -641,7 +641,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 182
+    "value": 184
    },
    {
     "name": "tiff34",
@@ -685,7 +685,7 @@
    },
    {
     "name": "Lewddon",
-    "value": 79
+    "value": 82
    },
    {
     "name": "kouage32",
@@ -740,6 +740,10 @@
     "value": 21
    },
    {
+    "name": ".:Theo.:-",
+    "value": 17
+   },
+   {
     "name": "Cabeleira",
     "value": 16
    },
@@ -750,10 +754,6 @@
    {
     "name": "Richesse",
     "value": 16
-   },
-   {
-    "name": ".:Theo.:-",
-    "value": 15
    },
    {
     "name": "charlie-XCX123",
