@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T02:42:43+00:00",
+ "updated": "2026-12-08T02:46:41+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -387,7 +387,7 @@
   "total": [
    {
     "name": "Padre",
-    "value": 5584
+    "value": 5588
    },
    {
     "name": "habbo-160-3",
@@ -660,16 +660,16 @@
     "value": 62
    },
    {
+    "name": "Padre",
+    "value": 60
+   },
+   {
     "name": "habbo22t",
     "value": 58
    },
    {
     "name": "thomas09249",
     "value": 57
-   },
-   {
-    "name": "Padre",
-    "value": 56
    },
    {
     "name": "habbo8-907",
