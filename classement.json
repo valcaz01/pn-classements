@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T18:42:12+00:00",
+ "updated": "2026-12-08T18:46:13+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -298,15 +298,15 @@
     "value": 5
    },
    {
+    "name": "VA2S",
+    "value": 5
+   },
+   {
     "name": "gotica",
     "value": 4
    },
    {
     "name": "Mi,hermano",
-    "value": 4
-   },
-   {
-    "name": "VA2S",
     "value": 4
    },
    {
@@ -483,15 +483,15 @@
    },
    {
     "name": "Shizuku",
-    "value": 1174
+    "value": 1178
    },
    {
     "name": "habbo22t",
-    "value": 1138
+    "value": 1142
    },
    {
     "name": "L.Chevalier30",
-    "value": 1120
+    "value": 1123
    },
    {
     "name": ".Libellule",
@@ -594,16 +594,16 @@
     "value": 352
    },
    {
+    "name": "Enqueteur",
+    "value": 350
+   },
+   {
     "name": "Seew-",
     "value": 350
    },
    {
-    "name": "Enqueteur",
-    "value": 347
-   },
-   {
     "name": "Systex",
-    "value": 345
+    "value": 349
    },
    {
     "name": "gotica",
@@ -625,7 +625,7 @@
    },
    {
     "name": "Systex",
-    "value": 345
+    "value": 349
    },
    {
     "name": "Hectorr",
@@ -633,7 +633,7 @@
    },
    {
     "name": "Enqueteur",
-    "value": 308
+    "value": 311
    },
    {
     "name": "VA2S",
@@ -641,7 +641,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 226
+    "value": 229
    },
    {
     "name": "BiBiCHarBo",
@@ -700,16 +700,16 @@
     "value": 67
    },
    {
+    "name": "habbo22t",
+    "value": 64
+   },
+   {
     "name": "kouage32",
     "value": 62
    },
    {
-    "name": "habbo22t",
-    "value": 60
-   },
-   {
     "name": "Shizuku",
-    "value": 55
+    "value": 59
    },
    {
     "name": ".:Theo.:-",
@@ -808,8 +808,8 @@
     "value": 5
    },
    {
-    "name": "DjMoussToff",
-    "value": 4
+    "name": "zolbobut",
+    "value": 5
    }
   ]
  }
