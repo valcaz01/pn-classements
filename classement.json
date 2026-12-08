@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T00:46:43+00:00",
+ "updated": "2026-12-08T00:50:43+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -387,7 +387,7 @@
   "total": [
    {
     "name": "Padre",
-    "value": 5537
+    "value": 5540
    },
    {
     "name": "habbo-160-3",
@@ -439,7 +439,7 @@
    },
    {
     "name": "Proxymore",
-    "value": 1489
+    "value": 1492
    },
    {
     "name": "fym",
@@ -589,7 +589,7 @@
   "week": [
    {
     "name": "Proxymore",
-    "value": 324
+    "value": 327
    },
    {
     "name": "Hectorr",
@@ -724,15 +724,15 @@
     "value": 12
    },
    {
+    "name": "Padre",
+    "value": 12
+   },
+   {
     "name": "halos34",
     "value": 11
    },
    {
     "name": "---Jayden---",
-    "value": 9
-   },
-   {
-    "name": "Padre",
     "value": 9
    },
    {
