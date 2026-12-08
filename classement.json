@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T01:02:40+00:00",
+ "updated": "2026-12-08T01:06:43+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -387,7 +387,7 @@
   "total": [
    {
     "name": "Padre",
-    "value": 5548
+    "value": 5552
    },
    {
     "name": "habbo-160-3",
@@ -434,12 +434,12 @@
     "value": 1527
    },
    {
-    "name": "apo4020",
-    "value": 1504
+    "name": "Proxymore",
+    "value": 1506
    },
    {
-    "name": "Proxymore",
-    "value": 1503
+    "name": "apo4020",
+    "value": 1504
    },
    {
     "name": "fym",
@@ -589,7 +589,7 @@
   "week": [
    {
     "name": "Proxymore",
-    "value": 338
+    "value": 341
    },
    {
     "name": "Hectorr",
@@ -688,16 +688,16 @@
     "value": 25
    },
    {
+    "name": "Padre",
+    "value": 24
+   },
+   {
     "name": "OMGCoucOasis",
     "value": 23
    },
    {
     "name": "toutoune-09",
     "value": 21
-   },
-   {
-    "name": "Padre",
-    "value": 20
    },
    {
     "name": "habbo8-907",
