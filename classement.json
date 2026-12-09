@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T19:30:48+00:00",
+ "updated": "2026-12-09T19:35:14+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -60,12 +60,12 @@
     "value": 82
    },
    {
-    "name": "Padre",
-    "value": 80
+    "name": "Kouukii",
+    "value": 82
    },
    {
-    "name": "Kouukii",
-    "value": 79
+    "name": "Padre",
+    "value": 80
    },
    {
     "name": "LorenzoVisconti",
@@ -254,6 +254,10 @@
     "value": 15
    },
    {
+    "name": "Kouukii",
+    "value": 14
+   },
+   {
     "name": "Gogoettiti",
     "value": 13
    },
@@ -268,10 +272,6 @@
    {
     "name": "Shizuku",
     "value": 12
-   },
-   {
-    "name": "Kouukii",
-    "value": 11
    },
    {
     "name": "Richesse",
@@ -439,7 +439,7 @@
    },
    {
     "name": "dadou07",
-    "value": 1866
+    "value": 1868
    },
    {
     "name": "Mr.Dino",
@@ -483,7 +483,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 1222
+    "value": 1225
    },
    {
     "name": "Shizuku",
@@ -507,7 +507,7 @@
    },
    {
     "name": "Systex",
-    "value": 974
+    "value": 979
    },
    {
     "name": "Lovepanda",
@@ -519,7 +519,7 @@
    },
    {
     "name": "Kouukii",
-    "value": 784
+    "value": 785
    },
    {
     "name": "VA2S",
@@ -563,7 +563,7 @@
    },
    {
     "name": "Zebigboss13140",
-    "value": 517
+    "value": 521
    },
    {
     "name": "leMr.IVAR",
@@ -612,12 +612,12 @@
   ],
   "week": [
    {
-    "name": "andrew16a",
-    "value": 975
+    "name": "Systex",
+    "value": 979
    },
    {
-    "name": "Systex",
-    "value": 974
+    "name": "andrew16a",
+    "value": 975
    },
    {
     "name": "apo4020",
@@ -629,7 +629,7 @@
    },
    {
     "name": "Zebigboss13140",
-    "value": 517
+    "value": 521
    },
    {
     "name": "Enqueteur",
@@ -649,7 +649,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 328
+    "value": 331
    },
    {
     "name": "BiBiCHarBo",
@@ -689,7 +689,7 @@
    },
    {
     "name": "dadou07",
-    "value": 127
+    "value": 129
    },
    {
     "name": "habbo22t",
@@ -777,7 +777,7 @@
    },
    {
     "name": "Kouukii",
-    "value": 18
+    "value": 19
    },
    {
     "name": ".Dylan.",
