@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T12:50:10+00:00",
+ "updated": "2026-12-09T12:54:13+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -53,7 +53,7 @@
    },
    {
     "name": "apo4020",
-    "value": 82
+    "value": 83
    },
    {
     "name": "Astreu",
@@ -137,7 +137,7 @@
    },
    {
     "name": "gotica",
-    "value": 31
+    "value": 33
    },
    {
     "name": ".:Krustiz:.",
@@ -231,7 +231,7 @@
    },
    {
     "name": "apo4020",
-    "value": 15
+    "value": 16
    },
    {
     "name": "LorenzoVisconti",
@@ -302,6 +302,10 @@
     "value": 6
    },
    {
+    "name": "gotica",
+    "value": 6
+   },
+   {
     "name": "halos34",
     "value": 6
    },
@@ -315,10 +319,6 @@
    },
    {
     "name": "dadou07",
-    "value": 4
-   },
-   {
-    "name": "gotica",
     "value": 4
    },
    {
@@ -435,7 +435,7 @@
    },
    {
     "name": "apo4020",
-    "value": 1874
+    "value": 1876
    },
    {
     "name": "dadou07",
@@ -625,7 +625,7 @@
    },
    {
     "name": "apo4020",
-    "value": 575
+    "value": 577
    },
    {
     "name": "Enqueteur",
