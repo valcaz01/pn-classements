@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T19:48:13+00:00",
+ "updated": "2026-12-09T19:52:15+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -483,11 +483,11 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 1238
+    "value": 1241
    },
    {
     "name": "Shizuku",
-    "value": 1196
+    "value": 1197
    },
    {
     "name": "habbo22t",
@@ -507,19 +507,19 @@
    },
    {
     "name": "Systex",
-    "value": 990
+    "value": 993
    },
    {
     "name": "Lovepanda",
     "value": 916
    },
    {
-    "name": "MagicalArt",
-    "value": 800
+    "name": "Kouukii",
+    "value": 802
    },
    {
-    "name": "Kouukii",
-    "value": 798
+    "name": "MagicalArt",
+    "value": 800
    },
    {
     "name": "VA2S",
@@ -563,7 +563,7 @@
    },
    {
     "name": "Zebigboss13140",
-    "value": 533
+    "value": 537
    },
    {
     "name": "leMr.IVAR",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Systex",
-    "value": 990
+    "value": 993
    },
    {
     "name": "andrew16a",
@@ -629,7 +629,7 @@
    },
    {
     "name": "Zebigboss13140",
-    "value": 533
+    "value": 537
    },
    {
     "name": "Enqueteur",
@@ -649,7 +649,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 344
+    "value": 347
    },
    {
     "name": "BiBiCHarBo",
@@ -705,7 +705,7 @@
    },
    {
     "name": "Shizuku",
-    "value": 77
+    "value": 78
    },
    {
     "name": "OMGCoucOasis",
@@ -752,15 +752,15 @@
     "value": 41
    },
    {
+    "name": "Kouukii",
+    "value": 36
+   },
+   {
     "name": "girly12",
     "value": 33
    },
    {
     "name": "habbo-5b1",
-    "value": 32
-   },
-   {
-    "name": "Kouukii",
     "value": 32
    },
    {
