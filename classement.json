@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T10:48:41+00:00",
+ "updated": "2026-12-09T10:52:42+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -427,7 +427,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 2260
+    "value": 2264
    },
    {
     "name": "-Massimo-",
@@ -435,7 +435,7 @@
    },
    {
     "name": "apo4020",
-    "value": 1833
+    "value": 1835
    },
    {
     "name": "dadou07",
@@ -447,7 +447,7 @@
    },
    {
     "name": "Proxymore",
-    "value": 1743
+    "value": 1747
    },
    {
     "name": "tiff34",
@@ -612,20 +612,20 @@
   ],
   "week": [
    {
+    "name": "andrew16a",
+    "value": 678
+   },
+   {
     "name": "Systex",
     "value": 677
    },
    {
-    "name": "andrew16a",
-    "value": 674
-   },
-   {
     "name": "Proxymore",
-    "value": 578
+    "value": 582
    },
    {
     "name": "apo4020",
-    "value": 534
+    "value": 536
    },
    {
     "name": "Enqueteur",
