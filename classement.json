@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T22:25:16+00:00",
+ "updated": "2026-12-09T22:29:15+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -40,11 +40,11 @@
     "value": 108
    },
    {
-    "name": "Proxymore",
-    "value": 94
+    "name": "Shizuku",
+    "value": 96
    },
    {
-    "name": "Shizuku",
+    "name": "Proxymore",
     "value": 94
    },
    {
@@ -258,6 +258,10 @@
     "value": 14
    },
    {
+    "name": "Shizuku",
+    "value": 14
+   },
+   {
     "name": "Gogoettiti",
     "value": 13
    },
@@ -267,10 +271,6 @@
    },
    {
     "name": "charlie-XCX123",
-    "value": 12
-   },
-   {
-    "name": "Shizuku",
     "value": 12
    },
    {
@@ -423,7 +423,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 2621
+    "value": 2625
    },
    {
     "name": "BiBiCHarBo",
@@ -431,7 +431,7 @@
    },
    {
     "name": "-Massimo-",
-    "value": 1990
+    "value": 1989
    },
    {
     "name": "apo4020",
@@ -475,7 +475,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 1329
+    "value": 1333
    },
    {
     "name": "Thomaaas28",
@@ -495,7 +495,7 @@
    },
    {
     "name": "Lewddon",
-    "value": 1152
+    "value": 1156
    },
    {
     "name": ".Libellule",
@@ -503,7 +503,7 @@
    },
    {
     "name": "Systex",
-    "value": 1041
+    "value": 1045
    },
    {
     "name": "Monsieur-RF",
@@ -515,7 +515,7 @@
    },
    {
     "name": "VA2S",
-    "value": 828
+    "value": 830
    },
    {
     "name": "Kouukii",
@@ -547,7 +547,7 @@
    },
    {
     "name": "Zebigboss13140",
-    "value": 660
+    "value": 664
    },
    {
     "name": "thomas09249",
@@ -613,15 +613,15 @@
   "week": [
    {
     "name": "Systex",
-    "value": 1041
+    "value": 1045
    },
    {
     "name": "andrew16a",
-    "value": 1035
+    "value": 1039
    },
    {
     "name": "Zebigboss13140",
-    "value": 660
+    "value": 664
    },
    {
     "name": "apo4020",
@@ -633,7 +633,7 @@
    },
    {
     "name": "VA2S",
-    "value": 462
+    "value": 464
    },
    {
     "name": "Enqueteur",
@@ -645,7 +645,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 435
+    "value": 439
    },
    {
     "name": "Pantheon_",
@@ -669,7 +669,7 @@
    },
    {
     "name": "Lewddon",
-    "value": 200
+    "value": 204
    },
    {
     "name": "habbo-160-3",
@@ -700,16 +700,16 @@
     "value": 101
    },
    {
+    "name": "Lewis.Jackson",
+    "value": 91
+   },
+   {
     "name": "kouage32",
     "value": 89
    },
    {
     "name": "L-Hood",
     "value": 89
-   },
-   {
-    "name": "Lewis.Jackson",
-    "value": 87
    },
    {
     "name": "Liberty.City",
