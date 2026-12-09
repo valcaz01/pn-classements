@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-09T23:38:44+00:00",
+ "updated": "2026-12-09T23:42:44+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
    {
     "name": "habbo-160-3",
-    "value": 148
+    "value": 149
    },
    {
     "name": "pevanq640",
@@ -21,7 +21,7 @@
    },
    {
     "name": "tiff34",
-    "value": 133
+    "value": 134
    },
    {
     "name": "Icarem",
@@ -219,15 +219,15 @@
    },
    {
     "name": "tiff34",
-    "value": 25
+    "value": 26
+   },
+   {
+    "name": "habbo-160-3",
+    "value": 21
    },
    {
     "name": "Systex",
     "value": 21
-   },
-   {
-    "name": "habbo-160-3",
-    "value": 20
    },
    {
     "name": "Proxymore",
@@ -415,7 +415,7 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 4104
+    "value": 4105
    },
    {
     "name": "Pantheon_",
@@ -423,7 +423,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 2671
+    "value": 2675
    },
    {
     "name": "BiBiCHarBo",
@@ -503,7 +503,7 @@
    },
    {
     "name": "Systex",
-    "value": 1109
+    "value": 1113
    },
    {
     "name": "Monsieur-RF",
@@ -613,11 +613,11 @@
   "week": [
    {
     "name": "Systex",
-    "value": 1109
+    "value": 1113
    },
    {
     "name": "andrew16a",
-    "value": 1085
+    "value": 1089
    },
    {
     "name": "Zebigboss13140",
@@ -673,18 +673,18 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 184
+    "value": 185
    },
    {
     "name": "xX_Reiina_Xx",
     "value": 151
    },
    {
-    "name": ".Libellule",
-    "value": 146
+    "name": "Lewis.Jackson",
+    "value": 150
    },
    {
-    "name": "Lewis.Jackson",
+    "name": ".Libellule",
     "value": 146
    },
    {
@@ -760,19 +760,19 @@
     "value": 41
    },
    {
+    "name": "LaPulga87",
+    "value": 35
+   },
+   {
+    "name": "louloy53",
+    "value": 34
+   },
+   {
     "name": "girly12",
     "value": 33
    },
    {
     "name": "habbo-5b1",
-    "value": 32
-   },
-   {
-    "name": "LaPulga87",
-    "value": 32
-   },
-   {
-    "name": "louloy53",
     "value": 32
    },
    {
@@ -792,6 +792,10 @@
     "value": 19
    },
    {
+    "name": "Ela422",
+    "value": 18
+   },
+   {
     "name": "tuesday001",
     "value": 17
    },
@@ -805,10 +809,6 @@
    },
    {
     "name": "candymich",
-    "value": 16
-   },
-   {
-    "name": "charlie-XCX123",
     "value": 16
    }
   ]
