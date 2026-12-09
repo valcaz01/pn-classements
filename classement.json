@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T14:02:14+00:00",
+ "updated": "2026-12-09T14:06:14+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -144,15 +144,15 @@
     "value": 29
    },
    {
+    "name": "thomas09249",
+    "value": 27
+   },
+   {
     "name": "toutoune-09",
     "value": 27
    },
    {
     "name": "Seew-",
-    "value": 26
-   },
-   {
-    "name": "thomas09249",
     "value": 26
    },
    {
@@ -294,11 +294,11 @@
     "value": 8
    },
    {
-    "name": "gotica",
-    "value": 7
+    "name": "thomas09249",
+    "value": 8
    },
    {
-    "name": "thomas09249",
+    "name": "gotica",
     "value": 7
    },
    {
@@ -419,7 +419,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 3258
+    "value": 3262
    },
    {
     "name": "BiBiCHarBo",
@@ -427,7 +427,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 2383
+    "value": 2387
    },
    {
     "name": "apo4020",
@@ -543,7 +543,7 @@
    },
    {
     "name": "Systex",
-    "value": 693
+    "value": 697
    },
    {
     "name": "flo578",
@@ -563,7 +563,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 511
+    "value": 512
    },
    {
     "name": "Enqueteur",
@@ -602,22 +602,22 @@
     "value": 352
    },
    {
-    "name": "Seew-",
-    "value": 350
+    "name": "gotica",
+    "value": 351
    },
    {
-    "name": "gotica",
-    "value": 347
+    "name": "Seew-",
+    "value": 350
    }
   ],
   "week": [
    {
     "name": "andrew16a",
-    "value": 797
+    "value": 801
    },
    {
     "name": "Systex",
-    "value": 693
+    "value": 697
    },
    {
     "name": "apo4020",
@@ -645,7 +645,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 323
+    "value": 327
    },
    {
     "name": "L.Chevalier30",
@@ -677,7 +677,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 127
+    "value": 128
    },
    {
     "name": "xX_Reiina_Xx",
@@ -756,6 +756,10 @@
     "value": 21
    },
    {
+    "name": "gotica",
+    "value": 18
+   },
+   {
     "name": "Kouukii",
     "value": 18
    },
@@ -774,10 +778,6 @@
    {
     "name": "habbo89t4",
     "value": 15
-   },
-   {
-    "name": "gotica",
-    "value": 14
    },
    {
     "name": ".Dylan.",
