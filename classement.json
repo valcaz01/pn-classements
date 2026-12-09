@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T19:56:15+00:00",
+ "updated": "2026-12-09T20:00:13+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -483,7 +483,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 1244
+    "value": 1248
    },
    {
     "name": "Shizuku",
@@ -507,7 +507,7 @@
    },
    {
     "name": "Systex",
-    "value": 997
+    "value": 1001
    },
    {
     "name": "Lovepanda",
@@ -515,7 +515,7 @@
    },
    {
     "name": "Kouukii",
-    "value": 806
+    "value": 807
    },
    {
     "name": "MagicalArt",
@@ -563,7 +563,7 @@
    },
    {
     "name": "Zebigboss13140",
-    "value": 541
+    "value": 545
    },
    {
     "name": "leMr.IVAR",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Systex",
-    "value": 997
+    "value": 1001
    },
    {
     "name": "andrew16a",
@@ -629,7 +629,7 @@
    },
    {
     "name": "Zebigboss13140",
-    "value": 541
+    "value": 545
    },
    {
     "name": "Enqueteur",
@@ -649,7 +649,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 350
+    "value": 354
    },
    {
     "name": "BiBiCHarBo",
@@ -665,7 +665,7 @@
    },
    {
     "name": "elena6868",
-    "value": 211
+    "value": 214
    },
    {
     "name": "Lewddon",
@@ -748,12 +748,12 @@
     "value": 42
    },
    {
-    "name": "MagicalArt",
+    "name": "Kouukii",
     "value": 41
    },
    {
-    "name": "Kouukii",
-    "value": 40
+    "name": "MagicalArt",
+    "value": 41
    },
    {
     "name": "girly12",
@@ -800,16 +800,16 @@
     "value": 15
    },
    {
+    "name": "Lewis.Jackson",
+    "value": 13
+   },
+   {
     "name": "Daenerys,",
     "value": 12
    },
    {
     "name": "GhOst._",
     "value": 12
-   },
-   {
-    "name": "halos34",
-    "value": 11
    }
   ]
  }
