@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T03:00:16+00:00",
+ "updated": "2026-12-09T03:04:13+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -415,7 +415,7 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 4096
+    "value": 4100
    },
    {
     "name": "Pantheon_",
@@ -567,7 +567,7 @@
    },
    {
     "name": "Systex",
-    "value": 493
+    "value": 497
    },
    {
     "name": "Postillon",
@@ -621,7 +621,7 @@
    },
    {
     "name": "Systex",
-    "value": 493
+    "value": 497
    },
    {
     "name": "Enqueteur",
@@ -660,12 +660,12 @@
     "value": 180
    },
    {
-    "name": "tiff34",
+    "name": "habbo-160-3",
     "value": 180
    },
    {
-    "name": "habbo-160-3",
-    "value": 176
+    "name": "tiff34",
+    "value": 180
    },
    {
     "name": "Padre",
@@ -792,11 +792,11 @@
     "value": 9
    },
    {
-    "name": "-Massimo-",
-    "value": 8
+    "name": "candymich",
+    "value": 9
    },
    {
-    "name": "candymich",
+    "name": "-Massimo-",
     "value": 8
    },
    {
