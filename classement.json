@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T11:12:42+00:00",
+ "updated": "2026-12-09T11:16:43+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -435,7 +435,7 @@
    },
    {
     "name": "apo4020",
-    "value": 1847
+    "value": 1851
    },
    {
     "name": "dadou07",
@@ -527,7 +527,7 @@
    },
    {
     "name": "VA2S",
-    "value": 748
+    "value": 750
    },
    {
     "name": "Richesse",
@@ -625,7 +625,7 @@
    },
    {
     "name": "apo4020",
-    "value": 548
+    "value": 552
    },
    {
     "name": "Enqueteur",
@@ -633,7 +633,7 @@
    },
    {
     "name": "VA2S",
-    "value": 382
+    "value": 384
    },
    {
     "name": "Hectorr",
