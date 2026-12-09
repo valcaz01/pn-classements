@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T16:27:12+00:00",
+ "updated": "2026-12-09T16:31:12+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -145,7 +145,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 27
+    "value": 28
    },
    {
     "name": "toutoune-09",
@@ -282,6 +282,10 @@
     "value": 9
    },
    {
+    "name": "thomas09249",
+    "value": 9
+   },
+   {
     "name": "VA2S",
     "value": 9
    },
@@ -291,10 +295,6 @@
    },
    {
     "name": "MagicalArt",
-    "value": 8
-   },
-   {
-    "name": "thomas09249",
     "value": 8
    },
    {
@@ -511,7 +511,7 @@
    },
    {
     "name": "Systex",
-    "value": 823
+    "value": 827
    },
    {
     "name": "MagicalArt",
@@ -559,7 +559,7 @@
    },
    {
     "name": "xX_Reiina_Xx",
-    "value": 524
+    "value": 527
    },
    {
     "name": "leMr.IVAR",
@@ -599,7 +599,7 @@
    },
    {
     "name": "Piingouin.",
-    "value": 368
+    "value": 372
    },
    {
     "name": "kouage32",
@@ -617,7 +617,7 @@
    },
    {
     "name": "Systex",
-    "value": 823
+    "value": 827
    },
    {
     "name": "apo4020",
@@ -665,7 +665,7 @@
    },
    {
     "name": "elena6868",
-    "value": 201
+    "value": 205
    },
    {
     "name": "habbo-160-3",
@@ -685,7 +685,7 @@
    },
    {
     "name": "xX_Reiina_Xx",
-    "value": 112
+    "value": 115
    },
    {
     "name": "habbo22t",
@@ -756,6 +756,10 @@
     "value": 21
    },
    {
+    "name": "Piingouin.",
+    "value": 20
+   },
+   {
     "name": "gotica",
     "value": 19
    },
@@ -773,10 +777,6 @@
    },
    {
     "name": "charlie-XCX123",
-    "value": 16
-   },
-   {
-    "name": "Piingouin.",
     "value": 16
    },
    {
