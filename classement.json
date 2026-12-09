@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T16:07:13+00:00",
+ "updated": "2026-12-09T16:11:11+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -57,7 +57,7 @@
    },
    {
     "name": "Astreu",
-    "value": 81
+    "value": 82
    },
    {
     "name": "Kouukii",
@@ -125,7 +125,7 @@
    },
    {
     "name": "Piingouin.",
-    "value": 36
+    "value": 39
    },
    {
     "name": "---Jayden---",
@@ -238,12 +238,12 @@
     "value": 16
    },
    {
-    "name": "LorenzoVisconti",
+    "name": "Astreu",
     "value": 15
    },
    {
-    "name": "Astreu",
-    "value": 14
+    "name": "LorenzoVisconti",
+    "value": 15
    },
    {
     "name": "Pantheon_",
@@ -370,6 +370,10 @@
     "value": 3
    },
    {
+    "name": "Piingouin.",
+    "value": 3
+   },
+   {
     "name": "toutoune-09",
     "value": 3
    },
@@ -399,10 +403,6 @@
    },
    {
     "name": "Cabeleira",
-    "value": 1
-   },
-   {
-    "name": "candymich",
     "value": 1
    }
   ]
@@ -439,7 +439,7 @@
    },
    {
     "name": "dadou07",
-    "value": 1824
+    "value": 1828
    },
    {
     "name": "Mr.Dino",
@@ -470,12 +470,12 @@
     "value": 1341
    },
    {
-    "name": "Thomaaas28",
-    "value": 1276
+    "name": "Hectorr",
+    "value": 1278
    },
    {
-    "name": "Hectorr",
-    "value": 1274
+    "name": "Thomaaas28",
+    "value": 1276
    },
    {
     "name": "halos34",
@@ -511,7 +511,7 @@
    },
    {
     "name": "Systex",
-    "value": 803
+    "value": 807
    },
    {
     "name": "MagicalArt",
@@ -547,7 +547,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 613
+    "value": 616
    },
    {
     "name": "flo578",
@@ -587,7 +587,7 @@
    },
    {
     "name": "Zebigboss13140",
-    "value": 413
+    "value": 417
    },
    {
     "name": "juju141nam",
@@ -617,7 +617,7 @@
    },
    {
     "name": "Systex",
-    "value": 803
+    "value": 807
    },
    {
     "name": "apo4020",
@@ -633,7 +633,7 @@
    },
    {
     "name": "Zebigboss13140",
-    "value": 413
+    "value": 417
    },
    {
     "name": "VA2S",
@@ -641,7 +641,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 346
+    "value": 350
    },
    {
     "name": "Pantheon_",
@@ -657,7 +657,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 229
+    "value": 232
    },
    {
     "name": "tiff34",
@@ -665,7 +665,7 @@
    },
    {
     "name": "elena6868",
-    "value": 188
+    "value": 192
    },
    {
     "name": "habbo-160-3",
@@ -692,12 +692,12 @@
     "value": 101
    },
    {
-    "name": "L-Hood",
+    "name": "dadou07",
     "value": 89
    },
    {
-    "name": "dadou07",
-    "value": 85
+    "name": "L-Hood",
+    "value": 89
    },
    {
     "name": "Liberty.City",
