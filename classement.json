@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T18:19:12+00:00",
+ "updated": "2026-12-09T18:23:15+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -29,7 +29,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 122
+    "value": 124
    },
    {
     "name": ".Libellule",
@@ -117,7 +117,7 @@
    },
    {
     "name": "Richesse",
-    "value": 40
+    "value": 42
    },
    {
     "name": "Zebra-",
@@ -242,16 +242,16 @@
     "value": 17
    },
    {
+    "name": "Pantheon_",
+    "value": 16
+   },
+   {
     "name": "Astreu",
     "value": 15
    },
    {
     "name": "LorenzoVisconti",
     "value": 15
-   },
-   {
-    "name": "Pantheon_",
-    "value": 14
    },
    {
     "name": ".Libellule",
@@ -270,6 +270,10 @@
     "value": 11
    },
    {
+    "name": "Richesse",
+    "value": 11
+   },
+   {
     "name": "Shizuku",
     "value": 10
    },
@@ -279,10 +283,6 @@
    },
    {
     "name": "habbo22t",
-    "value": 9
-   },
-   {
-    "name": "Richesse",
     "value": 9
    },
    {
@@ -419,11 +419,11 @@
    },
    {
     "name": "Pantheon_",
-    "value": 3272
+    "value": 3275
    },
    {
     "name": "andrew16a",
-    "value": 2547
+    "value": 2551
    },
    {
     "name": "BiBiCHarBo",
@@ -435,7 +435,7 @@
    },
    {
     "name": "-Massimo-",
-    "value": 1922
+    "value": 1926
    },
    {
     "name": "dadou07",
@@ -447,7 +447,7 @@
    },
    {
     "name": "tiff34",
-    "value": 1787
+    "value": 1788
    },
    {
     "name": "Proxymore",
@@ -591,7 +591,7 @@
    },
    {
     "name": "juju141nam",
-    "value": 409
+    "value": 413
    },
    {
     "name": "fixy94",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "andrew16a",
-    "value": 961
+    "value": 965
    },
    {
     "name": "Systex",
@@ -645,7 +645,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 337
+    "value": 340
    },
    {
     "name": "L.Chevalier30",
@@ -657,7 +657,7 @@
    },
    {
     "name": "tiff34",
-    "value": 254
+    "value": 255
    },
    {
     "name": "thomas09249",
@@ -725,7 +725,7 @@
    },
    {
     "name": "-Massimo-",
-    "value": 51
+    "value": 55
    },
    {
     "name": ".:Theo.:-",
@@ -764,12 +764,12 @@
     "value": 27
    },
    {
-    "name": "toutoune-09",
-    "value": 21
+    "name": "juju141nam",
+    "value": 24
    },
    {
-    "name": "juju141nam",
-    "value": 20
+    "name": "toutoune-09",
+    "value": 21
    },
    {
     "name": "gotica",
