@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T07:27:11+00:00",
+ "updated": "2026-12-09T07:31:12+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -543,7 +543,7 @@
    },
    {
     "name": "Systex",
-    "value": 650
+    "value": 654
    },
    {
     "name": "flo578",
@@ -612,12 +612,12 @@
   ],
   "week": [
    {
-    "name": "andrew16a",
-    "value": 651
+    "name": "Systex",
+    "value": 654
    },
    {
-    "name": "Systex",
-    "value": 650
+    "name": "andrew16a",
+    "value": 651
    },
    {
     "name": "Proxymore",
