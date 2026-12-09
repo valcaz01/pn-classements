@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T23:18:16+00:00",
+ "updated": "2026-12-09T23:22:44+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -222,11 +222,11 @@
     "value": 25
    },
    {
-    "name": "Proxymore",
-    "value": 20
+    "name": "Systex",
+    "value": 21
    },
    {
-    "name": "Systex",
+    "name": "Proxymore",
     "value": 20
    },
    {
@@ -278,15 +278,15 @@
     "value": 12
    },
    {
+    "name": "Zebigboss13140",
+    "value": 12
+   },
+   {
     "name": "Richesse",
     "value": 11
    },
    {
     "name": "thomas09249",
-    "value": 11
-   },
-   {
-    "name": "Zebigboss13140",
     "value": 11
    },
    {
@@ -503,7 +503,7 @@
    },
    {
     "name": "Systex",
-    "value": 1091
+    "value": 1093
    },
    {
     "name": "Monsieur-RF",
@@ -515,7 +515,7 @@
    },
    {
     "name": "VA2S",
-    "value": 851
+    "value": 853
    },
    {
     "name": "Kouukii",
@@ -539,7 +539,7 @@
    },
    {
     "name": "Zebigboss13140",
-    "value": 712
+    "value": 715
    },
    {
     "name": "Mi,hermano",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Systex",
-    "value": 1091
+    "value": 1093
    },
    {
     "name": "andrew16a",
@@ -621,7 +621,7 @@
    },
    {
     "name": "Zebigboss13140",
-    "value": 712
+    "value": 715
    },
    {
     "name": "apo4020",
@@ -633,7 +633,7 @@
    },
    {
     "name": "VA2S",
-    "value": 485
+    "value": 487
    },
    {
     "name": "Hectorr",
@@ -688,12 +688,12 @@
     "value": 138
    },
    {
-    "name": "-Massimo-",
-    "value": 133
+    "name": "Lewis.Jackson",
+    "value": 135
    },
    {
-    "name": "Lewis.Jackson",
-    "value": 130
+    "name": "-Massimo-",
+    "value": 133
    },
    {
     "name": "dadou07",
@@ -780,8 +780,16 @@
     "value": 21
    },
    {
+    "name": "louloy53",
+    "value": 20
+   },
+   {
     "name": "gotica",
     "value": 19
+   },
+   {
+    "name": "LaPulga87",
+    "value": 18
    },
    {
     "name": "tuesday001",
@@ -802,14 +810,6 @@
    {
     "name": "charlie-XCX123",
     "value": 16
-   },
-   {
-    "name": "louloy53",
-    "value": 16
-   },
-   {
-    "name": "habbo89t4",
-    "value": 15
    }
   ]
  }
