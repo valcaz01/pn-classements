@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T13:46:12+00:00",
+ "updated": "2026-12-09T13:50:15+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -25,7 +25,7 @@
    },
    {
     "name": "tiff34",
-    "value": 126
+    "value": 127
    },
    {
     "name": "Pantheon_",
@@ -222,11 +222,11 @@
     "value": 20
    },
    {
-    "name": "apo4020",
-    "value": 18
+    "name": "tiff34",
+    "value": 19
    },
    {
-    "name": "tiff34",
+    "name": "apo4020",
     "value": 18
    },
    {
@@ -235,6 +235,10 @@
    },
    {
     "name": "LorenzoVisconti",
+    "value": 15
+   },
+   {
+    "name": "Systex",
     "value": 15
    },
    {
@@ -247,10 +251,6 @@
    },
    {
     "name": "Hectorr",
-    "value": 13
-   },
-   {
-    "name": "Systex",
     "value": 13
    },
    {
@@ -419,7 +419,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 3242
+    "value": 3246
    },
    {
     "name": "BiBiCHarBo",
@@ -427,7 +427,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 2368
+    "value": 2372
    },
    {
     "name": "apo4020",
@@ -543,7 +543,7 @@
    },
    {
     "name": "Systex",
-    "value": 680
+    "value": 683
    },
    {
     "name": "flo578",
@@ -613,11 +613,11 @@
   "week": [
    {
     "name": "andrew16a",
-    "value": 782
+    "value": 786
    },
    {
     "name": "Systex",
-    "value": 680
+    "value": 683
    },
    {
     "name": "apo4020",
@@ -645,7 +645,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 307
+    "value": 311
    },
    {
     "name": "L.Chevalier30",
