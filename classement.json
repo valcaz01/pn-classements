@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T23:50:45+00:00",
+ "updated": "2026-12-09T23:54:45+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -423,7 +423,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 2681
+    "value": 2684
    },
    {
     "name": "BiBiCHarBo",
@@ -503,7 +503,7 @@
    },
    {
     "name": "Systex",
-    "value": 1121
+    "value": 1122
    },
    {
     "name": "Monsieur-RF",
@@ -613,11 +613,11 @@
   "week": [
    {
     "name": "Systex",
-    "value": 1121
+    "value": 1122
    },
    {
     "name": "andrew16a",
-    "value": 1095
+    "value": 1098
    },
    {
     "name": "Zebigboss13140",
@@ -744,6 +744,10 @@
     "value": 47
    },
    {
+    "name": "LaPulga87",
+    "value": 45
+   },
+   {
     "name": "Mr.Dino",
     "value": 45
    },
@@ -756,16 +760,12 @@
     "value": 41
    },
    {
-    "name": "LaPulga87",
-    "value": 41
-   },
-   {
     "name": "MagicalArt",
     "value": 41
    },
    {
     "name": "louloy53",
-    "value": 36
+    "value": 40
    },
    {
     "name": "girly12",
@@ -776,16 +776,16 @@
     "value": 32
    },
    {
+    "name": "Ela422",
+    "value": 28
+   },
+   {
     "name": "Soleil033",
     "value": 28
    },
    {
     "name": "Piingouin.",
     "value": 27
-   },
-   {
-    "name": "Ela422",
-    "value": 24
    },
    {
     "name": "toutoune-09",
