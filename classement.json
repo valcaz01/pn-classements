@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T00:23:43+00:00",
+ "updated": "2026-12-09T00:27:43+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -52,15 +52,15 @@
     "value": 89
    },
    {
+    "name": "Astreu",
+    "value": 79
+   },
+   {
     "name": "Kouukii",
     "value": 79
    },
    {
     "name": "apo4020",
-    "value": 78
-   },
-   {
-    "name": "Astreu",
     "value": 78
    },
    {
@@ -238,6 +238,10 @@
     "value": 13
    },
    {
+    "name": "Astreu",
+    "value": 12
+   },
+   {
     "name": "Pantheon_",
     "value": 12
    },
@@ -246,15 +250,15 @@
     "value": 11
    },
    {
-    "name": "Astreu",
-    "value": 11
-   },
-   {
     "name": "Kouukii",
     "value": 11
    },
    {
     "name": "Shizuku",
+    "value": 10
+   },
+   {
+    "name": "Systex",
     "value": 10
    },
    {
@@ -271,10 +275,6 @@
    },
    {
     "name": "Richesse",
-    "value": 9
-   },
-   {
-    "name": "Systex",
     "value": 9
    },
    {
@@ -427,7 +427,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 2159
+    "value": 2161
    },
    {
     "name": "-Massimo-",
@@ -527,7 +527,7 @@
    },
    {
     "name": "VA2S",
-    "value": 733
+    "value": 736
    },
    {
     "name": "Mi,hermano",
@@ -582,11 +582,11 @@
     "value": 432
    },
    {
-    "name": "juju141nam",
-    "value": 390
+    "name": "Systex",
+    "value": 392
    },
    {
-    "name": "Systex",
+    "name": "juju141nam",
     "value": 390
    },
    {
@@ -595,7 +595,7 @@
    },
    {
     "name": "kouage32",
-    "value": 363
+    "value": 364
    },
    {
     "name": "Piingouin.",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "andrew16a",
-    "value": 573
+    "value": 575
    },
    {
     "name": "Proxymore",
@@ -629,11 +629,11 @@
    },
    {
     "name": "Systex",
-    "value": 390
+    "value": 392
    },
    {
     "name": "VA2S",
-    "value": 367
+    "value": 370
    },
    {
     "name": "Hectorr",
@@ -713,7 +713,7 @@
    },
    {
     "name": "kouage32",
-    "value": 73
+    "value": 74
    },
    {
     "name": "habbo8-907",
