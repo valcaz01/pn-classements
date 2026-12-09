@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T03:04:13+00:00",
+ "updated": "2026-12-09T03:08:17+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -415,7 +415,7 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 4100
+    "value": 4104
    },
    {
     "name": "Pantheon_",
@@ -562,12 +562,12 @@
     "value": 511
    },
    {
-    "name": "Enqueteur",
-    "value": 499
+    "name": "Systex",
+    "value": 500
    },
    {
-    "name": "Systex",
-    "value": 497
+    "name": "Enqueteur",
+    "value": 499
    },
    {
     "name": "Postillon",
@@ -621,7 +621,7 @@
    },
    {
     "name": "Systex",
-    "value": 497
+    "value": 500
    },
    {
     "name": "Enqueteur",
@@ -656,11 +656,11 @@
     "value": 244
    },
    {
-    "name": "elena6868",
-    "value": 180
+    "name": "habbo-160-3",
+    "value": 184
    },
    {
-    "name": "habbo-160-3",
+    "name": "elena6868",
     "value": 180
    },
    {
@@ -776,6 +776,10 @@
     "value": 12
    },
    {
+    "name": "candymich",
+    "value": 12
+   },
+   {
     "name": "Daenerys,",
     "value": 12
    },
@@ -789,10 +793,6 @@
    },
    {
     "name": "---Jayden---",
-    "value": 9
-   },
-   {
-    "name": "candymich",
     "value": 9
    },
    {
