@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T23:30:45+00:00",
+ "updated": "2026-12-09T23:34:45+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -503,7 +503,7 @@
    },
    {
     "name": "Systex",
-    "value": 1101
+    "value": 1105
    },
    {
     "name": "Monsieur-RF",
@@ -515,7 +515,7 @@
    },
    {
     "name": "VA2S",
-    "value": 861
+    "value": 864
    },
    {
     "name": "Kouukii",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Systex",
-    "value": 1101
+    "value": 1105
    },
    {
     "name": "andrew16a",
@@ -633,7 +633,7 @@
    },
    {
     "name": "VA2S",
-    "value": 495
+    "value": 498
    },
    {
     "name": "Hectorr",
@@ -685,7 +685,7 @@
    },
    {
     "name": "Lewis.Jackson",
-    "value": 140
+    "value": 144
    },
    {
     "name": "Padre",
@@ -768,20 +768,20 @@
     "value": 32
    },
    {
+    "name": "LaPulga87",
+    "value": 28
+   },
+   {
+    "name": "louloy53",
+    "value": 28
+   },
+   {
     "name": "Soleil033",
     "value": 28
    },
    {
     "name": "Piingouin.",
     "value": 27
-   },
-   {
-    "name": "LaPulga87",
-    "value": 25
-   },
-   {
-    "name": "louloy53",
-    "value": 25
    },
    {
     "name": "toutoune-09",
