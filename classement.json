@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T03:08:17+00:00",
+ "updated": "2026-12-09T03:12:44+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -563,7 +563,7 @@
    },
    {
     "name": "Systex",
-    "value": 500
+    "value": 501
    },
    {
     "name": "Enqueteur",
@@ -621,7 +621,7 @@
    },
    {
     "name": "Systex",
-    "value": 500
+    "value": 501
    },
    {
     "name": "Enqueteur",
@@ -764,6 +764,10 @@
     "value": 16
    },
    {
+    "name": "candymich",
+    "value": 16
+   },
+   {
     "name": "charlie-XCX123",
     "value": 16
    },
@@ -773,10 +777,6 @@
    },
    {
     "name": ".Dylan.",
-    "value": 12
-   },
-   {
-    "name": "candymich",
     "value": 12
    },
    {
