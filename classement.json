@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T02:35:46+00:00",
+ "updated": "2026-12-09T02:40:14+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -258,11 +258,11 @@
     "value": 11
    },
    {
-    "name": "Shizuku",
-    "value": 10
+    "name": "Systex",
+    "value": 11
    },
    {
-    "name": "Systex",
+    "name": "Shizuku",
     "value": 10
    },
    {
@@ -571,7 +571,7 @@
    },
    {
     "name": "Systex",
-    "value": 473
+    "value": 476
    },
    {
     "name": "---Jayden---",
@@ -621,7 +621,7 @@
    },
    {
     "name": "Systex",
-    "value": 473
+    "value": 476
    },
    {
     "name": "Enqueteur",
