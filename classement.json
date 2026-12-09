@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T00:19:43+00:00",
+ "updated": "2026-12-09T00:23:43+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -37,7 +37,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 101
+    "value": 102
    },
    {
     "name": "Proxymore",
@@ -73,7 +73,7 @@
    },
    {
     "name": "LorenzoVisconti",
-    "value": 69
+    "value": 73
    },
    {
     "name": "Mr.Dino",
@@ -210,12 +210,12 @@
     "value": 20
    },
    {
-    "name": "L.Chevalier30",
+    "name": "andrew16a",
     "value": 19
    },
    {
-    "name": "andrew16a",
-    "value": 18
+    "name": "L.Chevalier30",
+    "value": 19
    },
    {
     "name": "BiBiCHarBo",
@@ -228,6 +228,10 @@
    {
     "name": "tiff34",
     "value": 15
+   },
+   {
+    "name": "LorenzoVisconti",
+    "value": 14
    },
    {
     "name": "Hectorr",
@@ -250,10 +254,6 @@
     "value": 11
    },
    {
-    "name": "LorenzoVisconti",
-    "value": 10
-   },
-   {
     "name": "Shizuku",
     "value": 10
    },
@@ -274,6 +274,10 @@
     "value": 9
    },
    {
+    "name": "Systex",
+    "value": 9
+   },
+   {
     "name": ".Libellule",
     "value": 8
    },
@@ -283,10 +287,6 @@
    },
    {
     "name": "MagicalArt",
-    "value": 8
-   },
-   {
-    "name": "Systex",
     "value": 8
    },
    {
@@ -427,7 +427,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 2158
+    "value": 2159
    },
    {
     "name": "-Massimo-",
@@ -527,7 +527,7 @@
    },
    {
     "name": "VA2S",
-    "value": 731
+    "value": 733
    },
    {
     "name": "Mi,hermano",
@@ -587,7 +587,7 @@
    },
    {
     "name": "Systex",
-    "value": 389
+    "value": 390
    },
    {
     "name": "fixy94",
@@ -595,7 +595,7 @@
    },
    {
     "name": "kouage32",
-    "value": 359
+    "value": 363
    },
    {
     "name": "Piingouin.",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "andrew16a",
-    "value": 572
+    "value": 573
    },
    {
     "name": "Proxymore",
@@ -629,11 +629,11 @@
    },
    {
     "name": "Systex",
-    "value": 389
+    "value": 390
    },
    {
     "name": "VA2S",
-    "value": 365
+    "value": 367
    },
    {
     "name": "Hectorr",
@@ -713,7 +713,7 @@
    },
    {
     "name": "kouage32",
-    "value": 69
+    "value": 73
    },
    {
     "name": "habbo8-907",
@@ -808,8 +808,8 @@
     "value": 7
    },
    {
-    "name": "fixy94",
-    "value": 5
+    "name": "Ela422",
+    "value": 6
    }
   ]
  }
