@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T19:01:14+00:00",
+ "updated": "2026-12-09T19:05:15+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -29,7 +29,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 124
+    "value": 125
    },
    {
     "name": ".Libellule",
@@ -243,7 +243,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 16
+    "value": 17
    },
    {
     "name": "Astreu",
@@ -282,15 +282,15 @@
     "value": 10
    },
    {
+    "name": "VA2S",
+    "value": 10
+   },
+   {
     "name": "dadou07",
     "value": 9
    },
    {
     "name": "habbo22t",
-    "value": 9
-   },
-   {
-    "name": "VA2S",
     "value": 9
    },
    {
@@ -419,7 +419,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 3307
+    "value": 3310
    },
    {
     "name": "andrew16a",
@@ -439,7 +439,7 @@
    },
    {
     "name": "dadou07",
-    "value": 1856
+    "value": 1859
    },
    {
     "name": "Mr.Dino",
@@ -483,7 +483,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 1206
+    "value": 1210
    },
    {
     "name": "Shizuku",
@@ -499,7 +499,7 @@
    },
    {
     "name": "Lewddon",
-    "value": 1123
+    "value": 1127
    },
    {
     "name": "Monsieur-RF",
@@ -507,7 +507,7 @@
    },
    {
     "name": "Systex",
-    "value": 947
+    "value": 950
    },
    {
     "name": "Lovepanda",
@@ -587,7 +587,7 @@
    },
    {
     "name": "juju141nam",
-    "value": 445
+    "value": 449
    },
    {
     "name": "LorenzoVisconti",
@@ -617,7 +617,7 @@
    },
    {
     "name": "Systex",
-    "value": 947
+    "value": 950
    },
    {
     "name": "apo4020",
@@ -645,11 +645,11 @@
    },
    {
     "name": "Pantheon_",
-    "value": 372
+    "value": 375
    },
    {
     "name": "L.Chevalier30",
-    "value": 312
+    "value": 316
    },
    {
     "name": "BiBiCHarBo",
@@ -673,7 +673,7 @@
    },
    {
     "name": "Lewddon",
-    "value": 171
+    "value": 175
    },
    {
     "name": "xX_Reiina_Xx",
@@ -689,7 +689,7 @@
    },
    {
     "name": "dadou07",
-    "value": 117
+    "value": 120
    },
    {
     "name": "habbo22t",
@@ -729,7 +729,7 @@
    },
    {
     "name": "juju141nam",
-    "value": 56
+    "value": 60
    },
    {
     "name": ".:Theo.:-",
