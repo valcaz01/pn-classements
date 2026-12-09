@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T16:03:12+00:00",
+ "updated": "2026-12-09T16:07:13+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -342,6 +342,10 @@
     "value": 3
    },
    {
+    "name": "elena6868",
+    "value": 3
+   },
+   {
     "name": "Fleabag",
     "value": 3
    },
@@ -375,10 +379,6 @@
    },
    {
     "name": "DjMoussToff",
-    "value": 2
-   },
-   {
-    "name": "elena6868",
     "value": 2
    },
    {
@@ -439,7 +439,7 @@
    },
    {
     "name": "dadou07",
-    "value": 1820
+    "value": 1824
    },
    {
     "name": "Mr.Dino",
@@ -475,7 +475,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 1271
+    "value": 1274
    },
    {
     "name": "halos34",
@@ -510,11 +510,11 @@
     "value": 916
    },
    {
-    "name": "MagicalArt",
-    "value": 800
+    "name": "Systex",
+    "value": 803
    },
    {
-    "name": "Systex",
+    "name": "MagicalArt",
     "value": 800
    },
    {
@@ -547,7 +547,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 610
+    "value": 613
    },
    {
     "name": "flo578",
@@ -587,7 +587,7 @@
    },
    {
     "name": "Zebigboss13140",
-    "value": 409
+    "value": 413
    },
    {
     "name": "juju141nam",
@@ -617,7 +617,7 @@
    },
    {
     "name": "Systex",
-    "value": 800
+    "value": 803
    },
    {
     "name": "apo4020",
@@ -633,7 +633,7 @@
    },
    {
     "name": "Zebigboss13140",
-    "value": 409
+    "value": 413
    },
    {
     "name": "VA2S",
@@ -641,7 +641,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 343
+    "value": 346
    },
    {
     "name": "Pantheon_",
@@ -657,7 +657,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 226
+    "value": 229
    },
    {
     "name": "tiff34",
@@ -665,7 +665,7 @@
    },
    {
     "name": "elena6868",
-    "value": 185
+    "value": 188
    },
    {
     "name": "habbo-160-3",
@@ -696,12 +696,12 @@
     "value": 89
    },
    {
-    "name": "Liberty.City",
-    "value": 84
+    "name": "dadou07",
+    "value": 85
    },
    {
-    "name": "dadou07",
-    "value": 81
+    "name": "Liberty.City",
+    "value": 84
    },
    {
     "name": "Shizuku",
