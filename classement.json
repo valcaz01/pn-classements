@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T01:59:44+00:00",
+ "updated": "2026-12-09T02:03:44+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -415,7 +415,7 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 4056
+    "value": 4060
    },
    {
     "name": "Pantheon_",
@@ -423,7 +423,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 2498
+    "value": 2501
    },
    {
     "name": "andrew16a",
@@ -523,7 +523,7 @@
    },
    {
     "name": "Astreu",
-    "value": 753
+    "value": 756
    },
    {
     "name": "VA2S",
@@ -531,7 +531,7 @@
    },
    {
     "name": "Richesse",
-    "value": 722
+    "value": 725
    },
    {
     "name": "Mi,hermano",
@@ -644,12 +644,12 @@
     "value": 330
    },
    {
-    "name": "Pantheon_",
-    "value": 281
+    "name": "BiBiCHarBo",
+    "value": 282
    },
    {
-    "name": "BiBiCHarBo",
-    "value": 279
+    "name": "Pantheon_",
+    "value": 281
    },
    {
     "name": "L.Chevalier30",
@@ -665,7 +665,7 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 136
+    "value": 140
    },
    {
     "name": "Padre",
@@ -721,11 +721,15 @@
    },
    {
     "name": "Richesse",
-    "value": 53
+    "value": 56
    },
    {
     "name": ".:Theo.:-",
     "value": 51
+   },
+   {
+    "name": "Astreu",
+    "value": 42
    },
    {
     "name": "Gogoettiti",
@@ -734,10 +738,6 @@
    {
     "name": "MagicalArt",
     "value": 41
-   },
-   {
-    "name": "Astreu",
-    "value": 39
    },
    {
     "name": "Mr.Dino",
