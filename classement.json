@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T16:31:12+00:00",
+ "updated": "2026-12-09T16:35:15+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -132,20 +132,20 @@
     "value": 35
    },
    {
+    "name": "Hectorr",
+    "value": 35
+   },
+   {
     "name": "gotica",
     "value": 34
    },
    {
-    "name": "Hectorr",
-    "value": 34
-   },
-   {
     "name": ".:Krustiz:.",
-    "value": 29
+    "value": 30
    },
    {
     "name": "thomas09249",
-    "value": 28
+    "value": 29
    },
    {
     "name": "toutoune-09",
@@ -246,12 +246,12 @@
     "value": 15
    },
    {
-    "name": "Pantheon_",
+    "name": "Hectorr",
     "value": 14
    },
    {
-    "name": "Hectorr",
-    "value": 13
+    "name": "Pantheon_",
+    "value": 14
    },
    {
     "name": ".Libellule",
@@ -274,15 +274,15 @@
     "value": 10
    },
    {
+    "name": "thomas09249",
+    "value": 10
+   },
+   {
     "name": "habbo22t",
     "value": 9
    },
    {
     "name": "Richesse",
-    "value": 9
-   },
-   {
-    "name": "thomas09249",
     "value": 9
    },
    {
@@ -402,7 +402,7 @@
     "value": 2
    },
    {
-    "name": "Cabeleira",
+    "name": ".:Krustiz:.",
     "value": 1
    }
   ]
@@ -427,7 +427,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 2442
+    "value": 2446
    },
    {
     "name": "apo4020",
@@ -471,7 +471,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 1293
+    "value": 1296
    },
    {
     "name": "Thomaaas28",
@@ -511,7 +511,7 @@
    },
    {
     "name": "Systex",
-    "value": 827
+    "value": 831
    },
    {
     "name": "MagicalArt",
@@ -547,7 +547,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 626
+    "value": 629
    },
    {
     "name": "flo578",
@@ -559,7 +559,7 @@
    },
    {
     "name": "xX_Reiina_Xx",
-    "value": 527
+    "value": 530
    },
    {
     "name": "leMr.IVAR",
@@ -587,7 +587,7 @@
    },
    {
     "name": "Zebigboss13140",
-    "value": 419
+    "value": 422
    },
    {
     "name": "juju141nam",
@@ -599,7 +599,7 @@
    },
    {
     "name": "Piingouin.",
-    "value": 372
+    "value": 376
    },
    {
     "name": "kouage32",
@@ -613,11 +613,11 @@
   "week": [
    {
     "name": "andrew16a",
-    "value": 856
+    "value": 860
    },
    {
     "name": "Systex",
-    "value": 827
+    "value": 831
    },
    {
     "name": "apo4020",
@@ -633,7 +633,7 @@
    },
    {
     "name": "Zebigboss13140",
-    "value": 419
+    "value": 422
    },
    {
     "name": "VA2S",
@@ -641,7 +641,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 365
+    "value": 368
    },
    {
     "name": "Pantheon_",
@@ -657,7 +657,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 242
+    "value": 245
    },
    {
     "name": "tiff34",
@@ -665,7 +665,7 @@
    },
    {
     "name": "elena6868",
-    "value": 205
+    "value": 206
    },
    {
     "name": "habbo-160-3",
@@ -685,7 +685,7 @@
    },
    {
     "name": "xX_Reiina_Xx",
-    "value": 115
+    "value": 118
    },
    {
     "name": "habbo22t",
@@ -752,12 +752,12 @@
     "value": 32
    },
    {
-    "name": "toutoune-09",
-    "value": 21
+    "name": "Piingouin.",
+    "value": 24
    },
    {
-    "name": "Piingouin.",
-    "value": 20
+    "name": "toutoune-09",
+    "value": 21
    },
    {
     "name": "gotica",
