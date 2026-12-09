@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T13:18:13+00:00",
+ "updated": "2026-12-09T13:22:12+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -29,7 +29,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 120
+    "value": 122
    },
    {
     "name": ".Libellule",
@@ -242,6 +242,10 @@
     "value": 14
    },
    {
+    "name": "Pantheon_",
+    "value": 14
+   },
+   {
     "name": "Hectorr",
     "value": 13
    },
@@ -251,10 +255,6 @@
    },
    {
     "name": "charlie-XCX123",
-    "value": 12
-   },
-   {
-    "name": "Pantheon_",
     "value": 12
    },
    {
@@ -419,7 +419,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 3216
+    "value": 3218
    },
    {
     "name": "BiBiCHarBo",
@@ -427,11 +427,11 @@
    },
    {
     "name": "andrew16a",
-    "value": 2340
+    "value": 2344
    },
    {
     "name": "apo4020",
-    "value": 1890
+    "value": 1894
    },
    {
     "name": "-Massimo-",
@@ -613,19 +613,19 @@
   "week": [
    {
     "name": "andrew16a",
-    "value": 754
+    "value": 758
    },
    {
     "name": "Systex",
     "value": 677
    },
    {
-    "name": "Proxymore",
-    "value": 594
+    "name": "apo4020",
+    "value": 595
    },
    {
-    "name": "apo4020",
-    "value": 591
+    "name": "Proxymore",
+    "value": 594
    },
    {
     "name": "Enqueteur",
@@ -653,7 +653,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 281
+    "value": 283
    },
    {
     "name": "habbo-160-3",
