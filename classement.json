@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T13:14:15+00:00",
+ "updated": "2026-12-09T13:18:13+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -32,12 +32,12 @@
     "value": 120
    },
    {
-    "name": "andrew16a",
-    "value": 107
+    "name": ".Libellule",
+    "value": 108
    },
    {
-    "name": ".Libellule",
-    "value": 105
+    "name": "andrew16a",
+    "value": 107
    },
    {
     "name": "Proxymore",
@@ -258,6 +258,10 @@
     "value": 12
    },
    {
+    "name": ".Libellule",
+    "value": 11
+   },
+   {
     "name": "Gogoettiti",
     "value": 11
    },
@@ -280,10 +284,6 @@
    {
     "name": "VA2S",
     "value": 9
-   },
-   {
-    "name": ".Libellule",
-    "value": 8
    },
    {
     "name": "Enqueteur",
@@ -427,11 +427,11 @@
    },
    {
     "name": "andrew16a",
-    "value": 2336
+    "value": 2340
    },
    {
     "name": "apo4020",
-    "value": 1886
+    "value": 1890
    },
    {
     "name": "-Massimo-",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "andrew16a",
-    "value": 750
+    "value": 754
    },
    {
     "name": "Systex",
@@ -625,7 +625,7 @@
    },
    {
     "name": "apo4020",
-    "value": 587
+    "value": 591
    },
    {
     "name": "Enqueteur",
