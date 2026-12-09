@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T21:52:44+00:00",
+ "updated": "2026-12-09T21:56:44+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -423,7 +423,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 2589
+    "value": 2593
    },
    {
     "name": "BiBiCHarBo",
@@ -431,7 +431,7 @@
    },
    {
     "name": "-Massimo-",
-    "value": 1959
+    "value": 1962
    },
    {
     "name": "apo4020",
@@ -503,7 +503,7 @@
    },
    {
     "name": "Systex",
-    "value": 1021
+    "value": 1023
    },
    {
     "name": "Monsieur-RF",
@@ -523,7 +523,7 @@
    },
    {
     "name": "VA2S",
-    "value": 797
+    "value": 800
    },
    {
     "name": "Zebra-",
@@ -547,7 +547,7 @@
    },
    {
     "name": "Zebigboss13140",
-    "value": 635
+    "value": 639
    },
    {
     "name": "thomas09249",
@@ -613,11 +613,11 @@
   "week": [
    {
     "name": "Systex",
-    "value": 1021
+    "value": 1023
    },
    {
     "name": "andrew16a",
-    "value": 1003
+    "value": 1007
    },
    {
     "name": "apo4020",
@@ -625,7 +625,7 @@
    },
    {
     "name": "Zebigboss13140",
-    "value": 635
+    "value": 639
    },
    {
     "name": "Proxymore",
@@ -641,7 +641,7 @@
    },
    {
     "name": "VA2S",
-    "value": 431
+    "value": 434
    },
    {
     "name": "L.Chevalier30",
@@ -696,16 +696,16 @@
     "value": 101
    },
    {
+    "name": "-Massimo-",
+    "value": 91
+   },
+   {
     "name": "kouage32",
     "value": 89
    },
    {
     "name": "L-Hood",
     "value": 89
-   },
-   {
-    "name": "-Massimo-",
-    "value": 88
    },
    {
     "name": "Liberty.City",
@@ -737,7 +737,7 @@
    },
    {
     "name": "Lewis.Jackson",
-    "value": 56
+    "value": 60
    },
    {
     "name": "Astreu",
