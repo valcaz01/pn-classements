@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T08:07:41+00:00",
+ "updated": "2026-12-09T08:11:41+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -52,16 +52,16 @@
     "value": 89
    },
    {
+    "name": "apo4020",
+    "value": 81
+   },
+   {
     "name": "Astreu",
     "value": 81
    },
    {
     "name": "Kouukii",
     "value": 79
-   },
-   {
-    "name": "apo4020",
-    "value": 78
    },
    {
     "name": "Padre",
@@ -230,6 +230,10 @@
     "value": 17
    },
    {
+    "name": "apo4020",
+    "value": 14
+   },
+   {
     "name": "Astreu",
     "value": 14
    },
@@ -252,10 +256,6 @@
    {
     "name": "Pantheon_",
     "value": 12
-   },
-   {
-    "name": "apo4020",
-    "value": 11
    },
    {
     "name": "Kouukii",
@@ -443,7 +443,7 @@
    },
    {
     "name": "apo4020",
-    "value": 1750
+    "value": 1752
    },
    {
     "name": "tiff34",
@@ -629,7 +629,7 @@
    },
    {
     "name": "apo4020",
-    "value": 451
+    "value": 453
    },
    {
     "name": "VA2S",
