@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T19:35:14+00:00",
+ "updated": "2026-12-09T19:39:46+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -483,7 +483,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 1225
+    "value": 1229
    },
    {
     "name": "Shizuku",
@@ -507,7 +507,7 @@
    },
    {
     "name": "Systex",
-    "value": 979
+    "value": 983
    },
    {
     "name": "Lovepanda",
@@ -519,7 +519,7 @@
    },
    {
     "name": "Kouukii",
-    "value": 785
+    "value": 790
    },
    {
     "name": "VA2S",
@@ -563,7 +563,7 @@
    },
    {
     "name": "Zebigboss13140",
-    "value": 521
+    "value": 526
    },
    {
     "name": "leMr.IVAR",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Systex",
-    "value": 979
+    "value": 983
    },
    {
     "name": "andrew16a",
@@ -629,7 +629,7 @@
    },
    {
     "name": "Zebigboss13140",
-    "value": 521
+    "value": 526
    },
    {
     "name": "Enqueteur",
@@ -649,7 +649,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 331
+    "value": 335
    },
    {
     "name": "BiBiCHarBo",
@@ -768,15 +768,15 @@
     "value": 27
    },
    {
+    "name": "Kouukii",
+    "value": 24
+   },
+   {
     "name": "toutoune-09",
     "value": 21
    },
    {
     "name": "gotica",
-    "value": 19
-   },
-   {
-    "name": "Kouukii",
     "value": 19
    },
    {
