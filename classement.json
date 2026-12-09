@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T06:45:43+00:00",
+ "updated": "2026-12-09T06:49:43+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -242,6 +242,10 @@
     "value": 13
    },
    {
+    "name": "Systex",
+    "value": 13
+   },
+   {
     "name": "charlie-XCX123",
     "value": 12
    },
@@ -255,10 +259,6 @@
    },
    {
     "name": "Kouukii",
-    "value": 11
-   },
-   {
-    "name": "Systex",
     "value": 11
    },
    {
@@ -543,7 +543,7 @@
    },
    {
     "name": "Systex",
-    "value": 620
+    "value": 621
    },
    {
     "name": "flo578",
@@ -617,7 +617,7 @@
    },
    {
     "name": "Systex",
-    "value": 620
+    "value": 621
    },
    {
     "name": "Proxymore",
