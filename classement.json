@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-09T23:34:45+00:00",
+ "updated": "2026-12-09T23:38:44+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
    {
     "name": "habbo-160-3",
-    "value": 145
+    "value": 148
    },
    {
     "name": "pevanq640",
@@ -33,7 +33,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 110
+    "value": 112
    },
    {
     "name": ".Libellule",
@@ -211,7 +211,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 27
+    "value": 29
    },
    {
     "name": "BiBiCHarBo",
@@ -226,6 +226,10 @@
     "value": 21
    },
    {
+    "name": "habbo-160-3",
+    "value": 20
+   },
+   {
     "name": "Proxymore",
     "value": 20
    },
@@ -236,10 +240,6 @@
    {
     "name": "apo4020",
     "value": 18
-   },
-   {
-    "name": "habbo-160-3",
-    "value": 17
    },
    {
     "name": "Pantheon_",
@@ -338,12 +338,12 @@
     "value": 6
    },
    {
-    "name": "fixy94",
+    "name": "Ela422",
     "value": 5
    },
    {
-    "name": "Ela422",
-    "value": 4
+    "name": "fixy94",
+    "value": 5
    },
    {
     "name": "LesdixGaga",
@@ -423,7 +423,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 2670
+    "value": 2671
    },
    {
     "name": "BiBiCHarBo",
@@ -503,7 +503,7 @@
    },
    {
     "name": "Systex",
-    "value": 1105
+    "value": 1109
    },
    {
     "name": "Monsieur-RF",
@@ -515,7 +515,7 @@
    },
    {
     "name": "VA2S",
-    "value": 864
+    "value": 867
    },
    {
     "name": "Kouukii",
@@ -613,11 +613,11 @@
   "week": [
    {
     "name": "Systex",
-    "value": 1105
+    "value": 1109
    },
    {
     "name": "andrew16a",
-    "value": 1084
+    "value": 1085
    },
    {
     "name": "Zebigboss13140",
@@ -633,7 +633,7 @@
    },
    {
     "name": "VA2S",
-    "value": 498
+    "value": 501
    },
    {
     "name": "Hectorr",
@@ -685,7 +685,7 @@
    },
    {
     "name": "Lewis.Jackson",
-    "value": 144
+    "value": 146
    },
    {
     "name": "Padre",
@@ -769,11 +769,11 @@
    },
    {
     "name": "LaPulga87",
-    "value": 28
+    "value": 32
    },
    {
     "name": "louloy53",
-    "value": 28
+    "value": 32
    },
    {
     "name": "Soleil033",
