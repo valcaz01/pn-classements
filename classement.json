@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T13:06:12+00:00",
+ "updated": "2026-12-09T13:10:14+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -32,12 +32,12 @@
     "value": 120
    },
    {
-    "name": ".Libellule",
-    "value": 105
+    "name": "andrew16a",
+    "value": 107
    },
    {
-    "name": "andrew16a",
-    "value": 104
+    "name": ".Libellule",
+    "value": 105
    },
    {
     "name": "Proxymore",
@@ -53,7 +53,7 @@
    },
    {
     "name": "apo4020",
-    "value": 83
+    "value": 85
    },
    {
     "name": "Astreu",
@@ -206,12 +206,12 @@
   ],
   "week": [
    {
-    "name": "BiBiCHarBo",
-    "value": 22
+    "name": "andrew16a",
+    "value": 24
    },
    {
-    "name": "andrew16a",
-    "value": 21
+    "name": "BiBiCHarBo",
+    "value": 22
    },
    {
     "name": "L.Chevalier30",
@@ -222,16 +222,16 @@
     "value": 20
    },
    {
+    "name": "apo4020",
+    "value": 18
+   },
+   {
     "name": "tiff34",
     "value": 18
    },
    {
     "name": "habbo-160-3",
     "value": 17
-   },
-   {
-    "name": "apo4020",
-    "value": 16
    },
    {
     "name": "LorenzoVisconti",
@@ -431,7 +431,7 @@
    },
    {
     "name": "apo4020",
-    "value": 1884
+    "value": 1886
    },
    {
     "name": "-Massimo-",
@@ -499,7 +499,7 @@
    },
    {
     "name": "Lewddon",
-    "value": 1082
+    "value": 1085
    },
    {
     "name": "Monsieur-RF",
@@ -625,7 +625,7 @@
    },
    {
     "name": "apo4020",
-    "value": 585
+    "value": 587
    },
    {
     "name": "Enqueteur",
@@ -668,12 +668,12 @@
     "value": 180
    },
    {
-    "name": "Padre",
-    "value": 131
+    "name": "Lewddon",
+    "value": 133
    },
    {
-    "name": "Lewddon",
-    "value": 130
+    "name": "Padre",
+    "value": 131
    },
    {
     "name": "thomas09249",
