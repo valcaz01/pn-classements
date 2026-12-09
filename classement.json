@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T21:44:44+00:00",
+ "updated": "2026-12-09T21:48:44+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -423,19 +423,19 @@
    },
    {
     "name": "andrew16a",
-    "value": 2581
+    "value": 2585
    },
    {
     "name": "BiBiCHarBo",
     "value": 2506
    },
    {
-    "name": "apo4020",
-    "value": 1954
+    "name": "-Massimo-",
+    "value": 1955
    },
    {
-    "name": "-Massimo-",
-    "value": 1951
+    "name": "apo4020",
+    "value": 1954
    },
    {
     "name": "dadou07",
@@ -475,7 +475,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 1301
+    "value": 1302
    },
    {
     "name": "Thomaaas28",
@@ -502,12 +502,12 @@
     "value": 1139
    },
    {
-    "name": "Monsieur-RF",
-    "value": 1014
+    "name": "Systex",
+    "value": 1017
    },
    {
-    "name": "Systex",
-    "value": 1013
+    "name": "Monsieur-RF",
+    "value": 1014
    },
    {
     "name": "Lovepanda",
@@ -523,7 +523,7 @@
    },
    {
     "name": "VA2S",
-    "value": 789
+    "value": 793
    },
    {
     "name": "Zebra-",
@@ -551,7 +551,7 @@
    },
    {
     "name": "Zebigboss13140",
-    "value": 628
+    "value": 632
    },
    {
     "name": "flo578",
@@ -606,18 +606,18 @@
     "value": 379
    },
    {
-    "name": "gotica",
-    "value": 352
+    "name": "elena6868",
+    "value": 354
    }
   ],
   "week": [
    {
     "name": "Systex",
-    "value": 1013
+    "value": 1017
    },
    {
     "name": "andrew16a",
-    "value": 995
+    "value": 999
    },
    {
     "name": "apo4020",
@@ -625,7 +625,7 @@
    },
    {
     "name": "Zebigboss13140",
-    "value": 628
+    "value": 632
    },
    {
     "name": "Proxymore",
@@ -641,11 +641,11 @@
    },
    {
     "name": "VA2S",
-    "value": 423
+    "value": 427
    },
    {
     "name": "L.Chevalier30",
-    "value": 407
+    "value": 408
    },
    {
     "name": "Pantheon_",
@@ -665,7 +665,7 @@
    },
    {
     "name": "elena6868",
-    "value": 233
+    "value": 237
    },
    {
     "name": "Lewddon",
@@ -704,16 +704,16 @@
     "value": 89
    },
    {
+    "name": "-Massimo-",
+    "value": 84
+   },
+   {
     "name": "Liberty.City",
     "value": 84
    },
    {
     "name": "Shizuku",
     "value": 82
-   },
-   {
-    "name": "-Massimo-",
-    "value": 80
    },
    {
     "name": "OMGCoucOasis",
