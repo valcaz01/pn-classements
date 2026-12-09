@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T20:24:15+00:00",
+ "updated": "2026-12-09T20:28:44+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -69,7 +69,7 @@
    },
    {
     "name": "Lovepanda",
-    "value": 75
+    "value": 77
    },
    {
     "name": "LorenzoVisconti",
@@ -84,15 +84,15 @@
     "value": 66
    },
    {
+    "name": "L.Chevalier30",
+    "value": 64
+   },
+   {
     "name": "girly12",
     "value": 62
    },
    {
     "name": "habbo22t",
-    "value": 62
-   },
-   {
-    "name": "L.Chevalier30",
     "value": 62
    },
    {
@@ -141,7 +141,7 @@
    },
    {
     "name": ".:Krustiz:.",
-    "value": 30
+    "value": 31
    },
    {
     "name": "thomas09249",
@@ -207,7 +207,7 @@
   "week": [
    {
     "name": "L.Chevalier30",
-    "value": 26
+    "value": 28
    },
    {
     "name": "andrew16a",
@@ -322,6 +322,10 @@
     "value": 6
    },
    {
+    "name": "Lovepanda",
+    "value": 6
+   },
+   {
     "name": "Zebra-",
     "value": 6
    },
@@ -334,7 +338,7 @@
     "value": 4
    },
    {
-    "name": "Lovepanda",
+    "name": "Lewddon",
     "value": 4
    },
    {
@@ -370,10 +374,6 @@
     "value": 3
    },
    {
-    "name": "Lewddon",
-    "value": 3
-   },
-   {
     "name": "Padre",
     "value": 3
    },
@@ -390,6 +390,10 @@
     "value": 3
    },
    {
+    "name": ".:Krustiz:.",
+    "value": 2
+   },
+   {
     "name": ".Dylan.",
     "value": 2
    },
@@ -399,10 +403,6 @@
    },
    {
     "name": "girly12",
-    "value": 2
-   },
-   {
-    "name": "L-Hood",
     "value": 2
    }
   ]
@@ -467,7 +467,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 1354
+    "value": 1356
    },
    {
     "name": "fym",
@@ -479,7 +479,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 1272
+    "value": 1274
    },
    {
     "name": "halos34",
@@ -555,7 +555,7 @@
    },
    {
     "name": "Zebigboss13140",
-    "value": 568
+    "value": 572
    },
    {
     "name": "Gogoettiti",
@@ -629,7 +629,7 @@
    },
    {
     "name": "Zebigboss13140",
-    "value": 568
+    "value": 572
    },
    {
     "name": "Enqueteur",
@@ -637,7 +637,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 426
+    "value": 428
    },
    {
     "name": "VA2S",
@@ -649,7 +649,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 378
+    "value": 380
    },
    {
     "name": "BiBiCHarBo",
