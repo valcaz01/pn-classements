@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T00:31:43+00:00",
+ "updated": "2026-12-09T00:35:44+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -25,7 +25,7 @@
    },
    {
     "name": "tiff34",
-    "value": 123
+    "value": 125
    },
    {
     "name": "Pantheon_",
@@ -53,7 +53,7 @@
    },
    {
     "name": "Astreu",
-    "value": 79
+    "value": 80
    },
    {
     "name": "Kouukii",
@@ -222,11 +222,11 @@
     "value": 18
    },
    {
-    "name": "habbo-160-3",
-    "value": 15
+    "name": "tiff34",
+    "value": 17
    },
    {
-    "name": "tiff34",
+    "name": "habbo-160-3",
     "value": 15
    },
    {
@@ -234,12 +234,12 @@
     "value": 14
    },
    {
-    "name": "Hectorr",
+    "name": "Astreu",
     "value": 13
    },
    {
-    "name": "Astreu",
-    "value": 12
+    "name": "Hectorr",
+    "value": 13
    },
    {
     "name": "Pantheon_",
@@ -427,7 +427,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 2164
+    "value": 2168
    },
    {
     "name": "-Massimo-",
@@ -527,7 +527,7 @@
    },
    {
     "name": "VA2S",
-    "value": 739
+    "value": 743
    },
    {
     "name": "Mi,hermano",
@@ -583,7 +583,7 @@
    },
    {
     "name": "Systex",
-    "value": 396
+    "value": 397
    },
    {
     "name": "juju141nam",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "andrew16a",
-    "value": 578
+    "value": 582
    },
    {
     "name": "Proxymore",
@@ -629,11 +629,11 @@
    },
    {
     "name": "Systex",
-    "value": 396
+    "value": 397
    },
    {
     "name": "VA2S",
-    "value": 373
+    "value": 377
    },
    {
     "name": "Hectorr",
