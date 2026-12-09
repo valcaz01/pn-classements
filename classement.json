@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T08:43:44+00:00",
+ "updated": "2026-12-09T08:47:43+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -278,6 +278,10 @@
     "value": 9
    },
    {
+    "name": "VA2S",
+    "value": 9
+   },
+   {
     "name": ".Libellule",
     "value": 8
    },
@@ -291,10 +295,6 @@
    },
    {
     "name": "thomas09249",
-    "value": 7
-   },
-   {
-    "name": "VA2S",
     "value": 7
    },
    {
@@ -443,7 +443,7 @@
    },
    {
     "name": "apo4020",
-    "value": 1757
+    "value": 1761
    },
    {
     "name": "tiff34",
@@ -624,12 +624,12 @@
     "value": 534
    },
    {
-    "name": "Enqueteur",
-    "value": 460
+    "name": "apo4020",
+    "value": 462
    },
    {
-    "name": "apo4020",
-    "value": 458
+    "name": "Enqueteur",
+    "value": 460
    },
    {
     "name": "VA2S",
