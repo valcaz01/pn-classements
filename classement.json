@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T05:00:15+00:00",
+ "updated": "2026-12-10T05:04:15+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -518,11 +518,11 @@
     "value": 867
    },
    {
-    "name": "Kouukii",
-    "value": 807
+    "name": "Richesse",
+    "value": 810
    },
    {
-    "name": "Richesse",
+    "name": "Kouukii",
     "value": 807
    },
    {
@@ -688,11 +688,11 @@
     "value": 146
    },
    {
-    "name": "Padre",
-    "value": 138
+    "name": "Richesse",
+    "value": 141
    },
    {
-    "name": "Richesse",
+    "name": "Padre",
     "value": 138
    },
    {
