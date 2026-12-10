@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T19:07:45+00:00",
+ "updated": "2026-12-10T19:11:47+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -124,12 +124,12 @@
     "value": 41
    },
    {
-    "name": "Zebra-",
+    "name": "Piingouin.",
     "value": 40
    },
    {
-    "name": "Piingouin.",
-    "value": 39
+    "name": "Zebra-",
+    "value": 40
    },
    {
     "name": "---Jayden---",
@@ -378,6 +378,10 @@
     "value": 4
    },
    {
+    "name": "Piingouin.",
+    "value": 4
+   },
+   {
     "name": "_Rivens_",
     "value": 3
    },
@@ -391,10 +395,6 @@
    },
    {
     "name": "Padre",
-    "value": 3
-   },
-   {
-    "name": "Piingouin.",
     "value": 3
    },
    {
@@ -419,11 +419,11 @@
    },
    {
     "name": "Pantheon_",
-    "value": 3389
+    "value": 3392
    },
    {
     "name": "andrew16a",
-    "value": 2980
+    "value": 2982
    },
    {
     "name": "BiBiCHarBo",
@@ -467,11 +467,11 @@
    },
    {
     "name": "Hectorr",
-    "value": 1517
+    "value": 1518
    },
    {
     "name": "Systex",
-    "value": 1416
+    "value": 1420
    },
    {
     "name": "L.Chevalier30",
@@ -503,7 +503,7 @@
    },
    {
     "name": ".Libellule",
-    "value": 1154
+    "value": 1158
    },
    {
     "name": "Richesse",
@@ -613,11 +613,11 @@
   "week": [
    {
     "name": "Systex",
-    "value": 1416
+    "value": 1420
    },
    {
     "name": "andrew16a",
-    "value": 1394
+    "value": 1396
    },
    {
     "name": "apo4020",
@@ -633,7 +633,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 589
+    "value": 590
    },
    {
     "name": "VA2S",
@@ -649,7 +649,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 454
+    "value": 457
    },
    {
     "name": "dadou07",
@@ -705,7 +705,7 @@
    },
    {
     "name": ".Libellule",
-    "value": 153
+    "value": 157
    },
    {
     "name": "Padre",
