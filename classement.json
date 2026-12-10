@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T03:12:16+00:00",
+ "updated": "2026-12-10T03:16:46+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -479,7 +479,7 @@
    },
    {
     "name": "Systex",
-    "value": 1296
+    "value": 1301
    },
    {
     "name": "Thomaaas28",
@@ -535,7 +535,7 @@
    },
    {
     "name": "Richesse",
-    "value": 752
+    "value": 757
    },
    {
     "name": "Zebigboss13140",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Systex",
-    "value": 1296
+    "value": 1301
    },
    {
     "name": "andrew16a",
@@ -712,6 +712,10 @@
     "value": 89
    },
    {
+    "name": "Richesse",
+    "value": 88
+   },
+   {
     "name": "LaPulga87",
     "value": 84
    },
@@ -722,10 +726,6 @@
    {
     "name": "louloy53",
     "value": 84
-   },
-   {
-    "name": "Richesse",
-    "value": 83
    },
    {
     "name": "Shizuku",
