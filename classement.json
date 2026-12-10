@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T19:16:16+00:00",
+ "updated": "2026-12-10T19:20:48+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -116,16 +116,16 @@
     "value": 47
    },
    {
+    "name": "Hectorr",
+    "value": 42
+   },
+   {
     "name": "MagicalArt",
     "value": 42
    },
    {
-    "name": "Hectorr",
-    "value": 41
-   },
-   {
     "name": "Piingouin.",
-    "value": 41
+    "value": 42
    },
    {
     "name": "Zebra-",
@@ -243,7 +243,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 20
+    "value": 21
    },
    {
     "name": "LorenzoVisconti",
@@ -282,16 +282,16 @@
     "value": 15
    },
    {
+    "name": "VA2S",
+    "value": 14
+   },
+   {
     "name": "Zebigboss13140",
     "value": 14
    },
    {
     "name": "Gogoettiti",
     "value": 13
-   },
-   {
-    "name": "VA2S",
-    "value": 12
    },
    {
     "name": "Lewddon",
@@ -346,6 +346,10 @@
     "value": 6
    },
    {
+    "name": "Piingouin.",
+    "value": 6
+   },
+   {
     "name": "Zebra-",
     "value": 6
    },
@@ -355,10 +359,6 @@
    },
    {
     "name": "flo578",
-    "value": 5
-   },
-   {
-    "name": "Piingouin.",
     "value": 5
    },
    {
@@ -419,7 +419,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 3396
+    "value": 3401
    },
    {
     "name": "andrew16a",
@@ -471,11 +471,11 @@
    },
    {
     "name": "Systex",
-    "value": 1425
+    "value": 1429
    },
    {
     "name": "L.Chevalier30",
-    "value": 1378
+    "value": 1379
    },
    {
     "name": "fym",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Systex",
-    "value": 1425
+    "value": 1429
    },
    {
     "name": "andrew16a",
@@ -641,11 +641,11 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 484
+    "value": 485
    },
    {
     "name": "Pantheon_",
-    "value": 461
+    "value": 466
    },
    {
     "name": "Enqueteur",
