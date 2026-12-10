@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T22:50:47+00:00",
+ "updated": "2026-12-10T22:55:18+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -137,7 +137,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 35
+    "value": 36
    },
    {
     "name": "gotica",
@@ -270,15 +270,15 @@
     "value": 17
    },
    {
+    "name": "thomas09249",
+    "value": 17
+   },
+   {
     "name": "Zebigboss13140",
     "value": 17
    },
    {
     "name": ".Libellule",
-    "value": 16
-   },
-   {
-    "name": "thomas09249",
     "value": 16
    },
    {
@@ -302,6 +302,10 @@
     "value": 9
    },
    {
+    "name": "Ela422",
+    "value": 9
+   },
+   {
     "name": "habbo22t",
     "value": 9
    },
@@ -312,10 +316,6 @@
    {
     "name": "MagicalArt",
     "value": 8
-   },
-   {
-    "name": "Ela422",
-    "value": 7
    },
    {
     "name": "gotica",
@@ -423,7 +423,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 3012
+    "value": 3016
    },
    {
     "name": "BiBiCHarBo",
@@ -435,7 +435,7 @@
    },
    {
     "name": "-Massimo-",
-    "value": 2192
+    "value": 2193
    },
    {
     "name": "dadou07",
@@ -471,7 +471,7 @@
    },
    {
     "name": "Systex",
-    "value": 1492
+    "value": 1494
    },
    {
     "name": "L.Chevalier30",
@@ -519,7 +519,7 @@
    },
    {
     "name": "VA2S",
-    "value": 974
+    "value": 977
    },
    {
     "name": "Lovepanda",
@@ -551,7 +551,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 677
+    "value": 680
    },
    {
     "name": "flo578",
@@ -613,11 +613,11 @@
   "week": [
    {
     "name": "Systex",
-    "value": 1492
+    "value": 1494
    },
    {
     "name": "andrew16a",
-    "value": 1426
+    "value": 1430
    },
    {
     "name": "Zebigboss13140",
@@ -633,7 +633,7 @@
    },
    {
     "name": "VA2S",
-    "value": 608
+    "value": 611
    },
    {
     "name": "Proxymore",
@@ -669,15 +669,15 @@
    },
    {
     "name": "-Massimo-",
-    "value": 322
+    "value": 323
+   },
+   {
+    "name": "thomas09249",
+    "value": 296
    },
    {
     "name": "tiff34",
     "value": 296
-   },
-   {
-    "name": "thomas09249",
-    "value": 293
    },
    {
     "name": ".:Theo.:-",
@@ -721,7 +721,7 @@
    },
    {
     "name": "Ela422",
-    "value": 97
+    "value": 98
    },
    {
     "name": "LaPulga87",
