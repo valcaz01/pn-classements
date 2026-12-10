@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T17:57:45+00:00",
+ "updated": "2026-12-10T18:02:15+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -148,15 +148,15 @@
     "value": 31
    },
    {
+    "name": "Seew-",
+    "value": 29
+   },
+   {
     "name": "toutoune-09",
     "value": 27
    },
    {
     "name": "LesdixGaga",
-    "value": 26
-   },
-   {
-    "name": "Seew-",
     "value": 26
    },
    {
@@ -354,6 +354,10 @@
     "value": 5
    },
    {
+    "name": "xX_Reiina_Xx",
+    "value": 5
+   },
+   {
     "name": "-Massimo-",
     "value": 4
    },
@@ -367,10 +371,6 @@
    },
    {
     "name": "Lewis.Jackson",
-    "value": 4
-   },
-   {
-    "name": "xX_Reiina_Xx",
     "value": 4
    },
    {
@@ -398,12 +398,12 @@
     "value": 3
    },
    {
-    "name": "toutoune-09",
+    "name": "Seew-",
     "value": 3
    },
    {
-    "name": "---Jayden---",
-    "value": 2
+    "name": "toutoune-09",
+    "value": 3
    }
   ]
  },
@@ -419,11 +419,11 @@
    },
    {
     "name": "Pantheon_",
-    "value": 3356
+    "value": 3360
    },
    {
     "name": "andrew16a",
-    "value": 2966
+    "value": 2968
    },
    {
     "name": "BiBiCHarBo",
@@ -439,7 +439,7 @@
    },
    {
     "name": "dadou07",
-    "value": 2133
+    "value": 2137
    },
    {
     "name": "tiff34",
@@ -579,7 +579,7 @@
    },
    {
     "name": "juju141nam",
-    "value": 484
+    "value": 488
    },
    {
     "name": "---Jayden---",
@@ -607,7 +607,7 @@
    },
    {
     "name": "Lewis.Jackson",
-    "value": 367
+    "value": 369
    }
   ],
   "week": [
@@ -617,7 +617,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 1380
+    "value": 1382
    },
    {
     "name": "apo4020",
@@ -649,15 +649,15 @@
    },
    {
     "name": "Pantheon_",
-    "value": 421
+    "value": 425
    },
    {
     "name": "dadou07",
-    "value": 398
+    "value": 402
    },
    {
     "name": "Lewis.Jackson",
-    "value": 367
+    "value": 369
    },
    {
     "name": "Richesse",
@@ -717,7 +717,7 @@
    },
    {
     "name": "juju141nam",
-    "value": 95
+    "value": 99
    },
    {
     "name": "kouage32",
