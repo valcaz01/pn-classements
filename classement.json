@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T20:18:16+00:00",
+ "updated": "2026-12-10T20:22:45+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -152,15 +152,15 @@
     "value": 29
    },
    {
+    "name": "Systex",
+    "value": 28
+   },
+   {
     "name": "toutoune-09",
     "value": 27
    },
    {
     "name": "LesdixGaga",
-    "value": 26
-   },
-   {
-    "name": "Systex",
     "value": 26
    },
    {
@@ -223,7 +223,7 @@
    },
    {
     "name": "Systex",
-    "value": 26
+    "value": 28
    },
    {
     "name": "habbo-160-3",
@@ -427,7 +427,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 2541
+    "value": 2545
    },
    {
     "name": "apo4020",
@@ -443,7 +443,7 @@
    },
    {
     "name": "tiff34",
-    "value": 1808
+    "value": 1813
    },
    {
     "name": "Mr.Dino",
@@ -463,7 +463,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 1559
+    "value": 1564
    },
    {
     "name": "Icarem",
@@ -475,7 +475,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 1432
+    "value": 1436
    },
    {
     "name": "fym",
@@ -515,7 +515,7 @@
    },
    {
     "name": "Zebigboss13140",
-    "value": 1003
+    "value": 1007
    },
    {
     "name": "Lovepanda",
@@ -559,7 +559,7 @@
    },
    {
     "name": "xX_Reiina_Xx",
-    "value": 615
+    "value": 618
    },
    {
     "name": "Gogoettiti",
@@ -621,7 +621,7 @@
    },
    {
     "name": "Zebigboss13140",
-    "value": 1003
+    "value": 1007
    },
    {
     "name": "apo4020",
@@ -629,7 +629,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 631
+    "value": 636
    },
    {
     "name": "Proxymore",
@@ -637,7 +637,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 538
+    "value": 542
    },
    {
     "name": "VA2S",
@@ -665,7 +665,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 322
+    "value": 326
    },
    {
     "name": "thomas09249",
@@ -681,7 +681,7 @@
    },
    {
     "name": "tiff34",
-    "value": 275
+    "value": 280
    },
    {
     "name": "habbo-160-3",
@@ -697,7 +697,7 @@
    },
    {
     "name": "xX_Reiina_Xx",
-    "value": 203
+    "value": 206
    },
    {
     "name": "Shizuku",
