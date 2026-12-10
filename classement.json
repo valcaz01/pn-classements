@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T22:05:48+00:00",
+ "updated": "2026-12-10T22:10:18+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -80,15 +80,15 @@
     "value": 73
    },
    {
+    "name": "Mr.Dino",
+    "value": 71
+   },
+   {
     "name": "dadou07",
     "value": 69
    },
    {
     "name": "Mi,hermano",
-    "value": 67
-   },
-   {
-    "name": "Mr.Dino",
     "value": 67
    },
    {
@@ -346,6 +346,10 @@
     "value": 6
    },
    {
+    "name": "Mr.Dino",
+    "value": 6
+   },
+   {
     "name": "pevanq640",
     "value": 6
    },
@@ -400,10 +404,6 @@
    {
     "name": "Seew-",
     "value": 3
-   },
-   {
-    "name": "toutoune-09",
-    "value": 3
    }
   ]
  },
@@ -447,7 +447,7 @@
    },
    {
     "name": "Mr.Dino",
-    "value": 1795
+    "value": 1797
    },
    {
     "name": "Proxymore",
@@ -519,7 +519,7 @@
    },
    {
     "name": "VA2S",
-    "value": 945
+    "value": 948
    },
    {
     "name": "Lovepanda",
@@ -637,7 +637,7 @@
    },
    {
     "name": "VA2S",
-    "value": 579
+    "value": 582
    },
    {
     "name": "L.Chevalier30",
@@ -761,7 +761,7 @@
    },
    {
     "name": "Mr.Dino",
-    "value": 45
+    "value": 47
    },
    {
     "name": "Gogoettiti",
