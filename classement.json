@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T16:55:16+00:00",
+ "updated": "2026-12-10T16:59:45+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -41,7 +41,7 @@
    },
    {
     "name": "Shizuku",
-    "value": 99
+    "value": 100
    },
    {
     "name": "Proxymore",
@@ -80,16 +80,16 @@
     "value": 68
    },
    {
+    "name": "dadou07",
+    "value": 67
+   },
+   {
     "name": "Mi,hermano",
     "value": 67
    },
    {
     "name": "Mr.Dino",
     "value": 66
-   },
-   {
-    "name": "dadou07",
-    "value": 65
    },
    {
     "name": "girly12",
@@ -101,7 +101,7 @@
    },
    {
     "name": "flo578",
-    "value": 54
+    "value": 58
    },
    {
     "name": "fym",
@@ -255,7 +255,11 @@
    },
    {
     "name": "Shizuku",
-    "value": 17
+    "value": 18
+   },
+   {
+    "name": "dadou07",
+    "value": 16
    },
    {
     "name": "Kouukii",
@@ -271,10 +275,6 @@
    },
    {
     "name": "charlie-XCX123",
-    "value": 14
-   },
-   {
-    "name": "dadou07",
     "value": 14
    },
    {
@@ -350,6 +350,10 @@
     "value": 5
    },
    {
+    "name": "flo578",
+    "value": 5
+   },
+   {
     "name": "-Massimo-",
     "value": 4
    },
@@ -400,10 +404,6 @@
    {
     "name": ".:Krustiz:.",
     "value": 2
-   },
-   {
-    "name": ".Dylan.",
-    "value": 2
    }
   ]
  },
@@ -423,7 +423,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 2913
+    "value": 2917
    },
    {
     "name": "BiBiCHarBo",
@@ -491,7 +491,7 @@
    },
    {
     "name": "Shizuku",
-    "value": 1250
+    "value": 1252
    },
    {
     "name": "habbo22t",
@@ -551,11 +551,11 @@
    },
    {
     "name": "thomas09249",
-    "value": 676
+    "value": 677
    },
    {
     "name": "flo578",
-    "value": 604
+    "value": 605
    },
    {
     "name": "Gogoettiti",
@@ -617,7 +617,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 1327
+    "value": 1331
    },
    {
     "name": "apo4020",
@@ -669,7 +669,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 292
+    "value": 293
    },
    {
     "name": ".:Theo.:-",
@@ -709,7 +709,7 @@
    },
    {
     "name": "Shizuku",
-    "value": 131
+    "value": 133
    },
    {
     "name": "habbo22t",
