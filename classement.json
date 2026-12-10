@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T04:52:14+00:00",
+ "updated": "2026-12-10T04:56:16+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -522,12 +522,12 @@
     "value": 807
    },
    {
-    "name": "MagicalArt",
-    "value": 800
+    "name": "Richesse",
+    "value": 803
    },
    {
-    "name": "Richesse",
-    "value": 799
+    "name": "MagicalArt",
+    "value": 800
    },
    {
     "name": "Zebra-",
@@ -692,12 +692,12 @@
     "value": 138
    },
    {
-    "name": "-Massimo-",
-    "value": 133
+    "name": "Richesse",
+    "value": 134
    },
    {
-    "name": "Richesse",
-    "value": 130
+    "name": "-Massimo-",
+    "value": 133
    },
    {
     "name": "dadou07",
