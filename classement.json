@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T17:13:15+00:00",
+ "updated": "2026-12-10T17:17:45+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -419,11 +419,11 @@
    },
    {
     "name": "Pantheon_",
-    "value": 3317
+    "value": 3319
    },
    {
     "name": "andrew16a",
-    "value": 2931
+    "value": 2935
    },
    {
     "name": "BiBiCHarBo",
@@ -439,7 +439,7 @@
    },
    {
     "name": "dadou07",
-    "value": 2101
+    "value": 2105
    },
    {
     "name": "tiff34",
@@ -471,7 +471,7 @@
    },
    {
     "name": "Systex",
-    "value": 1396
+    "value": 1397
    },
    {
     "name": "L.Chevalier30",
@@ -487,7 +487,7 @@
    },
    {
     "name": "Shizuku",
-    "value": 1265
+    "value": 1270
    },
    {
     "name": "halos34",
@@ -519,7 +519,7 @@
    },
    {
     "name": "Zebigboss13140",
-    "value": 909
+    "value": 914
    },
    {
     "name": "VA2S",
@@ -555,7 +555,7 @@
    },
    {
     "name": "flo578",
-    "value": 618
+    "value": 623
    },
    {
     "name": "Gogoettiti",
@@ -613,11 +613,11 @@
   "week": [
    {
     "name": "Systex",
-    "value": 1396
+    "value": 1397
    },
    {
     "name": "andrew16a",
-    "value": 1345
+    "value": 1349
    },
    {
     "name": "apo4020",
@@ -625,7 +625,7 @@
    },
    {
     "name": "Zebigboss13140",
-    "value": 909
+    "value": 914
    },
    {
     "name": "Proxymore",
@@ -649,15 +649,15 @@
    },
    {
     "name": "Pantheon_",
-    "value": 382
+    "value": 384
    },
    {
     "name": "dadou07",
-    "value": 365
+    "value": 369
    },
    {
     "name": "Lewis.Jackson",
-    "value": 350
+    "value": 352
    },
    {
     "name": "Richesse",
@@ -696,15 +696,15 @@
     "value": 197
    },
    {
+    "name": "Shizuku",
+    "value": 151
+   },
+   {
     "name": "xX_Reiina_Xx",
     "value": 151
    },
    {
     "name": ".Libellule",
-    "value": 146
-   },
-   {
-    "name": "Shizuku",
     "value": 146
    },
    {
@@ -796,6 +796,10 @@
     "value": 21
    },
    {
+    "name": "flo578",
+    "value": 19
+   },
+   {
     "name": "gotica",
     "value": 19
    },
@@ -805,10 +809,6 @@
    },
    {
     "name": "Cabeleira",
-    "value": 16
-   },
-   {
-    "name": "candymich",
     "value": 16
    }
   ]
