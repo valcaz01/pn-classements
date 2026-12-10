@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T20:58:45+00:00",
+ "updated": "2026-12-10T21:03:15+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -427,7 +427,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 2565
+    "value": 2567
    },
    {
     "name": "apo4020",
@@ -467,7 +467,7 @@
    },
    {
     "name": "Icarem",
-    "value": 1539
+    "value": 1544
    },
    {
     "name": "Systex",
@@ -507,7 +507,7 @@
    },
    {
     "name": "Zebigboss13140",
-    "value": 1030
+    "value": 1033
    },
    {
     "name": "Richesse",
@@ -621,7 +621,7 @@
    },
    {
     "name": "Zebigboss13140",
-    "value": 1030
+    "value": 1033
    },
    {
     "name": "apo4020",
@@ -665,7 +665,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 346
+    "value": 348
    },
    {
     "name": "thomas09249",
@@ -804,12 +804,12 @@
     "value": 19
    },
    {
-    "name": "tuesday001",
+    "name": "Icarem",
     "value": 17
    },
    {
-    "name": "Cabeleira",
-    "value": 16
+    "name": "tuesday001",
+    "value": 17
    }
   ]
  }
