@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T19:11:47+00:00",
+ "updated": "2026-12-10T19:16:16+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -77,7 +77,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 72
+    "value": 73
    },
    {
     "name": "dadou07",
@@ -125,7 +125,7 @@
    },
    {
     "name": "Piingouin.",
-    "value": 40
+    "value": 41
    },
    {
     "name": "Zebra-",
@@ -211,7 +211,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 36
+    "value": 37
    },
    {
     "name": "tiff34",
@@ -358,6 +358,10 @@
     "value": 5
    },
    {
+    "name": "Piingouin.",
+    "value": 5
+   },
+   {
     "name": "xX_Reiina_Xx",
     "value": 5
    },
@@ -375,10 +379,6 @@
    },
    {
     "name": "Lewis.Jackson",
-    "value": 4
-   },
-   {
-    "name": "Piingouin.",
     "value": 4
    },
    {
@@ -419,7 +419,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 3392
+    "value": 3396
    },
    {
     "name": "andrew16a",
@@ -471,7 +471,7 @@
    },
    {
     "name": "Systex",
-    "value": 1420
+    "value": 1425
    },
    {
     "name": "L.Chevalier30",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Systex",
-    "value": 1420
+    "value": 1425
    },
    {
     "name": "andrew16a",
@@ -644,12 +644,12 @@
     "value": 484
    },
    {
-    "name": "Enqueteur",
-    "value": 460
+    "name": "Pantheon_",
+    "value": 461
    },
    {
-    "name": "Pantheon_",
-    "value": 457
+    "name": "Enqueteur",
+    "value": 460
    },
    {
     "name": "dadou07",
