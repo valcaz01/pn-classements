@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T02:58:46+00:00",
+ "updated": "2026-12-10T03:03:15+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -112,11 +112,11 @@
     "value": 47
    },
    {
-    "name": "MagicalArt",
-    "value": 42
+    "name": "Richesse",
+    "value": 43
    },
    {
-    "name": "Richesse",
+    "name": "MagicalArt",
     "value": 42
    },
    {
@@ -274,16 +274,16 @@
     "value": 12
    },
    {
+    "name": "Richesse",
+    "value": 12
+   },
+   {
     "name": "VA2S",
     "value": 12
    },
    {
     "name": "Zebigboss13140",
     "value": 12
-   },
-   {
-    "name": "Richesse",
-    "value": 11
    },
    {
     "name": "thomas09249",
@@ -479,7 +479,7 @@
    },
    {
     "name": "Systex",
-    "value": 1283
+    "value": 1287
    },
    {
     "name": "Thomaaas28",
@@ -535,7 +535,7 @@
    },
    {
     "name": "Richesse",
-    "value": 741
+    "value": 743
    },
    {
     "name": "Zebigboss13140",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Systex",
-    "value": 1283
+    "value": 1287
    },
    {
     "name": "andrew16a",
@@ -732,12 +732,12 @@
     "value": 75
    },
    {
-    "name": "juju141nam",
-    "value": 73
+    "name": "Richesse",
+    "value": 74
    },
    {
-    "name": "Richesse",
-    "value": 72
+    "name": "juju141nam",
+    "value": 73
    },
    {
     "name": ".:Theo.:-",
