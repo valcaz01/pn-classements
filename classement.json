@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T16:46:44+00:00",
+ "updated": "2026-12-10T16:51:17+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -33,7 +33,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 116
+    "value": 117
    },
    {
     "name": ".Libellule",
@@ -136,12 +136,12 @@
     "value": 35
    },
    {
-    "name": "gotica",
-    "value": 34
+    "name": "thomas09249",
+    "value": 35
    },
    {
-    "name": "thomas09249",
-    "value": 33
+    "name": "gotica",
+    "value": 34
    },
    {
     "name": ".:Krustiz:.",
@@ -207,7 +207,7 @@
   "week": [
    {
     "name": "andrew16a",
-    "value": 33
+    "value": 34
    },
    {
     "name": "tiff34",
@@ -262,6 +262,10 @@
     "value": 16
    },
    {
+    "name": "thomas09249",
+    "value": 16
+   },
+   {
     "name": ".Libellule",
     "value": 15
    },
@@ -271,10 +275,6 @@
    },
    {
     "name": "dadou07",
-    "value": 14
-   },
-   {
-    "name": "thomas09249",
     "value": 14
    },
    {
@@ -423,7 +423,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 2905
+    "value": 2909
    },
    {
     "name": "BiBiCHarBo",
@@ -439,7 +439,7 @@
    },
    {
     "name": "dadou07",
-    "value": 2086
+    "value": 2088
    },
    {
     "name": "tiff34",
@@ -491,7 +491,7 @@
    },
    {
     "name": "Shizuku",
-    "value": 1243
+    "value": 1246
    },
    {
     "name": "habbo22t",
@@ -551,7 +551,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 671
+    "value": 673
    },
    {
     "name": "flo578",
@@ -617,7 +617,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 1319
+    "value": 1323
    },
    {
     "name": "apo4020",
@@ -653,7 +653,7 @@
    },
    {
     "name": "dadou07",
-    "value": 350
+    "value": 352
    },
    {
     "name": "Richesse",
@@ -669,7 +669,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 287
+    "value": 289
    },
    {
     "name": ".:Theo.:-",
@@ -709,7 +709,7 @@
    },
    {
     "name": "Shizuku",
-    "value": 124
+    "value": 127
    },
    {
     "name": "habbo22t",
@@ -789,7 +789,7 @@
    },
    {
     "name": ".Dylan.",
-    "value": 21
+    "value": 25
    },
    {
     "name": "toutoune-09",
