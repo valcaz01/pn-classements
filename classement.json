@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T18:50:18+00:00",
+ "updated": "2026-12-10T18:54:46+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -33,7 +33,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 117
+    "value": 119
    },
    {
     "name": ".Libellule",
@@ -77,11 +77,11 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 69
+    "value": 72
    },
    {
     "name": "dadou07",
-    "value": 67
+    "value": 69
    },
    {
     "name": "Mi,hermano",
@@ -113,7 +113,7 @@
    },
    {
     "name": "Richesse",
-    "value": 46
+    "value": 47
    },
    {
     "name": "MagicalArt",
@@ -206,16 +206,16 @@
   ],
   "week": [
    {
-    "name": "tiff34",
+    "name": "andrew16a",
     "value": 36
    },
    {
-    "name": "andrew16a",
-    "value": 34
+    "name": "L.Chevalier30",
+    "value": 36
    },
    {
-    "name": "L.Chevalier30",
-    "value": 33
+    "name": "tiff34",
+    "value": 36
    },
    {
     "name": "BiBiCHarBo",
@@ -254,6 +254,10 @@
     "value": 20
    },
    {
+    "name": "dadou07",
+    "value": 18
+   },
+   {
     "name": "Shizuku",
     "value": 18
    },
@@ -262,11 +266,11 @@
     "value": 16
    },
    {
-    "name": "dadou07",
+    "name": "Kouukii",
     "value": 16
    },
    {
-    "name": "Kouukii",
+    "name": "Richesse",
     "value": 16
    },
    {
@@ -275,10 +279,6 @@
    },
    {
     "name": "charlie-XCX123",
-    "value": 15
-   },
-   {
-    "name": "Richesse",
     "value": 15
    },
    {
@@ -415,7 +415,7 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 4152
+    "value": 4157
    },
    {
     "name": "Pantheon_",
@@ -467,7 +467,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 1500
+    "value": 1504
    },
    {
     "name": "Systex",
@@ -475,7 +475,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 1369
+    "value": 1371
    },
    {
     "name": "fym",
@@ -507,7 +507,7 @@
    },
    {
     "name": "Richesse",
-    "value": 1019
+    "value": 1021
    },
    {
     "name": "Monsieur-RF",
@@ -633,7 +633,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 572
+    "value": 576
    },
    {
     "name": "VA2S",
@@ -641,7 +641,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 475
+    "value": 477
    },
    {
     "name": "Enqueteur",
@@ -661,7 +661,7 @@
    },
    {
     "name": "Richesse",
-    "value": 350
+    "value": 352
    },
    {
     "name": "BiBiCHarBo",
@@ -689,7 +689,7 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 232
+    "value": 237
    },
    {
     "name": "Lewddon",
