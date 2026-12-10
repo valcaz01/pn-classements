@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T16:33:47+00:00",
+ "updated": "2026-12-10T16:37:46+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -37,11 +37,11 @@
    },
    {
     "name": ".Libellule",
-    "value": 109
+    "value": 111
    },
    {
     "name": "Shizuku",
-    "value": 98
+    "value": 99
    },
    {
     "name": "Proxymore",
@@ -254,12 +254,16 @@
     "value": 20
    },
    {
+    "name": "Shizuku",
+    "value": 17
+   },
+   {
     "name": "Kouukii",
     "value": 16
    },
    {
-    "name": "Shizuku",
-    "value": 16
+    "name": ".Libellule",
+    "value": 14
    },
    {
     "name": "charlie-XCX123",
@@ -278,10 +282,6 @@
     "value": 13
    },
    {
-    "name": ".Libellule",
-    "value": 12
-   },
-   {
     "name": "Richesse",
     "value": 12
    },
@@ -298,6 +298,10 @@
     "value": 9
    },
    {
+    "name": "Lewddon",
+    "value": 9
+   },
+   {
     "name": ".:Theo.:-",
     "value": 8
    },
@@ -311,10 +315,6 @@
    },
    {
     "name": "gotica",
-    "value": 7
-   },
-   {
-    "name": "Lewddon",
     "value": 7
    },
    {
@@ -423,7 +423,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 2892
+    "value": 2896
    },
    {
     "name": "BiBiCHarBo",
@@ -471,7 +471,7 @@
    },
    {
     "name": "Systex",
-    "value": 1377
+    "value": 1381
    },
    {
     "name": "L.Chevalier30",
@@ -491,7 +491,7 @@
    },
    {
     "name": "Shizuku",
-    "value": 1231
+    "value": 1234
    },
    {
     "name": "habbo22t",
@@ -519,7 +519,7 @@
    },
    {
     "name": "Zebigboss13140",
-    "value": 891
+    "value": 894
    },
    {
     "name": "VA2S",
@@ -613,11 +613,11 @@
   "week": [
    {
     "name": "Systex",
-    "value": 1377
+    "value": 1381
    },
    {
     "name": "andrew16a",
-    "value": 1306
+    "value": 1310
    },
    {
     "name": "apo4020",
@@ -625,7 +625,7 @@
    },
    {
     "name": "Zebigboss13140",
-    "value": 891
+    "value": 894
    },
    {
     "name": "Proxymore",
@@ -661,7 +661,7 @@
    },
    {
     "name": "Lewis.Jackson",
-    "value": 342
+    "value": 346
    },
    {
     "name": "BiBiCHarBo",
@@ -709,7 +709,7 @@
    },
    {
     "name": "Shizuku",
-    "value": 112
+    "value": 115
    },
    {
     "name": "habbo22t",
@@ -772,16 +772,16 @@
     "value": 41
    },
    {
+    "name": "Estrella_",
+    "value": 33
+   },
+   {
     "name": "girly12",
     "value": 33
    },
    {
     "name": "habbo-5b1",
     "value": 32
-   },
-   {
-    "name": "Estrella_",
-    "value": 29
    },
    {
     "name": "Piingouin.",
