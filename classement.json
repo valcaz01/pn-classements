@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T17:48:46+00:00",
+ "updated": "2026-12-10T17:53:16+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -419,7 +419,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 3348
+    "value": 3351
    },
    {
     "name": "andrew16a",
@@ -439,7 +439,7 @@
    },
    {
     "name": "dadou07",
-    "value": 2127
+    "value": 2129
    },
    {
     "name": "tiff34",
@@ -515,7 +515,7 @@
    },
    {
     "name": "Zebigboss13140",
-    "value": 944
+    "value": 949
    },
    {
     "name": "Lovepanda",
@@ -559,7 +559,7 @@
    },
    {
     "name": "xX_Reiina_Xx",
-    "value": 570
+    "value": 572
    },
    {
     "name": "Gogoettiti",
@@ -579,7 +579,7 @@
    },
    {
     "name": "juju141nam",
-    "value": 476
+    "value": 480
    },
    {
     "name": "---Jayden---",
@@ -625,7 +625,7 @@
    },
    {
     "name": "Zebigboss13140",
-    "value": 944
+    "value": 949
    },
    {
     "name": "Proxymore",
@@ -649,11 +649,11 @@
    },
    {
     "name": "Pantheon_",
-    "value": 413
+    "value": 416
    },
    {
     "name": "dadou07",
-    "value": 392
+    "value": 394
    },
    {
     "name": "Lewis.Jackson",
@@ -673,7 +673,7 @@
    },
    {
     "name": ".:Theo.:-",
-    "value": 281
+    "value": 285
    },
    {
     "name": "-Massimo-",
@@ -701,7 +701,7 @@
    },
    {
     "name": "xX_Reiina_Xx",
-    "value": 158
+    "value": 160
    },
    {
     "name": ".Libellule",
@@ -716,6 +716,10 @@
     "value": 101
    },
    {
+    "name": "juju141nam",
+    "value": 91
+   },
+   {
     "name": "kouage32",
     "value": 89
    },
@@ -726,10 +730,6 @@
    {
     "name": "LaPulga87",
     "value": 89
-   },
-   {
-    "name": "juju141nam",
-    "value": 87
    },
    {
     "name": "Liberty.City",
