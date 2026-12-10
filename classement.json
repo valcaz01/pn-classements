@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T17:22:17+00:00",
+ "updated": "2026-12-10T17:26:14+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -419,11 +419,11 @@
    },
    {
     "name": "Pantheon_",
-    "value": 3323
+    "value": 3327
    },
    {
     "name": "andrew16a",
-    "value": 2939
+    "value": 2943
    },
    {
     "name": "BiBiCHarBo",
@@ -439,7 +439,7 @@
    },
    {
     "name": "dadou07",
-    "value": 2108
+    "value": 2112
    },
    {
     "name": "tiff34",
@@ -471,7 +471,7 @@
    },
    {
     "name": "Systex",
-    "value": 1402
+    "value": 1406
    },
    {
     "name": "L.Chevalier30",
@@ -482,12 +482,12 @@
     "value": 1341
    },
    {
-    "name": "Thomaaas28",
-    "value": 1276
+    "name": "Shizuku",
+    "value": 1278
    },
    {
-    "name": "Shizuku",
-    "value": 1274
+    "name": "Thomaaas28",
+    "value": 1276
    },
    {
     "name": "halos34",
@@ -515,7 +515,7 @@
    },
    {
     "name": "Zebigboss13140",
-    "value": 918
+    "value": 922
    },
    {
     "name": "Lovepanda",
@@ -555,7 +555,7 @@
    },
    {
     "name": "flo578",
-    "value": 627
+    "value": 631
    },
    {
     "name": "Gogoettiti",
@@ -613,11 +613,11 @@
   "week": [
    {
     "name": "Systex",
-    "value": 1402
+    "value": 1406
    },
    {
     "name": "andrew16a",
-    "value": 1353
+    "value": 1357
    },
    {
     "name": "apo4020",
@@ -625,7 +625,7 @@
    },
    {
     "name": "Zebigboss13140",
-    "value": 918
+    "value": 922
    },
    {
     "name": "Proxymore",
@@ -649,11 +649,11 @@
    },
    {
     "name": "Pantheon_",
-    "value": 388
+    "value": 392
    },
    {
     "name": "dadou07",
-    "value": 372
+    "value": 376
    },
    {
     "name": "Lewis.Jackson",
@@ -697,7 +697,7 @@
    },
    {
     "name": "Shizuku",
-    "value": 155
+    "value": 159
    },
    {
     "name": "xX_Reiina_Xx",
@@ -784,16 +784,16 @@
     "value": 32
    },
    {
+    "name": "flo578",
+    "value": 27
+   },
+   {
     "name": "Piingouin.",
     "value": 27
    },
    {
     "name": ".Dylan.",
     "value": 25
-   },
-   {
-    "name": "flo578",
-    "value": 23
    },
    {
     "name": "toutoune-09",
