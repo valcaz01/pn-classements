@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T05:21:14+00:00",
+ "updated": "2026-12-10T05:25:15+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -519,7 +519,7 @@
    },
    {
     "name": "Richesse",
-    "value": 814
+    "value": 818
    },
    {
     "name": "Kouukii",
@@ -684,12 +684,12 @@
     "value": 151
    },
    {
-    "name": ".Libellule",
-    "value": 146
+    "name": "Richesse",
+    "value": 149
    },
    {
-    "name": "Richesse",
-    "value": 145
+    "name": ".Libellule",
+    "value": 146
    },
    {
     "name": "Padre",
