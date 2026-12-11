@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T01:23:46+00:00",
+ "updated": "2026-12-11T01:28:17+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -109,7 +109,7 @@
    },
    {
     "name": "Richesse",
-    "value": 50
+    "value": 52
    },
    {
     "name": "Monsieur-RF",
@@ -246,6 +246,10 @@
     "value": 22
    },
    {
+    "name": "Richesse",
+    "value": 21
+   },
+   {
     "name": "LorenzoVisconti",
     "value": 20
    },
@@ -256,10 +260,6 @@
    {
     "name": "Shizuku",
     "value": 20
-   },
-   {
-    "name": "Richesse",
-    "value": 19
    },
    {
     "name": "dadou07",
@@ -463,7 +463,7 @@
    },
    {
     "name": "Systex",
-    "value": 1596
+    "value": 1600
    },
    {
     "name": "Hectorr",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Systex",
-    "value": 1596
+    "value": 1600
    },
    {
     "name": "andrew16a",
