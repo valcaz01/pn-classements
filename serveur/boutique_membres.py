@@ -1,0 +1,305 @@
+"""Opérations de boutique liées à l'auteur du sujet et aux groupes natifs Forumactif."""
+import json
+import logging
+import math
+import re
+import time
+from datetime import datetime, timedelta
+from urllib.parse import parse_qs, urlsplit
+
+from boutique_forum import BANK, LEDGER, Forum, author_path, local, requested_decision, unique
+from boutique_pe import ORDER_ID, PARIS, TOPIC, week
+
+MIRROR = "profile_field_2_5"
+GROUPS = {"direction": "/g8-direction", "supervision": "/g7-supervision"}
+PRICES = {"pe": 25, "vip": 50}
+PROFILE = re.compile(r"/u[1-9]\d*")
+MONTHS = ["jan", "fév", "mar", "avr", "mai", "juin", "juil", "aoû", "sep", "oct", "nov", "déc"]
+
+
+def posted_at(post, now):
+    elem = post.select_one(".topic-date")
+    if not elem:
+        raise ValueError("Date native absente")
+    stamp = elem.get_text(" ", strip=True).lower().replace("’", "'")
+    hour = re.search(r"(\d{1,2}):(\d{2})\s*$", stamp)
+    if not hour:
+        raise ValueError("Heure native illisible")
+    today = now.astimezone(PARIS).date()
+    if "aujourd'hui" in stamp:
+        date = today
+    elif "hier" in stamp:
+        date = today - timedelta(days=1)
+    else:
+        match = re.search(r"(\d{1,2})\s+([a-zéû]+)\.?\s+(\d{4})", stamp)
+        if not match:
+            raise ValueError("Date native illisible")
+        words = match[2]
+        month = next((i for i,k in enumerate(MONTHS,1) if words.startswith(k) and not (k=="juin" and words.startswith("juil"))), None)
+        if not month:
+            raise ValueError("Mois natif inconnu")
+        date = today.replace(year=int(match[3]), month=month, day=int(match[1]))
+    return int(datetime(date.year,date.month,date.day,int(hour[1]),int(hour[2]),tzinfo=PARIS).timestamp()*1000)
+
+
+def order_info(doc, path, now):
+    if doc.select_one('.sub-header-path a[href^="/f73-"]') or not doc.select_one('.sub-header-path a[href^="/f72-"]'):
+        return None
+    post = doc.select_one("#main-content .post")
+    if not post:
+        return None
+    cards = post.select('.postbody .content .pn-depot-carte[id^="pn-depot-"]')
+    if len(cards) != 1 or cards[0].find_parent(["blockquote"]) or cards[0].find_parent(class_=["quote","quotecontent"]):
+        return None
+    card = cards[0]
+    matches = [re.fullmatch(r"pn-v2-(deposit|vip|pe)-([1-9]\d{0,3})", c) for c in card.get("class",[])]
+    tags = [m for m in matches if m]
+    oid = card["id"].removeprefix("pn-depot-")
+    if len(tags)!=1 or not ORDER_ID.fullmatch(oid):
+        return None
+    product, amount = tags[0][1], int(tags[0][2])
+    if (product=="deposit" and not 25<=amount<=1000) or (product in PRICES and amount!=PRICES[product]):
+        return None
+    return dict(id=oid,topic=path,time=posted_at(post,now),purchaser=author_path(post),
+                kind="deposit" if product=="deposit" else "purchase",item=product,amount=amount,state="pending")
+
+
+def allowed(item, reviewer, groups):
+    return reviewer in groups["direction"] or (item=="pe" and reviewer in groups["supervision"])
+
+
+def unavailable(total,rows,row):
+    if row["kind"]=="deposit":
+        return ""
+    purchases = [r for r in rows if r.get("kind")=="purchase" and r.get("state") in ("pending","done") and r["id"]!=row["id"]]
+    for r in purchases:
+        if r.get("item","pe")!=row["item"]:
+            continue
+        if row["item"]=="vip":
+            return "Un Pass VIP est déjà en cours ou attribué."
+        if week(r)==week(row):
+            return "Un PE est déjà en cours ou attribué cette semaine."
+    held = sum(r["amount"] for r in purchases if r["state"]=="pending")
+    return "Solde disponible insuffisant." if total-held<row["amount"] else ""
+
+
+def point_for(buyer):
+    if not PROFILE.fullmatch(buyer):
+        raise ValueError("Profil inattendu")
+    def credit(roster):
+        matches=[]
+        for member in roster["members"]:
+            url=urlsplit(member.get("profileUrl",""))
+            if (not url.netloc and not url.scheme or url.scheme=="https" and url.netloc in ("www.pn-rpg.fr","pn-rpg.fr","pn-rpg.forumactif.com")) and url.path.rstrip("/")==buyer:
+                matches.append(member)
+        if len(matches)!=1:
+            raise Ineligible("Aucune fiche unique dans la liste des gradés pour cet acheteur.")
+        points=matches[0].get("pc")
+        if type(points) not in (int,float) or not math.isfinite(points):
+            raise ValueError("Solde de PE illisible")
+        matches[0]["pc"]=points+1
+    return credit
+
+
+class Ineligible(ValueError):
+    pass
+
+
+class MembersForum(Forum):
+    def connect(self,password):
+        super().connect(password)
+        self.admin_links={}
+
+    def banking(self,buyer):
+        if not PROFILE.fullmatch(buyer):
+            raise ValueError("Profil inattendu")
+        def valid(url):
+            dest=urlsplit(local(url))
+            query=parse_qs(dest.query)
+            return dest.path=="/admin/" and all(query.get(k)==[v] for k,v in
+                {"u":buyer[2:],"mode":"edit","sub":"users","part":"users_groups"}.items())
+        if buyer not in self.admin_links:
+            profile=self.page(buyer)
+            links=[a["href"] for a in profile.select('a[href*="part=users_groups"]') if valid(a["href"])]
+            self.admin_links[buyer]=unique(list(dict.fromkeys(links)))
+        page=self.page(self.admin_links[buyer])
+        bank=unique(page.select(f'[name="{BANK}"]'))
+        form=bank.find_parent("form")
+        if not form or not valid(form["action"]):
+            raise ValueError("Le formulaire ne correspond pas au titulaire")
+        ledger=unique(form.select(f'textarea[name="{LEDGER}"]'))
+        mirror=unique(form.select(f'textarea[name="{MIRROR}"]'))
+        raw=bank.get("value") or "0"
+        if not re.fullmatch(r"\d{1,8}",raw):
+            raise ValueError("Solde natif illisible")
+        rows=json.loads(ledger.get_text() or "[]")
+        if not isinstance(rows,list) or not all(isinstance(r,dict) and type(r.get("amount")) is int and r["amount"]>0 for r in rows):
+            raise ValueError("Historique natif illisible")
+        return form,int(raw),rows,mirror.get_text()
+
+    def save_bank(self,buyer,before,total,rows):
+        form,previous,stored,_=self.banking(buyer)
+        if before!=(previous,stored) or not 0<=total<=99999999:
+            raise RuntimeError("Le compte vient de changer")
+        def compact(value):
+            return json.dumps(value,ensure_ascii=False,separators=(",",":"))
+        keys=("id","topic","time","kind","item","amount","state")
+        projection=compact({"total":total,"rows":[{k:r[k] for k in keys if k in r} for r in rows]})
+        ledger=compact(rows)
+        if max(len(projection),len(ledger))>=29950:
+            raise RuntimeError("Capacité du journal de profil atteinte")
+        self.send(form,"submit",{BANK:str(total),LEDGER:ledger,MIRROR:projection})
+        _,saved,confirmed,display=self.banking(buyer)
+        if saved!=total or rows!=confirmed or display!=projection:
+            raise RuntimeError("Mise à jour bancaire non confirmée")
+
+    def group_users(self):
+        groups={}
+        for name,path in GROUPS.items():
+            groups[name]=set()
+            pages=[path]
+            for url in pages:
+                doc=self.page(url)
+                groups[name].update(a["href"] for a in doc.select("#main-content table.table1 tr td a[href]") if PROFILE.fullmatch(a["href"]))
+                for a in doc.select("#main-content .pagination a[href]"):
+                    parts=urlsplit(local(a["href"]))
+                    dest=parts.path+("?"+parts.query if parts.query else "")
+                    if re.match(r"^/g"+path[2]+r"(?:p\d+)?-",parts.path) and dest not in pages:
+                        pages.append(dest)
+        return groups
+
+    def topics(self):
+        pages=["/f72-boutique"]
+        topics={}
+        for url in pages:
+            doc=self.page(url)
+            if not doc.select_one("#main-content"):
+                raise ValueError("Forum Boutique indisponible")
+            for a in doc.select("#main-content a.topictitle[href]"):
+                path=urlsplit(local(a["href"])).path
+                if m:=TOPIC.fullmatch(path):
+                    topics[int(m[1])]=path
+            for a in doc.select("#main-content .pagination a[href]"):
+                path=urlsplit(local(a["href"])).path
+                if re.fullmatch(r"/f72p\d+-[\w-]+",path) and path not in pages:
+                    pages.append(path)
+        return topics
+
+    def auto_refuse(self,doc,row,reason):
+        from html import escape
+        links=[a["href"] for a in doc.select('a[href*="mode=reply"]') if parse_qs(urlsplit(a["href"]).query).get("t")==[TOPIC.fullmatch(row["topic"])[1]]]
+        form=unique(self.page(links[0]).select("form[name=post]"))
+        if local(form["action"]).split("?")[0]!="https://www.pn-rpg.fr/post" or form.select_one('[name=t]').get("value")!=TOPIC.fullmatch(row["topic"])[1]:
+            raise ValueError("Réponse native inattendue")
+        message=f'<div id="pn-review-cancel-{row["id"]}"><strong>Demande refusée</strong><div class="pn-review-reason">{escape(reason)}</div></div><span class="pn-decision-{row["item"]}-{row["amount"]}" hidden></span>'
+        self.send(form,"post",{"message":message,"disable_bbcode":"on"},("preview","disable_html"))
+
+    def process_topic(self,tid,path,groups):
+        doc=self.page(path)
+        row=order_info(doc,path,datetime.now(PARIS))
+        if not row:
+            return
+        oid,buyer=row["id"],row["purchaser"]
+        immutable=(tid,buyer,row["item"],row["amount"],row["time"])
+        with self.store:
+            self.store.execute("INSERT OR IGNORE INTO member_orders(oid,tid,buyer,item,amount,at) VALUES (?,?,?,?,?,?)",(oid,*immutable))
+        record=self.store.execute("SELECT tid,buyer,item,amount,at,reviewer,reason,finished FROM member_orders WHERE oid=?",(oid,)).fetchone()
+        if not record or record[:5]!=immutable or record[7]:
+            return
+        _,total,rows,_=self.banking(buyer)
+        existing=next((r for r in rows if r.get("id")==oid),None)
+        if existing and any(existing.get(k)!=row[k] for k in ("topic","purchaser","kind","item","amount","time")):
+            raise ValueError("La demande ne correspond plus au journal")
+        before=(total,list(rows))
+        issue=unavailable(total,rows,row) if not existing or existing["state"]=="pending" else ""
+        if (not existing or existing["state"]=="pending") and not issue and row["item"]=="pe":
+            try: self.check_member(point_for(buyer))
+            except Ineligible as error: issue=str(error)
+        if not existing and not issue:
+            self.save_bank(buyer,before,total,rows+[row])
+            rows=rows+[row]
+            existing=row
+            before=(total,list(rows))
+        reviewer,reason=record[5:7]
+        if not reviewer:
+            decisions=[]
+            for post in doc.select("#main-content .post")[1:]:
+                content=post.select_one(".postbody .content")
+                if not content or not content.select_one(f'.pn-decision-{row["item"]}-{row["amount"]}'):
+                    continue
+                decision=requested_decision(content,oid)
+                actor=author_path(post)
+                if decision and (allowed(row["item"],actor,groups) or actor==self.tech_profile and decision[0]=="cancel" and decision[1]==issue):
+                    decisions.append((actor,decision[1]))
+            if issue:
+                decisions=[d for d in decisions if d[1] is not None]
+                if not decisions:
+                    self.auto_refuse(doc,row,issue)
+                    return
+            if not decisions:
+                return
+            reviewer,reason=decisions[0]
+            with self.store:
+                self.store.execute("UPDATE member_orders SET reviewer=?,reason=? WHERE oid=? AND reviewer IS NULL",(reviewer,reason,oid))
+        if not existing or existing["state"]=="pending":
+            if not reason and issue:
+                raise ValueError("Solde ou réservation à vérifier")
+            if not reason and row["item"]=="pe":
+                self.check_member(point_for(buyer))
+            new_total=total if reason else total+(row["amount"] if row["kind"]=="deposit" else -row["amount"])
+            receipt=dict(row,state="cancel" if reason else "done",reviewedBy=reviewer,reviewedAt=int(time.time()*1000),
+                         balanceBefore=total,balanceAfter=new_total,processedBy="PN-Boutique")
+            if reason:
+                receipt["reason"]=reason
+            updated=[receipt if r["id"]==oid else r for r in rows] if existing else rows+[receipt]
+            self.save_bank(buyer,before,new_total,updated)
+        else:
+            receipt=existing
+        if receipt["state"]=="done" and receipt["item"]=="pe":
+            self.ensure_point(oid,point_for(buyer))
+        with self.store:
+            self.store.execute("UPDATE member_orders SET receipt=? WHERE oid=?",(json.dumps(receipt),oid))
+        self.finish_order(receipt)
+
+    def finish_order(self,row):
+        self.archive(row)
+        with self.store:
+            self.store.execute("UPDATE member_orders SET finished=1 WHERE oid=?",(row["id"],))
+
+    def cycle(self):
+        self.store.execute("CREATE TABLE IF NOT EXISTS member_orders(oid TEXT PRIMARY KEY,tid INTEGER UNIQUE,buyer TEXT,item TEXT,amount INTEGER,at INTEGER,reviewer TEXT,reason TEXT,receipt TEXT,finished INTEGER DEFAULT 0)")
+        if not getattr(self,"tech_profile",None):
+            # Forumactif's own account link from the connected user's profile edit form.
+            f=self.page("/profile?mode=editprofile").select_one('form input[name=user_id]')
+            if not f or not re.fullmatch(r"[1-9]\d*",f.get("value","")):
+                raise ValueError("Identité du bot indisponible")
+            self.tech_profile="/u"+f["value"]
+        topics=self.topics()
+        finished=self.store.execute("SELECT tid,receipt FROM member_orders WHERE finished=0 AND receipt IS NOT NULL").fetchall()
+        failures=0
+        for tid,receipt in finished:
+            topics.pop(tid,None)
+            try: self.finish_order(json.loads(receipt))
+            except Exception as error:
+                failures+=1
+                logging.getLogger("pn.boutique").warning("Archivage à reprendre, sujet %s (%s)",tid,type(error).__name__)
+        groups=self.group_users() if topics else {}
+        for tid,path in sorted(topics.items()):
+            try: self.process_topic(tid,path,groups)
+            except Exception as error:
+                failures+=1
+                logging.getLogger("pn.boutique").warning("Sujet %s suspendu (%s)",tid,type(error).__name__)
+        if failures:
+            raise RuntimeError("Des opérations restent à vérifier")
+        if not getattr(self,"ready_checked",False):
+            # Sondage en situation réelle : seule la copie de consultation du compte technique est touchée.
+            form,total,rows,mirror=self.banking(self.tech_profile)
+            display=json.loads(mirror or "{}")
+            display.update(total=total,rows=[{k:r[k] for k in ("id","topic","time","kind","item","amount","state") if k in r} for r in rows],
+                           service="boutique-membres-v2",checkedAt=int(time.time()*1000))
+            own=json.dumps(display,ensure_ascii=False,separators=(",",":"))
+            self.send(form,"submit",{MIRROR:own})
+            _,again,confirmed,published=self.banking(self.tech_profile)
+            if (total,rows,own)!=(again,confirmed,published):
+                raise RuntimeError("Le témoin du service n'a pas été relu")
+            self.ready_checked=True

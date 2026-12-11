@@ -62,9 +62,11 @@ def credit_text(amount):
 
 def result_message(row):
     accepted = row["state"] == "done"
+    subject = "Dépôt" if row.get("kind") == "deposit" else "Achat"
+    article = "Placement en banque" if subject == "Dépôt" else ("Pass VIP" if row.get("item") == "vip" else "1 PE")
     values = dict(THEMES[row["state"]], id="pn-result-"+row["id"],
-                  title="Achat validé" if accepted else "Achat refusé",
-                  operation="1 PE · "+credit_text(row["amount"]), detail="", balances="")
+                  title=subject+(" validé" if accepted else " refusé"),
+                  operation=article+" · "+credit_text(row["amount"]), detail="", balances="")
     if not accepted:
         reason = escape(row["reason"]).replace("[", "&#91;").replace("]", "&#93;")
         values.update(detailLabel="Motif du refus", detailText=reason)
@@ -349,7 +351,10 @@ class Forum:
             doc=self.page(path)
             if not doc.select_one('.sub-header-path a[href^="/f72-"], .sub-header-path a[href^="/f73-"]'):
                 raise ValueError("Sujet hors boutique")
-            return doc, unique(doc.select(f'#main-content .post .pn-commande-pe[id="pn-depot-{oid}"]'))
+            first = doc.select_one('#main-content .post')
+            if not first or author_path(first) != row.get("purchaser", BUYER):
+                raise ValueError("Auteur du reçu inattendu")
+            return doc, unique(first.select(f'.postbody .content .pn-depot-carte[id="pn-depot-{oid}"]'))
         def mod(doc,mode):
             for a in doc.select('a[href*="modcp"]'):
                 u=urlsplit(local(a["href"]))
@@ -357,7 +362,6 @@ class Forum:
                 if u.path=="/modcp" and q.get("mode")==[mode] and q.get("t")==[number]:
                     return a["href"]
         doc,card=read()
-        self.finish_reply(doc, row)
         if not card.select_one(".pn-depot-"+state):
             edit=unique(card.find_parent(class_="post").select('ul.profile-icons a[href*="mode=editpost"]'))
             form=unique(self.page(edit["href"]).select("form[name=post]"))
@@ -390,6 +394,8 @@ class Forum:
             doc,_=read()
             if not doc.select_one('.sub-header-path a[href^="/f73-"]'):
                 raise RuntimeError("Archivage à reprendre")
+        # Le relevé chiffré est publié uniquement après le déplacement dans l'archive du staff.
+        self.finish_reply(doc, row)
         if not mod(doc,"unlock"):
             lock=mod(doc,"lock")
             if not lock:
@@ -421,7 +427,8 @@ class Boutique:
             return
         try:
             if self.forum is None:
-                forum=Forum()
+                from boutique_membres import MembersForum
+                forum=MembersForum()
                 forum.connect(self.secret.read_text(encoding="utf-8").rstrip("\r\n"))
                 self.forum=forum
             with closing(sqlite3.connect(self.database)) as db:
@@ -429,7 +436,7 @@ class Boutique:
                 db.execute("CREATE TABLE IF NOT EXISTS archived (oid TEXT PRIMARY KEY)")
                 self.forum.store=db
                 self.forum.cycle()
-            self.health.write_text("Connecté · compte de test u1 vérifié\n",encoding="utf-8")
+            self.health.write_text("Connecté · boutique membres vérifiée\n",encoding="utf-8")
         except Exception as error:
             # Les réponses, paramètres de session et données de profil restent privés.
             logging.getLogger("pn.boutique").warning("Boutique suspendue (%s)",type(error).__name__)
