@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T20:33:31+00:00",
+ "updated": "2026-12-11T20:38:01+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -49,7 +49,7 @@
    },
    {
     "name": "Proxymore",
-    "value": 98
+    "value": 99
    },
    {
     "name": "Astreu",
@@ -250,15 +250,15 @@
     "value": 25
    },
    {
+    "name": "Proxymore",
+    "value": 25
+   },
+   {
     "name": "Richesse",
     "value": 25
    },
    {
     "name": "LorenzoVisconti",
-    "value": 24
-   },
-   {
-    "name": "Proxymore",
     "value": 24
    },
    {
