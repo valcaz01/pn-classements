@@ -207,9 +207,13 @@ class MembersForum(Forum):
         if not record or record[:5]!=immutable or record[7]:
             return
         _,total,rows,_=self.banking(buyer)
+        if buyer=="/u1" and any(r.get("version")!=2 for r in rows):
+            # Ne jamais dépenser le solde de l'ancien pilote avant sa réconciliation.
+            return
         existing=next((r for r in rows if r.get("id")==oid),None)
         if existing and any(existing.get(k)!=row[k] for k in ("topic","purchaser","kind","item","amount","time")):
             raise ValueError("La demande ne correspond plus au journal")
+        row["version"]=2
         before=(total,list(rows))
         issue=unavailable(total,rows,row) if not existing or existing["state"]=="pending" else ""
         if (not existing or existing["state"]=="pending") and not issue and row["item"]=="pe":
