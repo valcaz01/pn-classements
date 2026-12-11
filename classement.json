@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T12:41:46+00:00",
+ "updated": "2026-12-11T12:46:16+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -45,7 +45,7 @@
    },
    {
     "name": "apo4020",
-    "value": 96
+    "value": 98
    },
    {
     "name": "Proxymore",
@@ -222,16 +222,16 @@
     "value": 34
    },
    {
+    "name": "apo4020",
+    "value": 31
+   },
+   {
     "name": "Systex",
     "value": 31
    },
    {
     "name": "habbo-160-3",
     "value": 30
-   },
-   {
-    "name": "apo4020",
-    "value": 29
    },
    {
     "name": "Pantheon_",
@@ -431,7 +431,7 @@
    },
    {
     "name": "apo4020",
-    "value": 2428
+    "value": 2431
    },
    {
     "name": "dadou07",
@@ -502,12 +502,12 @@
     "value": 1171
    },
    {
-    "name": ".Libellule",
-    "value": 1158
+    "name": "Zebigboss13140",
+    "value": 1160
    },
    {
-    "name": "Zebigboss13140",
-    "value": 1155
+    "name": ".Libellule",
+    "value": 1158
    },
    {
     "name": "Richesse",
@@ -621,11 +621,11 @@
    },
    {
     "name": "Zebigboss13140",
-    "value": 1155
+    "value": 1160
    },
    {
     "name": "apo4020",
-    "value": 1129
+    "value": 1132
    },
    {
     "name": "Hectorr",
