@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T22:30:00+00:00",
+ "updated": "2026-12-11T22:34:32+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -180,6 +180,10 @@
     "value": 24
    },
    {
+    "name": "VA2S",
+    "value": 24
+   },
+   {
     "name": "_.Flora._",
     "value": 23
    },
@@ -189,10 +193,6 @@
    },
    {
     "name": "Postillon",
-    "value": 23
-   },
-   {
-    "name": "VA2S",
     "value": 23
    },
    {
@@ -270,12 +270,12 @@
     "value": 21
    },
    {
-    "name": "Zebigboss13140",
+    "name": "VA2S",
     "value": 20
    },
    {
-    "name": "VA2S",
-    "value": 19
+    "name": "Zebigboss13140",
+    "value": 20
    },
    {
     "name": ".Libellule",
@@ -443,7 +443,7 @@
    },
    {
     "name": "tiff34",
-    "value": 1894
+    "value": 1898
    },
    {
     "name": "Mr.Dino",
@@ -514,11 +514,11 @@
     "value": 1130
    },
    {
-    "name": "Monsieur-RF",
-    "value": 1014
+    "name": "VA2S",
+    "value": 1016
    },
    {
-    "name": "VA2S",
+    "name": "Monsieur-RF",
     "value": 1014
    },
    {
@@ -637,7 +637,7 @@
    },
    {
     "name": "VA2S",
-    "value": 648
+    "value": 650
    },
    {
     "name": "dadou07",
@@ -677,7 +677,7 @@
    },
    {
     "name": "tiff34",
-    "value": 361
+    "value": 365
    },
    {
     "name": "habbo-160-3",
