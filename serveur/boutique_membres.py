@@ -207,9 +207,6 @@ class MembersForum(Forum):
         if not record or record[:5]!=immutable or record[7]:
             return
         _,total,rows,_=self.banking(buyer)
-        if buyer=="/u1" and any(r.get("version")!=2 for r in rows):
-            # Ne jamais dépenser le solde de l'ancien pilote avant sa réconciliation.
-            return
         existing=next((r for r in rows if r.get("id")==oid),None)
         if existing and any(existing.get(k)!=row[k] for k in ("topic","purchaser","kind","item","amount","time")):
             raise ValueError("La demande ne correspond plus au journal")
@@ -297,10 +294,23 @@ class MembersForum(Forum):
             raise RuntimeError("Des opérations restent à vérifier")
         if not getattr(self,"ready_checked",False):
             # Sondage en situation réelle : seule la copie de consultation du compte technique est touchée.
+            # La reprise du pilote conserve le solde natif et son historique. On ne recrédite rien.
+            founder_readback="pending"
+            try:
+                form,bank,history,view=self.banking("/u1")
+                projection={"total":bank,"rows":[{k:r[k] for k in ("id","topic","time","kind","item","amount","state") if k in r} for r in history]}
+                converted=json.dumps(projection,ensure_ascii=False,separators=(",",":"))
+                if view!=converted:
+                    self.send(form,"submit",{MIRROR:converted})
+                _,actual,confirmed,saved=self.banking("/u1")
+                if (bank,history,converted)==(actual,confirmed,saved):
+                    founder_readback="verified"
+            except (ValueError,RuntimeError,PermissionError):
+                founder_readback="unavailable"
             form,total,rows,mirror=self.banking(self.tech_profile)
             display=json.loads(mirror or "{}")
             display.update(total=total,rows=[{k:r[k] for k in ("id","topic","time","kind","item","amount","state") if k in r} for r in rows],
-                           service="boutique-membres-v2",checkedAt=int(time.time()*1000))
+                           service="boutique-membres-v2",founderReadback=founder_readback,checkedAt=int(time.time()*1000))
             own=json.dumps(display,ensure_ascii=False,separators=(",",":"))
             self.send(form,"submit",{MIRROR:own})
             _,again,confirmed,published=self.banking(self.tech_profile)
