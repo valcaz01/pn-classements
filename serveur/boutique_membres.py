@@ -8,6 +8,7 @@ from datetime import datetime, timedelta
 from urllib.parse import parse_qs, urlsplit
 
 from boutique_forum import BANK, LEDGER, Forum, author_path, local, requested_decision, unique
+from boutique_flash import buyer_name, publish_flash
 from boutique_pe import ORDER_ID, PARIS, TOPIC, week
 
 MIRROR = "profile_field_2_5"
@@ -278,10 +279,15 @@ class MembersForum(Forum):
             self.save_bank(buyer,before,new_total,updated)
         else:
             receipt=existing
-        if receipt["state"]=="done" and receipt["item"]=="pe":
+        pe_granted = receipt["state"]=="done" and receipt["item"]=="pe"
+        if pe_granted:
             self.ensure_point(oid,point_for(buyer))
         with self.store:
             self.store.execute("UPDATE member_orders SET receipt=? WHERE oid=?",(json.dumps(receipt),oid))
+            if pe_granted:
+                name = buyer_name(doc.select_one("#main-content .post"), buyer)
+                self.store.execute("INSERT OR IGNORE INTO pe_flashes(oid,purchase,pseudo) VALUES (?,?,?)",
+                                   (oid,path,name))
         self.finish_order(receipt)
 
     def finish_order(self,row):
@@ -291,6 +297,7 @@ class MembersForum(Forum):
 
     def cycle(self):
         self.store.execute("CREATE TABLE IF NOT EXISTS member_orders(oid TEXT PRIMARY KEY,tid INTEGER UNIQUE,buyer TEXT,item TEXT,amount INTEGER,at INTEGER,reviewer TEXT,reason TEXT,receipt TEXT,finished INTEGER DEFAULT 0)")
+        self.store.execute("CREATE TABLE IF NOT EXISTS pe_flashes(oid TEXT PRIMARY KEY,purchase TEXT NOT NULL,pseudo TEXT NOT NULL,published TEXT)")
         if not getattr(self,"tech_profile",None):
             # Forumactif's own account link from the connected user's profile edit form.
             f=self.page("/profile?mode=editprofile").select_one('form input[name=user_id]')
@@ -313,6 +320,18 @@ class MembersForum(Forum):
             except Exception as error:
                 failures+=1
                 logging.getLogger("pn.boutique").warning("Sujet %s suspendu (%s)",tid,type(error).__name__)
+        for (oid,) in self.store.execute("SELECT oid FROM pe_flashes WHERE published IS NULL").fetchall():
+            try:
+                # Deux instances éventuelles doivent relire l'état après avoir pris le verrou.
+                with self.store:
+                    self.store.execute("BEGIN IMMEDIATE")
+                    task = self.store.execute("SELECT purchase,pseudo FROM pe_flashes WHERE oid=? AND published IS NULL",
+                                              (oid,)).fetchone()
+                    if task:
+                        published = publish_flash(self,oid,*task)
+                        self.store.execute("UPDATE pe_flashes SET published=? WHERE oid=?", (published,oid))
+            except Exception as error:
+                logging.getLogger("pn.boutique").warning("Flash du PE à reprendre pour %s (%s)",oid,type(error).__name__)
         if failures:
             raise RuntimeError("Des opérations restent à vérifier")
         if not getattr(self,"ready_checked",False):
@@ -321,7 +340,7 @@ class MembersForum(Forum):
             form,total,rows,mirror=self.banking(self.tech_profile)
             display=json.loads(mirror or "{}")
             display.update(total=total,rows=[{k:r[k] for k in ("id","topic","time","kind","item","amount","state") if k in r} for r in rows],
-                           service="boutique-membres-v2",founderReadback="verified-native-register",checkedAt=int(time.time()*1000))
+                           service="boutique-membres-v2",peFlashForum=8,founderReadback="verified-native-register",checkedAt=int(time.time()*1000))
             own=json.dumps(display,ensure_ascii=False,separators=(",",":"))
             self.send(form,"submit",{MIRROR:own})
             _,again,confirmed,published=self.banking(self.tech_profile)

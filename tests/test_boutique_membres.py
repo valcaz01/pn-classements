@@ -10,6 +10,7 @@ from bs4 import BeautifulSoup
 
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"serveur"))
 from boutique_membres import FOUNDER_REGISTER, MembersForum, PARIS, order_info, unavailable
+from boutique_flash import FORUM as FLASH_FORUM, MOTIF
 
 OID="45ee25ec-8016-44f9-8a4c-9e80d82a7ea3"
 PATH="/t888-achat"
@@ -29,11 +30,24 @@ class Fixture(MembersForum):
         self.archived=[]
         self.store=sqlite3.connect(":memory:")
         self.fail_point=False
+        self.flashes=[]
+        self.lose_flash_response=False
     def topics(self): return {888:PATH}
     def group_users(self): return GROUPS
-    def page(self,unused):
+    def page(self,path):
         def post(actor,text):
-            return f'<div class="post"><div class="postprofile-name"><a href="{actor}">Pseudo</a></div><div class="topic-date">Ven 11 Déc 2026 - 14:17</div><div class="postbody"><div class="content">{text}</div></div></div>'
+            return f'<div class="post"><div class="postprofile-name"><a href="{actor}">Pseudo<i>settings</i></a></div><div class="topic-date">Ven 11 Déc 2026 - 14:17</div><div class="postbody"><div class="content">{text}</div></div></div>'
+        if path==FLASH_FORUM or path.startswith("/f8p"):
+            href='<a href="/post?f=8&amp;mode=newtopic">Nouveau sujet</a>'
+            links='<div class="pagination"><a href="/f8p50-evolution-des-grades">2</a></div>' if path==FLASH_FORUM else ''.join(
+                f'<li class="row"><a class="topictitle" href="/t{900+i}-flash">{flash["subject"]}</a></li>' for i,flash in enumerate(self.flashes))
+            return BeautifulSoup('<main id="main-content">'+href+links+'</main>',"html.parser")
+        if path=="/post?f=8&mode=newtopic":
+            return BeautifulSoup('<form name="post" method="post" action="/post"><input name="f" value="8"><input name="mode" value="newtopic"></form>',"html.parser")
+        if path.endswith("-flash"):
+            index=int(path.split("-")[0][2:])-900
+            return BeautifulSoup('<div class="sub-header-path"><a href="/f8-evolution-des-grades">Évolution des gradés</a></div><main id="main-content">'+post(self.tech_profile,self.flashes[index]["message"])+'</main>',"html.parser")
+        assert path==PATH, path
         card=f'<div class="pn-depot-carte pn-v2-{self.item}-{self.amount}" id="pn-depot-{OID}"></div>'
         replies=""
         for actor,reason in self.responses:
@@ -55,6 +69,12 @@ class Fixture(MembersForum):
             self.markers.add(oid)
     def archive(self,row): self.archived.append(row)
     def auto_refuse(self,doc,row,reason): self.responses.append((self.tech_profile,reason))
+    def send(self,form,submit,changes,remove):
+        assert form.select_one('[name=f]')["value"]=="8" and submit=="post"
+        self.flashes.append(changes)
+        if self.lose_flash_response:
+            self.lose_flash_response=False
+            raise TimeoutError("Réponse perdue après publication")
 
 
 class MemberTests(unittest.TestCase):
@@ -93,6 +113,7 @@ class MemberTests(unittest.TestCase):
                     self.assertEqual(f.accounts["/u22"],(150,[]))
                     self.assertEqual(f.roster["members"][0]["pc"],3+int(allowed and not reason and item=="pe"))
                     self.assertEqual(len(f.archived),int(allowed))
+                    self.assertEqual(len(f.flashes),int(allowed and not reason and item=="pe"))
                     self.assertEqual(len(f.accounts["/u21"][1]),1)
                     if allowed:
                         self.assertEqual(f.archived[0]["balanceBefore"],50)
@@ -102,7 +123,30 @@ class MemberTests(unittest.TestCase):
         f.responses.append(("/u7",None));f.fail_point=True
         with self.assertRaises(RuntimeError): f.cycle()
         self.assertEqual(f.accounts["/u21"][0],25)
+        self.assertEqual(f.flashes,[])
         f.cycle();f.cycle()
+        self.assertEqual(f.accounts["/u21"][0],25)
+        self.assertEqual(f.roster["members"][0]["pc"],4)
+        self.assertEqual(len(f.flashes),1)
+    def test_confirmed_pe_flash_retry_after_lost_response(self):
+        f=self.fixture("pe",25)
+        f.cycle()
+        self.assertEqual(f.flashes,[])
+        f.responses.append(("/u7",None))
+        f.lose_flash_response=True
+        with self.assertLogs("pn.boutique", level="WARNING"):
+            f.cycle()
+        f.topics=lambda: {}
+        f.cycle();f.cycle()
+        self.assertEqual(len(f.flashes),1)
+        flash=f.flashes[0]
+        self.assertEqual(flash["subject"],"Pseudo gagne 1 PE")
+        self.assertEqual(flash["description"],MOTIF)
+        card=BeautifulSoup(flash["message"],"html.parser").find(id="pn-flash-achat-"+OID)
+        self.assertIn(MOTIF,card.get_text())
+        self.assertEqual(card.a["href"],PATH)
+        self.assertNotIn("crédit",card.get_text())
+        self.assertEqual(f.store.execute("SELECT published FROM pe_flashes").fetchone(),("/t900-flash",))
         self.assertEqual(f.accounts["/u21"][0],25)
         self.assertEqual(f.roster["members"][0]["pc"],4)
     def test_funds_and_eligibility(self):
