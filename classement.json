@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-11T08:14:18+00:00",
+ "updated": "2026-12-11T08:18:48+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
    {
     "name": "habbo-160-3",
-    "value": 153
+    "value": 154
    },
    {
     "name": "pevanq640",
@@ -168,6 +168,10 @@
     "value": 24
    },
    {
+    "name": "juju141nam",
+    "value": 24
+   },
+   {
     "name": "Thomaaas28",
     "value": 24
    },
@@ -189,10 +193,6 @@
    },
    {
     "name": "_Rivens_",
-    "value": 22
-   },
-   {
-    "name": "juju141nam",
     "value": 22
    },
    {
@@ -231,7 +231,7 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 25
+    "value": 26
    },
    {
     "name": "Pantheon_",
@@ -350,6 +350,10 @@
     "value": 6
    },
    {
+    "name": "juju141nam",
+    "value": 6
+   },
+   {
     "name": "Mr.Dino",
     "value": 6
    },
@@ -382,10 +386,6 @@
     "value": 5
    },
    {
-    "name": "juju141nam",
-    "value": 4
-   },
-   {
     "name": "Lewis.Jackson",
     "value": 4
    },
@@ -415,7 +415,7 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 4193
+    "value": 4196
    },
    {
     "name": "Pantheon_",
@@ -431,7 +431,7 @@
    },
    {
     "name": "apo4020",
-    "value": 2284
+    "value": 2286
    },
    {
     "name": "-Massimo-",
@@ -455,7 +455,7 @@
    },
    {
     "name": "Systex",
-    "value": 1707
+    "value": 1711
    },
    {
     "name": "marinadrk",
@@ -567,7 +567,7 @@
    },
    {
     "name": "juju141nam",
-    "value": 527
+    "value": 528
    },
    {
     "name": "leMr.IVAR",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Systex",
-    "value": 1707
+    "value": 1711
    },
    {
     "name": "andrew16a",
@@ -625,7 +625,7 @@
    },
    {
     "name": "apo4020",
-    "value": 985
+    "value": 987
    },
    {
     "name": "Hectorr",
@@ -685,7 +685,7 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 273
+    "value": 276
    },
    {
     "name": "elena6868",
@@ -709,7 +709,7 @@
    },
    {
     "name": "juju141nam",
-    "value": 138
+    "value": 139
    },
    {
     "name": "Padre",
@@ -765,7 +765,7 @@
    },
    {
     "name": "Estrella_",
-    "value": 42
+    "value": 46
    },
    {
     "name": "Gogoettiti",
