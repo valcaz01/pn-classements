@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T02:04:18+00:00",
+ "updated": "2026-12-11T02:08:50+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -12,16 +12,16 @@
     "value": 147
    },
    {
+    "name": "BiBiCHarBo",
+    "value": 145
+   },
+   {
     "name": "tiff34",
     "value": 144
    },
    {
     "name": "charlie-XCX123",
     "value": 143
-   },
-   {
-    "name": "BiBiCHarBo",
-    "value": 141
    },
    {
     "name": "Icarem",
@@ -104,11 +104,11 @@
     "value": 58
    },
    {
-    "name": "fym",
-    "value": 53
+    "name": "Richesse",
+    "value": 54
    },
    {
-    "name": "Richesse",
+    "name": "fym",
     "value": 53
    },
    {
@@ -219,7 +219,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 30
+    "value": 34
    },
    {
     "name": "Systex",
@@ -246,11 +246,11 @@
     "value": 23
    },
    {
-    "name": "Astreu",
-    "value": 22
+    "name": "Richesse",
+    "value": 23
    },
    {
-    "name": "Richesse",
+    "name": "Astreu",
     "value": 22
    },
    {
@@ -427,7 +427,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 2728
+    "value": 2730
    },
    {
     "name": "apo4020",
@@ -511,7 +511,7 @@
    },
    {
     "name": "Richesse",
-    "value": 1046
+    "value": 1050
    },
    {
     "name": "Monsieur-RF",
@@ -645,7 +645,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 509
+    "value": 511
    },
    {
     "name": "Pantheon_",
@@ -661,7 +661,7 @@
    },
    {
     "name": "Richesse",
-    "value": 377
+    "value": 381
    },
    {
     "name": "Lewis.Jackson",
