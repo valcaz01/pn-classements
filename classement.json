@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T11:34:47+00:00",
+ "updated": "2026-12-11T11:39:15+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -25,7 +25,7 @@
    },
    {
     "name": "Icarem",
-    "value": 135
+    "value": 138
    },
    {
     "name": "Pantheon_",
@@ -314,6 +314,10 @@
     "value": 9
    },
    {
+    "name": "Icarem",
+    "value": 9
+   },
+   {
     "name": "Enqueteur",
     "value": 8
    },
@@ -343,10 +347,6 @@
    },
    {
     "name": "halos34",
-    "value": 6
-   },
-   {
-    "name": "Icarem",
     "value": 6
    },
    {
@@ -443,7 +443,7 @@
    },
    {
     "name": "tiff34",
-    "value": 1836
+    "value": 1839
    },
    {
     "name": "Mr.Dino",
@@ -467,7 +467,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 1591
+    "value": 1595
    },
    {
     "name": "Icarem",
@@ -475,7 +475,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 1498
+    "value": 1502
    },
    {
     "name": "fym",
@@ -629,7 +629,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 663
+    "value": 667
    },
    {
     "name": "VA2S",
@@ -641,7 +641,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 604
+    "value": 608
    },
    {
     "name": "BiBiCHarBo",
@@ -677,7 +677,7 @@
    },
    {
     "name": "tiff34",
-    "value": 303
+    "value": 306
    },
    {
     "name": "thomas09249",
