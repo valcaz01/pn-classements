@@ -125,7 +125,7 @@ def split_one(forum, doc, row, pid, title):
         break
 
 
-def publish_flash(forum, row, pid, name, rank, points):
+def publish_flash(forum, row, pid, name, rank, points, archive_page=None):
     oid, buyer, purchase = row["id"],row["purchaser"],row["topic"]
     if (not TOPIC.fullmatch(purchase) or not ORDER_ID.fullmatch(oid) or not re.fullmatch(r"/u[1-9]\d*", buyer)
             or not re.fullmatch(r"[1-9]\d*", pid)):
@@ -137,8 +137,9 @@ def publish_flash(forum, row, pid, name, rank, points):
                               profile=buyer,name=escape(name),rank=escape(rank),points=formatted))
     expected = BeautifulSoup(message,"html.parser")
     link = "/viewtopic?p="+pid
-    def read():
-        doc=forum.page(link)
+    def read(path=link, doc=None):
+        if doc is None:
+            doc=forum.page(path)
         post=unique(doc.select(f'#main-content .post[id="p{pid}"]'))
         if author_path(post) != row["reviewedBy"]:
             raise ValueError("Auteur du flash inattendu")
@@ -152,7 +153,7 @@ def publish_flash(forum, row, pid, name, rank, points):
         return ([urlsplit(local(a["href"])).path for a in content.select("a[href]")] == [purchase,buyer]
                 and not content.select_one("blockquote,.quote,img,iframe,script,object,form"))
 
-    doc,post=read()
+    doc,post=read(doc=archive_page)
     if forum_is(doc,73):
         posts=checked_posts(doc,row)
         if not any(author_path(p) in (row["reviewedBy"],forum.tech_profile)
@@ -165,7 +166,7 @@ def publish_flash(forum, row, pid, name, rank, points):
                 raise ValueError("Le contenu de la validation a changé")
             form=edit_form(forum,post,pid)
             forum.send(form,"post",{"message":message,"disable_bbcode":"on"},("preview","disable_html","attach_sig"))
-            doc,post=read()
+            doc,post=read(purchase)
             if not forum_is(doc,73) or not verified(post):
                 raise RuntimeError("Carte publique à vérifier avant division")
         split_one(forum,doc,row,pid,title)
@@ -180,7 +181,7 @@ def publish_flash(forum, row, pid, name, rank, points):
         marked = message + f'<span id="{final_id}" hidden style="display:none"></span>'
         forum.send(form,"post",{"subject":title,"description":MOTIF,"message":marked,"topic_color":"","disable_bbcode":"on"},
                    ("preview","disable_html","attach_sig"))
-        doc,post=read()
+        doc,post=read(topic_path(doc))
         if not forum_is(doc,8) or not verified(post) or not post.find(id=final_id) or metadata(edit_form(forum,post,pid))!=(title,MOTIF):
             raise RuntimeError("Description du flash non confirmée")
     path=topic_path(doc)

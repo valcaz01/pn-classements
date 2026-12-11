@@ -94,6 +94,7 @@ class Fixture(MembersForum):
         if row["item"]=="pe" and row["state"]=="done":
             self.finish_reply(self.page(PATH),row)
         self.archived.append(row)
+        return self.page(PATH)
     def auto_refuse(self,doc,row,reason): self.responses.append((self.tech_profile,reason))
     def send(self,form,submit,changes,remove=()):
         mode=form.select_one('[name=mode]')["value"]
@@ -117,6 +118,19 @@ class Fixture(MembersForum):
 
 
 class MemberTests(unittest.TestCase):
+    def test_watch_processes_a_new_reply_on_the_next_pass(self):
+        f=self.fixture("pe",25)
+        f.last_post_ids={888:"3001"}
+        f.process_topic=Mock(wraps=f.process_topic)
+        f.cycle();f.cycle()
+        self.assertEqual(f.process_topic.call_count,1)
+        f.responses.append(("/u7",None))
+        f.last_post_ids[888]="3002"
+        f.cycle()
+        self.assertEqual(f.process_topic.call_count,2)
+        self.assertEqual(f.accounts["/u21"][0],25)
+        self.assertEqual(len(f.flashes),1)
+
     def test_partial_order_resumes_on_next_service_tick(self):
         with TemporaryDirectory() as directory:
             worker=Boutique(Path(directory))

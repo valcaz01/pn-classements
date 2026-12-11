@@ -11,7 +11,7 @@ import traceback
 from urllib.parse import parse_qs, quote, unquote, urljoin, urlsplit
 
 import requests
-from bs4 import BeautifulSoup
+from bs4 import BeautifulSoup, SoupStrainer
 
 from boutique_pe import BUYER, ORDER_ID, PRICE, TOPIC, settle
 
@@ -135,7 +135,9 @@ class Forum:
                 continue
             if res.status_code != 200:
                 raise RuntimeError("Réponse Forumactif " + str(res.status_code))
-            return BeautifulSoup(res.content, "html.parser", from_encoding="utf-8")
+            form_only = data is None and urlsplit(url).path=="/post"
+            return BeautifulSoup(res.content, "html.parser", from_encoding="utf-8",
+                                 parse_only=SoupStrainer("form") if form_only else None)
         raise RuntimeError("Trop de redirections Forumactif")
 
     def send(self, form, submit, changes, remove=()):
@@ -416,8 +418,10 @@ class Forum:
             confirm=self.page(lock).select_one("form input[name=confirm]")
             if confirm:
                 self.send(confirm.find_parent("form"),"confirm",{})
-            if not mod(read()[0],"unlock"):
+            doc,_=read()
+            if not mod(doc,"unlock"):
                 raise RuntimeError("Verrouillage à reprendre")
+            return doc
 
 
 class BankResponse(RuntimeError):
@@ -458,6 +462,8 @@ class Boutique:
             self.health.write_text("Connecté · boutique membres vérifiée\n",encoding="utf-8")
             self.order_retries=0
             self.network_failures=0
+            if not self.forum.has_open_orders:
+                self.retry_after=time.monotonic()+4
         except OrderRetry:
             self.order_retries+=1
             self.health.write_text("Traitement enregistré · reprise au prochain passage\n",encoding="utf-8")

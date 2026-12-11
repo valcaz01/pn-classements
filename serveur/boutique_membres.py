@@ -204,6 +204,7 @@ class MembersForum(Forum):
     def topics(self):
         pages=["/f72-boutique"]
         topics={}
+        self.last_post_ids={}
         for url in pages:
             doc=self.page(url)
             if not doc.select_one("#main-content"):
@@ -213,7 +214,14 @@ class MembersForum(Forum):
                     continue
                 path=urlsplit(local(a["href"])).path
                 if m:=TOPIC.fullmatch(path):
-                    topics[int(m[1])]=path
+                    tid=int(m[1])
+                    topics[tid]=path
+                    listing=a.find_parent("dl")
+                    if listing:
+                        for link in listing.select('a[href^="/t"][href*="#"]'):
+                            target=urlsplit(local(link["href"]))
+                            if target.fragment.isdecimal() and re.match(rf"^/t{tid}(?:p\d+)?-",target.path):
+                                self.last_post_ids[tid]=target.fragment
             for a in doc.select("#main-content .pagination a[href]"):
                 path=urlsplit(local(a["href"])).path
                 if re.fullmatch(r"/f72p\d+-[\w-]+",path) and path not in pages:
@@ -334,7 +342,9 @@ class MembersForum(Forum):
                 raise ValueError("Le message associé au flash a changé")
 
     def finish_order(self,row):
-        self.archive(row)
+        verified=self.archive(row)
+        if row.get("item")=="pe" and row["state"]=="done" and verified is not None:
+            self.fresh_archives[row["id"]]=verified
         with self.store:
             self.store.execute("UPDATE member_orders SET finished=1 WHERE oid=?",(row["id"],))
 
@@ -371,6 +381,11 @@ class MembersForum(Forum):
             self.tech_profile="/u"+f["value"]
             self.init_founder()
         topics=self.topics()
+        self.fresh_archives={}
+        self.has_open_orders=bool(topics)
+        if not hasattr(self,"checked_posts"):
+            self.checked_posts={}
+        self.checked_posts={tid:v for tid,v in self.checked_posts.items() if tid in topics}
         finished=self.store.execute("SELECT tid,receipt FROM member_orders WHERE finished=0 AND receipt IS NOT NULL").fetchall()
         failures=0
         for tid,receipt in finished:
@@ -382,7 +397,13 @@ class MembersForum(Forum):
                 logging.getLogger("pn.boutique").warning("Archivage à reprendre, sujet %s (%s)",tid,type(error).__name__)
         groups={}
         for tid,path in sorted(topics.items()):
-            try: self.process_topic(tid,path,groups)
+            version=getattr(self,"last_post_ids",{}).get(tid)
+            last_version,refresh_at=self.checked_posts.get(tid,(None,0))
+            if version and version==last_version and time.monotonic()<refresh_at:
+                continue
+            try:
+                self.process_topic(tid,path,groups)
+                self.checked_posts[tid]=(version,time.monotonic()+45)
             except Exception as error:
                 failures+=1
                 self.report_stage(error,tid)
@@ -407,7 +428,7 @@ class MembersForum(Forum):
                             pid=prepare_receipt(self,self.page(row["topic"]),row)
                             self.store.execute("UPDATE pe_flashes SET source_post=? WHERE oid=?", (pid,oid))
                             continue  # Mémoriser le message avant toute division, même en cas de panne.
-                        published = publish_flash(self,row,pid,name,grade,points)
+                        published = publish_flash(self,row,pid,name,grade,points,self.fresh_archives.pop(oid,None))
                         self.store.execute("UPDATE pe_flashes SET published=? WHERE oid=?", (published,oid))
             except Exception as error:
                 failures+=1
@@ -422,7 +443,7 @@ class MembersForum(Forum):
             display=json.loads(mirror or "{}")
             display.pop("pendingStage",None)
             display.update(total=total,rows=[{k:r[k] for k in ("id","topic","time","kind","item","amount","state") if k in r} for r in rows],
-                           service="boutique-membres-v2",peFlashForum=8,peFlashFormat="grade-total",peFlashAuthor="validator-native-post",peFlashProgress=3,founderReadback="verified-native-register",checkedAt=int(time.time()*1000))
+                           service="boutique-membres-v2",peFlashForum=8,peFlashFormat="grade-total",peFlashAuthor="validator-native-post",peFlashProgress=4,founderReadback="verified-native-register",checkedAt=int(time.time()*1000))
             own=json.dumps(display,ensure_ascii=False,separators=(",",":"))
             self.send(form,"submit",{MIRROR:own})
             _,again,confirmed,published=self.banking(self.tech_profile)
