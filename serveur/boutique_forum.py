@@ -366,9 +366,15 @@ class Forum:
                 raise ValueError("Reçu non reconnu")
             ok=state=="done"
             title="Achat validé !" if ok else "Achat refusé !"
-            reason="25 crédits débités · 1 PE attribué" if ok else escape(row["reason"])
             raw=re.sub(r"<br\s*/?>en attente d[’']un superviseur", "", raw, flags=re.I)
-            receipt=raw.rstrip()[:-6]+f'<div class="pn-depot-{state}" style="padding:12px 20px"><strong>{title}</strong><br>{reason}</div></div>'
+            if "Achat demandé par" in raw:
+                body=BeautifulSoup(raw, "html.parser")
+                amount=body.find("div", string="Montant de l’achat")
+                if amount and amount.parent:
+                    for redundant in list(amount.parent.find_next_siblings()):
+                        redundant.decompose()
+                    raw=str(body)
+            receipt=raw.rstrip()[:-6]+f'<span class="pn-depot-{state}" hidden style="display:none"></span></div>'
             self.send(form,"post",{"message":receipt,"description":title,"topic_color":"#006600" if ok else "#FF0000"},("preview","disable_html"))
             doc,card=read()
             if not card.select_one(".pn-depot-"+state):
