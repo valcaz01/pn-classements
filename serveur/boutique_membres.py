@@ -8,7 +8,7 @@ from datetime import datetime, timedelta
 from urllib.parse import parse_qs, urlsplit
 
 from boutique_forum import BANK, LEDGER, Forum, author_path, local, requested_decision, unique
-from boutique_flash import publish_flash
+from boutique_flash import prepare_receipt, publish_flash
 from boutique_pe import ORDER_ID, PARIS, TOPIC, week
 
 MIRROR = "profile_field_2_5"
@@ -306,6 +306,18 @@ class MembersForum(Forum):
             self.store.execute("UPDATE member_orders SET receipt=? WHERE oid=?",(json.dumps(receipt),oid))
         self.finish_order(receipt)
 
+    def finish_reply(self,doc,row):
+        if row.get("item") != "pe" or row["state"] != "done":
+            return super().finish_reply(doc,row)
+        with self.store:
+            self.store.execute("BEGIN IMMEDIATE")
+            pid = prepare_receipt(self,self.page(row["topic"]),row)
+            saved = self.store.execute(
+                "UPDATE pe_flashes SET source_post=? WHERE oid=? AND (source_post IS NULL OR source_post=?)",
+                (pid,row["id"],pid))
+            if saved.rowcount != 1:
+                raise ValueError("Le message associé au flash a changé")
+
     def finish_order(self,row):
         self.archive(row)
         with self.store:
@@ -315,7 +327,7 @@ class MembersForum(Forum):
         self.store.execute("CREATE TABLE IF NOT EXISTS member_orders(oid TEXT PRIMARY KEY,tid INTEGER UNIQUE,buyer TEXT,item TEXT,amount INTEGER,at INTEGER,reviewer TEXT,reason TEXT,receipt TEXT,finished INTEGER DEFAULT 0)")
         self.store.execute("CREATE TABLE IF NOT EXISTS pe_flashes(oid TEXT PRIMARY KEY,purchase TEXT NOT NULL,pseudo TEXT NOT NULL,published TEXT,grade TEXT,points NUMERIC)")
         columns={col[1] for col in self.store.execute("PRAGMA table_info(pe_flashes)")}
-        for col,kind in (("grade","TEXT"),("points","NUMERIC")):
+        for col,kind in (("grade","TEXT"),("points","NUMERIC"),("source_post","TEXT")):
             if col not in columns:
                 self.store.execute(f"ALTER TABLE pe_flashes ADD COLUMN {col} {kind}")
         if not getattr(self,"tech_profile",None):
@@ -341,21 +353,26 @@ class MembersForum(Forum):
                 failures+=1
                 logging.getLogger("pn.boutique").warning("Sujet %s suspendu (%s)",tid,type(error).__name__)
         pending = (" FROM pe_flashes f JOIN member_orders o ON o.oid=f.oid"
-                   " WHERE f.published IS NULL AND o.receipt IS NOT NULL")
+                   " WHERE f.published IS NULL AND o.finished=1 AND o.receipt IS NOT NULL")
         for (oid,) in self.store.execute("SELECT f.oid"+pending).fetchall():
             try:
                 # Deux instances éventuelles doivent relire l'état après avoir pris le verrou.
                 with self.store:
                     self.store.execute("BEGIN IMMEDIATE")
-                    task = self.store.execute("SELECT f.purchase,o.buyer,f.pseudo,f.grade,f.points"+pending+" AND f.oid=?", (oid,)).fetchone()
+                    task = self.store.execute("SELECT o.receipt,f.source_post,f.pseudo,f.grade,f.points"+pending+" AND f.oid=?", (oid,)).fetchone()
                     if task:
-                        if task[3] is None:  # Ancienne demande déjà archivée, en attente de son flash.
-                            purchase,buyer=task[:2]
+                        receipt,pid,name,grade,points=task
+                        row=json.loads(receipt)
+                        if grade is None:  # Ancienne demande déjà archivée.
                             snapshot={}
-                            self.check_member(lambda roster: snapshot.update(roster_member(roster,buyer)))
-                            task=(purchase,buyer,snapshot["pseudo"],snapshot["rank"],snapshot["pc"])
-                            self.store.execute("UPDATE pe_flashes SET pseudo=?,grade=?,points=? WHERE oid=?", (*task[2:],oid))
-                        published = publish_flash(self,oid,*task)
+                            self.check_member(lambda roster: snapshot.update(roster_member(roster,row["purchaser"])))
+                            name,grade,points=snapshot["pseudo"],snapshot["rank"],snapshot["pc"]
+                            self.store.execute("UPDATE pe_flashes SET pseudo=?,grade=?,points=? WHERE oid=?", (name,grade,points,oid))
+                        if not pid:
+                            pid=prepare_receipt(self,self.page(row["topic"]),row)
+                            self.store.execute("UPDATE pe_flashes SET source_post=? WHERE oid=?", (pid,oid))
+                            continue  # Mémoriser le message avant toute division, même en cas de panne.
+                        published = publish_flash(self,row,pid,name,grade,points)
                         self.store.execute("UPDATE pe_flashes SET published=? WHERE oid=?", (published,oid))
             except Exception as error:
                 logging.getLogger("pn.boutique").warning("Flash du PE à reprendre pour %s (%s)",oid,type(error).__name__)
@@ -367,7 +384,7 @@ class MembersForum(Forum):
             form,total,rows,mirror=self.banking(self.tech_profile)
             display=json.loads(mirror or "{}")
             display.update(total=total,rows=[{k:r[k] for k in ("id","topic","time","kind","item","amount","state") if k in r} for r in rows],
-                           service="boutique-membres-v2",peFlashForum=8,peFlashFormat="grade-total",founderReadback="verified-native-register",checkedAt=int(time.time()*1000))
+                           service="boutique-membres-v2",peFlashForum=8,peFlashFormat="grade-total",peFlashAuthor="validator-native-post",founderReadback="verified-native-register",checkedAt=int(time.time()*1000))
             own=json.dumps(display,ensure_ascii=False,separators=(",",":"))
             self.send(form,"submit",{MIRROR:own})
             _,again,confirmed,published=self.banking(self.tech_profile)

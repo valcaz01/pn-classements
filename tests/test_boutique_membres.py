@@ -4,6 +4,8 @@ import sqlite3
 import sys
 import unittest
 from pathlib import Path
+from html import escape
+from urllib.parse import urlsplit, parse_qs
 from datetime import datetime
 from unittest.mock import Mock
 from bs4 import BeautifulSoup
@@ -30,31 +32,45 @@ class Fixture(MembersForum):
         self.archived=[]
         self.store=sqlite3.connect(":memory:")
         self.fail_point=False
+        self.is_archive=False
+        self.private_copy=""
+        self.card=""
         self.flashes=[]
         self.lose_flash_response=False
     def topics(self): return {888:PATH}
     def group_users(self): return GROUPS
     def page(self,path):
-        def post(actor,text):
-            return f'<div class="post"><div class="postprofile-name"><a href="{actor}">Pseudo<i>settings</i></a></div><div class="topic-date">Ven 11 Déc 2026 - 14:17</div><div class="postbody"><div class="content">{text}</div></div></div>'
-        if path==FLASH_FORUM or path.startswith("/f8p"):
-            href='<a href="/post?f=8&amp;mode=newtopic">Nouveau sujet</a>'
-            links='<div class="pagination"><a href="/f8p50-evolution-des-grades">2</a></div>' if path==FLASH_FORUM else ''.join(
-                f'<li class="row"><a class="topictitle" href="/t{900+i}-flash">{flash["subject"]}</a></li>' for i,flash in enumerate(self.flashes))
-            return BeautifulSoup('<main id="main-content">'+href+links+'</main>',"html.parser")
-        if path=="/post?f=8&mode=newtopic":
-            return BeautifulSoup('<form name="post" method="post" action="/post"><input name="f" value="8"><input name="mode" value="newtopic"></form>',"html.parser")
-        if path.endswith("-flash"):
-            index=int(path.split("-")[0][2:])-900
-            return BeautifulSoup('<div class="sub-header-path"><a href="/f8-evolution-des-grades">Évolution des gradés</a></div><main id="main-content">'+post(self.tech_profile,self.flashes[index]["message"])+'</main>',"html.parser")
-        assert path==PATH, path
+        def post(actor,text,pid):
+            return f'<div class="post" id="p{pid}"><div class="postprofile-name"><a href="{actor}">Pseudo<i>settings</i></a></div><div class="topic-date">Ven 11 Déc 2026 - 14:17</div><div class="postbody"><div class="content">{text}</div></div><ul class="profile-icons"><a href="/post?p={pid}&amp;mode=editpost"></a></ul></div>'
+        url=urlsplit(path)
+        q=parse_qs(url.query)
+        def soup(html): return BeautifulSoup(html,"html.parser")
+        if url.path=="/viewtopic" and q["p"]==["42"]:
+            return self.page("/t900-flash" if self.flashes else PATH)
+        if url.path=="/post" and q.get("mode")==["reply"]:
+            return soup('<form name="post" method="post" action="/post"><input name="t" value="888"><input name="mode" value="reply"></form>')
+        if url.path=="/post" and q.get("mode")==["editpost"]:
+            assert q["p"]==["42"]
+            data=self.flashes[0] if self.flashes else {"subject":"Re: Achat","description":""}
+            return soup('<form name="post" action="/post"><input name="p" value="42"><input name="mode" value="editpost"><input name="subject" value="'+escape(data["subject"])+'"><input name="description" value="'+escape(data["description"])+'"></form>')
+        if url.path=="/modcp":
+            return soup('<form method="post" action="/modcp"><input name="t" value="888"><input name="f" value="73"><input name="mode" value="split"><select name="new_forum_id"><option value="f8">Évolution</option></select><input name="post_id_list[]" type="checkbox" value="42"><input name="split_type_all" type="submit"></form>')
+        if path=="/t900-flash":
+            f=self.flashes[0]
+            return soup('<link rel="canonical" href="/t900-flash"><div class="sub-header-path"><a href="'+FLASH_FORUM+'">Évolution</a></div><main id="main-content">'+post(f["author"],f["message"],42)+'</main>')
+        assert path==PATH,path
         card=f'<div class="pn-depot-carte pn-v2-{self.item}-{self.amount}" id="pn-depot-{OID}"></div>'
         replies=""
-        for actor,reason in self.responses:
+        for i,(actor,reason) in enumerate(self.responses):
+            if self.flashes and i==0: continue
             action="cancel" if reason else "done"
             detail=f'<span class="pn-review-reason">{reason}</span>' if reason else ""
-            replies+=post(actor,f'<div id="pn-review-{action}-{OID}">{detail}</div><span class="pn-decision-{self.item}-{self.amount}"></span>')
-        return BeautifulSoup('<div class="sub-header-path"><a href="/f72-boutique">Boutique</a></div><main id="main-content">'+post("/u21",card)+replies+'</main>',"html.parser")
+            content=self.card if i==0 and self.card else f'<div id="pn-review-{action}-{OID}">{detail}</div><span class="pn-decision-{self.item}-{self.amount}"></span>'
+            replies+=post(actor,content,42+i)
+        if self.private_copy: replies+=post(self.tech_profile,self.private_copy,89)
+        if self.is_archive: card=card.replace('></div>',f'><span class="pn-depot-done"></span></div>')
+        fid=73 if self.is_archive else 72
+        return soup(f'<link rel="canonical" href="{PATH}"><div class="sub-header-path"><a href="/f{fid}-boutique">Boutique</a></div><main id="main-content">'+post("/u21",card,22)+replies+'</main><a href="/modcp?mode=split&amp;t=888"></a>')
     def banking(self,buyer): return (None,*copy.deepcopy(self.accounts[buyer]),"")
     def save_bank(self,buyer,before,total,rows):
         assert self.accounts[buyer]==before
@@ -67,14 +83,28 @@ class Fixture(MembersForum):
         if oid not in self.markers:
             credit(self.roster)
             self.markers.add(oid)
-    def archive(self,row): self.archived.append(row)
+    def archive(self,row):
+        self.is_archive=True
+        if row["item"]=="pe" and row["state"]=="done":
+            self.finish_reply(self.page(PATH),row)
+        self.archived.append(row)
     def auto_refuse(self,doc,row,reason): self.responses.append((self.tech_profile,reason))
-    def send(self,form,submit,changes,remove):
-        assert form.select_one('[name=f]')["value"]=="8" and submit=="post"
-        self.flashes.append(changes)
-        if self.lose_flash_response:
-            self.lose_flash_response=False
-            raise TimeoutError("Réponse perdue après publication")
+    def send(self,form,submit,changes,remove=()):
+        mode=form.select_one('[name=mode]')["value"]
+        if mode=="reply":
+            self.private_copy=changes["message"]
+        elif mode=="editpost":
+            self.card=changes["message"]
+            if self.flashes: self.flashes[0].update(changes)
+        elif mode=="split":
+            assert submit=="split_type_all" and changes["post_id_list[]"]=="42" and changes["new_forum_id"]=="f8"
+            assert not self.flashes and self.private_copy and "Ancien solde" not in self.card
+            self.flashes.append(dict(subject=changes["subject"],message=self.card,author=self.responses[0][0],description=""))
+            if self.lose_flash_response:
+                self.lose_flash_response=False
+                raise TimeoutError("Réponse perdue après division")
+        else: raise AssertionError(mode)
+        return BeautifulSoup("","html.parser")
 
 
 class MemberTests(unittest.TestCase):
@@ -142,7 +172,10 @@ class MemberTests(unittest.TestCase):
         flash=f.flashes[0]
         self.assertEqual(flash["subject"],"Essai passe Major (4)")
         self.assertEqual(flash["topic_color"],"")
-        self.assertEqual(flash["description"],MOTIF)
+        self.assertEqual(flash["description"],"Achat d’un point d’évolution")
+        self.assertEqual(flash["author"],"/u7")
+        self.assertIn('href="/u7"',f.private_copy)
+        self.assertIn("Ancien solde",f.private_copy)
         card=BeautifulSoup(flash["message"],"html.parser").find(id="pn-flash-achat-"+OID)
         self.assertIn(MOTIF,card.get_text())
         self.assertEqual(card.find("a",string="Voir le sujet de l’achat")["href"],PATH)

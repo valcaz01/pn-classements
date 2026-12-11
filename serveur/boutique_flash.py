@@ -1,74 +1,174 @@
-"""Publication des achats de PE dans Évolution des gradés."""
-from html import escape
+"""Un flash de boutique provient du message Forumactif du validateur."""
 from decimal import Decimal, ROUND_HALF_UP
+from html import escape
 from pathlib import Path
 import re
-from urllib.parse import urlsplit
+from urllib.parse import parse_qs, urlsplit
 
-from boutique_forum import author_path, fill, local, unique
+from bs4 import BeautifulSoup
+from boutique_forum import author_path, fill, local, requested_decision, result_message, unique
 from boutique_pe import ORDER_ID, TOPIC
 
-
 FORUM = "/f8-evolution-des-grades"
-MOTIF = "Achat d’un point d’expérience"
-CARD = Path(__file__).with_suffix(".html").read_text(encoding="utf-8").replace("\n","")
+MOTIF = "Achat d’un point d’évolution"
+CARD = Path(__file__).with_suffix(".html").read_text(encoding="utf-8").replace("\n", "")
 
 
-def find_flash(forum, oid, purchase, title):
-    pages = [FORUM]
-    seen = set()
-    purchase_id = int(TOPIC.fullmatch(purchase)[1])
-    for path in pages:
-        page = forum.page(path)
-        main = page.select_one("#main-content")
-        # Une page de connexion ou une erreur ne prouve pas l'absence du flash.
-        if not main or not main.select_one('a[href*="mode=newtopic"][href*="f=8"]'):
-            raise RuntimeError("Liste des flashs indisponible")
-        for link in main.select("a.topictitle[href]"):
-            row = link.find_parent("li", class_="row")
-            bot = row and row.select_one(f'.topic-author a[href="{forum.tech_profile}"]')
-            if not bot and link.get_text(strip=True) != title:
-                continue
-            topic = urlsplit(local(link["href"])).path
-            number = TOPIC.fullmatch(topic)
-            if topic in seen or not number or int(number[1]) <= purchase_id:
-                continue
-            seen.add(topic)
-            doc = forum.page(topic)
-            post = doc.select_one("#main-content .post")
-            if not doc.select_one('.sub-header-path a[href^="/f8-"]') or not post:
-                raise RuntimeError("Lecture du flash indisponible")
-            card = post.select_one(f'.postbody .content [id="pn-flash-achat-{oid}"]')
-            if (card and not card.find_parent("blockquote") and author_path(post) == forum.tech_profile
-                    and any(urlsplit(a["href"]).path == purchase for a in card.select("a[href]"))):
-                return topic
-        for link in main.select('.pagination a[href^="/f8p"]'):
-            path = urlsplit(local(link["href"])).path
-            if re.fullmatch(r"/f8p\d+-[\w-]+", path) and path not in pages:
-                pages.append(path)
-    return None
+def forum_is(doc, fid):
+    return bool(doc.select_one(f'.sub-header-path a[href^="/f{fid}-"]'))
 
 
-def publish_flash(forum, oid, purchase, profile, name, rank, points):
-    if not TOPIC.fullmatch(purchase) or not ORDER_ID.fullmatch(oid) or not re.fullmatch(r"/u[1-9]\d*",profile):
-        raise ValueError("Référence de l’achat invalide")
+def topic_path(doc):
+    return urlsplit(local(unique(doc.select('link[rel=canonical]'))['href'])).path
+
+
+def checked_posts(doc, row):
+    posts = doc.select("#main-content .post")
+    if (not forum_is(doc, 73) or topic_path(doc) != row["topic"] or not posts
+            or author_path(posts[0]) != row["purchaser"]
+            or not posts[0].select_one(f'.pn-depot-carte[id="pn-depot-{row["id"]}"] .pn-depot-done')):
+        raise ValueError("Achat validé absent de l’archive")
+    return [p for p in posts[1:] if p.select_one(".postprofile-name a[href]")]
+
+
+def decision_content(post, row):
+    content = post.select_one(".postbody .content")
+    if not content or content.select_one("blockquote, .quote, .quotecontent"):
+        return False
+    return (requested_decision(content, row["id"]) == ("done", None)
+            or content.find(id="pn-result-"+row["id"]) is not None)
+
+
+def prepare_receipt(forum, doc, row):
+    """Garder le reçu bancaire en privé et mémoriser le message à diviser."""
+    oid, reviewer = row["id"], row["reviewedBy"]
+    if (not ORDER_ID.fullmatch(oid) or row.get("state") != "done" or row.get("item") != "pe"
+            or not re.fullmatch(r"/u[1-9]\d*", reviewer) or reviewer == forum.tech_profile):
+        raise ValueError("Validation personnelle du PE requise")
+    posts = checked_posts(doc, row)
+    candidates = [p for p in posts if author_path(p) == reviewer and decision_content(p, row)]
+    post = candidates[0] if candidates else None
+    if not post or not (pid := re.fullmatch(r"p([1-9]\d*)", post.get("id", ""))):
+        raise ValueError("Message du validateur introuvable")
+
+    def copy_exists(posts):
+        return any(author_path(p) == forum.tech_profile
+                   and p.select_one(f'.postbody .content [id="pn-result-{oid}"]')
+                   and p.select_one(f'.postbody .content a[id="pn-reviewed-{oid}"][href="{reviewer}"]') for p in posts)
+
+    if not copy_exists(posts):
+        tid = TOPIC.fullmatch(row["topic"])[1]
+        form = unique(forum.page(f"/post?t={tid}&mode=reply").select('form[name=post]'))
+        if (urlsplit(local(form["action"])).path != "/post"
+                or unique(form.select('[name=t]')).get("value") != tid
+                or unique(form.select('[name=mode]')).get("value") != "reply"):
+            raise ValueError("Destination du reçu inattendue")
+        name = " ".join(s.strip() for s in post.select_one(".postprofile-name a").find_all(string=True)
+                        if s.strip() and not s.find_parent("i"))
+        note = (f'<p>Validé par <a id="pn-reviewed-{oid}" href="{reviewer}">'
+                f'{escape(name)}</a>.</p>')
+        forum.send(form, "post", {"message": result_message(row)+note, "disable_bbcode":"on"},
+                   ("preview","disable_html","attach_sig"))
+        if not copy_exists(checked_posts(forum.page(row["topic"]), row)):
+            raise RuntimeError("Reçu privé à vérifier")
+    return pid[1]
+
+
+def edit_form(forum, post, pid):
+    link = unique(post.select('ul.profile-icons a[href*="mode=editpost"]'))
+    target = urlsplit(local(link["href"]))
+    form = unique(forum.page(target.geturl()).select("form[name=post]"))
+    if (target.path != "/post" or parse_qs(target.query).get("p") != [pid]
+            or urlsplit(local(form["action"])).path != "/post"
+            or unique(form.select('[name=p]')).get("value") != pid
+            or unique(form.select('[name=mode]')).get("value") != "editpost"):
+        raise ValueError("Édition d’un autre message interrompue")
+    return form
+
+
+def split_one(forum, doc, row, pid, title):
+    tid = TOPIC.fullmatch(row["topic"])[1]
+    links = []
+    for a in doc.select('a[href*="mode=split"]'):
+        u = urlsplit(local(a["href"]))
+        if u.path == "/modcp" and parse_qs(u.query).get("t") == [tid]:
+            links.append(u.geturl())
+    form = unique(forum.page(unique(list(dict.fromkeys(links)))).select('form:has(select[name=new_forum_id])'))
+    if (urlsplit(local(form["action"])).path != "/modcp"
+            or unique(form.select('[name=t]')).get("value") != tid
+            or unique(form.select('[name=f]')).get("value") != "73"
+            or unique(form.select('[name=mode]')).get("value") != "split"
+            or not form.select_one('select[name=new_forum_id] option[value=f8]')
+            or not form.find("input", attrs={"name":"post_id_list[]", "type":"checkbox", "value":pid})):
+        raise ValueError("Destination ou sélection de la division inattendue")
+    result = forum.send(form, "split_type_all", {"new_forum_id":"f8", "subject":title, "post_id_list[]":pid})
+    # Certaines versions de Forumactif demandent une deuxième confirmation.
+    for button in result.select('form [name=confirm]'):
+        confirm = button.find_parent("form")
+        def values(key):
+            return [e.get("value", "") for e in confirm.find_all("input",attrs={"name":key})]
+        if (urlsplit(local(confirm["action"])).path != "/modcp" or values("t") != [tid]
+                or values("mode") != ["split"] or values("post_id_list[]") != [pid]
+                or values("new_forum_id") not in (["f8"],["8"])):
+            raise ValueError("Confirmation de division inattendue")
+        forum.send(confirm, "confirm", {})
+        break
+
+
+def publish_flash(forum, row, pid, name, rank, points):
+    oid, buyer, purchase = row["id"],row["purchaser"],row["topic"]
+    if (not TOPIC.fullmatch(purchase) or not ORDER_ID.fullmatch(oid) or not re.fullmatch(r"/u[1-9]\d*", buyer)
+            or not re.fullmatch(r"[1-9]\d*", pid)):
+        raise ValueError("Référence du flash invalide")
     total = Decimal(str(points)).quantize(Decimal("0.1"),rounding=ROUND_HALF_UP)
     formatted = format(total,",.1f").removesuffix(".0").replace(","," ").replace(".",",")
     title = f"{name} passe {rank} ({formatted})"
-    previous = find_flash(forum, oid, purchase, title)
-    if previous:
-        return previous
-    form = unique(forum.page("/post?f=8&mode=newtopic").select("form[name=post]"))
-    if (urlsplit(local(form["action"])).path != "/post"
-            or unique(form.select('input[name=f]')).get("value") != "8"
-            or unique(form.select('input[name=mode]')).get("value") != "newtopic"):
-        raise ValueError("Destination du flash inattendue")
-    message = fill(CARD, dict(oid=oid, title=escape(title), reason=MOTIF, purchase=purchase,
-                              profile=profile, name=escape(name), rank=escape(rank), points=formatted))
-    forum.send(form, "post", {"subject": title, "description": MOTIF, "message": message,
-                              "topic_color": "", "topictype": "0", "disable_bbcode": "on"},
-               ("preview", "disable_html"))
-    path = find_flash(forum, oid, purchase, title)
-    if not path:
-        raise RuntimeError("Publication du flash à vérifier")
+    message = fill(CARD, dict(oid=oid,title=escape(title),reason=MOTIF,purchase=purchase,
+                              profile=buyer,name=escape(name),rank=escape(rank),points=formatted))
+    expected = BeautifulSoup(message,"html.parser")
+    link = "/viewtopic?p="+pid
+    def read():
+        doc=forum.page(link)
+        post=unique(doc.select(f'#main-content .post[id="p{pid}"]'))
+        if author_path(post) != row["reviewedBy"]:
+            raise ValueError("Auteur du flash inattendu")
+        return doc,post
+
+    def verified(post):
+        content = post.select_one(".postbody .content")
+        card = content and content.find(id="pn-flash-achat-"+oid)
+        if not card or content.get_text(strip=True) != expected.get_text(strip=True):
+            return False
+        return ([urlsplit(local(a["href"])).path for a in content.select("a[href]")] == [purchase,buyer]
+                and not content.select_one("blockquote,.quote,img,iframe,script,object,form"))
+
+    doc,post=read()
+    if forum_is(doc,73):
+        posts=checked_posts(doc,row)
+        if not any(author_path(p)==forum.tech_profile and p.select_one(f'a[id="pn-reviewed-{oid}"]') for p in posts):
+            raise RuntimeError("Le reçu privé doit être conservé avant publication")
+        if not verified(post):
+            if not decision_content(post, row):
+                raise ValueError("Le contenu de la validation a changé")
+            form=edit_form(forum,post,pid)
+            forum.send(form,"post",{"message":message,"disable_bbcode":"on"},("preview","disable_html","attach_sig"))
+            doc,post=read()
+            if not forum_is(doc,73) or not verified(post):
+                raise RuntimeError("Carte publique à vérifier avant division")
+        split_one(forum,doc,row,pid,title)
+        doc,post=read()
+    if not forum_is(doc,8) or doc.select_one("#main-content .post") != post or not verified(post):
+        raise RuntimeError("Le message signé n’est pas encore le premier message du flash")
+    form=edit_form(forum,post,pid)
+    def metadata(form):
+        return tuple(unique(form.select(f'input[name={k}]')).get("value","") for k in ("subject","description"))
+    if metadata(form)!=(title,MOTIF):
+        forum.send(form,"post",{"subject":title,"description":MOTIF,"message":message,"topic_color":"","disable_bbcode":"on"},
+                   ("preview","disable_html","attach_sig"))
+        doc,post=read()
+        if not forum_is(doc,8) or not verified(post) or metadata(edit_form(forum,post,pid))!=(title,MOTIF):
+            raise RuntimeError("Description du flash non confirmée")
+    path=topic_path(doc)
+    if not TOPIC.fullmatch(path):
+        raise ValueError("Lien permanent du flash absent")
     return path
