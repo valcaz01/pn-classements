@@ -62,15 +62,16 @@ class MemberTests(unittest.TestCase):
         svc=MembersForum()
         svc.tech_profile="/u97"
         doc=BeautifulSoup(f'<form><textarea name="{FOUNDER_REGISTER}"></textarea></form>',"html.parser")
-        svc.native_banking=Mock(side_effect=lambda path:(doc.form,50 if path=="/u1" else 0,[], ""))
+        legacy=[dict(id="ancien-depot",kind="deposit",amount=100,state="pending")]
+        svc.native_banking=Mock(side_effect=lambda path:(doc.form,50 if path=="/u1" else 0,legacy if path=="/u1" else [], ""))
         def persist(form,submit,changes):
             self.assertEqual(set(changes),{FOUNDER_REGISTER})
             doc.textarea.string=changes[FOUNDER_REGISTER]
         svc.send=Mock(side_effect=persist)
         svc.init_founder();svc.init_founder()
         self.assertEqual(svc.send.call_count,1)
-        self.assertEqual(svc.banking("/u1")[1:3],(50,[]))
-        svc.save_bank("/u1",(50,[]),25,[{"id":OID}])
+        self.assertEqual(svc.banking("/u1")[1:3],(50,legacy))
+        svc.save_bank("/u1",(50,legacy),25,legacy+[{"id":OID}])
         self.assertEqual(svc.banking("/u1")[1],25)
         self.assertEqual(json.loads(doc.textarea.get_text())["buyer"],"/u1")
         self.assertEqual(svc.native_banking("/u97")[1],0)

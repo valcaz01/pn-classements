@@ -336,7 +336,7 @@ class MembersForum(Forum):
             self.banking("/u1")
             return
         _,total,rows,_=self.native_banking("/u1")
-        if total!=50 or any(r.get("state")=="pending" for r in rows):
+        if total!=50 or any(r.get("kind")=="purchase" and r.get("state")=="pending" for r in rows):
             raise ValueError("La reprise doit correspondre aux 50 crédits disponibles autorisés")
         register=json.dumps(dict(buyer="/u1",total=total,rows=rows),ensure_ascii=False,separators=(",",":"))
         self.send(form,"submit",{FOUNDER_REGISTER:register})
