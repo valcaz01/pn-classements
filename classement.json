@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T08:36:47+00:00",
+ "updated": "2026-12-11T08:41:16+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -415,7 +415,7 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 4214
+    "value": 4219
    },
    {
     "name": "Pantheon_",
@@ -455,7 +455,7 @@
    },
    {
     "name": "Systex",
-    "value": 1729
+    "value": 1734
    },
    {
     "name": "marinadrk",
@@ -567,7 +567,7 @@
    },
    {
     "name": "juju141nam",
-    "value": 544
+    "value": 549
    },
    {
     "name": "leMr.IVAR",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Systex",
-    "value": 1729
+    "value": 1734
    },
    {
     "name": "andrew16a",
@@ -672,16 +672,16 @@
     "value": 323
    },
    {
+    "name": "habbo-160-3",
+    "value": 299
+   },
+   {
     "name": "thomas09249",
     "value": 297
    },
    {
     "name": "tiff34",
     "value": 296
-   },
-   {
-    "name": "habbo-160-3",
-    "value": 294
    },
    {
     "name": ".:Theo.:-",
@@ -704,12 +704,12 @@
     "value": 202
    },
    {
-    "name": ".Libellule",
-    "value": 157
+    "name": "juju141nam",
+    "value": 160
    },
    {
-    "name": "juju141nam",
-    "value": 155
+    "name": ".Libellule",
+    "value": 157
    },
    {
     "name": "Padre",
