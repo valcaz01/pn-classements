@@ -6,6 +6,7 @@ import re
 import sqlite3
 from contextlib import closing
 import time
+import traceback
 from urllib.parse import parse_qs, quote, unquote, urljoin, urlsplit
 
 import requests
@@ -78,7 +79,10 @@ class Forum:
 
     def connect(self, password):
         home = self.page("/login")
-        form = unique(home.select("form input[name=password]")).find_parent("form")
+        # ModernBB affiche aussi un formulaire de connexion dans le panneau latéral.
+        form = unique([f for f in home.select("form[method]") if f.select_one("input[name=password]")
+                       and f.select_one('input[type=submit][name=login], button[type=submit][name=login]')
+                       and f.get("method", "").lower() == "post"])
         if urlsplit(local(form["action"])).path != "/login":
             raise ValueError("Adresse de connexion inattendue")
         self.send(form, "login", {"username": "Admin", "password": password}, ("autologin",))
@@ -311,5 +315,8 @@ class Boutique:
             # Les réponses, paramètres de session et données de profil restent privés.
             logging.getLogger("pn.boutique").warning("Boutique suspendue (%s)",type(error).__name__)
             self.forum=None
-            self.health.write_text("Connexion ou traitement à vérifier · "+type(error).__name__+"\n",encoding="utf-8")
+            frames = traceback.extract_tb(error.__traceback__)
+            location = next((f for f in reversed(frames) if f.filename == __file__ and f.name != "unique"), None)
+            stage = f" · {location.name} (ligne {location.lineno})" if location else ""
+            self.health.write_text("Connexion ou traitement à vérifier · "+type(error).__name__+stage+"\n",encoding="utf-8")
             self.retry_after=time.monotonic()+300
