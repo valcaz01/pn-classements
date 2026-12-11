@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T01:32:48+00:00",
+ "updated": "2026-12-11T01:37:17+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -152,15 +152,15 @@
     "value": 29
    },
    {
+    "name": "Systex",
+    "value": 28
+   },
+   {
     "name": "toutoune-09",
     "value": 27
    },
    {
     "name": "LesdixGaga",
-    "value": 26
-   },
-   {
-    "name": "Systex",
     "value": 26
    },
    {
@@ -223,7 +223,7 @@
    },
    {
     "name": "Systex",
-    "value": 26
+    "value": 28
    },
    {
     "name": "habbo-160-3",
@@ -415,7 +415,7 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 4168
+    "value": 4171
    },
    {
     "name": "Pantheon_",
@@ -427,7 +427,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 2702
+    "value": 2707
    },
    {
     "name": "apo4020",
@@ -644,12 +644,12 @@
     "value": 542
    },
    {
-    "name": "Pantheon_",
+    "name": "BiBiCHarBo",
     "value": 488
    },
    {
-    "name": "BiBiCHarBo",
-    "value": 483
+    "name": "Pantheon_",
+    "value": 488
    },
    {
     "name": "Enqueteur",
@@ -689,7 +689,7 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 248
+    "value": 251
    },
    {
     "name": "Lewddon",
