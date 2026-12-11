@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T01:55:18+00:00",
+ "updated": "2026-12-11T01:59:49+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -65,7 +65,7 @@
    },
    {
     "name": "LorenzoVisconti",
-    "value": 80
+    "value": 83
    },
    {
     "name": "Padre",
@@ -238,6 +238,10 @@
     "value": 24
    },
    {
+    "name": "LorenzoVisconti",
+    "value": 24
+   },
+   {
     "name": "Hectorr",
     "value": 23
    },
@@ -248,10 +252,6 @@
    {
     "name": "Richesse",
     "value": 22
-   },
-   {
-    "name": "LorenzoVisconti",
-    "value": 21
    },
    {
     "name": "Proxymore",
@@ -415,7 +415,7 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 4181
+    "value": 4183
    },
    {
     "name": "Pantheon_",
@@ -427,7 +427,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 2719
+    "value": 2724
    },
    {
     "name": "apo4020",
@@ -511,7 +511,7 @@
    },
    {
     "name": "Richesse",
-    "value": 1037
+    "value": 1041
    },
    {
     "name": "Monsieur-RF",
@@ -645,7 +645,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 500
+    "value": 505
    },
    {
     "name": "Pantheon_",
@@ -660,12 +660,12 @@
     "value": 439
    },
    {
-    "name": "Lewis.Jackson",
-    "value": 369
+    "name": "Richesse",
+    "value": 372
    },
    {
-    "name": "Richesse",
-    "value": 368
+    "name": "Lewis.Jackson",
+    "value": 369
    },
    {
     "name": "-Massimo-",
@@ -685,7 +685,7 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 261
+    "value": 263
    },
    {
     "name": "elena6868",
