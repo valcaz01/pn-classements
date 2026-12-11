@@ -150,6 +150,11 @@ class Forum:
         if marker not in self.edit_roster()[1]:
             raise RuntimeError("Le forum n’a pas confirmé le PE")
 
+    def check_member(self, credit):
+        _, before = self.edit_roster()
+        attr = unique(list(re.finditer(r'data-pn-roster="([^"]+)"', before)))
+        credit(json.loads(unquote(attr[1])))
+
     def debit_once(self, oid, reviewer, total, original):
         form, fresh, rows = self.account()
         if total != fresh or rows != original:
@@ -224,6 +229,11 @@ class Forum:
                 continue
             if r.get("processedBy") == "PN-Boutique" and r["state"] in ("done","cancel"):
                 if self.store.execute("SELECT 1 FROM archived WHERE oid=?",(oid,)).fetchone() is None:
+                    if r["state"] == "done":
+                        prior = self.store.execute("SELECT topic, reviewer, reason FROM decisions WHERE oid=?", (oid,)).fetchone()
+                        if not prior or prior[0] != path or prior[2] is not None:
+                            raise ValueError("Décision de validation absente")
+                        settle(self, (oid, path, prior[1]))
                     self.archive(r)
                     with self.store:
                         self.store.execute("INSERT OR IGNORE INTO archived VALUES (?)",(oid,))

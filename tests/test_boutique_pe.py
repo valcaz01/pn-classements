@@ -29,6 +29,9 @@ class Sim:
             credit(self.roster)
             self.marker.add(oid)
 
+    def check_member(self, credit):
+        credit(deepcopy(self.roster))
+
     def debit_once(self,oid,reviewer,total,rows):
         if self.fail:
             self.fail=False
@@ -41,6 +44,7 @@ class Tests(unittest.TestCase):
         f=Sim()
         f.fail=True
         with self.assertRaises(TimeoutError):settle(f,(OID,PATH,"/u6"))
+        self.assertEqual((f.total,f.marker),(50,set()))
         settle(f,(OID,PATH,"/u6"))
         settle(f,(OID,PATH,"/u6"))
         self.assertEqual((f.total,f.roster["members"][0]["pc"]),(25,3))

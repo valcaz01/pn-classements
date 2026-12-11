@@ -70,15 +70,10 @@ def settle(forum, decision):
         raise PermissionError("Validation réservée aux groupes Supervision et Direction")
     balance, rows = forum.bank()
     row = reservation(balance, rows, order_id, topic)
-    if row["state"] == "done":
-        return
-    # L'identifiant de commande est enregistré avec le PE dans le même message.
-    # Une réponse réseau perdue peut ainsi être relue avant toute nouvelle écriture.
-    forum.ensure_point(order_id, credit_member)
-    balance, rows = forum.bank()
-    row = reservation(balance, rows, order_id, topic)
     if row["state"] == "pending":
+        forum.check_member(credit_member)
         forum.debit_once(order_id, reviewer, balance, rows)
     balance, rows = forum.bank()
     if reservation(balance, rows, order_id, topic)["state"] != "done":
         raise RuntimeError("Débit non confirmé par relecture")
+    forum.ensure_point(order_id, credit_member)
