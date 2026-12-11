@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T00:29:48+00:00",
+ "updated": "2026-12-11T00:34:18+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -423,11 +423,11 @@
    },
    {
     "name": "andrew16a",
-    "value": 3099
+    "value": 3103
    },
    {
     "name": "BiBiCHarBo",
-    "value": 2683
+    "value": 2687
    },
    {
     "name": "apo4020",
@@ -467,7 +467,7 @@
    },
    {
     "name": "Systex",
-    "value": 1550
+    "value": 1551
    },
    {
     "name": "Icarem",
@@ -483,7 +483,7 @@
    },
    {
     "name": "Shizuku",
-    "value": 1314
+    "value": 1319
    },
    {
     "name": "Thomaaas28",
@@ -613,11 +613,11 @@
   "week": [
    {
     "name": "Systex",
-    "value": 1550
+    "value": 1551
    },
    {
     "name": "andrew16a",
-    "value": 1513
+    "value": 1517
    },
    {
     "name": "Zebigboss13140",
@@ -649,7 +649,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 464
+    "value": 468
    },
    {
     "name": "Enqueteur",
@@ -701,7 +701,7 @@
    },
    {
     "name": "Shizuku",
-    "value": 195
+    "value": 200
    },
    {
     "name": ".Libellule",
@@ -728,6 +728,10 @@
     "value": 95
    },
    {
+    "name": "habbo8-907",
+    "value": 93
+   },
+   {
     "name": "kouage32",
     "value": 89
    },
@@ -738,10 +742,6 @@
    {
     "name": "louloy53",
     "value": 89
-   },
-   {
-    "name": "habbo8-907",
-    "value": 88
    },
    {
     "name": "Liberty.City",
