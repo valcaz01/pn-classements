@@ -8,7 +8,7 @@ import traceback
 from datetime import datetime, timedelta
 from urllib.parse import parse_qs, urlsplit
 
-from boutique_forum import BANK, LEDGER, Forum, author_path, local, requested_decision, unique
+from boutique_forum import BANK, LEDGER, Forum, OrderRetry, author_path, local, requested_decision, unique
 from boutique_flash import prepare_receipt, publish_flash
 from boutique_pe import ORDER_ID, PARIS, TOPIC, week
 
@@ -338,6 +338,7 @@ class MembersForum(Forum):
             if display.get("pendingStage")!=stage:
                 display["pendingStage"]=stage
                 self.send(form,"submit",{MIRROR:json.dumps(display,ensure_ascii=False,separators=(",",":"))})
+            self.ready_checked=False
         except Exception:
             logging.getLogger("pn.boutique").warning("État de reprise indisponible")
 
@@ -395,17 +396,19 @@ class MembersForum(Forum):
                         published = publish_flash(self,row,pid,name,grade,points)
                         self.store.execute("UPDATE pe_flashes SET published=? WHERE oid=?", (published,oid))
             except Exception as error:
+                failures+=1
                 self.report_stage(error,oid)
                 logging.getLogger("pn.boutique").warning("Flash du PE à reprendre pour %s (%s)",oid,type(error).__name__)
         if failures:
-            raise RuntimeError("Des opérations restent à vérifier")
+            raise OrderRetry("Des opérations restent à vérifier")
         if not getattr(self,"ready_checked",False):
             # Sondage en situation réelle : seule la copie de consultation du compte technique est touchée.
             self.banking("/u1")
             form,total,rows,mirror=self.banking(self.tech_profile)
             display=json.loads(mirror or "{}")
+            display.pop("pendingStage",None)
             display.update(total=total,rows=[{k:r[k] for k in ("id","topic","time","kind","item","amount","state") if k in r} for r in rows],
-                           service="boutique-membres-v2",peFlashForum=8,peFlashFormat="grade-total",peFlashAuthor="validator-native-post",peFlashProgress=1,founderReadback="verified-native-register",checkedAt=int(time.time()*1000))
+                           service="boutique-membres-v2",peFlashForum=8,peFlashFormat="grade-total",peFlashAuthor="validator-native-post",peFlashProgress=2,founderReadback="verified-native-register",checkedAt=int(time.time()*1000))
             own=json.dumps(display,ensure_ascii=False,separators=(",",":"))
             self.send(form,"submit",{MIRROR:own})
             _,again,confirmed,published=self.banking(self.tech_profile)

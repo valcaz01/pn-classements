@@ -121,6 +121,7 @@ class Forum:
         self.http.headers.update({"User-Agent": "PN-Boutique/1", "Cache-Control": "no-cache"})
         self.bank_url = None
         self.store = None
+        self.next_forum_post = 0
 
     def page(self, url, data=None):
         url = local(url)
@@ -139,7 +140,16 @@ class Forum:
 
     def send(self, form, submit, changes, remove=()):
         params = [(k, v) for k, v in fields(form, submit) if k not in changes and k not in remove]
-        return self.page(form["action"], params + list(changes.items()))
+        is_post = urlsplit(local(form["action"])).path == "/post" and submit == "post"
+        if is_post:
+            delay = self.next_forum_post - time.monotonic()
+            if delay > 0:
+                time.sleep(delay)
+        try:
+            return self.page(form["action"], params + list(changes.items()))
+        finally:
+            if is_post:
+                self.next_forum_post = time.monotonic() + 6.5
 
     def connect(self, password):
         home = self.page("/login")
@@ -411,6 +421,10 @@ class BankResponse(RuntimeError):
     """Diagnostic prédéfini ne contenant aucune donnée du compte."""
 
 
+class OrderRetry(RuntimeError):
+    """Une opération enregistrée doit reprendre à son dernier point confirmé."""
+
+
 class Boutique:
     def __init__(self,directory):
         self.secret=directory / "boutique-forum.secret"
@@ -418,6 +432,7 @@ class Boutique:
         self.health=directory / "boutique-pe.etat"
         self.forum=None
         self.retry_after=0
+        self.order_retries=0
 
     def cycle(self):
         if not self.secret.is_file():
@@ -437,6 +452,13 @@ class Boutique:
                 self.forum.store=db
                 self.forum.cycle()
             self.health.write_text("Connecté · boutique membres vérifiée\n",encoding="utf-8")
+            self.order_retries=0
+        except OrderRetry:
+            self.order_retries+=1
+            self.health.write_text("Traitement enregistré · reprise au prochain passage\n",encoding="utf-8")
+            if self.order_retries>=3:
+                self.forum=None
+                self.order_retries=0
         except Exception as error:
             # Les réponses, paramètres de session et données de profil restent privés.
             logging.getLogger("pn.boutique").warning("Boutique suspendue (%s)",type(error).__name__)

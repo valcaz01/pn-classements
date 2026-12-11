@@ -8,11 +8,13 @@ from html import escape
 from urllib.parse import urlsplit, parse_qs
 from datetime import datetime
 from unittest.mock import Mock
+from tempfile import TemporaryDirectory
 from bs4 import BeautifulSoup
 
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"serveur"))
 from boutique_membres import FOUNDER_REGISTER, MembersForum, PARIS, order_info, unavailable
 from boutique_flash import FORUM as FLASH_FORUM, MOTIF
+from boutique_forum import Boutique, OrderRetry
 
 OID="45ee25ec-8016-44f9-8a4c-9e80d82a7ea3"
 PATH="/t888-achat"
@@ -108,6 +110,19 @@ class Fixture(MembersForum):
 
 
 class MemberTests(unittest.TestCase):
+    def test_partial_order_resumes_on_next_service_tick(self):
+        with TemporaryDirectory() as directory:
+            worker=Boutique(Path(directory))
+            worker.secret.touch()
+            worker.forum=Mock()
+            worker.forum.cycle.side_effect=[OrderRetry(), None]
+            worker.cycle()
+            self.assertEqual(worker.retry_after,0)
+            self.assertIn("reprise",worker.health.read_text(encoding="utf-8"))
+            worker.cycle()
+            self.assertEqual(worker.forum.cycle.call_count,2)
+            self.assertEqual(worker.order_retries,0)
+
     def test_founder_native_register_is_not_credited_twice(self):
         svc=MembersForum()
         svc.tech_profile="/u97"
@@ -164,7 +179,7 @@ class MemberTests(unittest.TestCase):
         self.assertEqual(f.flashes,[])
         f.responses.append(("/u7",None))
         f.lose_flash_response=True
-        with self.assertLogs("pn.boutique", level="WARNING"):
+        with self.assertLogs("pn.boutique", level="WARNING"), self.assertRaises(OrderRetry):
             f.cycle()
         f.topics=lambda: {}
         f.cycle();f.cycle()
