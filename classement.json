@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T18:01:27+00:00",
+ "updated": "2026-12-11T18:09:02+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -29,7 +29,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 136
+    "value": 137
    },
    {
     "name": "andrew16a",
@@ -152,12 +152,12 @@
     "value": 31
    },
    {
-    "name": "Seew-",
+    "name": "LesdixGaga",
     "value": 29
    },
    {
-    "name": "LesdixGaga",
-    "value": 27
+    "name": "Seew-",
+    "value": 29
    },
    {
     "name": "toutoune-09",
@@ -235,7 +235,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 28
+    "value": 29
    },
    {
     "name": "dadou07",
@@ -346,6 +346,10 @@
     "value": 7
    },
    {
+    "name": "LesdixGaga",
+    "value": 7
+   },
+   {
     "name": "Lovepanda",
     "value": 7
    },
@@ -386,10 +390,6 @@
     "value": 5
    },
    {
-    "name": "LesdixGaga",
-    "value": 5
-   },
-   {
     "name": "L-Hood",
     "value": 4
    },
@@ -419,11 +419,11 @@
    },
    {
     "name": "Pantheon_",
-    "value": 3465
+    "value": 3470
    },
    {
     "name": "andrew16a",
-    "value": 3151
+    "value": 3158
    },
    {
     "name": "BiBiCHarBo",
@@ -519,7 +519,7 @@
    },
    {
     "name": "VA2S",
-    "value": 998
+    "value": 999
    },
    {
     "name": "Lovepanda",
@@ -617,7 +617,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 1565
+    "value": 1572
    },
    {
     "name": "Zebigboss13140",
@@ -637,7 +637,7 @@
    },
    {
     "name": "VA2S",
-    "value": 632
+    "value": 633
    },
    {
     "name": "Proxymore",
@@ -649,7 +649,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 530
+    "value": 535
    },
    {
     "name": "BiBiCHarBo",
