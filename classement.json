@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T17:56:56+00:00",
+ "updated": "2026-12-11T18:01:27+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -192,15 +192,15 @@
     "value": 23
    },
    {
+    "name": "VA2S",
+    "value": 23
+   },
+   {
     "name": "_Rivens_",
     "value": 22
    },
    {
     "name": "horacepoutine",
-    "value": 21
-   },
-   {
-    "name": "Non-Non",
     "value": 21
    }
   ],
@@ -274,15 +274,15 @@
     "value": 20
    },
    {
+    "name": "VA2S",
+    "value": 19
+   },
+   {
     "name": ".Libellule",
     "value": 18
    },
    {
     "name": "Kouukii",
-    "value": 17
-   },
-   {
-    "name": "VA2S",
     "value": 17
    },
    {
@@ -419,7 +419,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 3461
+    "value": 3465
    },
    {
     "name": "andrew16a",
@@ -519,7 +519,7 @@
    },
    {
     "name": "VA2S",
-    "value": 997
+    "value": 998
    },
    {
     "name": "Lovepanda",
@@ -559,7 +559,7 @@
    },
    {
     "name": "xX_Reiina_Xx",
-    "value": 683
+    "value": 686
    },
    {
     "name": "Gogoettiti",
@@ -637,7 +637,7 @@
    },
    {
     "name": "VA2S",
-    "value": 631
+    "value": 632
    },
    {
     "name": "Proxymore",
@@ -649,7 +649,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 526
+    "value": 530
    },
    {
     "name": "BiBiCHarBo",
@@ -689,7 +689,7 @@
    },
    {
     "name": "xX_Reiina_Xx",
-    "value": 271
+    "value": 274
    },
    {
     "name": "elena6868",
