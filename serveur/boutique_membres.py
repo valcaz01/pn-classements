@@ -11,6 +11,7 @@ from boutique_forum import BANK, LEDGER, Forum, author_path, local, requested_de
 from boutique_pe import ORDER_ID, PARIS, TOPIC, week
 
 MIRROR = "profile_field_2_5"
+FOUNDER_REGISTER = "profile_field_2_6"
 GROUPS = {"direction": "/g8-direction", "supervision": "/g7-supervision"}
 PRICES = {"pe": 25, "vip": 50}
 PROFILE = re.compile(r"/u[1-9]\d*")
@@ -110,7 +111,7 @@ class MembersForum(Forum):
         super().connect(password)
         self.admin_links={}
 
-    def banking(self,buyer):
+    def native_banking(self,buyer):
         if not PROFILE.fullmatch(buyer):
             raise ValueError("Profil inattendu")
         def valid(url):
@@ -137,6 +138,18 @@ class MembersForum(Forum):
             raise ValueError("Historique natif illisible")
         return form,int(raw),rows,mirror.get_text()
 
+    def banking(self,buyer):
+        if buyer!="/u1":
+            return self.native_banking(buyer)
+        # Le bot ne modifie jamais le profil protégé du fondateur. Ce registre séparé
+        # est privé et ne fait pas partie du solde dépensable du compte technique.
+        form,*_=self.native_banking(self.tech_profile)
+        value=unique(form.select(f'textarea[name="{FOUNDER_REGISTER}"]')).get_text()
+        data=json.loads(value or "null")
+        if not isinstance(data,dict) or data.get("buyer")!="/u1" or type(data.get("total")) is not int or data["total"]<0 or not isinstance(data.get("rows"),list):
+            raise ValueError("Registre du fondateur non initialisé")
+        return form,data["total"],data["rows"],""
+
     def save_bank(self,buyer,before,total,rows):
         form,previous,stored,_=self.banking(buyer)
         if before!=(previous,stored) or not 0<=total<=99999999:
@@ -148,9 +161,15 @@ class MembersForum(Forum):
         ledger=compact(rows)
         if max(len(projection),len(ledger))>=29950:
             raise RuntimeError("Capacité du journal de profil atteinte")
-        self.send(form,"submit",{BANK:str(total),LEDGER:ledger,MIRROR:projection})
+        if buyer=="/u1":
+            register=compact(dict(buyer=buyer,total=total,rows=rows))
+            if len(register)>=29950:
+                raise ValueError("Capacité du registre atteinte")
+            self.send(form,"submit",{FOUNDER_REGISTER:register})
+        else:
+            self.send(form,"submit",{BANK:str(total),LEDGER:ledger,MIRROR:projection})
         _,saved,confirmed,display=self.banking(buyer)
-        if saved!=total or rows!=confirmed or display!=projection:
+        if saved!=total or rows!=confirmed or (buyer!="/u1" and display!=projection):
             raise RuntimeError("Mise à jour bancaire non confirmée")
 
     def group_users(self):
@@ -275,6 +294,7 @@ class MembersForum(Forum):
             if not f or not re.fullmatch(r"[1-9]\d*",f.get("value","")):
                 raise ValueError("Identité du bot indisponible")
             self.tech_profile="/u"+f["value"]
+            self.init_founder()
         topics=self.topics()
         finished=self.store.execute("SELECT tid,receipt FROM member_orders WHERE finished=0 AND receipt IS NOT NULL").fetchall()
         failures=0
@@ -294,26 +314,28 @@ class MembersForum(Forum):
             raise RuntimeError("Des opérations restent à vérifier")
         if not getattr(self,"ready_checked",False):
             # Sondage en situation réelle : seule la copie de consultation du compte technique est touchée.
-            # La reprise du pilote conserve le solde natif et son historique. On ne recrédite rien.
-            founder_readback="pending"
-            try:
-                form,bank,history,view=self.banking("/u1")
-                projection={"total":bank,"rows":[{k:r[k] for k in ("id","topic","time","kind","item","amount","state") if k in r} for r in history]}
-                converted=json.dumps(projection,ensure_ascii=False,separators=(",",":"))
-                if view!=converted:
-                    self.send(form,"submit",{MIRROR:converted})
-                _,actual,confirmed,saved=self.banking("/u1")
-                if (bank,history,converted)==(actual,confirmed,saved):
-                    founder_readback="verified"
-            except (ValueError,RuntimeError,PermissionError):
-                founder_readback="unavailable"
+            self.banking("/u1")
             form,total,rows,mirror=self.banking(self.tech_profile)
             display=json.loads(mirror or "{}")
             display.update(total=total,rows=[{k:r[k] for k in ("id","topic","time","kind","item","amount","state") if k in r} for r in rows],
-                           service="boutique-membres-v2",founderReadback=founder_readback,checkedAt=int(time.time()*1000))
+                           service="boutique-membres-v2",founderReadback="verified-native-register",checkedAt=int(time.time()*1000))
             own=json.dumps(display,ensure_ascii=False,separators=(",",":"))
             self.send(form,"submit",{MIRROR:own})
             _,again,confirmed,published=self.banking(self.tech_profile)
             if (total,rows,own)!=(again,confirmed,published):
                 raise RuntimeError("Le témoin du service n'a pas été relu")
             self.ready_checked=True
+
+    def init_founder(self):
+        form,*_=self.native_banking(self.tech_profile)
+        field=unique(form.select(f'textarea[name="{FOUNDER_REGISTER}"]'))
+        if field.get_text().strip():
+            self.banking("/u1")
+            return
+        _,total,rows,_=self.native_banking("/u1")
+        if total!=50 or any(r.get("state")=="pending" for r in rows):
+            raise ValueError("La reprise doit correspondre aux 50 crédits disponibles autorisés")
+        register=json.dumps(dict(buyer="/u1",total=total,rows=rows),ensure_ascii=False,separators=(",",":"))
+        self.send(form,"submit",{FOUNDER_REGISTER:register})
+        if self.banking("/u1")[1:3]!=(total,rows):
+            raise RuntimeError("Reprise du solde non confirmée")

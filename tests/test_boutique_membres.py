@@ -1,13 +1,15 @@
 import copy
+import json
 import sqlite3
 import sys
 import unittest
 from pathlib import Path
 from datetime import datetime
+from unittest.mock import Mock
 from bs4 import BeautifulSoup
 
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"serveur"))
-from boutique_membres import MembersForum, PARIS, order_info, unavailable
+from boutique_membres import FOUNDER_REGISTER, MembersForum, PARIS, order_info, unavailable
 
 OID="45ee25ec-8016-44f9-8a4c-9e80d82a7ea3"
 PATH="/t888-achat"
@@ -56,6 +58,23 @@ class Fixture(MembersForum):
 
 
 class MemberTests(unittest.TestCase):
+    def test_founder_native_register_is_not_credited_twice(self):
+        svc=MembersForum()
+        svc.tech_profile="/u97"
+        doc=BeautifulSoup(f'<form><textarea name="{FOUNDER_REGISTER}"></textarea></form>',"html.parser")
+        svc.native_banking=Mock(side_effect=lambda path:(doc.form,50 if path=="/u1" else 0,[], ""))
+        def persist(form,submit,changes):
+            self.assertEqual(set(changes),{FOUNDER_REGISTER})
+            doc.textarea.string=changes[FOUNDER_REGISTER]
+        svc.send=Mock(side_effect=persist)
+        svc.init_founder();svc.init_founder()
+        self.assertEqual(svc.send.call_count,1)
+        self.assertEqual(svc.banking("/u1")[1:3],(50,[]))
+        svc.save_bank("/u1",(50,[]),25,[{"id":OID}])
+        self.assertEqual(svc.banking("/u1")[1],25)
+        self.assertEqual(json.loads(doc.textarea.get_text())["buyer"],"/u1")
+        self.assertEqual(svc.native_banking("/u97")[1],0)
+
     def fixture(self,item,amount):
         forum=Fixture(item,amount)
         self.addCleanup(forum.store.close)
