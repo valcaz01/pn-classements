@@ -9,7 +9,7 @@ from datetime import datetime, timedelta
 from urllib.parse import parse_qs, urlsplit
 
 from boutique_forum import BANK, LEDGER, Forum, OrderRetry, author_path, local, requested_decision, unique
-from boutique_flash import prepare_receipt, publish_flash, signed_receipt
+from boutique_flash import prepare_receipt, publish_flash, signed_receipt, signal_debit
 from boutique_pe import ORDER_ID, PARIS, TOPIC, week
 
 MIRROR = "profile_field_2_5"
@@ -313,6 +313,11 @@ class MembersForum(Forum):
             receipt=existing
         pe_granted = receipt["state"]=="done" and receipt["item"]=="pe"
         if pe_granted:
+            try:
+                signal_debit(self,posts,receipt)
+            except Exception as error:
+                # Un indicateur d’affichage ne doit jamais interrompre un achat payé.
+                logging.getLogger("pn.boutique").warning("Indicateur de débit indisponible pour %s (%s)",oid,type(error).__name__)
             def remember(member):
                 # Sauver le résultat exact avant l'écriture distante. En cas de reprise,
                 # le marqueur de la liste évite de recalculer le total déjà confirmé.
@@ -443,7 +448,7 @@ class MembersForum(Forum):
             display=json.loads(mirror or "{}")
             display.pop("pendingStage",None)
             display.update(total=total,rows=[{k:r[k] for k in ("id","topic","time","kind","item","amount","state") if k in r} for r in rows],
-                           service="boutique-membres-v2",peFlashForum=8,peFlashFormat="grade-total",peFlashAuthor="validator-native-post",peFlashProgress=4,founderReadback="verified-native-register",checkedAt=int(time.time()*1000))
+                           service="boutique-membres-v2",peFlashForum=8,peFlashFormat="grade-total",peFlashAuthor="validator-native-post",peFlashProgress=5,founderReadback="verified-native-register",checkedAt=int(time.time()*1000))
             own=json.dumps(display,ensure_ascii=False,separators=(",",":"))
             self.send(form,"submit",{MIRROR:own})
             _,again,confirmed,published=self.banking(self.tech_profile)

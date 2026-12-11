@@ -56,7 +56,8 @@ class Fixture(MembersForum):
         if url.path=="/post" and q.get("mode")==["editpost"]:
             assert q["p"] in (["42"],["89"])
             data=self.flashes[0] if self.flashes else {"subject":"Re: Achat","description":""}
-            return soup('<form name="post" action="/post"><input name="p" value="'+q["p"][0]+'"><input name="mode" value="editpost"><input name="subject" value="'+escape(data["subject"])+'"><input name="description" value="'+escape(data["description"])+'"></form>')
+            raw=self.private_copy or f'<div id="pn-recu-signe-{OID}"></div>'
+            return soup('<form name="post" action="/post"><input name="p" value="'+q["p"][0]+'"><input name="mode" value="editpost"><textarea name="message">'+escape(raw)+'</textarea><input name="subject" value="'+escape(data["subject"])+'"><input name="description" value="'+escape(data["description"])+'"></form>')
         if url.path=="/modcp":
             return soup('<form method="post" action="/modcp"><input name="t" value="888"><input name="f" value="73"><input name="mode" value="split"><select name="new_forum_id"><option value="f8">Évolution</option></select><input name="post_id_list[]" type="checkbox" value="42"><input name="split_type_all" type="submit"></form>')
         if path=="/t900-flash":
@@ -189,6 +190,9 @@ class MemberTests(unittest.TestCase):
         f.responses.append(("/u7",None));f.fail_point=True
         with self.assertRaises(RuntimeError): f.cycle()
         self.assertEqual(f.accounts["/u21"][0],25)
+        self.assertIn("pn-debit-confirme-"+OID,f.private_copy)
+        self.assertNotIn("pn-result-"+OID,f.private_copy)
+        self.assertEqual(f.roster["members"][0]["pc"],3)
         self.assertEqual(f.flashes,[])
         f.cycle();f.cycle()
         self.assertEqual(f.accounts["/u21"][0],25)

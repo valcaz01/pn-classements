@@ -51,6 +51,28 @@ def signed_receipt(posts, oid, reviewer, decision_post):
     return None
 
 
+def signal_debit(forum, posts, row):
+    """Signaler uniquement une écriture bancaire déjà relue, sans publier le solde."""
+    oid, actor = row["id"], row["reviewedBy"]
+    approval = next((p for p in posts if author_path(p)==actor and decision_content(p,row)),None)
+    if approval is None or row["balanceBefore"]-row["balanceAfter"]!=25:
+        return
+    source=signed_receipt(posts,oid,actor,approval)
+    if source is None or source.find(id="pn-debit-confirme-"+oid):
+        return
+    rid=re.fullmatch(r"p([1-9]\d*)",source.get("id",""))
+    if not rid:
+        return
+    form=edit_form(forum,source,rid[1])
+    raw=unique(form.select('textarea[name=message]')).get_text()
+    parsed=BeautifulSoup(raw,"html.parser")
+    if (not parsed.find(id="pn-recu-signe-"+oid) or parsed.find(id="pn-result-"+oid)
+            or parsed.find(id="pn-debit-confirme-"+oid)):
+        return
+    marker=f'<span id="pn-debit-confirme-{oid}" hidden style="display:none"></span>'
+    forum.send(form,"post",{"message":raw+marker,"disable_bbcode":"on"},("preview","disable_html","attach_sig"))
+
+
 def prepare_receipt(forum, doc, row):
     """Garder le reçu bancaire en privé et mémoriser le message à diviser."""
     oid, reviewer = row["id"], row["reviewedBy"]
