@@ -121,6 +121,9 @@ class MemberTests(unittest.TestCase):
         self.assertTrue(unavailable(50,[previous],dict(row,time=sun)))
         self.assertFalse(unavailable(50,[previous],dict(row,time=mon)))
         self.assertTrue(unavailable(50,[dict(previous,item="vip",amount=50,state="pending")],row))
+        pilot=dict(previous,purchaser="/u1",amount=30,time=sun)
+        del pilot["item"]
+        self.assertFalse(unavailable(50,[pilot],dict(row,purchaser="/u1",time=sun)))
     def test_amount_edit_and_invalid_amount(self):
         f=self.fixture("deposit",50);f.cycle();f.amount=100;f.responses.append(("/u6",None));f.cycle()
         self.assertEqual(f.accounts["/u21"][0],50)

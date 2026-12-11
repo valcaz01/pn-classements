@@ -74,6 +74,9 @@ def unavailable(total,rows,row):
         return ""
     purchases = [r for r in rows if r.get("kind")=="purchase" and r.get("state") in ("pending","done") and r["id"]!=row["id"]]
     for r in purchases:
+        # L'article préliminaire à 30 crédits était explicitement un PE de test.
+        if row["purchaser"]=="/u1" and not r.get("item") and r["amount"]==30:
+            continue
         if r.get("item","pe")!=row["item"]:
             continue
         if row["item"]=="vip":
