@@ -316,7 +316,7 @@ class Boutique:
             logging.getLogger("pn.boutique").warning("Boutique suspendue (%s)",type(error).__name__)
             self.forum=None
             frames = traceback.extract_tb(error.__traceback__)
-            location = next((f for f in reversed(frames) if f.filename == __file__ and f.name != "unique"), None)
+            location = next((f for f in reversed(frames) if f.filename.endswith(("boutique_forum.py","boutique_pe.py")) and f.name != "unique"), None)
             stage = f" · {location.name} (ligne {location.lineno})" if location else ""
             self.health.write_text("Connexion ou traitement à vérifier · "+type(error).__name__+stage+"\n",encoding="utf-8")
             self.retry_after=time.monotonic()+300
