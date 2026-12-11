@@ -45,8 +45,8 @@ def requested_decision(content, oid):
 CARD, DETAIL, BALANCES = [part.strip().replace("\n", "") for part in re.split(
     r"<!-- (?:detail|balances) -->", Path(__file__).with_name("boutique_decision.html").read_text(encoding="utf-8"))]
 THEMES = {
-    "done": dict(deep="#064d3b", mid="#137357", accent="#51bc91", edge="#a4cdbd", tint="#d9f3e7", paper="#f8fcfa", icon="✓"),
-    "cancel": dict(deep="#732536", mid="#a03d4a", accent="#df8390", edge="#debac0", tint="#fae7e9", paper="#fffafa", icon="×"),
+    "done": dict(deep="#064d3b", mid="#137357", accent="#51bc91", edge="#a4cdbd", tint="#d9f3e7", paper="#f8fcfa", art="https://raw.githubusercontent.com/valcaz01/pn-classements/main/forum/boutique-achat-valide.png"),
+    "cancel": dict(deep="#732536", mid="#a03d4a", accent="#df8390", edge="#debac0", tint="#fae7e9", paper="#fffafa", art="https://raw.githubusercontent.com/valcaz01/pn-classements/main/forum/boutique-achat-refuse.png"),
 }
 
 
