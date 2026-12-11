@@ -1,24 +1,17 @@
 """Publication des achats de PE dans Évolution des gradés."""
 from html import escape
+from decimal import Decimal, ROUND_HALF_UP
+from pathlib import Path
 import re
 from urllib.parse import urlsplit
 
-from boutique_forum import author_path, local, unique
+from boutique_forum import author_path, fill, local, unique
 from boutique_pe import ORDER_ID, TOPIC
 
 
 FORUM = "/f8-evolution-des-grades"
 MOTIF = "Achat d’un point d’expérience"
-
-
-def buyer_name(post, buyer):
-    if author_path(post) != buyer:
-        raise ValueError("Auteur du sujet d’achat inattendu")
-    link = unique(post.select(f'.postprofile-name a[href="{buyer}"]'))
-    name = "".join(s for s in link.strings if not s.find_parent(["i", "svg"])).strip()
-    if not name or len(name) > 80:
-        raise ValueError("Pseudo de l’acheteur illisible")
-    return name
+CARD = Path(__file__).with_suffix(".html").read_text(encoding="utf-8").replace("\n","")
 
 
 def find_flash(forum, oid, purchase, title):
@@ -56,10 +49,12 @@ def find_flash(forum, oid, purchase, title):
     return None
 
 
-def publish_flash(forum, oid, purchase, name):
-    if not TOPIC.fullmatch(purchase) or not ORDER_ID.fullmatch(oid):
+def publish_flash(forum, oid, purchase, profile, name, rank, points):
+    if not TOPIC.fullmatch(purchase) or not ORDER_ID.fullmatch(oid) or not re.fullmatch(r"/u[1-9]\d*",profile):
         raise ValueError("Référence de l’achat invalide")
-    title = name + " gagne 1 PE"
+    total = Decimal(str(points)).quantize(Decimal("0.1"),rounding=ROUND_HALF_UP)
+    formatted = format(total,",.1f").removesuffix(".0").replace(","," ").replace(".",",")
+    title = f"{name} passe {rank} ({formatted})"
     previous = find_flash(forum, oid, purchase, title)
     if previous:
         return previous
@@ -68,18 +63,10 @@ def publish_flash(forum, oid, purchase, name):
             or unique(form.select('input[name=f]')).get("value") != "8"
             or unique(form.select('input[name=mode]')).get("value") != "newtopic"):
         raise ValueError("Destination du flash inattendue")
-    message = (
-        f'<div id="pn-flash-achat-{oid}" style="width:100%;box-sizing:border-box;background:#fff;'
-        'border:1px solid #b5cddb;border-radius:10px;overflow:hidden;color:#163e55">'
-        '<div style="background:#104663;color:#fff;padding:12px 16px;border-bottom:3px solid #34a6c1">'
-        '<small>POLICE NATIONALE · FLASH GRADE</small>'
-        f'<div style="font-size:20px;font-weight:bold">{escape(title)}</div></div>'
-        f'<div style="padding:14px 16px"><strong>Motif</strong><br>{MOTIF}<br>'
-        f'<a href="{purchase}" style="color:#075b86;text-decoration:underline">Voir le sujet de l’achat</a>'
-        '</div></div>'
-    )
+    message = fill(CARD, dict(oid=oid, title=escape(title), reason=MOTIF, purchase=purchase,
+                              profile=profile, name=escape(name), rank=escape(rank), points=formatted))
     forum.send(form, "post", {"subject": title, "description": MOTIF, "message": message,
-                              "topic_color": "#006600", "topictype": "0", "disable_bbcode": "on"},
+                              "topic_color": "", "topictype": "0", "disable_bbcode": "on"},
                ("preview", "disable_html"))
     path = find_flash(forum, oid, purchase, title)
     if not path:

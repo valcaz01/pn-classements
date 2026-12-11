@@ -22,7 +22,7 @@ class Fixture(MembersForum):
         super().__init__()
         self.item,self.amount=item,amount
         self.accounts={"/u21":(50,[]),"/u22":(150,[])}
-        self.roster={"members":[dict(profileUrl="/u21",pseudo="Essai",pc=3),dict(profileUrl="/u22",pseudo="Autre",pc=8)]}
+        self.roster={"members":[dict(profileUrl="/u21",pseudo="Essai",rank="Major",pc=3),dict(profileUrl="/u22",pseudo="Autre",rank="Lieutenant",pc=8)]}
         self.markers=set()
         self.tech_profile="/u9"
         self.ready_checked=True
@@ -140,15 +140,44 @@ class MemberTests(unittest.TestCase):
         f.cycle();f.cycle()
         self.assertEqual(len(f.flashes),1)
         flash=f.flashes[0]
-        self.assertEqual(flash["subject"],"Pseudo gagne 1 PE")
+        self.assertEqual(flash["subject"],"Essai passe Major (4)")
+        self.assertEqual(flash["topic_color"],"")
         self.assertEqual(flash["description"],MOTIF)
         card=BeautifulSoup(flash["message"],"html.parser").find(id="pn-flash-achat-"+OID)
         self.assertIn(MOTIF,card.get_text())
-        self.assertEqual(card.a["href"],PATH)
+        self.assertEqual(card.find("a",string="Voir le sujet de l’achat")["href"],PATH)
+        self.assertEqual(card.find("a",string="Essai")["href"],"/u21")
+        self.assertEqual([el.get_text(" ",strip=True) for el in card.select("b")],["Gradé","Résultat","Évolution des PE","Nouveau total"])
+        self.assertIn("Évolution des PE +1 PE Nouveau total 4 PE",card.get_text(" ",strip=True))
         self.assertNotIn("crédit",card.get_text())
         self.assertEqual(f.store.execute("SELECT published FROM pe_flashes").fetchone(),("/t900-flash",))
         self.assertEqual(f.accounts["/u21"][0],25)
         self.assertEqual(f.roster["members"][0]["pc"],4)
+    def test_flash_keeps_rank_and_points_at_time_of_purchase(self):
+        f=self.fixture("pe",25)
+        member=f.roster["members"][0]
+        member.update(pc=9.5,pseudo="Test&Co")
+        f.responses.append(("/u6",None))
+        grant=f.ensure_point
+        def disconnected(oid,credit):
+            grant(oid,credit)
+            raise TimeoutError("Confirmation de l’écriture perdue")
+        f.ensure_point=disconnected
+        with self.assertRaises(RuntimeError): f.cycle()
+        self.assertEqual(f.flashes,[])
+        member.update(pc=2,rank="Lieutenant")
+        f.ensure_point=grant
+        f.cycle();f.cycle()
+        self.assertEqual(len(f.flashes),1)
+        self.assertEqual(f.flashes[0]["subject"],"Test&Co passe Major (10,5)")
+        self.assertIn("Test&amp;Co passe Major (10,5)",f.flashes[0]["message"])
+        self.assertEqual(member["pc"],2)
+    def test_previous_flash_queue_is_migrated(self):
+        f=self.fixture("pe",25)
+        f.store.execute("CREATE TABLE pe_flashes(oid TEXT PRIMARY KEY,purchase TEXT NOT NULL,pseudo TEXT NOT NULL,published TEXT)")
+        f.responses.append(("/u6",None))
+        f.cycle()
+        self.assertEqual(f.flashes[0]["subject"],"Essai passe Major (4)")
     def test_funds_and_eligibility(self):
         for balance,has_grade in ((24,True),(50,False)):
             f=self.fixture("pe",25);f.accounts["/u21"]=(balance,[])

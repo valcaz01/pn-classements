@@ -8,7 +8,7 @@ from datetime import datetime, timedelta
 from urllib.parse import parse_qs, urlsplit
 
 from boutique_forum import BANK, LEDGER, Forum, author_path, local, requested_decision, unique
-from boutique_flash import buyer_name, publish_flash
+from boutique_flash import publish_flash
 from boutique_pe import ORDER_ID, PARIS, TOPIC, week
 
 MIRROR = "profile_field_2_5"
@@ -88,21 +88,30 @@ def unavailable(total,rows,row):
     return "Solde disponible insuffisant." if total-held<row["amount"] else ""
 
 
-def point_for(buyer):
+def roster_member(roster, buyer):
     if not PROFILE.fullmatch(buyer):
         raise ValueError("Profil inattendu")
+    matches=[]
+    for member in roster["members"]:
+        url=urlsplit(member.get("profileUrl",""))
+        if (not url.netloc and not url.scheme or url.scheme=="https" and url.netloc in ("www.pn-rpg.fr","pn-rpg.fr","pn-rpg.forumactif.com")) and url.path.rstrip("/")==buyer:
+            matches.append(member)
+    if len(matches)!=1:
+        raise Ineligible("Aucune fiche unique dans la liste des gradés pour cet acheteur.")
+    member=matches[0]
+    if type(member.get("pc")) not in (int,float) or not math.isfinite(member["pc"]):
+        raise ValueError("Solde de PE illisible")
+    if not all(isinstance(member.get(k),str) and member[k].strip() for k in ("pseudo","rank")):
+        raise ValueError("Pseudo ou grade des effectifs illisible")
+    return member
+
+
+def point_for(buyer, remember=None):
     def credit(roster):
-        matches=[]
-        for member in roster["members"]:
-            url=urlsplit(member.get("profileUrl",""))
-            if (not url.netloc and not url.scheme or url.scheme=="https" and url.netloc in ("www.pn-rpg.fr","pn-rpg.fr","pn-rpg.forumactif.com")) and url.path.rstrip("/")==buyer:
-                matches.append(member)
-        if len(matches)!=1:
-            raise Ineligible("Aucune fiche unique dans la liste des gradés pour cet acheteur.")
-        points=matches[0].get("pc")
-        if type(points) not in (int,float) or not math.isfinite(points):
-            raise ValueError("Solde de PE illisible")
-        matches[0]["pc"]=points+1
+        member=roster_member(roster,buyer)
+        member["pc"]+=1
+        if remember:
+            remember(member)
     return credit
 
 
@@ -281,13 +290,20 @@ class MembersForum(Forum):
             receipt=existing
         pe_granted = receipt["state"]=="done" and receipt["item"]=="pe"
         if pe_granted:
-            self.ensure_point(oid,point_for(buyer))
+            def remember(member):
+                # Sauver le résultat exact avant l'écriture distante. En cas de reprise,
+                # le marqueur de la liste évite de recalculer le total déjà confirmé.
+                with self.store:
+                    self.store.execute(
+                        "INSERT INTO pe_flashes(oid,purchase,pseudo,grade,points) VALUES (?,?,?,?,?) "
+                        "ON CONFLICT(oid) DO UPDATE SET pseudo=excluded.pseudo,grade=excluded.grade,points=excluded.points",
+                        (oid,path,member["pseudo"],member["rank"],member["pc"]))
+            self.ensure_point(oid,point_for(buyer,remember))
+            # Achat amorcé avec une version qui inscrivait seulement le marqueur du PE.
+            if not self.store.execute("SELECT 1 FROM pe_flashes WHERE oid=? AND grade IS NOT NULL",(oid,)).fetchone():
+                self.check_member(lambda roster: remember(roster_member(roster,buyer)))
         with self.store:
             self.store.execute("UPDATE member_orders SET receipt=? WHERE oid=?",(json.dumps(receipt),oid))
-            if pe_granted:
-                name = buyer_name(doc.select_one("#main-content .post"), buyer)
-                self.store.execute("INSERT OR IGNORE INTO pe_flashes(oid,purchase,pseudo) VALUES (?,?,?)",
-                                   (oid,path,name))
         self.finish_order(receipt)
 
     def finish_order(self,row):
@@ -297,7 +313,11 @@ class MembersForum(Forum):
 
     def cycle(self):
         self.store.execute("CREATE TABLE IF NOT EXISTS member_orders(oid TEXT PRIMARY KEY,tid INTEGER UNIQUE,buyer TEXT,item TEXT,amount INTEGER,at INTEGER,reviewer TEXT,reason TEXT,receipt TEXT,finished INTEGER DEFAULT 0)")
-        self.store.execute("CREATE TABLE IF NOT EXISTS pe_flashes(oid TEXT PRIMARY KEY,purchase TEXT NOT NULL,pseudo TEXT NOT NULL,published TEXT)")
+        self.store.execute("CREATE TABLE IF NOT EXISTS pe_flashes(oid TEXT PRIMARY KEY,purchase TEXT NOT NULL,pseudo TEXT NOT NULL,published TEXT,grade TEXT,points NUMERIC)")
+        columns={col[1] for col in self.store.execute("PRAGMA table_info(pe_flashes)")}
+        for col,kind in (("grade","TEXT"),("points","NUMERIC")):
+            if col not in columns:
+                self.store.execute(f"ALTER TABLE pe_flashes ADD COLUMN {col} {kind}")
         if not getattr(self,"tech_profile",None):
             # Forumactif's own account link from the connected user's profile edit form.
             f=self.page("/profile?mode=editprofile").select_one('form input[name=user_id]')
@@ -320,14 +340,21 @@ class MembersForum(Forum):
             except Exception as error:
                 failures+=1
                 logging.getLogger("pn.boutique").warning("Sujet %s suspendu (%s)",tid,type(error).__name__)
-        for (oid,) in self.store.execute("SELECT oid FROM pe_flashes WHERE published IS NULL").fetchall():
+        pending = (" FROM pe_flashes f JOIN member_orders o ON o.oid=f.oid"
+                   " WHERE f.published IS NULL AND o.receipt IS NOT NULL")
+        for (oid,) in self.store.execute("SELECT f.oid"+pending).fetchall():
             try:
                 # Deux instances éventuelles doivent relire l'état après avoir pris le verrou.
                 with self.store:
                     self.store.execute("BEGIN IMMEDIATE")
-                    task = self.store.execute("SELECT purchase,pseudo FROM pe_flashes WHERE oid=? AND published IS NULL",
-                                              (oid,)).fetchone()
+                    task = self.store.execute("SELECT f.purchase,o.buyer,f.pseudo,f.grade,f.points"+pending+" AND f.oid=?", (oid,)).fetchone()
                     if task:
+                        if task[3] is None:  # Ancienne demande déjà archivée, en attente de son flash.
+                            purchase,buyer=task[:2]
+                            snapshot={}
+                            self.check_member(lambda roster: snapshot.update(roster_member(roster,buyer)))
+                            task=(purchase,buyer,snapshot["pseudo"],snapshot["rank"],snapshot["pc"])
+                            self.store.execute("UPDATE pe_flashes SET pseudo=?,grade=?,points=? WHERE oid=?", (*task[2:],oid))
                         published = publish_flash(self,oid,*task)
                         self.store.execute("UPDATE pe_flashes SET published=? WHERE oid=?", (published,oid))
             except Exception as error:
@@ -340,7 +367,7 @@ class MembersForum(Forum):
             form,total,rows,mirror=self.banking(self.tech_profile)
             display=json.loads(mirror or "{}")
             display.update(total=total,rows=[{k:r[k] for k in ("id","topic","time","kind","item","amount","state") if k in r} for r in rows],
-                           service="boutique-membres-v2",peFlashForum=8,founderReadback="verified-native-register",checkedAt=int(time.time()*1000))
+                           service="boutique-membres-v2",peFlashForum=8,peFlashFormat="grade-total",founderReadback="verified-native-register",checkedAt=int(time.time()*1000))
             own=json.dumps(display,ensure_ascii=False,separators=(",",":"))
             self.send(form,"submit",{MIRROR:own})
             _,again,confirmed,published=self.banking(self.tech_profile)
