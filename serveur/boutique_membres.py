@@ -4,6 +4,7 @@ import logging
 import math
 import re
 import time
+import traceback
 from datetime import datetime, timedelta
 from urllib.parse import parse_qs, urlsplit
 
@@ -323,6 +324,23 @@ class MembersForum(Forum):
         with self.store:
             self.store.execute("UPDATE member_orders SET finished=1 WHERE oid=?",(row["id"],))
 
+    def report_stage(self, error, reference):
+        frames = [f for f in traceback.extract_tb(error.__traceback__)
+                  if f.filename.endswith(("boutique_membres.py","boutique_flash.py","boutique_forum.py"))]
+        stage = {"reference":str(reference),"error":type(error).__name__,
+                 "steps":[f"{f.name}:{f.lineno}" for f in frames[-5:]]}
+        logging.getLogger("pn.boutique").warning("Reprise boutique : %s",stage)
+        if not getattr(self,"admin_links",None):
+            return
+        try:
+            form,_,_,mirror=self.native_banking(self.tech_profile)
+            display=json.loads(mirror or "{}")
+            if display.get("pendingStage")!=stage:
+                display["pendingStage"]=stage
+                self.send(form,"submit",{MIRROR:json.dumps(display,ensure_ascii=False,separators=(",",":"))})
+        except Exception:
+            logging.getLogger("pn.boutique").warning("État de reprise indisponible")
+
     def cycle(self):
         self.store.execute("CREATE TABLE IF NOT EXISTS member_orders(oid TEXT PRIMARY KEY,tid INTEGER UNIQUE,buyer TEXT,item TEXT,amount INTEGER,at INTEGER,reviewer TEXT,reason TEXT,receipt TEXT,finished INTEGER DEFAULT 0)")
         self.store.execute("CREATE TABLE IF NOT EXISTS pe_flashes(oid TEXT PRIMARY KEY,purchase TEXT NOT NULL,pseudo TEXT NOT NULL,published TEXT,grade TEXT,points NUMERIC)")
@@ -345,12 +363,14 @@ class MembersForum(Forum):
             try: self.finish_order(json.loads(receipt))
             except Exception as error:
                 failures+=1
+                self.report_stage(error,tid)
                 logging.getLogger("pn.boutique").warning("Archivage à reprendre, sujet %s (%s)",tid,type(error).__name__)
         groups=self.group_users() if topics else {}
         for tid,path in sorted(topics.items()):
             try: self.process_topic(tid,path,groups)
             except Exception as error:
                 failures+=1
+                self.report_stage(error,tid)
                 logging.getLogger("pn.boutique").warning("Sujet %s suspendu (%s)",tid,type(error).__name__)
         pending = (" FROM pe_flashes f JOIN member_orders o ON o.oid=f.oid"
                    " WHERE f.published IS NULL AND o.finished=1 AND o.receipt IS NOT NULL")
@@ -375,6 +395,7 @@ class MembersForum(Forum):
                         published = publish_flash(self,row,pid,name,grade,points)
                         self.store.execute("UPDATE pe_flashes SET published=? WHERE oid=?", (published,oid))
             except Exception as error:
+                self.report_stage(error,oid)
                 logging.getLogger("pn.boutique").warning("Flash du PE à reprendre pour %s (%s)",oid,type(error).__name__)
         if failures:
             raise RuntimeError("Des opérations restent à vérifier")
