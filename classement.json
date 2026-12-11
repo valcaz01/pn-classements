@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T07:56:16+00:00",
+ "updated": "2026-12-11T08:00:49+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -49,7 +49,7 @@
    },
    {
     "name": "apo4020",
-    "value": 91
+    "value": 92
    },
    {
     "name": "Astreu",
@@ -226,16 +226,16 @@
     "value": 31
    },
    {
+    "name": "apo4020",
+    "value": 25
+   },
+   {
     "name": "habbo-160-3",
     "value": 25
    },
    {
     "name": "Pantheon_",
     "value": 25
-   },
-   {
-    "name": "apo4020",
-    "value": 24
    },
    {
     "name": "LorenzoVisconti",
@@ -455,7 +455,7 @@
    },
    {
     "name": "Systex",
-    "value": 1690
+    "value": 1695
    },
    {
     "name": "marinadrk",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Systex",
-    "value": 1690
+    "value": 1695
    },
    {
     "name": "andrew16a",
