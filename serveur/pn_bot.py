@@ -551,12 +551,19 @@ class PNBot(discord.Client):
         self.formations = TableauFormations(self, GUILD_ID, dossier / "tableau-formations.json",
                                            api_qg=api, promotions_qg=promotions_qg)
         self.formations.demarrer()
+        from boutique_forum import Boutique
+        self.boutique = Boutique(dossier)
+        self.boutique_tick.start()
         self.tick.start()
         self.direction_board = DirectionBoard(self, GUILD_ID, HEBDO_CHANNEL_ID, dossier / "direction-tasks.sqlite3",
                                               credit_bonus=CreditBonus(api, dossier / "bonus-credits.sqlite3"))
         self.direction_board.start()
         self.suivi_qg = SuiviQG(self, GUILD_ID, Path(LOCK_FILE).parent / "suivi-qg.json")
         self.suivi_qg.demarrer()
+
+    @tasks.loop(seconds=45)
+    async def boutique_tick(self):
+        await asyncio.to_thread(self.boutique.cycle)
 
     async def on_ready(self):
         LOG.info("Connecté : %s (version %s)", self.user, VERSION)
