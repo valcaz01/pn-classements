@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T18:31:42+00:00",
+ "updated": "2026-12-11T18:38:36+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -33,7 +33,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 127
+    "value": 128
    },
    {
     "name": ".Libellule",
@@ -160,16 +160,16 @@
     "value": 29
    },
    {
+    "name": "fixy94",
+    "value": 28
+   },
+   {
     "name": "toutoune-09",
     "value": 27
    },
    {
     "name": ".Dylan.",
     "value": 25
-   },
-   {
-    "name": "fixy94",
-    "value": 24
    },
    {
     "name": "juju141nam",
@@ -207,7 +207,7 @@
   "week": [
    {
     "name": "andrew16a",
-    "value": 44
+    "value": 45
    },
    {
     "name": "L.Chevalier30",
@@ -322,6 +322,10 @@
     "value": 9
    },
    {
+    "name": "fixy94",
+    "value": 9
+   },
+   {
     "name": "habbo22t",
     "value": 9
    },
@@ -386,10 +390,6 @@
     "value": 5
    },
    {
-    "name": "fixy94",
-    "value": 5
-   },
-   {
     "name": "L-Hood",
     "value": 4
    },
@@ -423,7 +423,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 3174
+    "value": 3180
    },
    {
     "name": "BiBiCHarBo",
@@ -435,7 +435,7 @@
    },
    {
     "name": "dadou07",
-    "value": 2349
+    "value": 2347
    },
    {
     "name": "-Massimo-",
@@ -617,7 +617,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 1588
+    "value": 1594
    },
    {
     "name": "Zebigboss13140",
