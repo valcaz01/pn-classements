@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T20:15:30+00:00",
+ "updated": "2026-12-11T20:19:57+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -306,6 +306,10 @@
     "value": 11
    },
    {
+    "name": "Ela422",
+    "value": 10
+   },
+   {
     "name": "flo578",
     "value": 10
    },
@@ -315,10 +319,6 @@
    },
    {
     "name": ".:Theo.:-",
-    "value": 9
-   },
-   {
-    "name": "Ela422",
     "value": 9
    },
    {
@@ -419,7 +419,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 3473
+    "value": 3478
    },
    {
     "name": "andrew16a",
@@ -455,7 +455,7 @@
    },
    {
     "name": "Systex",
-    "value": 1772
+    "value": 1773
    },
    {
     "name": "Hectorr",
@@ -534,12 +534,12 @@
     "value": 800
    },
    {
-    "name": "thomas09249",
+    "name": "Astreu",
     "value": 794
    },
    {
-    "name": "Astreu",
-    "value": 790
+    "name": "thomas09249",
+    "value": 794
    },
    {
     "name": "Zebra-",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Systex",
-    "value": 1772
+    "value": 1773
    },
    {
     "name": "andrew16a",
@@ -649,7 +649,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 538
+    "value": 543
    },
    {
     "name": "BiBiCHarBo",
@@ -721,7 +721,7 @@
    },
    {
     "name": "Ela422",
-    "value": 103
+    "value": 105
    },
    {
     "name": "habbo22t",
@@ -753,7 +753,7 @@
    },
    {
     "name": "Astreu",
-    "value": 76
+    "value": 80
    },
    {
     "name": "OMGCoucOasis",
