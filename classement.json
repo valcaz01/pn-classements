@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T00:16:17+00:00",
+ "updated": "2026-12-11T00:20:48+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -152,15 +152,15 @@
     "value": 29
    },
    {
-    "name": "Systex",
-    "value": 28
-   },
-   {
     "name": "toutoune-09",
     "value": 27
    },
    {
     "name": "LesdixGaga",
+    "value": 26
+   },
+   {
+    "name": "Systex",
     "value": 26
    },
    {
@@ -223,7 +223,7 @@
    },
    {
     "name": "Systex",
-    "value": 28
+    "value": 26
    },
    {
     "name": "habbo-160-3",
@@ -423,11 +423,11 @@
    },
    {
     "name": "andrew16a",
-    "value": 3086
+    "value": 3090
    },
    {
     "name": "BiBiCHarBo",
-    "value": 2670
+    "value": 2674
    },
    {
     "name": "apo4020",
@@ -471,7 +471,7 @@
    },
    {
     "name": "Systex",
-    "value": 1543
+    "value": 1542
    },
    {
     "name": "L.Chevalier30",
@@ -483,7 +483,7 @@
    },
    {
     "name": "Shizuku",
-    "value": 1301
+    "value": 1305
    },
    {
     "name": "Thomaaas28",
@@ -499,7 +499,7 @@
    },
    {
     "name": "Lewddon",
-    "value": 1173
+    "value": 1171
    },
    {
     "name": ".Libellule",
@@ -613,11 +613,11 @@
   "week": [
    {
     "name": "Systex",
-    "value": 1543
+    "value": 1542
    },
    {
     "name": "andrew16a",
-    "value": 1500
+    "value": 1504
    },
    {
     "name": "Zebigboss13140",
@@ -653,7 +653,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 451
+    "value": 455
    },
    {
     "name": "dadou07",
@@ -701,7 +701,7 @@
    },
    {
     "name": "Shizuku",
-    "value": 182
+    "value": 186
    },
    {
     "name": ".Libellule",
@@ -745,7 +745,7 @@
    },
    {
     "name": "habbo8-907",
-    "value": 75
+    "value": 80
    },
    {
     "name": "OMGCoucOasis",
