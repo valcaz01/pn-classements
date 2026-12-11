@@ -35,11 +35,7 @@ def reservation(balance, rows, order_id, topic_path):
     if row["state"] != "pending":
         raise ValueError("Cette réservation est close")
     if any(r is not row and r.get("kind") == "purchase" and r.get("item", "pe") == "pe"
-           and r.get("state") in ("pending", "done") and week(r) == week(row)
-           and not (order_id == "a2fe03d1-6918-4ed1-8c68-4f90fc54c5a6"
-                    and week(row) == (2026, 50)
-                    and (r.get("id"), r.get("state"), r.get("amount")) ==
-                        ("dd0b127c-6b65-4b91-b883-7fabc38b1063", "done", 30)) for r in rows):
+           and r.get("state") in ("pending", "done") and week(r) == week(row) for r in rows):
         raise ValueError("Un PE a déjà été commandé cette semaine")
     held = sum(r["amount"] for r in rows if r.get("kind") == "purchase" and r.get("state") == "pending")
     if type(balance) is not int or balance < held or held < PRICE:
