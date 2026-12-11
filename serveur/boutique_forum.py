@@ -159,9 +159,19 @@ class Forum:
         journal = json.dumps(rows, ensure_ascii=False, separators=(",", ":"))
         if len(journal) >= 29000:
             raise ValueError("Journal bancaire plein")
-        self.send(form, "submit", {BANK:str(total-PRICE), LEDGER:journal})
+        reply = self.send(form, "submit", {BANK:str(total-PRICE), LEDGER:journal})
         actual, saved = self.bank()
         if actual != total-PRICE or unique([r for r in saved if r["id"] == oid]).get("processedBy") != "PN-Boutique":
+            # Ne consigner que le type de réponse, jamais les champs du profil.
+            msgs = " ".join(n.get_text(" ",strip=True).lower() for n in reply.select(
+                ".error, .errorwrap, .msg, .message, .warning, .messagebox, .box-content, .alert, .box-msg, .infomessage, .admin_error, .message-text"))
+            for label, pattern in (("Protection du fondateur",r"fondateur|founder"),
+                                   ("Authentification demandée",r"mot de passe|password"),
+                                   ("Droits insuffisants",r"pas autoris|permission|interdi|pas le droit"),
+                                   ("Champ de profil refusé",r"obligatoire|invalide|rempli|champ"),
+                                   ("Session expirée",r"session|expir")):
+                if re.search(pattern,msgs):
+                    raise BankResponse(label)
             raise RuntimeError("Débit à vérifier dans le journal")
 
     def decision(self, topic, oid):
@@ -286,6 +296,10 @@ class Forum:
                 raise RuntimeError("Verrouillage à reprendre")
 
 
+class BankResponse(RuntimeError):
+    """Diagnostic prédéfini ne contenant aucune donnée du compte."""
+
+
 class Boutique:
     def __init__(self,directory):
         self.secret=directory / "boutique-forum.secret"
@@ -318,5 +332,6 @@ class Boutique:
             frames = traceback.extract_tb(error.__traceback__)
             location = next((f for f in reversed(frames) if f.filename.endswith(("boutique_forum.py","boutique_pe.py")) and f.name != "unique"), None)
             stage = f" · {location.name} (ligne {location.lineno})" if location else ""
-            self.health.write_text("Connexion ou traitement à vérifier · "+type(error).__name__+stage+"\n",encoding="utf-8")
+            detail = " · "+str(error) if isinstance(error,BankResponse) else ""
+            self.health.write_text("Connexion ou traitement à vérifier · "+type(error).__name__+stage+detail+"\n",encoding="utf-8")
             self.retry_after=time.monotonic()+300
