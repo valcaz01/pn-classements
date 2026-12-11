@@ -175,6 +175,8 @@ class MemberTests(unittest.TestCase):
         self.assertEqual(flash["description"],"Achat d’un point d’évolution")
         self.assertEqual(flash["author"],"/u7")
         self.assertIn('href="/u7"',f.private_copy)
+        self.assertIn('href="/viewtopic?p=42"',f.private_copy)
+        self.assertIn('id="pn-flash-publie-'+OID+'"',flash["message"])
         self.assertIn("Ancien solde",f.private_copy)
         card=BeautifulSoup(flash["message"],"html.parser").find(id="pn-flash-achat-"+OID)
         self.assertIn(MOTIF,card.get_text())

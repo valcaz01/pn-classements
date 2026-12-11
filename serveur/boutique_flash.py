@@ -66,7 +66,8 @@ def prepare_receipt(forum, doc, row):
         name = " ".join(s.strip() for s in post.select_one(".postprofile-name a").find_all(string=True)
                         if s.strip() and not s.find_parent("i"))
         note = (f'<p>Validé par <a id="pn-reviewed-{oid}" href="{reviewer}">'
-                f'{escape(name)}</a>.</p>')
+                f'{escape(name)}</a>.</p><a id="pn-flash-lien-{oid}" href="/viewtopic?p={pid[1]}"'
+                ' hidden style="display:none"></a>')
         forum.send(form, "post", {"message": result_message(row)+note, "disable_bbcode":"on"},
                    ("preview","disable_html","attach_sig"))
         if not copy_exists(checked_posts(forum.page(row["topic"]), row)):
@@ -162,11 +163,13 @@ def publish_flash(forum, row, pid, name, rank, points):
     form=edit_form(forum,post,pid)
     def metadata(form):
         return tuple(unique(form.select(f'input[name={k}]')).get("value","") for k in ("subject","description"))
-    if metadata(form)!=(title,MOTIF):
-        forum.send(form,"post",{"subject":title,"description":MOTIF,"message":message,"topic_color":"","disable_bbcode":"on"},
+    final_id = "pn-flash-publie-"+oid
+    if metadata(form)!=(title,MOTIF) or not post.find(id=final_id):
+        marked = message + f'<span id="{final_id}" hidden style="display:none"></span>'
+        forum.send(form,"post",{"subject":title,"description":MOTIF,"message":marked,"topic_color":"","disable_bbcode":"on"},
                    ("preview","disable_html","attach_sig"))
         doc,post=read()
-        if not forum_is(doc,8) or not verified(post) or metadata(edit_form(forum,post,pid))!=(title,MOTIF):
+        if not forum_is(doc,8) or not verified(post) or not post.find(id=final_id) or metadata(edit_form(forum,post,pid))!=(title,MOTIF):
             raise RuntimeError("Description du flash non confirmée")
     path=topic_path(doc)
     if not TOPIC.fullmatch(path):
