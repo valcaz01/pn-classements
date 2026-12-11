@@ -1,6 +1,7 @@
 """Passerelle Forumactif du pilote. Aucun port ouvert, aucun secret dans le forum."""
 import json
 from html import escape
+from pathlib import Path
 import logging
 import re
 import sqlite3
@@ -17,6 +18,67 @@ from boutique_pe import BUYER, ORDER_ID, PRICE, TOPIC, settle
 ORIGIN = "https://www.pn-rpg.fr"
 BANK = "profile_field_10_3"
 LEDGER = "profile_field_2_4"
+
+def requested_decision(content, oid):
+    if not content or content.select_one("blockquote, .quote, .quotecontent"):
+        return None
+    for state in ("done", "cancel"):
+        card = content.find(id=f"pn-review-{state}-{oid}")
+        if card is None:
+            continue
+        if state == "done":
+            return state, None
+        detail = card.select_one(".pn-review-reason")
+        reason = detail.get_text("\n", strip=True) if detail else ""
+        return (state, reason) if 0 < len(reason) <= 500 else None
+    text = content.get_text(" ", strip=True)
+    if text == f"Validation boutique PN · 1 PE · {oid}":
+        return ("done", None)
+    prefix = f"Refus boutique PN · 1 PE · {oid} · "
+    if text.startswith(prefix):
+        reason = text[len(prefix):].strip()
+        if 0 < len(reason) <= 500:
+            return ("cancel", reason)
+    return None
+
+
+CARD, DETAIL, BALANCES = [part.strip().replace("\n", "") for part in re.split(
+    r"<!-- (?:detail|balances) -->", Path(__file__).with_name("boutique_decision.html").read_text(encoding="utf-8"))]
+THEMES = {
+    "done": dict(deep="#064d3b", mid="#137357", accent="#51bc91", edge="#a4cdbd", tint="#d9f3e7", paper="#f8fcfa", icon="✓"),
+    "cancel": dict(deep="#732536", mid="#a03d4a", accent="#df8390", edge="#debac0", tint="#fae7e9", paper="#fffafa", icon="×"),
+}
+
+
+def fill(template, values):
+    return re.sub(r"\{\{(\w+)\}\}", lambda m: values[m[1]], template)
+
+
+def credit_text(amount):
+    if type(amount) is not int or amount < 0:
+        raise ValueError("Solde enregistré invalide")
+    return f"{amount:,}".replace(",", " ") + (" crédit" if amount <= 1 else " crédits")
+
+
+def result_message(row):
+    accepted = row["state"] == "done"
+    values = dict(THEMES[row["state"]], id="pn-result-"+row["id"],
+                  title="Achat validé" if accepted else "Achat refusé",
+                  operation="1 PE · "+credit_text(row["amount"]), detail="", balances="")
+    if not accepted:
+        reason = escape(row["reason"]).replace("[", "&#91;").replace("]", "&#93;")
+        values.update(detailLabel="Motif du refus", detailText=reason)
+        values["detail"] = fill(DETAIL, values)
+    if "balanceBefore" in row and "balanceAfter" in row:
+        values.update(before=credit_text(row["balanceBefore"]), after=credit_text(row["balanceAfter"]))
+        values["balances"] = fill(BALANCES, values)
+    return fill(CARD, values)
+
+
+def author_path(post):
+    profiles = [a["href"] for a in post.select(".postprofile-name a[href]") if not a.find_parent(class_="postbody")
+                and re.fullmatch(r"/u[1-9]\d*", a["href"])]
+    return unique(profiles)
 
 
 def local(url):
@@ -160,7 +222,8 @@ class Forum:
         if total != fresh or rows != original:
             raise RuntimeError("Le compte vient de changer")
         row = unique([r for r in rows if r["id"] == oid])
-        row.update(state="done", reviewedBy=reviewer, reviewedAt=int(time.time()*1000), processedBy="PN-Boutique")
+        row.update(state="done", reviewedBy=reviewer, reviewedAt=int(time.time()*1000), processedBy="PN-Boutique",
+                   balanceBefore=total, balanceAfter=total-PRICE)
         journal = json.dumps(rows, ensure_ascii=False, separators=(",", ":"))
         if len(journal) >= 29000:
             raise ValueError("Journal bancaire plein")
@@ -186,20 +249,15 @@ class Forum:
         posts = [p for p in doc.select("#main-content .post") if not p.find_parent(class_="post")]
         if not posts or not posts[0].select_one(f'.pn-commande-pe[id="pn-depot-{oid}"]'):
             return None
-        def author(post):
-            profiles = [a for a in post.select(".postprofile-name a[href]") if not a.find_parent(class_="postbody") and re.fullmatch(r"/u[1-9]\d*",a["href"])]
-            return unique(profiles)["href"]
-        if author(posts[0]) != BUYER:
+        if author_path(posts[0]) != BUYER:
             return None
         for post in posts[1:]:
             content = post.select_one(".postbody .content")
-            text = content.get_text(" ",strip=True) if content else ""
-            prefix = f"Refus boutique PN · 1 PE · {oid} · "
-            refused = text.startswith(prefix) and 0 < len(text[len(prefix):].strip()) <= 500
-            if text == f"Validation boutique PN · 1 PE · {oid}" or refused:
-                reviewer = author(post)
+            decision = requested_decision(content, oid)
+            if decision:
+                reviewer = author_path(post)
                 if reviewer in self.reviewers():
-                    return (oid, topic, reviewer), text[len(prefix):].strip() if refused else None
+                    return (oid, topic, reviewer), decision[1]
         return None
 
     def reject(self, decision, reason):
@@ -213,7 +271,8 @@ class Forum:
         row = unique([r for r in rows if r.get("id") == oid and r.get("topic") == path and
                       r.get("state") == "pending" and r.get("item") == "pe" and r.get("kind") == "purchase"
                       and r.get("purchaser") == BUYER and r.get("amount") == PRICE])
-        row.update(state="cancel",reason=reason,reviewedBy=reviewer,reviewedAt=int(time.time()*1000),processedBy="PN-Boutique")
+        row.update(state="cancel",reason=reason,reviewedBy=reviewer,reviewedAt=int(time.time()*1000),processedBy="PN-Boutique",
+                   balanceBefore=total,balanceAfter=total)
         self.send(form,"submit",{LEDGER:json.dumps(rows,ensure_ascii=False,separators=(",",":"))})
         actual,saved=self.bank()
         if actual != total or unique([r for r in saved if r["id"] == oid]).get("state") != "cancel":
@@ -254,6 +313,35 @@ class Forum:
                 else:
                     settle(self, approval)
 
+    def finish_reply(self, doc, row):
+        oid = row["id"]
+        expected = (row["state"], row.get("reason") if row["state"] == "cancel" else None)
+        matches = []
+        for post in doc.select("#main-content .post"):
+            content = post.select_one(".postbody .content")
+            if not content or post.find_parent(class_="post") or author_path(post) != row["reviewedBy"]:
+                continue
+            marker = content.find(id="pn-result-"+oid)
+            if marker and not marker.find_parent("blockquote"):
+                return
+            if requested_decision(content, oid) == expected:
+                matches.append(post)
+        post = matches[0] if matches else None
+        if post is None:
+            raise RuntimeError("Réponse de décision introuvable")
+        edit = unique(post.select('ul.profile-icons a[href*="mode=editpost"]'))
+        pid = unique(parse_qs(urlsplit(local(edit["href"])).query).get("p", []))
+        form = unique(self.page(edit["href"]).select("form[name=post]"))
+        if (unique(form.select('input[name=p]')).get("value") != pid
+                or unique(form.select('input[name=mode]')).get("value") != "editpost"
+                or requested_decision(BeautifulSoup(unique(form.select('textarea[name=message]')).get_text(), "html.parser"), oid) != expected):
+            raise ValueError("Le message de décision a changé")
+        self.send(form, "post", {"message":result_message(row), "disable_bbcode":"on"},
+                  ("preview", "disable_html"))
+        result = self.page(row["topic"]).select_one(f'#main-content .postbody .content [id="pn-result-{oid}"]')
+        if not result or author_path(result.find_parent(class_="post")) != row["reviewedBy"]:
+            raise RuntimeError("Publication de la décision à reprendre")
+
     def archive(self,row):
         path,oid,state=row["topic"],row["id"],row["state"]
         number=TOPIC.fullmatch(path)[1]
@@ -269,6 +357,7 @@ class Forum:
                 if u.path=="/modcp" and q.get("mode")==[mode] and q.get("t")==[number]:
                     return a["href"]
         doc,card=read()
+        self.finish_reply(doc, row)
         if not card.select_one(".pn-depot-"+state):
             edit=unique(card.find_parent(class_="post").select('ul.profile-icons a[href*="mode=editpost"]'))
             form=unique(self.page(edit["href"]).select("form[name=post]"))
