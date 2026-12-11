@@ -561,7 +561,7 @@ class PNBot(discord.Client):
         self.suivi_qg = SuiviQG(self, GUILD_ID, Path(LOCK_FILE).parent / "suivi-qg.json")
         self.suivi_qg.demarrer()
 
-    @tasks.loop(seconds=45)
+    @tasks.loop(seconds=10)
     async def boutique_tick(self):
         await asyncio.to_thread(self.boutique.cycle)
 

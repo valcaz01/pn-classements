@@ -9,7 +9,7 @@ from datetime import datetime, timedelta
 from urllib.parse import parse_qs, urlsplit
 
 from boutique_forum import BANK, LEDGER, Forum, OrderRetry, author_path, local, requested_decision, unique
-from boutique_flash import prepare_receipt, publish_flash
+from boutique_flash import prepare_receipt, publish_flash, signed_receipt
 from boutique_pe import ORDER_ID, PARIS, TOPIC, week
 
 MIRROR = "profile_field_2_5"
@@ -209,6 +209,8 @@ class MembersForum(Forum):
             if not doc.select_one("#main-content"):
                 raise ValueError("Forum Boutique indisponible")
             for a in doc.select("#main-content a.topictitle[href]"):
+                if a.get_text(" ",strip=True).casefold()=="utiliser la boutique":
+                    continue
                 path=urlsplit(local(a["href"])).path
                 if m:=TOPIC.fullmatch(path):
                     topics[int(m[1])]=path
@@ -239,6 +241,14 @@ class MembersForum(Forum):
         record=self.store.execute("SELECT tid,buyer,item,amount,at,reviewer,reason,finished FROM member_orders WHERE oid=?",(oid,)).fetchone()
         if not record or record[:5]!=immutable or record[7]:
             return
+        posts=doc.select("#main-content .post")[1:]
+        # Une réservation déjà vérifiée sans nouvelle décision n’a pas besoin de
+        # relire la banque et les effectifs à chaque passage.
+        if not hasattr(self,"pending_checks"):
+            self.pending_checks={}
+        if not record[5] and self.pending_checks.get(oid,0)>time.monotonic() and not any(
+                p.select_one(f'.pn-decision-{row["item"]}-{row["amount"]}') for p in posts):
+            return
         _,total,rows,_=self.banking(buyer)
         existing=next((r for r in rows if r.get("id")==oid),None)
         if existing and any(existing.get(k)!=row[k] for k in ("topic","purchaser","kind","item","amount","time")):
@@ -257,12 +267,16 @@ class MembersForum(Forum):
         reviewer,reason=record[5:7]
         if not reviewer:
             decisions=[]
-            for post in doc.select("#main-content .post")[1:]:
+            for post in posts:
                 content=post.select_one(".postbody .content")
                 if not content or not content.select_one(f'.pn-decision-{row["item"]}-{row["amount"]}'):
                     continue
                 decision=requested_decision(content,oid)
                 actor=author_path(post)
+                if decision and decision[0]=="done" and row["item"]=="pe" and signed_receipt(posts,oid,actor,post) is None:
+                    continue
+                if decision and not groups:
+                    groups.update(self.group_users())
                 if decision and (allowed(row["item"],actor,groups) or actor==self.tech_profile and decision[0]=="cancel" and decision[1]==issue):
                     decisions.append((actor,decision[1]))
             if issue:
@@ -271,15 +285,15 @@ class MembersForum(Forum):
                     self.auto_refuse(doc,row,issue)
                     return
             if not decisions:
+                self.pending_checks[oid]=time.monotonic()+60
                 return
+            self.pending_checks.pop(oid,None)
             reviewer,reason=decisions[0]
             with self.store:
                 self.store.execute("UPDATE member_orders SET reviewer=?,reason=? WHERE oid=? AND reviewer IS NULL",(reviewer,reason,oid))
         if not existing or existing["state"]=="pending":
             if not reason and issue:
                 raise ValueError("Solde ou réservation à vérifier")
-            if not reason and row["item"]=="pe":
-                self.check_member(point_for(buyer))
             new_total=total if reason else total+(row["amount"] if row["kind"]=="deposit" else -row["amount"])
             receipt=dict(row,state="cancel" if reason else "done",reviewedBy=reviewer,reviewedAt=int(time.time()*1000),
                          balanceBefore=total,balanceAfter=new_total,processedBy="PN-Boutique")
@@ -312,7 +326,7 @@ class MembersForum(Forum):
             return super().finish_reply(doc,row)
         with self.store:
             self.store.execute("BEGIN IMMEDIATE")
-            pid = prepare_receipt(self,self.page(row["topic"]),row)
+            pid = prepare_receipt(self,doc,row)
             saved = self.store.execute(
                 "UPDATE pe_flashes SET source_post=? WHERE oid=? AND (source_post IS NULL OR source_post=?)",
                 (pid,row["id"],pid))
@@ -366,7 +380,7 @@ class MembersForum(Forum):
                 failures+=1
                 self.report_stage(error,tid)
                 logging.getLogger("pn.boutique").warning("Archivage à reprendre, sujet %s (%s)",tid,type(error).__name__)
-        groups=self.group_users() if topics else {}
+        groups={}
         for tid,path in sorted(topics.items()):
             try: self.process_topic(tid,path,groups)
             except Exception as error:
@@ -408,7 +422,7 @@ class MembersForum(Forum):
             display=json.loads(mirror or "{}")
             display.pop("pendingStage",None)
             display.update(total=total,rows=[{k:r[k] for k in ("id","topic","time","kind","item","amount","state") if k in r} for r in rows],
-                           service="boutique-membres-v2",peFlashForum=8,peFlashFormat="grade-total",peFlashAuthor="validator-native-post",peFlashProgress=2,founderReadback="verified-native-register",checkedAt=int(time.time()*1000))
+                           service="boutique-membres-v2",peFlashForum=8,peFlashFormat="grade-total",peFlashAuthor="validator-native-post",peFlashProgress=3,founderReadback="verified-native-register",checkedAt=int(time.time()*1000))
             own=json.dumps(display,ensure_ascii=False,separators=(",",":"))
             self.send(form,"submit",{MIRROR:own})
             _,again,confirmed,published=self.banking(self.tech_profile)

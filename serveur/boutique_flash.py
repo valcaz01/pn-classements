@@ -39,6 +39,18 @@ def decision_content(post, row):
             or content.find(id="pn-result-"+row["id"]) is not None)
 
 
+def signed_receipt(posts, oid, reviewer, decision_post):
+    """Un second message natif distinct, du même membre, dans le même achat."""
+    for candidate in posts:
+        if candidate is decision_post or author_path(candidate) != reviewer:
+            continue
+        content = candidate.select_one(".postbody .content")
+        if (content and not content.select_one("blockquote,.quote,.quotecontent")
+                and content.find(id="pn-recu-signe-"+oid)):
+            return candidate
+    return None
+
+
 def prepare_receipt(forum, doc, row):
     """Garder le reçu bancaire en privé et mémoriser le message à diviser."""
     oid, reviewer = row["id"], row["reviewedBy"]
@@ -46,31 +58,28 @@ def prepare_receipt(forum, doc, row):
             or not re.fullmatch(r"/u[1-9]\d*", reviewer) or reviewer == forum.tech_profile):
         raise ValueError("Validation personnelle du PE requise")
     posts = checked_posts(doc, row)
-    candidates = [p for p in posts if author_path(p) == reviewer and decision_content(p, row)]
+    candidates = [p for p in posts if author_path(p) == reviewer and decision_content(p, row)
+                  and not p.select_one(f'a[id="pn-reviewed-{oid}"]')]
     post = candidates[0] if candidates else None
     if not post or not (pid := re.fullmatch(r"p([1-9]\d*)", post.get("id", ""))):
         raise ValueError("Message du validateur introuvable")
 
-    def copy_exists(posts):
-        return any(author_path(p) == forum.tech_profile
+    def published(posts):
+        return any(author_path(p) in (reviewer, forum.tech_profile)  # reprise d’un ancien reçu existant
                    and p.select_one(f'.postbody .content [id="pn-result-{oid}"]')
-                   and p.select_one(f'.postbody .content a[id="pn-reviewed-{oid}"][href="{reviewer}"]') for p in posts)
+                   and p.select_one(f'a[id="pn-reviewed-{oid}"][href="{reviewer}"]')
+                   and p.select_one(f'a[id="pn-flash-lien-{oid}"][href="/viewtopic?p={pid[1]}"]') for p in posts)
 
-    if not copy_exists(posts):
-        tid = TOPIC.fullmatch(row["topic"])[1]
-        form = unique(forum.page(f"/post?t={tid}&mode=reply").select('form[name=post]'))
-        if (urlsplit(local(form["action"])).path != "/post"
-                or unique(form.select('[name=t]')).get("value") != tid
-                or unique(form.select('[name=mode]')).get("value") != "reply"):
-            raise ValueError("Destination du reçu inattendue")
-        name = " ".join(s.strip() for s in post.select_one(".postprofile-name a").find_all(string=True)
-                        if s.strip() and not s.find_parent("i"))
-        note = (f'<p>Validé par <a id="pn-reviewed-{oid}" href="{reviewer}">'
-                f'{escape(name)}</a>.</p><a id="pn-flash-lien-{oid}" href="/viewtopic?p={pid[1]}"'
-                ' hidden style="display:none"></a>')
-        forum.send(form, "post", {"message": result_message(row)+note, "disable_bbcode":"on"},
+    if not published(posts):
+        source = signed_receipt(posts, oid, reviewer, post)
+        if source is None or not (rid := re.fullmatch(r"p([1-9]\d*)", source.get("id",""))):
+            raise ValueError("Le reçu signé du validateur est requis")
+        form = edit_form(forum,source,rid[1])
+        note = (f'<span hidden style="display:none"><a id="pn-reviewed-{oid}" href="{reviewer}"></a>'
+                f'<a id="pn-flash-lien-{oid}" href="/viewtopic?p={pid[1]}"></a></span>')
+        forum.send(form, "post", {"message":result_message(row)+note, "disable_bbcode":"on"},
                    ("preview","disable_html","attach_sig"))
-        if not copy_exists(checked_posts(forum.page(row["topic"]), row)):
+        if not published(checked_posts(forum.page(row["topic"]),row)):
             raise RuntimeError("Reçu privé à vérifier")
     return pid[1]
 
@@ -146,7 +155,10 @@ def publish_flash(forum, row, pid, name, rank, points):
     doc,post=read()
     if forum_is(doc,73):
         posts=checked_posts(doc,row)
-        if not any(author_path(p)==forum.tech_profile and p.select_one(f'a[id="pn-reviewed-{oid}"]') for p in posts):
+        if not any(author_path(p) in (row["reviewedBy"],forum.tech_profile)
+                   and p.select_one(f'[id="pn-result-{oid}"]')
+                   and p.select_one(f'a[id="pn-reviewed-{oid}"][href="{row["reviewedBy"]}"]')
+                   and p.select_one(f'a[id="pn-flash-lien-{oid}"][href="/viewtopic?p={pid}"]') for p in posts):
             raise RuntimeError("Le reçu privé doit être conservé avant publication")
         if not verified(post):
             if not decision_content(post, row):

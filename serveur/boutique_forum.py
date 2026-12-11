@@ -141,14 +141,17 @@ class Forum:
     def send(self, form, submit, changes, remove=()):
         params = [(k, v) for k, v in fields(form, submit) if k not in changes and k not in remove]
         is_post = urlsplit(local(form["action"])).path == "/post" and submit == "post"
-        if is_post:
+        # Le délai anti-flood concerne les nouvelles publications. Les éditions
+        # sont relues à chaque étape et reprises si le forum les a refusées.
+        creates_post = is_post and ("mode","editpost") not in params
+        if creates_post:
             delay = self.next_forum_post - time.monotonic()
             if delay > 0:
                 time.sleep(delay)
         try:
             return self.page(form["action"], params + list(changes.items()))
         finally:
-            if is_post:
+            if creates_post:
                 self.next_forum_post = time.monotonic() + 6.5
 
     def connect(self, password):
@@ -433,6 +436,7 @@ class Boutique:
         self.forum=None
         self.retry_after=0
         self.order_retries=0
+        self.network_failures=0
 
     def cycle(self):
         if not self.secret.is_file():
@@ -453,6 +457,7 @@ class Boutique:
                 self.forum.cycle()
             self.health.write_text("Connecté · boutique membres vérifiée\n",encoding="utf-8")
             self.order_retries=0
+            self.network_failures=0
         except OrderRetry:
             self.order_retries+=1
             self.health.write_text("Traitement enregistré · reprise au prochain passage\n",encoding="utf-8")
@@ -468,4 +473,8 @@ class Boutique:
             stage = f" · {location.name} (ligne {location.lineno})" if location else ""
             detail = " · "+str(error) if isinstance(error,BankResponse) else ""
             self.health.write_text("Connexion ou traitement à vérifier · "+type(error).__name__+stage+detail+"\n",encoding="utf-8")
-            self.retry_after=time.monotonic()+300
+            delay=300
+            if isinstance(error,(requests.Timeout,requests.ConnectionError)):
+                self.network_failures=min(self.network_failures+1,6)
+                delay=min(300,10*2**(self.network_failures-1))
+            self.retry_after=time.monotonic()+delay

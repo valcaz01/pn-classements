@@ -36,6 +36,8 @@ class Fixture(MembersForum):
         self.fail_point=False
         self.is_archive=False
         self.private_copy=""
+        self.seed_owner=None
+        self.seed_enabled=True
         self.card=""
         self.flashes=[]
         self.lose_flash_response=False
@@ -52,9 +54,9 @@ class Fixture(MembersForum):
         if url.path=="/post" and q.get("mode")==["reply"]:
             return soup('<form name="post" method="post" action="/post"><input name="t" value="888"><input name="mode" value="reply"></form>')
         if url.path=="/post" and q.get("mode")==["editpost"]:
-            assert q["p"]==["42"]
+            assert q["p"] in (["42"],["89"])
             data=self.flashes[0] if self.flashes else {"subject":"Re: Achat","description":""}
-            return soup('<form name="post" action="/post"><input name="p" value="42"><input name="mode" value="editpost"><input name="subject" value="'+escape(data["subject"])+'"><input name="description" value="'+escape(data["description"])+'"></form>')
+            return soup('<form name="post" action="/post"><input name="p" value="'+q["p"][0]+'"><input name="mode" value="editpost"><input name="subject" value="'+escape(data["subject"])+'"><input name="description" value="'+escape(data["description"])+'"></form>')
         if url.path=="/modcp":
             return soup('<form method="post" action="/modcp"><input name="t" value="888"><input name="f" value="73"><input name="mode" value="split"><select name="new_forum_id"><option value="f8">Évolution</option></select><input name="post_id_list[]" type="checkbox" value="42"><input name="split_type_all" type="submit"></form>')
         if path=="/t900-flash":
@@ -69,7 +71,9 @@ class Fixture(MembersForum):
             detail=f'<span class="pn-review-reason">{reason}</span>' if reason else ""
             content=self.card if i==0 and self.card else f'<div id="pn-review-{action}-{OID}">{detail}</div><span class="pn-decision-{self.item}-{self.amount}"></span>'
             replies+=post(actor,content,42+i)
-        if self.private_copy: replies+=post(self.tech_profile,self.private_copy,89)
+        if self.item=="pe" and self.responses and self.seed_enabled:
+            owner=self.seed_owner or self.responses[0][0]
+            replies=post(owner,self.private_copy or f'<div id="pn-recu-signe-{OID}"></div>',89)+replies
         if self.is_archive: card=card.replace('></div>',f'><span class="pn-depot-done"></span></div>')
         fid=73 if self.is_archive else 72
         return soup(f'<link rel="canonical" href="{PATH}"><div class="sub-header-path"><a href="/f{fid}-boutique">Boutique</a></div><main id="main-content">'+post("/u21",card,22)+replies+'</main><a href="/modcp?mode=split&amp;t=888"></a>')
@@ -94,10 +98,13 @@ class Fixture(MembersForum):
     def send(self,form,submit,changes,remove=()):
         mode=form.select_one('[name=mode]')["value"]
         if mode=="reply":
-            self.private_copy=changes["message"]
+            raise AssertionError("Le bot ne doit pas créer de réponse au nom d’Admin")
         elif mode=="editpost":
-            self.card=changes["message"]
-            if self.flashes: self.flashes[0].update(changes)
+            if form.select_one('[name=p]')["value"]=="89":
+                self.private_copy=changes["message"]
+            else:
+                self.card=changes["message"]
+                if self.flashes: self.flashes[0].update(changes)
         elif mode=="split":
             assert submit=="split_type_all" and changes["post_id_list[]"]=="42" and changes["new_forum_id"]=="f8"
             assert not self.flashes and self.private_copy and "Ancien solde" not in self.card
@@ -173,6 +180,22 @@ class MemberTests(unittest.TestCase):
         self.assertEqual(f.accounts["/u21"][0],25)
         self.assertEqual(f.roster["members"][0]["pc"],4)
         self.assertEqual(len(f.flashes),1)
+    def test_requires_two_separate_posts_by_same_reviewer_before_debit(self):
+        f=self.fixture("pe",25)
+        f.responses.append(("/u7",None))
+        f.seed_enabled=False
+        f.cycle()
+        f.seed_enabled=True
+        f.seed_owner="/u6"
+        f.cycle()
+        self.assertEqual(f.accounts["/u21"][0],50)
+        self.assertEqual(f.markers,set())
+        f.seed_owner="/u7"
+        f.cycle();f.cycle()
+        receipt=f.page(PATH).find(id="pn-result-"+OID).find_parent(class_="post")
+        self.assertEqual(receipt.select_one(".postprofile-name a")["href"],"/u7")
+        self.assertEqual(f.flashes[0]["author"],"/u7")
+        self.assertEqual(f.accounts["/u21"][0],25)
     def test_confirmed_pe_flash_retry_after_lost_response(self):
         f=self.fixture("pe",25)
         f.cycle()
