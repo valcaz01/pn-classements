@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T19:44:02+00:00",
+ "updated": "2026-12-11T19:48:32+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -439,7 +439,7 @@
    },
    {
     "name": "-Massimo-",
-    "value": 2293
+    "value": 2297
    },
    {
     "name": "tiff34",
@@ -665,7 +665,7 @@
    },
    {
     "name": "-Massimo-",
-    "value": 424
+    "value": 428
    },
    {
     "name": "thomas09249",
@@ -792,6 +792,10 @@
     "value": 32
    },
    {
+    "name": "Edri",
+    "value": 29
+   },
+   {
     "name": ".Dylan.",
     "value": 28
    },
@@ -802,10 +806,6 @@
    {
     "name": "Suubmisiiv",
     "value": 26
-   },
-   {
-    "name": "Edri",
-    "value": 24
    },
    {
     "name": "Osiris13",
