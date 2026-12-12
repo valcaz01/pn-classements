@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T19:26:46+00:00",
+ "updated": "2026-12-12T19:31:45+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -60,6 +60,10 @@
     "value": 91
    },
    {
+    "name": "LorenzoVisconti",
+    "value": 91
+   },
+   {
     "name": "halos34",
     "value": 90
    },
@@ -68,16 +72,12 @@
     "value": 90
    },
    {
-    "name": "LorenzoVisconti",
-    "value": 89
-   },
-   {
     "name": "L.Chevalier30",
     "value": 87
    },
    {
     "name": "Lovepanda",
-    "value": 81
+    "value": 84
    },
    {
     "name": "Padre",
@@ -242,16 +242,16 @@
     "value": 34
    },
    {
+    "name": "LorenzoVisconti",
+    "value": 32
+   },
+   {
     "name": "Hectorr",
     "value": 31
    },
    {
     "name": "Zebigboss13140",
     "value": 31
-   },
-   {
-    "name": "LorenzoVisconti",
-    "value": 30
    },
    {
     "name": "Proxymore",
@@ -306,6 +306,10 @@
     "value": 13
    },
    {
+    "name": "Lovepanda",
+    "value": 13
+   },
+   {
     "name": "MagicalArt",
     "value": 13
    },
@@ -323,10 +327,6 @@
    },
    {
     "name": "Ela422",
-    "value": 10
-   },
-   {
-    "name": "Lovepanda",
     "value": 10
    },
    {
@@ -431,7 +431,7 @@
    },
    {
     "name": "dadou07",
-    "value": 2758
+    "value": 2763
    },
    {
     "name": "apo4020",
@@ -629,7 +629,7 @@
    },
    {
     "name": "dadou07",
-    "value": 1028
+    "value": 1033
    },
    {
     "name": "Hectorr",
