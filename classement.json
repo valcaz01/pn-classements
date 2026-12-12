@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T18:46:44+00:00",
+ "updated": "2026-12-12T18:51:45+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -427,7 +427,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 3069
+    "value": 3074
    },
    {
     "name": "dadou07",
@@ -531,7 +531,7 @@
    },
    {
     "name": "Kouukii",
-    "value": 844
+    "value": 847
    },
    {
     "name": "MagicalArt",
@@ -637,7 +637,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 850
+    "value": 855
    },
    {
     "name": "L.Chevalier30",
@@ -752,12 +752,12 @@
     "value": 83
    },
    {
-    "name": "Astreu",
-    "value": 80
+    "name": "Kouukii",
+    "value": 81
    },
    {
-    "name": "Kouukii",
-    "value": 78
+    "name": "Astreu",
+    "value": 80
    },
    {
     "name": "OMGCoucOasis",
