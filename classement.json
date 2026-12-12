@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T13:12:03+00:00",
+ "updated": "2026-12-12T13:16:34+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -431,7 +431,7 @@
    },
    {
     "name": "dadou07",
-    "value": 2645
+    "value": 2649
    },
    {
     "name": "apo4020",
@@ -450,12 +450,12 @@
     "value": 1818
    },
    {
-    "name": "Systex",
-    "value": 1782
+    "name": "Proxymore",
+    "value": 1784
    },
    {
-    "name": "Proxymore",
-    "value": 1781
+    "name": "Systex",
+    "value": 1782
    },
    {
     "name": "Hectorr",
@@ -629,7 +629,7 @@
    },
    {
     "name": "dadou07",
-    "value": 915
+    "value": 919
    },
    {
     "name": "Hectorr",
@@ -649,7 +649,7 @@
    },
    {
     "name": "Proxymore",
-    "value": 617
+    "value": 620
    },
    {
     "name": "Pantheon_",
