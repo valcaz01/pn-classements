@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T15:45:07+00:00",
+ "updated": "2026-12-12T15:49:34+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -105,7 +105,7 @@
    },
    {
     "name": "Richesse",
-    "value": 59
+    "value": 60
    },
    {
     "name": "fym",
@@ -250,15 +250,15 @@
     "value": 30
    },
    {
+    "name": "Richesse",
+    "value": 29
+   },
+   {
     "name": "LorenzoVisconti",
     "value": 28
    },
    {
     "name": "Proxymore",
-    "value": 28
-   },
-   {
-    "name": "Richesse",
     "value": 28
    },
    {
@@ -475,7 +475,7 @@
    },
    {
     "name": "Zebigboss13140",
-    "value": 1581
+    "value": 1584
    },
    {
     "name": "Icarem",
@@ -531,7 +531,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 824
+    "value": 828
    },
    {
     "name": "MagicalArt",
@@ -621,7 +621,7 @@
    },
    {
     "name": "Zebigboss13140",
-    "value": 1581
+    "value": 1584
    },
    {
     "name": "apo4020",
@@ -669,7 +669,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 440
+    "value": 444
    },
    {
     "name": "-Massimo-",
