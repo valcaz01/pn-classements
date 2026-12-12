@@ -57,6 +57,10 @@
   },
   "u7:2026-12-04": {
    "status": "identity_check"
+  },
+  "u82:2026-12-11": {
+   "at": "2026-12-12T05:54:17.751180+00:00",
+   "status": "credited"
   }
  },
  "variable": "xp_paie",
