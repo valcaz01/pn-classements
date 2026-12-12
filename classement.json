@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T14:15:03+00:00",
+ "updated": "2026-12-12T14:19:34+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -125,7 +125,7 @@
    },
    {
     "name": "Piingouin.",
-    "value": 44
+    "value": 46
    },
    {
     "name": "thomas09249",
@@ -326,6 +326,10 @@
     "value": 10
    },
    {
+    "name": "Piingouin.",
+    "value": 10
+   },
+   {
     "name": ".:Theo.:-",
     "value": 9
    },
@@ -343,10 +347,6 @@
    },
    {
     "name": "Enqueteur",
-    "value": 8
-   },
-   {
-    "name": "Piingouin.",
     "value": 8
    },
    {
@@ -455,7 +455,7 @@
    },
    {
     "name": "Proxymore",
-    "value": 1793
+    "value": 1798
    },
    {
     "name": "Hectorr",
@@ -649,7 +649,7 @@
    },
    {
     "name": "Proxymore",
-    "value": 629
+    "value": 634
    },
    {
     "name": "Pantheon_",
