@@ -9,6 +9,14 @@ from zoneinfo import ZoneInfo
 BUYER = "/u1"
 PRICE = 25
 PARIS = ZoneInfo("Europe/Paris")
+# Même plafond inclusif que le formulaire des notations et la liste des effectifs.
+# Le grade de Commissaire et les grades sur nomination n'ont pas de passage automatique.
+PROMOTIONS = {
+    "Brigadier": (10, "Brigadier-chef"), "Brigadier-chef": (10, "Major"),
+    "Major": (20, "Lieutenant"), "Lieutenant": (30, "Capitaine"),
+    "Capitaine": (40, "Commandant"), "Commandant": (50, "Commissaire adjoint"),
+    "Commissaire adjoint": (60, "Commissaire"),
+}
 ORDER_ID = re.compile(r"[0-9a-f]{8}-(?:[0-9a-f]{4}-){3}[0-9a-f]{12}")
 TOPIC = re.compile(r"/t([1-9]\d*)(?:-[a-zA-Z0-9-]+)")
 
@@ -43,6 +51,16 @@ def reservation(balance, rows, order_id, topic_path):
     return row
 
 
+def add_point(member, on_date=None):
+    total = member["pc"] + 1
+    step = PROMOTIONS.get(member.get("rank"))
+    if step and total > step[0]:
+        member["rank"] = step[1]
+        member["since"] = (on_date or datetime.now(PARIS).date()).isoformat()
+        total = max(0, total - step[0] - 1)
+    member["pc"] = total
+
+
 def credit_member(roster):
     def is_buyer(member):
         url = urlsplit(member.get("profileUrl", ""))
@@ -56,7 +74,7 @@ def credit_member(roster):
     points = members[0].get("pc")
     if type(points) not in (int, float) or not math.isfinite(points):
         raise ValueError("Solde de PE illisible")
-    members[0]["pc"] = points + 1
+    add_point(members[0])
 
 
 def settle(forum, decision):

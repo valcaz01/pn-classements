@@ -147,7 +147,7 @@ def split_one(forum, doc, row, pid, title):
         break
 
 
-def publish_flash(forum, row, pid, name, rank, points, archive_page=None):
+def publish_flash(forum, row, pid, name, rank, points, archive_page=None, previous_rank=None):
     oid, buyer, purchase = row["id"],row["purchaser"],row["topic"]
     if (not TOPIC.fullmatch(purchase) or not ORDER_ID.fullmatch(oid) or not re.fullmatch(r"/u[1-9]\d*", buyer)
             or not re.fullmatch(r"[1-9]\d*", pid)):
@@ -155,8 +155,15 @@ def publish_flash(forum, row, pid, name, rank, points, archive_page=None):
     total = Decimal(str(points)).quantize(Decimal("0.1"),rounding=ROUND_HALF_UP)
     formatted = format(total,",.1f").removesuffix(".0").replace(","," ").replace(".",",")
     title = f"{name} passe {rank} ({formatted})"
+    promoted = bool(previous_rank and previous_rank != rank)
+    change = ('<div style="margin:0 0 10px;padding:8px 12px;border-left:4px solid #1c9c62;border-radius:7px;'
+              'background:#e8f8ef;color:#17613d;font-weight:900">Changement de grade !</div>') if promoted else ""
     message = fill(CARD, dict(oid=oid,title=escape(title),reason=MOTIF,purchase=purchase,
-                              profile=buyer,name=escape(name),rank=escape(rank),points=formatted))
+                              profile=buyer,name=escape(name),points=formatted,change=change,
+                              result=escape(f"{previous_rank} → {rank}" if promoted else rank),
+                              gradient="#146b43,#2aa56a" if promoted else "#083d60,#167da6",
+                              border="#73e1a7" if promoted else "#32bfe1",
+                              kicker="#d9ffe9" if promoted else "#aee8f5"))
     expected = BeautifulSoup(message,"html.parser")
     link = "/viewtopic?p="+pid
     def read(path=link, doc=None):

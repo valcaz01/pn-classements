@@ -9,8 +9,8 @@ from datetime import datetime, timedelta
 from urllib.parse import parse_qs, urlsplit
 
 from boutique_forum import BANK, LEDGER, Forum, OrderRetry, author_path, local, requested_decision, unique
-from boutique_flash import prepare_receipt, publish_flash, signed_receipt, signal_debit
-from boutique_pe import ORDER_ID, PARIS, TOPIC, week
+from boutique_flash import forum_is, prepare_receipt, publish_flash, signed_receipt, signal_debit, topic_path
+from boutique_pe import ORDER_ID, PARIS, PROMOTIONS, TOPIC, add_point, week
 
 MIRROR = "profile_field_2_5"
 FOUNDER_REGISTER = "profile_field_2_6"
@@ -107,12 +107,13 @@ def roster_member(roster, buyer):
     return member
 
 
-def point_for(buyer, remember=None):
+def point_for(buyer, remember=None, on_date=None):
     def credit(roster):
         member=roster_member(roster,buyer)
-        member["pc"]+=1
+        before = member["rank"]
+        add_point(member, on_date)
         if remember:
-            remember(member)
+            remember(member, before)
     return credit
 
 
@@ -121,6 +122,67 @@ class Ineligible(ValueError):
 
 
 class MembersForum(Forum):
+    def reconcile_corrected_flashes(self):
+        # Une ancienne version a pu enregistrer comme définitif un total hors barème.
+        # Reprendre uniquement les flashes déjà rectifiés sur le forum, sans rejouer l’achat.
+        rows = self.store.execute(
+            "SELECT f.oid,f.published,f.pseudo,f.grade,f.points,f.source_post,o.reviewer "
+            "FROM pe_flashes f JOIN member_orders o ON o.oid=f.oid "
+            "WHERE o.finished=1 AND f.published IS NOT NULL AND f.previous_grade IS NULL"
+        ).fetchall()
+        confirmed = 0
+        for oid,path,name,rank,points,pid,actor in rows:
+            step = PROMOTIONS.get(rank)
+            if not step or points != step[0]+1 or not pid or not TOPIC.fullmatch(path):
+                continue
+            doc = self.page(path)
+            post = doc.select_one("#main-content .post")
+            card = post.find(id="pn-flash-achat-"+oid) if post else None
+            target = step[1]
+            if not (card and forum_is(doc,8) and post.get("id")=="p"+str(pid)
+                    and author_path(post)==actor and post.find(id="pn-flash-publie-"+oid)
+                    and card.find(string=f"{name} passe {target} (0)") and card.find(string="0 PE")
+                    and card.find(string=f"{rank} → {target}")):
+                continue
+            canonical = topic_path(doc)
+            if not TOPIC.fullmatch(canonical) or TOPIC.fullmatch(canonical)[1] != TOPIC.fullmatch(path)[1]:
+                continue
+            with self.store:
+                self.store.execute("UPDATE pe_flashes SET grade=?,points=0,previous_grade=?,published=? WHERE oid=? AND grade=? AND points=?",
+                                   (target,rank,canonical,oid,rank,points))
+            confirmed += 1
+        return confirmed
+
+    def sync_promotion_profile(self, buyer, old_rank, rank):
+        if buyer == "/u1" or not old_rank or old_rank == rank:
+            return
+        current = {}
+        self.check_member(lambda roster: current.update(roster_member(roster,buyer)))
+        if current["rank"] != rank:
+            return  # Une promotion ultérieure a déjà remplacé celle de cet achat.
+        form, *_ = self.native_banking(buyer)
+        select = unique(form.select('select[name="user_rank"]'))
+        selected = select.select_one("option[selected]") or select.find("option")
+        changes = {}
+        if selected and selected.get_text(strip=True) == old_rank:
+            target = unique([o for o in select.select("option") if o.get_text(strip=True) == rank])
+            changes["user_rank"] = target["value"]
+        field = unique(form.select('[name="profile_field_13_1"]'))
+        value = field.get("value", "") if field.name == "input" else field.get_text()
+        match = re.fullmatch(r"(\s*(?:\[PN\]\s*)?)"+re.escape(old_rank)+r"((?:\s*\[[^\]]+\])*\s*)",value,re.I)
+        if match:
+            changes[field["name"]] = match[1]+rank+match[2]
+        if not changes:
+            return
+        self.send(form,"submit",changes)
+        saved, *_ = self.native_banking(buyer)
+        if "user_rank" in changes and not saved.select_one(f'select[name="user_rank"] option[selected][value="{changes["user_rank"]}"]'):
+            raise RuntimeError("Le rang du profil reste à vérifier")
+        if field["name"] in changes:
+            actual = unique(saved.select('[name="profile_field_13_1"]'))
+            if (actual.get("value","") if actual.name=="input" else actual.get_text()) != changes[field["name"]]:
+                raise RuntimeError("Le champ Grade reste à vérifier")
+
     def connect(self,password):
         super().connect(password)
         self.admin_links={}
@@ -318,18 +380,21 @@ class MembersForum(Forum):
             except Exception as error:
                 # Un indicateur d’affichage ne doit jamais interrompre un achat payé.
                 logging.getLogger("pn.boutique").warning("Indicateur de débit indisponible pour %s (%s)",oid,type(error).__name__)
-            def remember(member):
+            def remember(member, previous=None):
                 # Sauver le résultat exact avant l'écriture distante. En cas de reprise,
                 # le marqueur de la liste évite de recalculer le total déjà confirmé.
                 with self.store:
                     self.store.execute(
-                        "INSERT INTO pe_flashes(oid,purchase,pseudo,grade,points) VALUES (?,?,?,?,?) "
-                        "ON CONFLICT(oid) DO UPDATE SET pseudo=excluded.pseudo,grade=excluded.grade,points=excluded.points",
-                        (oid,path,member["pseudo"],member["rank"],member["pc"]))
-            self.ensure_point(oid,point_for(buyer,remember))
+                        "INSERT INTO pe_flashes(oid,purchase,pseudo,grade,points,previous_grade) VALUES (?,?,?,?,?,?) "
+                        "ON CONFLICT(oid) DO UPDATE SET pseudo=excluded.pseudo,grade=excluded.grade,points=excluded.points,previous_grade=excluded.previous_grade",
+                        (oid,path,member["pseudo"],member["rank"],member["pc"],previous))
+            day = datetime.fromtimestamp(receipt["reviewedAt"]/1000,PARIS).date()
+            self.ensure_point(oid,point_for(buyer,remember,day))
             # Achat amorcé avec une version qui inscrivait seulement le marqueur du PE.
             if not self.store.execute("SELECT 1 FROM pe_flashes WHERE oid=? AND grade IS NOT NULL",(oid,)).fetchone():
                 self.check_member(lambda roster: remember(roster_member(roster,buyer)))
+            previous,rank = self.store.execute("SELECT previous_grade,grade FROM pe_flashes WHERE oid=?",(oid,)).fetchone()
+            self.sync_promotion_profile(buyer,previous,rank)
         with self.store:
             self.store.execute("UPDATE member_orders SET receipt=? WHERE oid=?",(json.dumps(receipt),oid))
         self.finish_order(receipt)
@@ -375,7 +440,7 @@ class MembersForum(Forum):
         self.store.execute("CREATE TABLE IF NOT EXISTS member_orders(oid TEXT PRIMARY KEY,tid INTEGER UNIQUE,buyer TEXT,item TEXT,amount INTEGER,at INTEGER,reviewer TEXT,reason TEXT,receipt TEXT,finished INTEGER DEFAULT 0)")
         self.store.execute("CREATE TABLE IF NOT EXISTS pe_flashes(oid TEXT PRIMARY KEY,purchase TEXT NOT NULL,pseudo TEXT NOT NULL,published TEXT,grade TEXT,points NUMERIC)")
         columns={col[1] for col in self.store.execute("PRAGMA table_info(pe_flashes)")}
-        for col,kind in (("grade","TEXT"),("points","NUMERIC"),("source_post","TEXT")):
+        for col,kind in (("grade","TEXT"),("points","NUMERIC"),("source_post","TEXT"),("previous_grade","TEXT")):
             if col not in columns:
                 self.store.execute(f"ALTER TABLE pe_flashes ADD COLUMN {col} {kind}")
         if not getattr(self,"tech_profile",None):
@@ -420,9 +485,9 @@ class MembersForum(Forum):
                 # Deux instances éventuelles doivent relire l'état après avoir pris le verrou.
                 with self.store:
                     self.store.execute("BEGIN IMMEDIATE")
-                    task = self.store.execute("SELECT o.receipt,f.source_post,f.pseudo,f.grade,f.points"+pending+" AND f.oid=?", (oid,)).fetchone()
+                    task = self.store.execute("SELECT o.receipt,f.source_post,f.pseudo,f.grade,f.points,f.previous_grade"+pending+" AND f.oid=?", (oid,)).fetchone()
                     if task:
-                        receipt,pid,name,grade,points=task
+                        receipt,pid,name,grade,points,previous=task
                         row=json.loads(receipt)
                         if grade is None:  # Ancienne demande déjà archivée.
                             snapshot={}
@@ -433,7 +498,7 @@ class MembersForum(Forum):
                             pid=prepare_receipt(self,self.page(row["topic"]),row)
                             self.store.execute("UPDATE pe_flashes SET source_post=? WHERE oid=?", (pid,oid))
                             continue  # Mémoriser le message avant toute division, même en cas de panne.
-                        published = publish_flash(self,row,pid,name,grade,points,self.fresh_archives.pop(oid,None))
+                        published = publish_flash(self,row,pid,name,grade,points,self.fresh_archives.pop(oid,None),previous)
                         self.store.execute("UPDATE pe_flashes SET published=? WHERE oid=?", (published,oid))
             except Exception as error:
                 failures+=1
@@ -443,12 +508,15 @@ class MembersForum(Forum):
             raise OrderRetry("Des opérations restent à vérifier")
         if not getattr(self,"ready_checked",False):
             # Sondage en situation réelle : seule la copie de consultation du compte technique est touchée.
+            corrected = self.reconcile_corrected_flashes()
             self.banking("/u1")
             form,total,rows,mirror=self.banking(self.tech_profile)
             display=json.loads(mirror or "{}")
             display.pop("pendingStage",None)
+            if corrected:
+                display["reconciledPurchasePromotions"]=display.get("reconciledPurchasePromotions",0)+corrected
             display.update(total=total,rows=[{k:r[k] for k in ("id","topic","time","kind","item","amount","state") if k in r} for r in rows],
-                           service="boutique-membres-v2",peFlashForum=8,peFlashFormat="grade-total",peFlashAuthor="validator-native-post",peFlashProgress=5,founderReadback="verified-native-register",checkedAt=int(time.time()*1000))
+                           service="boutique-membres-v2",peFlashForum=8,peFlashFormat="grade-total",peFlashAuthor="validator-native-post",peFlashProgress=5,pePurchasePromotion=1,founderReadback="verified-native-register",checkedAt=int(time.time()*1000))
             own=json.dumps(display,ensure_ascii=False,separators=(",",":"))
             self.send(form,"submit",{MIRROR:own})
             _,again,confirmed,published=self.banking(self.tech_profile)

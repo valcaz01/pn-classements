@@ -6,13 +6,13 @@ import unittest
 from pathlib import Path
 from html import escape
 from urllib.parse import urlsplit, parse_qs
-from datetime import datetime
+from datetime import date, datetime
 from unittest.mock import Mock
 from tempfile import TemporaryDirectory
 from bs4 import BeautifulSoup
 
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"serveur"))
-from boutique_membres import FOUNDER_REGISTER, MembersForum, PARIS, order_info, unavailable
+from boutique_membres import FOUNDER_REGISTER, MembersForum, PARIS, order_info, point_for, unavailable
 from boutique_flash import FORUM as FLASH_FORUM, MOTIF
 from boutique_forum import Boutique, OrderRetry
 
@@ -119,6 +119,68 @@ class Fixture(MembersForum):
 
 
 class MemberTests(unittest.TestCase):
+    def test_purchase_uses_the_same_inclusive_limits_as_notations(self):
+        steps=[("Brigadier",10,"Brigadier-chef"),("Brigadier-chef",10,"Major"),
+               ("Major",20,"Lieutenant"),("Lieutenant",30,"Capitaine"),("Capitaine",40,"Commandant"),
+               ("Commandant",50,"Commissaire adjoint"),("Commissaire adjoint",60,"Commissaire")]
+        for rank,limit,next_rank in steps:
+            for before,expected,points in [(limit-1,rank,limit),(limit,next_rank,0),(limit-.5,next_rank,0)]:
+                with self.subTest(rank=rank,pc=before):
+                    member=dict(profileUrl="/u21",pseudo="Essai",rank=rank,pc=before,pole="Formation",since="2024-01-15")
+                    point_for("/u21",on_date=date(2026,12,12))({"members":[member]})
+                    self.assertEqual((member["rank"],member["pc"],member["pole"],member["since"]),
+                                     (expected,points,"Formation","2024-01-15" if expected==rank else "2026-12-12"))
+        member=dict(profileUrl="/u21",pseudo="Essai",rank="Commissaire",pc=100)
+        point_for("/u21")({"members":[member]})
+        self.assertEqual((member["rank"],member["pc"]),("Commissaire",101))
+
+    def test_purchase_promotion_retries_without_a_second_debit_or_flash(self):
+        f=self.fixture("pe",25)
+        member=f.roster["members"][0]
+        member.update(rank="Brigadier",pc=10,pole="Formation",since="2026-11-30")
+        f.responses.append(("/u7",None))
+        f.sync_promotion_profile=Mock(side_effect=[TimeoutError(),None])
+        with self.assertLogs("pn.boutique",level="WARNING"), self.assertRaises(OrderRetry): f.cycle()
+        f.cycle();f.cycle()
+        day=datetime.fromtimestamp(f.archived[0]["reviewedAt"]/1000,PARIS).date().isoformat()
+        self.assertEqual((member["rank"],member["pc"],member["since"]),("Brigadier-chef",0,day))
+        self.assertEqual((f.accounts["/u21"][0],len(f.markers),len(f.flashes)),(25,1,1))
+        post=f.flashes[0]
+        self.assertEqual((post["subject"],post["author"]),("Essai passe Brigadier-chef (0)","/u7"))
+        self.assertIn("Changement de grade !",post["message"])
+        self.assertIn("Brigadier → Brigadier-chef",post["message"])
+        self.assertIn(">+1 PE<",post["message"])
+        f.sync_promotion_profile.assert_called_with("/u21","Brigadier","Brigadier-chef")
+        # Une ancienne ligne hors barème dont le flash a déjà été corrigé est réconciliée en lecture.
+        with f.store:
+            f.store.execute("UPDATE pe_flashes SET previous_grade=NULL,grade='Brigadier',points=11")
+        self.assertEqual(f.reconcile_corrected_flashes(),1)
+        self.assertEqual(f.reconcile_corrected_flashes(),0)
+        self.assertEqual(f.store.execute("SELECT previous_grade,grade,points FROM pe_flashes").fetchone(),("Brigadier","Brigadier-chef",0))
+        self.assertEqual((f.accounts["/u21"][0],len(f.flashes)),(25,1))
+
+    def test_promotion_updates_only_matching_profile_fields(self):
+        for special in (False,True):
+            f=self.fixture("pe",25)
+            member=f.roster["members"][0]
+            member["rank"]="Brigadier-chef"
+            source="Directeur" if special else "Brigadier"
+            doc=BeautifulSoup(f'<form><select name="user_rank"><option selected value="3">{source}</option>'
+                '<option value="4">Brigadier-chef</option></select><input name="profile_field_13_1" value="[PN] Brigadier [Forma]"></form>',"html.parser")
+            f.native_banking=Mock(return_value=(doc.form,25,[],""))
+            def save(form,button,changes):
+                expected={"profile_field_13_1":"[PN] Brigadier-chef [Forma]"}
+                if not special: expected["user_rank"]="4"
+                self.assertEqual(changes,expected)
+                form.input["value"]=changes["profile_field_13_1"]
+                if not special:
+                    del form.option["selected"]
+                    form.select_one('option[value="4"]')["selected"]=""
+            f.send=Mock(side_effect=save)
+            f.sync_promotion_profile("/u21","Brigadier","Brigadier-chef")
+            f.sync_promotion_profile("/u21","Brigadier","Brigadier-chef")
+            self.assertEqual(f.send.call_count,1)
+
     def test_watch_processes_a_new_reply_on_the_next_pass(self):
         f=self.fixture("pe",25)
         f.last_post_ids={888:"3001"}
