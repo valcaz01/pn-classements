@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T15:27:04+00:00",
+ "updated": "2026-12-12T15:31:34+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -113,7 +113,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 51
+    "value": 52
    },
    {
     "name": "MagicalArt",
@@ -133,7 +133,7 @@
    },
    {
     "name": "Systex",
-    "value": 40
+    "value": 42
    },
    {
     "name": "Zebra-",
@@ -156,16 +156,16 @@
     "value": 30
    },
    {
+    "name": "Zebigboss13140",
+    "value": 30
+   },
+   {
     "name": "fixy94",
     "value": 29
    },
    {
     "name": "LesdixGaga",
     "value": 29
-   },
-   {
-    "name": "Zebigboss13140",
-    "value": 28
    },
    {
     "name": "toutoune-09",
@@ -223,7 +223,7 @@
    },
    {
     "name": "Systex",
-    "value": 40
+    "value": 42
    },
    {
     "name": "apo4020",
@@ -239,10 +239,14 @@
    },
    {
     "name": "Hectorr",
-    "value": 30
+    "value": 31
    },
    {
     "name": "Pantheon_",
+    "value": 30
+   },
+   {
+    "name": "Zebigboss13140",
     "value": 30
    },
    {
@@ -255,10 +259,6 @@
    },
    {
     "name": "Richesse",
-    "value": 28
-   },
-   {
-    "name": "Zebigboss13140",
     "value": 28
    },
    {
@@ -431,7 +431,7 @@
    },
    {
     "name": "dadou07",
-    "value": 2678
+    "value": 2680
    },
    {
     "name": "apo4020",
@@ -443,7 +443,7 @@
    },
    {
     "name": "tiff34",
-    "value": 2061
+    "value": 2066
    },
    {
     "name": "Systex",
@@ -459,7 +459,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 1802
+    "value": 1805
    },
    {
     "name": "marinadrk",
@@ -475,7 +475,7 @@
    },
    {
     "name": "Zebigboss13140",
-    "value": 1568
+    "value": 1569
    },
    {
     "name": "Icarem",
@@ -531,7 +531,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 809
+    "value": 813
    },
    {
     "name": "MagicalArt",
@@ -621,7 +621,7 @@
    },
    {
     "name": "Zebigboss13140",
-    "value": 1568
+    "value": 1569
    },
    {
     "name": "apo4020",
@@ -629,11 +629,11 @@
    },
    {
     "name": "dadou07",
-    "value": 948
+    "value": 950
    },
    {
     "name": "Hectorr",
-    "value": 874
+    "value": 877
    },
    {
     "name": "BiBiCHarBo",
@@ -657,7 +657,7 @@
    },
    {
     "name": "tiff34",
-    "value": 528
+    "value": 533
    },
    {
     "name": "Richesse",
@@ -668,12 +668,12 @@
     "value": 460
    },
    {
-    "name": "-Massimo-",
-    "value": 428
+    "name": "thomas09249",
+    "value": 429
    },
    {
-    "name": "thomas09249",
-    "value": 425
+    "name": "-Massimo-",
+    "value": 428
    },
    {
     "name": "Lewis.Jackson",
