@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T09:04:32+00:00",
+ "updated": "2026-12-12T09:09:03+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -132,16 +132,16 @@
     "value": 41
    },
    {
+    "name": "Systex",
+    "value": 40
+   },
+   {
     "name": "Zebra-",
     "value": 40
    },
    {
     "name": "---Jayden---",
     "value": 38
-   },
-   {
-    "name": "Systex",
-    "value": 37
    },
    {
     "name": "gotica",
@@ -222,11 +222,11 @@
     "value": 44
    },
    {
-    "name": "apo4020",
-    "value": 37
+    "name": "Systex",
+    "value": 40
    },
    {
-    "name": "Systex",
+    "name": "apo4020",
     "value": 37
    },
    {
@@ -435,7 +435,7 @@
    },
    {
     "name": "dadou07",
-    "value": 2580
+    "value": 2584
    },
    {
     "name": "-Massimo-",
@@ -629,7 +629,7 @@
    },
    {
     "name": "dadou07",
-    "value": 850
+    "value": 854
    },
    {
     "name": "Hectorr",
