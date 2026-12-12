@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T15:58:35+00:00",
+ "updated": "2026-12-12T16:03:06+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -49,7 +49,7 @@
    },
    {
     "name": "Proxymore",
-    "value": 102
+    "value": 104
    },
    {
     "name": "Astreu",
@@ -246,6 +246,10 @@
     "value": 30
    },
    {
+    "name": "Proxymore",
+    "value": 30
+   },
+   {
     "name": "Zebigboss13140",
     "value": 30
    },
@@ -255,10 +259,6 @@
    },
    {
     "name": "LorenzoVisconti",
-    "value": 28
-   },
-   {
-    "name": "Proxymore",
     "value": 28
    },
    {
@@ -483,7 +483,7 @@
    },
    {
     "name": "Shizuku",
-    "value": 1350
+    "value": 1354
    },
    {
     "name": "fym",
@@ -531,7 +531,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 835
+    "value": 839
    },
    {
     "name": "MagicalArt",
@@ -551,7 +551,7 @@
    },
    {
     "name": "xX_Reiina_Xx",
-    "value": 705
+    "value": 709
    },
    {
     "name": "charlie-XCX123",
@@ -669,7 +669,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 451
+    "value": 455
    },
    {
     "name": "-Massimo-",
@@ -685,7 +685,7 @@
    },
    {
     "name": "xX_Reiina_Xx",
-    "value": 293
+    "value": 297
    },
    {
     "name": ".:Theo.:-",
@@ -697,7 +697,7 @@
    },
    {
     "name": "Shizuku",
-    "value": 231
+    "value": 235
    },
    {
     "name": "Lewddon",
