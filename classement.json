@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T19:01:42+00:00",
+ "updated": "2026-12-12T19:06:50+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -427,7 +427,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 3076
+    "value": 3081
    },
    {
     "name": "dadou07",
@@ -451,15 +451,15 @@
    },
    {
     "name": "Systex",
-    "value": 1819
+    "value": 1820
+   },
+   {
+    "name": "Hectorr",
+    "value": 1818
    },
    {
     "name": "Mr.Dino",
     "value": 1818
-   },
-   {
-    "name": "Hectorr",
-    "value": 1816
    },
    {
     "name": "marinadrk",
@@ -531,7 +531,7 @@
    },
    {
     "name": "Kouukii",
-    "value": 850
+    "value": 855
    },
    {
     "name": "MagicalArt",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Systex",
-    "value": 1819
+    "value": 1820
    },
    {
     "name": "andrew16a",
@@ -633,11 +633,11 @@
    },
    {
     "name": "Hectorr",
-    "value": 888
+    "value": 890
    },
    {
     "name": "BiBiCHarBo",
-    "value": 857
+    "value": 862
    },
    {
     "name": "L.Chevalier30",
@@ -740,12 +740,12 @@
     "value": 89
    },
    {
-    "name": "louloy53",
+    "name": "Kouukii",
     "value": 89
    },
    {
-    "name": "Kouukii",
-    "value": 84
+    "name": "louloy53",
+    "value": 89
    },
    {
     "name": "Liberty.City",
