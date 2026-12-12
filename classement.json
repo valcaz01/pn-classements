@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T09:27:03+00:00",
+ "updated": "2026-12-12T09:31:34+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -8,12 +8,12 @@
     "value": 162
    },
    {
-    "name": "tiff34",
+    "name": "BiBiCHarBo",
     "value": 155
    },
    {
-    "name": "BiBiCHarBo",
-    "value": 154
+    "name": "tiff34",
+    "value": 155
    },
    {
     "name": "pevanq640",
@@ -219,7 +219,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 45
+    "value": 46
    },
    {
     "name": "Systex",
@@ -427,11 +427,11 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 2967
+    "value": 2971
    },
    {
     "name": "dadou07",
-    "value": 2598
+    "value": 2600
    },
    {
     "name": "apo4020",
@@ -450,16 +450,16 @@
     "value": 1818
    },
    {
+    "name": "Systex",
+    "value": 1782
+   },
+   {
     "name": "Proxymore",
     "value": 1781
    },
    {
-    "name": "Systex",
-    "value": 1778
-   },
-   {
     "name": "Hectorr",
-    "value": 1693
+    "value": 1697
    },
    {
     "name": "marinadrk",
@@ -527,7 +527,7 @@
    },
    {
     "name": "Kouukii",
-    "value": 840
+    "value": 844
    },
    {
     "name": "MagicalArt",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Systex",
-    "value": 1778
+    "value": 1782
    },
    {
     "name": "andrew16a",
@@ -629,15 +629,15 @@
    },
    {
     "name": "dadou07",
-    "value": 868
+    "value": 870
    },
    {
     "name": "Hectorr",
-    "value": 765
+    "value": 769
    },
    {
     "name": "BiBiCHarBo",
-    "value": 748
+    "value": 752
    },
    {
     "name": "L.Chevalier30",
@@ -720,11 +720,11 @@
     "value": 137
    },
    {
-    "name": "Ela422",
-    "value": 105
+    "name": "habbo8-907",
+    "value": 109
    },
    {
-    "name": "habbo8-907",
+    "name": "Ela422",
     "value": 105
    },
    {
@@ -756,12 +756,12 @@
     "value": 80
    },
    {
-    "name": "OMGCoucOasis",
-    "value": 75
+    "name": "Kouukii",
+    "value": 78
    },
    {
-    "name": "Kouukii",
-    "value": 74
+    "name": "OMGCoucOasis",
+    "value": 75
    },
    {
     "name": "Estrella_",
