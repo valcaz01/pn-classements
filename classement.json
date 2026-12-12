@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T12:04:32+00:00",
+ "updated": "2026-12-12T12:09:03+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -68,11 +68,11 @@
     "value": 87
    },
    {
-    "name": "dadou07",
-    "value": 85
+    "name": "LorenzoVisconti",
+    "value": 87
    },
    {
-    "name": "LorenzoVisconti",
+    "name": "dadou07",
     "value": 85
    },
    {
@@ -246,16 +246,16 @@
     "value": 30
    },
    {
+    "name": "LorenzoVisconti",
+    "value": 28
+   },
+   {
     "name": "Richesse",
     "value": 28
    },
    {
     "name": "Proxymore",
     "value": 27
-   },
-   {
-    "name": "LorenzoVisconti",
-    "value": 26
    },
    {
     "name": "Shizuku",
@@ -515,7 +515,7 @@
    },
    {
     "name": "VA2S",
-    "value": 1040
+    "value": 1043
    },
    {
     "name": "Monsieur-RF",
@@ -645,7 +645,7 @@
    },
    {
     "name": "VA2S",
-    "value": 674
+    "value": 677
    },
    {
     "name": "Proxymore",
