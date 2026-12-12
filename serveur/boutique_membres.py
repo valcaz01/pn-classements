@@ -17,6 +17,8 @@ FOUNDER_REGISTER = "profile_field_2_6"
 GROUPS = {"direction": "/g8-direction", "supervision": "/g7-supervision"}
 PRICES = {"pe": 25, "vip": 50}
 PROFILE = re.compile(r"/u[1-9]\d*")
+FEMININE_PROFILE = {"Brigadier":"Brigadière","Brigadier-chef":"Brigadière-cheffe","Lieutenant":"Lieutenante",
+                    "Commandant":"Commandante","Commissaire adjoint":"Commissaire adjointe"}
 MONTHS = ["jan", "fév", "mar", "avr", "mai", "juin", "juil", "aoû", "sep", "oct", "nov", "déc"]
 
 
@@ -169,9 +171,15 @@ class MembersForum(Forum):
             changes["user_rank"] = target["value"]
         field = unique(form.select('[name="profile_field_13_1"]'))
         value = field.get("value", "") if field.name == "input" else field.get_text()
-        match = re.fullmatch(r"(\s*(?:\[PN\]\s*)?)"+re.escape(old_rank)+r"((?:\s*\[[^\]]+\])*\s*)",value,re.I)
+        match = re.fullmatch(r"(\s*(?:\[PN\]\s*)?)([^\[\]]+?)((?:\s*\[[^\]]+\])*\s*)",value,re.I)
         if match:
-            changes[field["name"]] = match[1]+rank+match[2]
+            label = match[2].casefold().replace(" ", "-")
+            masculine = old_rank.casefold().replace(" ", "-")
+            feminine = FEMININE_PROFILE.get(old_rank,old_rank).casefold().replace(" ", "-")
+            if label == masculine:
+                changes[field["name"]] = match[1]+rank+match[3]
+            elif label == feminine or (old_rank=="Brigadier-chef" and label=="brigadière-chef"):
+                changes[field["name"]] = match[1]+FEMININE_PROFILE.get(rank,rank)+match[3]
         if not changes:
             return
         self.send(form,"submit",changes)

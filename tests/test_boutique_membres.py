@@ -124,7 +124,7 @@ class MemberTests(unittest.TestCase):
                ("Major",20,"Lieutenant"),("Lieutenant",30,"Capitaine"),("Capitaine",40,"Commandant"),
                ("Commandant",50,"Commissaire adjoint"),("Commissaire adjoint",60,"Commissaire")]
         for rank,limit,next_rank in steps:
-            for before,expected,points in [(limit-1,rank,limit),(limit,next_rank,0),(limit-.5,next_rank,0)]:
+            for before,expected,points in [(limit-1,rank,limit),(limit,next_rank,0),(limit-.5,next_rank,0),(limit-2.75,rank,limit-1.5)]:
                 with self.subTest(rank=rank,pc=before):
                     member=dict(profileUrl="/u21",pseudo="Essai",rank=rank,pc=before,pole="Formation",since="2024-01-15")
                     point_for("/u21",on_date=date(2026,12,12))({"members":[member]})
@@ -160,16 +160,17 @@ class MemberTests(unittest.TestCase):
         self.assertEqual((f.accounts["/u21"][0],len(f.flashes)),(25,1))
 
     def test_promotion_updates_only_matching_profile_fields(self):
-        for special in (False,True):
+        for special,female in ((False,False),(True,False),(False,True)):
             f=self.fixture("pe",25)
             member=f.roster["members"][0]
             member["rank"]="Brigadier-chef"
             source="Directeur" if special else "Brigadier"
+            original_label="Brigadière" if female else "Brigadier"
             doc=BeautifulSoup(f'<form><select name="user_rank"><option selected value="3">{source}</option>'
-                '<option value="4">Brigadier-chef</option></select><input name="profile_field_13_1" value="[PN] Brigadier [Forma]"></form>',"html.parser")
+                f'<option value="4">Brigadier-chef</option></select><input name="profile_field_13_1" value="[PN] {original_label} [Forma]"></form>',"html.parser")
             f.native_banking=Mock(return_value=(doc.form,25,[],""))
             def save(form,button,changes):
-                expected={"profile_field_13_1":"[PN] Brigadier-chef [Forma]"}
+                expected={"profile_field_13_1":"[PN] Brigadière-cheffe [Forma]" if female else "[PN] Brigadier-chef [Forma]"}
                 if not special: expected["user_rank"]="4"
                 self.assertEqual(changes,expected)
                 form.input["value"]=changes["profile_field_13_1"]

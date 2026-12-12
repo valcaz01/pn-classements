@@ -58,7 +58,7 @@ def add_point(member, on_date=None):
         member["rank"] = step[1]
         member["since"] = (on_date or datetime.now(PARIS).date()).isoformat()
         total = max(0, total - step[0] - 1)
-    member["pc"] = total
+    member["pc"] = math.floor(total * 2 + 0.5) / 2
 
 
 def credit_member(roster):
