@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T20:01:44+00:00",
+ "updated": "2026-12-12T20:06:43+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -105,7 +105,7 @@
    },
    {
     "name": "Richesse",
-    "value": 60
+    "value": 61
    },
    {
     "name": "fym",
@@ -258,12 +258,12 @@
     "value": 30
    },
    {
-    "name": "Shizuku",
+    "name": "Richesse",
     "value": 30
    },
    {
-    "name": "Richesse",
-    "value": 29
+    "name": "Shizuku",
+    "value": 30
    },
    {
     "name": "Astreu",
@@ -427,11 +427,11 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 3103
+    "value": 3108
    },
    {
     "name": "dadou07",
-    "value": 2783
+    "value": 2788
    },
    {
     "name": "apo4020",
@@ -446,12 +446,12 @@
     "value": 2066
    },
    {
-    "name": "Proxymore",
-    "value": 1827
+    "name": "Hectorr",
+    "value": 1829
    },
    {
-    "name": "Hectorr",
-    "value": 1824
+    "name": "Proxymore",
+    "value": 1827
    },
    {
     "name": "Systex",
@@ -511,7 +511,7 @@
    },
    {
     "name": "Richesse",
-    "value": 1130
+    "value": 1132
    },
    {
     "name": "VA2S",
@@ -629,15 +629,15 @@
    },
    {
     "name": "dadou07",
-    "value": 1053
+    "value": 1058
    },
    {
     "name": "Hectorr",
-    "value": 896
+    "value": 901
    },
    {
     "name": "BiBiCHarBo",
-    "value": 884
+    "value": 889
    },
    {
     "name": "L.Chevalier30",
@@ -665,7 +665,7 @@
    },
    {
     "name": "Richesse",
-    "value": 461
+    "value": 463
    },
    {
     "name": "Enqueteur",
