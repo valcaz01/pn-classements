@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T03:09:07+00:00",
+ "updated": "2026-12-12T03:13:32+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -73,7 +73,7 @@
    },
    {
     "name": "dadou07",
-    "value": 81
+    "value": 83
    },
    {
     "name": "Lovepanda",
@@ -105,7 +105,7 @@
    },
    {
     "name": "Richesse",
-    "value": 58
+    "value": 59
    },
    {
     "name": "fym",
@@ -235,18 +235,18 @@
    },
    {
     "name": "dadou07",
-    "value": 30
+    "value": 32
    },
    {
     "name": "Pantheon_",
     "value": 30
    },
    {
-    "name": "Proxymore",
-    "value": 27
+    "name": "Richesse",
+    "value": 28
    },
    {
-    "name": "Richesse",
+    "name": "Proxymore",
     "value": 27
    },
    {
@@ -435,7 +435,7 @@
    },
    {
     "name": "dadou07",
-    "value": 2508
+    "value": 2511
    },
    {
     "name": "-Massimo-",
@@ -629,7 +629,7 @@
    },
    {
     "name": "dadou07",
-    "value": 778
+    "value": 781
    },
    {
     "name": "Hectorr",
