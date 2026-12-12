@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T12:09:03+00:00",
+ "updated": "2026-12-12T12:13:33+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -515,7 +515,7 @@
    },
    {
     "name": "VA2S",
-    "value": 1043
+    "value": 1045
    },
    {
     "name": "Monsieur-RF",
@@ -640,12 +640,12 @@
     "value": 768
    },
    {
-    "name": "L.Chevalier30",
-    "value": 678
+    "name": "VA2S",
+    "value": 679
    },
    {
-    "name": "VA2S",
-    "value": 677
+    "name": "L.Chevalier30",
+    "value": 678
    },
    {
     "name": "Proxymore",
