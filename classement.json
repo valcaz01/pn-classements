@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T19:50:02+00:00",
+ "updated": "2026-12-13T19:54:34+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -25,7 +25,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 150
+    "value": 151
    },
    {
     "name": "Icarem",
@@ -169,7 +169,7 @@
    },
    {
     "name": "juju141nam",
-    "value": 30
+    "value": 31
    },
    {
     "name": "Seew-",
@@ -231,7 +231,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 42
+    "value": 43
    },
    {
     "name": "apo4020",
@@ -318,6 +318,10 @@
     "value": 13
    },
    {
+    "name": "juju141nam",
+    "value": 13
+   },
+   {
     "name": "Lovepanda",
     "value": 13
    },
@@ -331,10 +335,6 @@
    },
    {
     "name": "elena6868",
-    "value": 12
-   },
-   {
-    "name": "juju141nam",
     "value": 12
    },
    {
@@ -419,7 +419,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 3571
+    "value": 3575
    },
    {
     "name": "BiBiCHarBo",
@@ -511,7 +511,7 @@
    },
    {
     "name": "VA2S",
-    "value": 1147
+    "value": 1150
    },
    {
     "name": "Richesse",
@@ -535,7 +535,7 @@
    },
    {
     "name": "Astreu",
-    "value": 806
+    "value": 810
    },
    {
     "name": "MagicalArt",
@@ -640,12 +640,12 @@
     "value": 995
    },
    {
-    "name": "L.Chevalier30",
-    "value": 783
+    "name": "VA2S",
+    "value": 784
    },
    {
-    "name": "VA2S",
-    "value": 781
+    "name": "L.Chevalier30",
+    "value": 783
    },
    {
     "name": "Proxymore",
@@ -657,7 +657,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 636
+    "value": 640
    },
    {
     "name": "thomas09249",
@@ -745,15 +745,15 @@
    },
    {
     "name": "Liberty.City",
+    "value": 101
+   },
+   {
+    "name": "Astreu",
     "value": 96
    },
    {
     "name": "LaPulga87",
     "value": 95
-   },
-   {
-    "name": "Astreu",
-    "value": 92
    },
    {
     "name": "kouage32",
@@ -780,15 +780,15 @@
     "value": 68
    },
    {
+    "name": "Lyoreea",
+    "value": 55
+   },
+   {
     "name": "habbo-1-10-8",
     "value": 52
    },
    {
     "name": "Gwendolineo",
-    "value": 51
-   },
-   {
-    "name": "Lyoreea",
     "value": 51
    },
    {
