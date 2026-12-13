@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T22:45:32+00:00",
+ "updated": "2026-12-13T22:50:02+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -415,7 +415,7 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 4362
+    "value": 4366
    },
    {
     "name": "Pantheon_",
@@ -423,11 +423,11 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 3513
+    "value": 3518
    },
    {
     "name": "andrew16a",
-    "value": 3465
+    "value": 3469
    },
    {
     "name": "dadou07",
@@ -451,7 +451,7 @@
    },
    {
     "name": "Zebigboss13140",
-    "value": 1853
+    "value": 1857
    },
    {
     "name": "Systex",
@@ -503,7 +503,7 @@
    },
    {
     "name": "VA2S",
-    "value": 1182
+    "value": 1186
    },
    {
     "name": "habbo22t",
@@ -613,23 +613,23 @@
   "week": [
    {
     "name": "andrew16a",
-    "value": 1879
+    "value": 1883
    },
    {
     "name": "Zebigboss13140",
-    "value": 1853
+    "value": 1857
    },
    {
     "name": "Systex",
     "value": 1833
    },
    {
-    "name": "apo4020",
-    "value": 1298
+    "name": "BiBiCHarBo",
+    "value": 1299
    },
    {
-    "name": "BiBiCHarBo",
-    "value": 1294
+    "name": "apo4020",
+    "value": 1298
    },
    {
     "name": "dadou07",
@@ -641,7 +641,7 @@
    },
    {
     "name": "VA2S",
-    "value": 816
+    "value": 820
    },
    {
     "name": "L.Chevalier30",
@@ -673,7 +673,7 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 442
+    "value": 446
    },
    {
     "name": "-Massimo-",
@@ -776,6 +776,10 @@
     "value": 75
    },
    {
+    "name": ".:Maye05:.",
+    "value": 71
+   },
+   {
     "name": "Estrella_",
     "value": 68
    },
@@ -786,10 +790,6 @@
    {
     "name": "Mr.Dino",
     "value": 68
-   },
-   {
-    "name": ".:Maye05:.",
-    "value": 67
    },
    {
     "name": "habbo-1-10-8",
