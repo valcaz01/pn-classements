@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T23:04:00+00:00",
+ "updated": "2026-12-13T23:09:03+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -132,12 +132,12 @@
     "value": 49
    },
    {
-    "name": "Monsieur-RF",
-    "value": 47
+    "name": "Zebigboss13140",
+    "value": 49
    },
    {
-    "name": "Zebigboss13140",
-    "value": 44
+    "name": "Monsieur-RF",
+    "value": 47
    },
    {
     "name": "Zebra-",
@@ -204,7 +204,12 @@
     "value": 23
    }
   ],
-  "week": []
+  "week": [
+   {
+    "name": "Zebigboss13140",
+    "value": 5
+   }
+  ]
  },
  "pr": {
   "total": [
@@ -222,11 +227,11 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 3531
+    "value": 3536
    },
    {
     "name": "andrew16a",
-    "value": 3481
+    "value": 3484
    },
    {
     "name": "dadou07",
@@ -250,7 +255,7 @@
    },
    {
     "name": "Zebigboss13140",
-    "value": 1871
+    "value": 1873
    },
    {
     "name": "Systex",
@@ -302,7 +307,7 @@
    },
    {
     "name": "VA2S",
-    "value": 1196
+    "value": 1201
    },
    {
     "name": "habbo22t",
@@ -411,24 +416,24 @@
   ],
   "week": [
    {
-    "name": "Zebigboss13140",
-    "value": 5
-   },
-   {
     "name": ".:Maye05:.",
-    "value": 4
+    "value": 9
    },
    {
     "name": "BiBiCHarBo",
-    "value": 4
+    "value": 9
    },
    {
     "name": "VA2S",
-    "value": 4
+    "value": 9
+   },
+   {
+    "name": "Zebigboss13140",
+    "value": 7
    },
    {
     "name": "andrew16a",
-    "value": 3
+    "value": 6
    },
    {
     "name": "habbo-160-3",
