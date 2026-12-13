@@ -35,6 +35,7 @@ import re
 import subprocess
 import sys
 import threading
+import tempfile
 import time
 import unicodedata
 import traceback
@@ -56,6 +57,7 @@ from formations import DELAI_MENTION_QG, TableauFormations
 from promotions_qg import AlertesBadgesQG
 from suivi_qg import SuiviQG
 from bonus_notations import BonusNotations
+from primes_podium import enqueue as enqueue_podium, podium_winners
 
 VERSION = "2026-10-28.1"   # diagnostic de mise en service (ne pas changer sans raison : il est re-posté)
 APERCU = "2026-10-28-xp2"  # changer cette valeur pour reposter l'aperçu dans #Classement-hebdo
@@ -498,8 +500,20 @@ def read_json(path, default):
 
 
 def write_json(path, data):
-    Path(path).parent.mkdir(parents=True, exist_ok=True)
-    Path(path).write_text(json.dumps(data, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
+    path = Path(path)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    if path != HEBDO_STATE and path.parent != REPO / "hebdo":
+        path.write_text(json.dumps(data, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
+        return
+    tmp = tempfile.NamedTemporaryFile(mode="w", encoding="utf-8", dir=path.parent, delete=False)
+    try:
+        with tmp:
+            json.dump(data, tmp, ensure_ascii=False, indent=1, sort_keys=True)
+            tmp.flush()
+            os.fsync(tmp.fileno())
+        os.replace(tmp.name, path)
+    finally:
+        Path(tmp.name).unlink(missing_ok=True)
 
 
 def avatar(name, head=False):
@@ -512,7 +526,7 @@ def avatar(name, head=False):
 def podium_embeds(rows, debut, fin, remise):
     """Podium : un en-tête + une carte par place (avatar en pied, pour habiller les bots du QG)."""
     titre = f"🏆 Classement recrutement — semaine du {debut:%d/%m} au {fin:%d/%m}"
-    top = [r for r in sorted(rows, key=lambda r: (-r[2], r[1].casefold())) if r[2] > 0][:3]
+    top = podium_winners(rows)
     if not top:
         return [discord.Embed(title=titre, description="Aucun point de recrutement cette semaine.", color=OR)]
     head = discord.Embed(title=titre, color=OR,
@@ -830,14 +844,35 @@ class PNBot(discord.Client):
 
     async def post_podium(self, state, semaine):
         monday = datetime.fromisoformat(semaine).replace(tzinfo=PARIS)
-        snap = read_json(REPO / state["fichier"], {"classement": []})
+        snap = read_json(REPO / state["fichier"], None)
+        if not isinstance(snap, dict) or snap.get("semaine_du") != (monday - timedelta(days=7)).date().isoformat() or not isinstance(snap.get("classement"), list):
+            raise ValueError("Archive du podium officiel indisponible")
         rows = [(r["id"], r["pseudo"], r["points"]) for r in snap["classement"]]
         embeds = podium_embeds(rows, monday - timedelta(days=7), monday - timedelta(days=1), monday)
         if state.get("echecs"):
             embeds.append(discord.Embed(color=ROUGE, description="⚠️ Remise à 0 refusée pour : "
                                         + ", ".join(state["echecs"])[:900]))
-        ch = await self.channel(HEBDO_CHANNEL_ID)
-        await ch.send(embeds=embeds)
+        # Le marqueur appartient exclusivement à l'annonce officielle, jamais à l'aperçu.
+        marker = f"Podium officiel du {monday:%d/%m/%Y}"
+        old_footer = embeds[0].footer.text
+        embeds[0].set_footer(text=f"{old_footer} · {marker}" if old_footer else marker)
+        if not state.get("discord_podium_id"):
+            ch = await self.channel(HEBDO_CHANNEL_ID)
+            message = None
+            if state.get("podium_tentative"):
+                async for candidate in ch.history(limit=None, after=monday - timedelta(seconds=1), before=monday+timedelta(days=7)):
+                    if (candidate.author.id == self.user.id and candidate.embeds
+                            and candidate.embeds[0].footer.text == embeds[0].footer.text):
+                        message = candidate
+                        break
+            else:
+                state["podium_tentative"] = True
+                write_json(HEBDO_STATE, state)
+            if message is None:
+                message = await ch.send(embeds=embeds)
+            state["discord_podium_id"] = str(message.id)
+            write_json(HEBDO_STATE, state)
+        await asyncio.to_thread(enqueue_podium, self.boutique.database, semaine, state["discord_podium_id"], podium_winners(rows))
         state["publie"] = True
         write_json(HEBDO_STATE, state)
 
