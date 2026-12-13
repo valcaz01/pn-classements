@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T23:13:31+00:00",
+ "updated": "2026-12-13T23:18:01+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -117,7 +117,7 @@
    },
    {
     "name": "Systex",
-    "value": 51
+    "value": 53
    },
    {
     "name": "MagicalArt",
@@ -208,6 +208,10 @@
    {
     "name": "Zebigboss13140",
     "value": 5
+   },
+   {
+    "name": "Systex",
+    "value": 2
    }
   ]
  },
@@ -227,7 +231,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 3540
+    "value": 3544
    },
    {
     "name": "andrew16a",
@@ -307,7 +311,7 @@
    },
    {
     "name": "VA2S",
-    "value": 1205
+    "value": 1209
    },
    {
     "name": "habbo22t",
@@ -417,11 +421,11 @@
   "week": [
    {
     "name": "BiBiCHarBo",
-    "value": 13
+    "value": 17
    },
    {
     "name": "VA2S",
-    "value": 13
+    "value": 17
    },
    {
     "name": ".:Maye05:.",
