@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T15:33:29+00:00",
+ "updated": "2026-12-13T15:37:59+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -81,7 +81,7 @@
    },
    {
     "name": "Padre",
-    "value": 81
+    "value": 83
    },
    {
     "name": "Mi,hermano",
@@ -386,6 +386,10 @@
     "value": 6
    },
    {
+    "name": "Padre",
+    "value": 6
+   },
+   {
     "name": "Zebra-",
     "value": 6
    },
@@ -400,10 +404,6 @@
    {
     "name": "tcharmil",
     "value": 5
-   },
-   {
-    "name": "Juni_",
-    "value": 4
    }
   ]
  },
@@ -523,7 +523,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 938
+    "value": 943
    },
    {
     "name": "Lovepanda",
@@ -661,7 +661,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 554
+    "value": 559
    },
    {
     "name": "Richesse",
