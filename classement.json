@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T19:40:32+00:00",
+ "updated": "2026-12-13T19:45:31+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -53,7 +53,7 @@
    },
    {
     "name": "LorenzoVisconti",
-    "value": 97
+    "value": 99
    },
    {
     "name": "Kouukii",
@@ -246,12 +246,12 @@
     "value": 40
    },
    {
-    "name": "Proxymore",
+    "name": "LorenzoVisconti",
     "value": 40
    },
    {
-    "name": "LorenzoVisconti",
-    "value": 38
+    "name": "Proxymore",
+    "value": 40
    },
    {
     "name": "Hectorr",
@@ -419,7 +419,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 3561
+    "value": 3566
    },
    {
     "name": "BiBiCHarBo",
@@ -534,12 +534,12 @@
     "value": 900
    },
    {
-    "name": "MagicalArt",
-    "value": 801
+    "name": "Astreu",
+    "value": 802
    },
    {
-    "name": "Astreu",
-    "value": 797
+    "name": "MagicalArt",
+    "value": 801
    },
    {
     "name": "xX_Reiina_Xx",
@@ -555,7 +555,7 @@
    },
    {
     "name": "juju141nam",
-    "value": 743
+    "value": 747
    },
    {
     "name": "charlie-XCX123",
@@ -657,7 +657,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 626
+    "value": 631
    },
    {
     "name": "thomas09249",
@@ -689,7 +689,7 @@
    },
    {
     "name": "juju141nam",
-    "value": 355
+    "value": 359
    },
    {
     "name": "Shizuku",
@@ -748,6 +748,10 @@
     "value": 95
    },
    {
+    "name": "Liberty.City",
+    "value": 92
+   },
+   {
     "name": "kouage32",
     "value": 89
    },
@@ -756,12 +760,8 @@
     "value": 89
    },
    {
-    "name": "Liberty.City",
-    "value": 87
-   },
-   {
     "name": "Astreu",
-    "value": 83
+    "value": 88
    },
    {
     "name": "Edri",
