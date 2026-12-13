@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T17:58:29+00:00",
+ "updated": "2026-12-13T18:03:02+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -124,12 +124,12 @@
     "value": 49
    },
    {
-    "name": "thomas09249",
+    "name": "MagicalArt",
     "value": 48
    },
    {
-    "name": "MagicalArt",
-    "value": 47
+    "name": "thomas09249",
+    "value": 48
    },
    {
     "name": "Monsieur-RF",
@@ -310,15 +310,15 @@
     "value": 14
    },
    {
+    "name": "MagicalArt",
+    "value": 14
+   },
+   {
     "name": "Icarem",
     "value": 13
    },
    {
     "name": "Lovepanda",
-    "value": 13
-   },
-   {
-    "name": "MagicalArt",
     "value": 13
    },
    {
@@ -713,7 +713,7 @@
    },
    {
     "name": "Juni_",
-    "value": 205
+    "value": 210
    },
    {
     "name": "Padre",
