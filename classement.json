@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T19:26:03+00:00",
+ "updated": "2026-12-13T19:31:03+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -419,7 +419,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 3548
+    "value": 3553
    },
    {
     "name": "BiBiCHarBo",
@@ -510,11 +510,11 @@
     "value": 1171
    },
    {
-    "name": "Richesse",
-    "value": 1133
+    "name": "VA2S",
+    "value": 1137
    },
    {
-    "name": "VA2S",
+    "name": "Richesse",
     "value": 1133
    },
    {
@@ -555,7 +555,7 @@
    },
    {
     "name": "juju141nam",
-    "value": 732
+    "value": 736
    },
    {
     "name": "charlie-XCX123",
@@ -645,7 +645,7 @@
    },
    {
     "name": "VA2S",
-    "value": 767
+    "value": 771
    },
    {
     "name": "Proxymore",
@@ -661,7 +661,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 613
+    "value": 618
    },
    {
     "name": "Richesse",
@@ -689,7 +689,7 @@
    },
    {
     "name": "juju141nam",
-    "value": 344
+    "value": 348
    },
    {
     "name": "Shizuku",
@@ -764,12 +764,12 @@
     "value": 81
    },
    {
-    "name": "OMGCoucOasis",
+    "name": "Edri",
     "value": 75
    },
    {
-    "name": "Edri",
-    "value": 73
+    "name": "OMGCoucOasis",
+    "value": 75
    },
    {
     "name": "Estrella_",
