@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T14:39:26+00:00",
+ "updated": "2026-12-13T14:43:59+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -149,7 +149,7 @@
    },
    {
     "name": "gotica",
-    "value": 35
+    "value": 37
    },
    {
     "name": ".:Krustiz:.",
@@ -342,6 +342,10 @@
     "value": 10
    },
    {
+    "name": "gotica",
+    "value": 10
+   },
+   {
     "name": "juju141nam",
     "value": 10
    },
@@ -355,10 +359,6 @@
    },
    {
     "name": "Enqueteur",
-    "value": 8
-   },
-   {
-    "name": "gotica",
     "value": 8
    },
    {
@@ -527,7 +527,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 900
+    "value": 904
    },
    {
     "name": "Kouukii",
@@ -661,7 +661,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 516
+    "value": 520
    },
    {
     "name": "Richesse",
@@ -773,7 +773,7 @@
    },
    {
     "name": "Juni_",
-    "value": 61
+    "value": 66
    },
    {
     "name": "habbo-1-10-8",
