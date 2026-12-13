@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T13:13:58+00:00",
+ "updated": "2026-12-13T13:18:29+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -25,7 +25,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 145
+    "value": 147
    },
    {
     "name": "Icarem",
@@ -243,7 +243,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 37
+    "value": 39
    },
    {
     "name": "LorenzoVisconti",
@@ -423,7 +423,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 3351
+    "value": 3355
    },
    {
     "name": "andrew16a",
@@ -629,7 +629,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 1132
+    "value": 1136
    },
    {
     "name": "dadou07",
@@ -809,7 +809,7 @@
    },
    {
     "name": "TktSueness",
-    "value": 34
+    "value": 35
    }
   ]
  }
