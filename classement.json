@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T12:42:30+00:00",
+ "updated": "2026-12-13T12:47:02+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -116,16 +116,16 @@
     "value": 53
    },
    {
+    "name": "Piingouin.",
+    "value": 49
+   },
+   {
     "name": "MagicalArt",
     "value": 47
    },
    {
     "name": "Monsieur-RF",
     "value": 47
-   },
-   {
-    "name": "Piingouin.",
-    "value": 46
    },
    {
     "name": "Systex",
@@ -322,6 +322,10 @@
     "value": 13
    },
    {
+    "name": "Piingouin.",
+    "value": 13
+   },
+   {
     "name": "pevanq640",
     "value": 12
    },
@@ -339,10 +343,6 @@
    },
    {
     "name": "juju141nam",
-    "value": 10
-   },
-   {
-    "name": "Piingouin.",
     "value": 10
    },
    {
@@ -423,7 +423,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 3326
+    "value": 3330
    },
    {
     "name": "andrew16a",
@@ -629,7 +629,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 1107
+    "value": 1111
    },
    {
     "name": "dadou07",
