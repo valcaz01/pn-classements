@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T11:56:39+00:00",
+ "updated": "2026-12-13T12:01:10+00:00",
  "week_start": "2026-12-07",
  "xp": {
   "total": [
@@ -52,15 +52,15 @@
     "value": 108
    },
    {
+    "name": "LorenzoVisconti",
+    "value": 95
+   },
+   {
     "name": "Astreu",
     "value": 93
    },
    {
     "name": "Kouukii",
-    "value": 93
-   },
-   {
-    "name": "LorenzoVisconti",
     "value": 93
    },
    {
@@ -242,6 +242,10 @@
     "value": 40
    },
    {
+    "name": "LorenzoVisconti",
+    "value": 36
+   },
+   {
     "name": "Proxymore",
     "value": 36
    },
@@ -252,10 +256,6 @@
    {
     "name": "Pantheon_",
     "value": 35
-   },
-   {
-    "name": "LorenzoVisconti",
-    "value": 34
    },
    {
     "name": "Richesse",
@@ -591,7 +591,7 @@
    },
    {
     "name": "LorenzoVisconti",
-    "value": 444
+    "value": 447
    },
    {
     "name": "elena6868",
