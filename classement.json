@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T08:17:01+00:00",
+ "updated": "2026-12-14T08:21:31+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -9,7 +9,7 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 177
+    "value": 179
    },
    {
     "name": "tiff34",
@@ -57,7 +57,7 @@
    },
    {
     "name": "dadou07",
-    "value": 95
+    "value": 96
    },
    {
     "name": "Kouukii",
@@ -210,12 +210,16 @@
     "value": 7
    },
    {
-    "name": "Zebigboss13140",
+    "name": "dadou07",
     "value": 5
    },
    {
-    "name": "dadou07",
-    "value": 4
+    "name": "habbo-160-3",
+    "value": 5
+   },
+   {
+    "name": "Zebigboss13140",
+    "value": 5
    },
    {
     "name": "Richesse",
@@ -223,10 +227,6 @@
    },
    {
     "name": "apo4020",
-    "value": 3
-   },
-   {
-    "name": "habbo-160-3",
     "value": 3
    },
    {
@@ -287,11 +287,11 @@
    },
    {
     "name": "dadou07",
-    "value": 2794
+    "value": 2797
    },
    {
     "name": "apo4020",
-    "value": 2619
+    "value": 2624
    },
    {
     "name": "-Massimo-",
@@ -303,7 +303,7 @@
    },
    {
     "name": "Proxymore",
-    "value": 1964
+    "value": 1968
    },
    {
     "name": "Hectorr",
@@ -347,7 +347,7 @@
    },
    {
     "name": "Richesse",
-    "value": 1308
+    "value": 1313
    },
    {
     "name": "Thomaaas28",
@@ -473,15 +473,15 @@
    },
    {
     "name": "Richesse",
-    "value": 175
+    "value": 180
+   },
+   {
+    "name": "Proxymore",
+    "value": 140
    },
    {
     "name": "habbo-160-3",
     "value": 138
-   },
-   {
-    "name": "Proxymore",
-    "value": 136
    },
    {
     "name": "Juni_",
@@ -500,15 +500,15 @@
     "value": 27
    },
    {
+    "name": "apo4020",
+    "value": 27
+   },
+   {
     "name": "-:AQUA:-",
     "value": 22
    },
    {
     "name": "-Massimo-",
-    "value": 22
-   },
-   {
-    "name": "apo4020",
     "value": 22
    },
    {
@@ -518,6 +518,10 @@
    {
     "name": "Zebigboss13140",
     "value": 11
+   },
+   {
+    "name": "dadou07",
+    "value": 3
    },
    {
     "name": "kouage32",
