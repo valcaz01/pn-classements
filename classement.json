@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T18:22:12+00:00",
+ "updated": "2026-12-14T18:26:43+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -483,7 +483,7 @@
    },
    {
     "name": "juju141nam",
-    "value": 772
+    "value": 776
    },
    {
     "name": "Zebra-",
@@ -652,6 +652,10 @@
     "value": 15
    },
    {
+    "name": "juju141nam",
+    "value": 13
+   },
+   {
     "name": "Padre",
     "value": 13
    },
@@ -662,10 +666,6 @@
    {
     "name": "Zebigboss13140",
     "value": 11
-   },
-   {
-    "name": "juju141nam",
-    "value": 9
    },
    {
     "name": "Icarem",
