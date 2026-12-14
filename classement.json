@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T19:24:08+00:00",
+ "updated": "2026-12-14T19:28:37+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -60,11 +60,11 @@
     "value": 101
    },
    {
-    "name": "Kouukii",
-    "value": 98
+    "name": "L.Chevalier30",
+    "value": 99
    },
    {
-    "name": "L.Chevalier30",
+    "name": "Kouukii",
     "value": 98
    },
    {
@@ -250,15 +250,15 @@
     "value": 5
    },
    {
+    "name": "L.Chevalier30",
+    "value": 5
+   },
+   {
     "name": "gotica",
     "value": 4
    },
    {
     "name": "Icarem",
-    "value": 4
-   },
-   {
-    "name": "L.Chevalier30",
     "value": 4
    },
    {
@@ -371,7 +371,7 @@
    },
    {
     "name": "dadou07",
-    "value": 2994
+    "value": 2999
    },
    {
     "name": "apo4020",
@@ -467,7 +467,7 @@
    },
    {
     "name": "Kouukii",
-    "value": 944
+    "value": 945
    },
    {
     "name": "Lovepanda",
@@ -572,12 +572,12 @@
     "value": 233
    },
    {
-    "name": "andrew16a",
-    "value": 205
+    "name": "dadou07",
+    "value": 206
    },
    {
-    "name": "dadou07",
-    "value": 201
+    "name": "andrew16a",
+    "value": 205
    },
    {
     "name": "Hectorr",
@@ -625,18 +625,18 @@
    },
    {
     "name": "Kouukii",
-    "value": 30
+    "value": 31
    },
    {
     "name": "L.Chevalier30",
     "value": 29
    },
    {
-    "name": "Aaliyah.vlte",
-    "value": 24
+    "name": "Edri",
+    "value": 27
    },
    {
-    "name": "Edri",
+    "name": "Aaliyah.vlte",
     "value": 24
    },
    {
@@ -682,6 +682,10 @@
    {
     "name": "kouage32",
     "value": 3
+   },
+   {
+    "name": "irysse",
+    "value": 2
    },
    {
     "name": "Systex",
