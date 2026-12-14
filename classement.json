@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T17:05:41+00:00",
+ "updated": "2026-12-14T17:10:11+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -347,11 +347,11 @@
    },
    {
     "name": "Pantheon_",
-    "value": 3761
+    "value": 3765
    },
    {
     "name": "andrew16a",
-    "value": 3650
+    "value": 3653
    },
    {
     "name": "apo4020",
@@ -359,11 +359,11 @@
    },
    {
     "name": "dadou07",
-    "value": 2919
+    "value": 2920
    },
    {
     "name": "tiff34",
-    "value": 2351
+    "value": 2355
    },
    {
     "name": "-Massimo-",
@@ -375,7 +375,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 2081
+    "value": 2085
    },
    {
     "name": "Zebigboss13140",
@@ -451,7 +451,7 @@
    },
    {
     "name": "Kouukii",
-    "value": 932
+    "value": 936
    },
    {
     "name": "Lovepanda",
@@ -507,7 +507,7 @@
    },
    {
     "name": "---Jayden---",
-    "value": 479
+    "value": 483
    },
    {
     "name": "_.Flora._",
@@ -553,15 +553,15 @@
    },
    {
     "name": "Pantheon_",
-    "value": 183
+    "value": 187
    },
    {
     "name": "andrew16a",
-    "value": 172
+    "value": 175
    },
    {
     "name": "Hectorr",
-    "value": 158
+    "value": 162
    },
    {
     "name": "habbo-160-3",
@@ -569,11 +569,11 @@
    },
    {
     "name": "dadou07",
-    "value": 126
+    "value": 127
    },
    {
     "name": "tiff34",
-    "value": 113
+    "value": 117
    },
    {
     "name": "Juni_",
@@ -597,7 +597,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 32
+    "value": 35
    },
    {
     "name": "L.Chevalier30",
@@ -617,7 +617,7 @@
    },
    {
     "name": "Kouukii",
-    "value": 18
+    "value": 22
    },
    {
     "name": "Mr.Dino",
@@ -644,6 +644,10 @@
     "value": 7
    },
    {
+    "name": "---Jayden---",
+    "value": 5
+   },
+   {
     "name": "kouage32",
     "value": 3
    },
@@ -654,10 +658,6 @@
    {
     "name": "Systex",
     "value": 2
-   },
-   {
-    "name": "---Jayden---",
-    "value": 1
    },
    {
     "name": "Freminet",
