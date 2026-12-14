@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T17:10:11+00:00",
+ "updated": "2026-12-14T17:14:43+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -57,7 +57,7 @@
    },
    {
     "name": "dadou07",
-    "value": 98
+    "value": 100
    },
    {
     "name": "Kouukii",
@@ -210,6 +210,10 @@
     "value": 10
    },
    {
+    "name": "dadou07",
+    "value": 9
+   },
+   {
     "name": "tiff34",
     "value": 9
    },
@@ -220,10 +224,6 @@
    {
     "name": "Zebigboss13140",
     "value": 8
-   },
-   {
-    "name": "dadou07",
-    "value": 7
    },
    {
     "name": "habbo-160-3",
@@ -306,6 +306,10 @@
     "value": 2
    },
    {
+    "name": "Lyoreea",
+    "value": 2
+   },
+   {
     "name": "VA2S",
     "value": 2
    },
@@ -347,11 +351,11 @@
    },
    {
     "name": "Pantheon_",
-    "value": 3765
+    "value": 3770
    },
    {
     "name": "andrew16a",
-    "value": 3653
+    "value": 3657
    },
    {
     "name": "apo4020",
@@ -363,7 +367,7 @@
    },
    {
     "name": "tiff34",
-    "value": 2355
+    "value": 2360
    },
    {
     "name": "-Massimo-",
@@ -375,7 +379,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 2085
+    "value": 2090
    },
    {
     "name": "Zebigboss13140",
@@ -451,7 +455,7 @@
    },
    {
     "name": "Kouukii",
-    "value": 936
+    "value": 941
    },
    {
     "name": "Lovepanda",
@@ -507,7 +511,7 @@
    },
    {
     "name": "---Jayden---",
-    "value": 483
+    "value": 488
    },
    {
     "name": "_.Flora._",
@@ -553,15 +557,15 @@
    },
    {
     "name": "Pantheon_",
-    "value": 187
+    "value": 192
    },
    {
     "name": "andrew16a",
-    "value": 175
+    "value": 179
    },
    {
     "name": "Hectorr",
-    "value": 162
+    "value": 167
    },
    {
     "name": "habbo-160-3",
@@ -573,7 +577,7 @@
    },
    {
     "name": "tiff34",
-    "value": 117
+    "value": 122
    },
    {
     "name": "Juni_",
@@ -592,12 +596,16 @@
     "value": 51
    },
    {
+    "name": ".:Maye05:.",
+    "value": 38
+   },
+   {
     "name": "VA2S",
     "value": 38
    },
    {
-    "name": ".:Maye05:.",
-    "value": 35
+    "name": "Kouukii",
+    "value": 27
    },
    {
     "name": "L.Chevalier30",
@@ -613,10 +621,6 @@
    },
    {
     "name": "-Massimo-",
-    "value": 22
-   },
-   {
-    "name": "Kouukii",
     "value": 22
    },
    {
@@ -640,12 +644,12 @@
     "value": 11
    },
    {
-    "name": "Icarem",
-    "value": 7
+    "name": "---Jayden---",
+    "value": 10
    },
    {
-    "name": "---Jayden---",
-    "value": 5
+    "name": "Icarem",
+    "value": 7
    },
    {
     "name": "kouage32",
