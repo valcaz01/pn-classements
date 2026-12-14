@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T17:37:12+00:00",
+ "updated": "2026-12-14T17:41:43+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -149,7 +149,7 @@
    },
    {
     "name": "---Jayden---",
-    "value": 38
+    "value": 39
    },
    {
     "name": "VA2S",
@@ -262,6 +262,10 @@
     "value": 4
    },
    {
+    "name": "ydob",
+    "value": 4
+   },
+   {
     "name": ".Libellule",
     "value": 3
    },
@@ -290,10 +294,6 @@
     "value": 3
    },
    {
-    "name": "ydob",
-    "value": 3
-   },
-   {
     "name": ".:Maye05:.",
     "value": 2
    },
@@ -303,6 +303,10 @@
    },
    {
     "name": "fixy94",
+    "value": 2
+   },
+   {
+    "name": "L-Hood",
     "value": 2
    },
    {
@@ -316,6 +320,10 @@
    {
     "name": "VA2S",
     "value": 2
+   },
+   {
+    "name": "---Jayden---",
+    "value": 1
    },
    {
     "name": "Juni_",
@@ -347,7 +355,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 3787
+    "value": 3791
    },
    {
     "name": "BiBiCHarBo",
@@ -363,7 +371,7 @@
    },
    {
     "name": "dadou07",
-    "value": 2934
+    "value": 2939
    },
    {
     "name": "tiff34",
@@ -379,7 +387,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 2109
+    "value": 2113
    },
    {
     "name": "Zebigboss13140",
@@ -411,7 +419,7 @@
    },
    {
     "name": "Shizuku",
-    "value": 1458
+    "value": 1460
    },
    {
     "name": "Richesse",
@@ -498,12 +506,12 @@
     "value": 565
    },
    {
-    "name": "leMr.IVAR",
+    "name": "---Jayden---",
     "value": 513
    },
    {
-    "name": "---Jayden---",
-    "value": 509
+    "name": "leMr.IVAR",
+    "value": 513
    },
    {
     "name": "Enqueteur",
@@ -557,7 +565,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 209
+    "value": 213
    },
    {
     "name": "andrew16a",
@@ -565,11 +573,11 @@
    },
    {
     "name": "Hectorr",
-    "value": 186
+    "value": 190
    },
    {
     "name": "dadou07",
-    "value": 141
+    "value": 146
    },
    {
     "name": "habbo-160-3",
@@ -592,12 +600,12 @@
     "value": 62
    },
    {
-    "name": "thomas09249",
-    "value": 51
+    "name": ".:Maye05:.",
+    "value": 54
    },
    {
-    "name": ".:Maye05:.",
-    "value": 49
+    "name": "thomas09249",
+    "value": 51
    },
    {
     "name": "VA2S",
@@ -605,7 +613,7 @@
    },
    {
     "name": "---Jayden---",
-    "value": 31
+    "value": 35
    },
    {
     "name": "Kouukii",
@@ -645,7 +653,7 @@
    },
    {
     "name": "Shizuku",
-    "value": 11
+    "value": 13
    },
    {
     "name": "Zebigboss13140",
@@ -666,6 +674,10 @@
    {
     "name": "Systex",
     "value": 2
+   },
+   {
+    "name": "@Octavio@",
+    "value": 1
    },
    {
     "name": "Freminet",
