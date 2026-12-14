@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T19:56:10+00:00",
+ "updated": "2026-12-14T20:00:41+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -77,7 +77,7 @@
    },
    {
     "name": "Lovepanda",
-    "value": 84
+    "value": 86
    },
    {
     "name": "Padre",
@@ -306,6 +306,10 @@
     "value": 2
    },
    {
+    "name": "elena6868",
+    "value": 2
+   },
+   {
     "name": "fixy94",
     "value": 2
    },
@@ -315,6 +319,10 @@
    },
    {
     "name": "LorenzoVisconti",
+    "value": 2
+   },
+   {
+    "name": "Lovepanda",
     "value": 2
    },
    {
@@ -427,7 +435,7 @@
    },
    {
     "name": "Richesse",
-    "value": 1386
+    "value": 1391
    },
    {
     "name": "fym",
@@ -560,12 +568,12 @@
     "value": 344
    },
    {
-    "name": "BiBiCHarBo",
-    "value": 255
+    "name": "Richesse",
+    "value": 258
    },
    {
-    "name": "Richesse",
-    "value": 253
+    "name": "BiBiCHarBo",
+    "value": 255
    },
    {
     "name": "Pantheon_",
