@@ -12,6 +12,7 @@ from boutique_forum import BANK, LEDGER, Forum, OrderRetry, author_path, local, 
 from boutique_flash import forum_is, prepare_receipt, publish_flash, signed_receipt, signal_debit, topic_path
 from boutique_pe import ORDER_ID, PARIS, PROMOTIONS, TOPIC, add_point, week
 import primes_podium
+import demissions_manuelles
 
 MIRROR = "profile_field_2_5"
 FOUNDER_REGISTER = "profile_field_2_6"
@@ -517,6 +518,10 @@ class MembersForum(Forum):
             primes_podium.process_due(self)
         except Exception as error:
             logging.getLogger("pn.primes").warning("Relevé de Supervision à reprendre (%s)", type(error).__name__)
+        try:
+            demissions_manuelles.cycle(self)
+        except Exception as error:
+            logging.getLogger("pn.demissions").warning("Lecture des flashs à reprendre (%s)",type(error).__name__)
         if failures:
             raise OrderRetry("Des opérations restent à vérifier")
         if not getattr(self,"ready_checked",False):
@@ -534,6 +539,7 @@ class MembersForum(Forum):
             display.pop("pendingStage",None)
             if corrected:
                 display["reconciledPurchasePromotions"]=display.get("reconciledPurchasePromotions",0)+corrected
+            display["retoursCivilsManuels"] = 1 if hasattr(self,"depart_page") else 0
             display.update(total=total,rows=[{k:r[k] for k in ("id","topic","time","kind","item","amount","state") if k in r} for r in rows],
                            service="boutique-membres-v2",peFlashForum=8,peFlashFormat="grade-total",peFlashAuthor="validator-native-post",peFlashProgress=5,pePurchasePromotion=1,founderReadback="verified-native-register",weeklyRecruitmentRewards=1,podiumRegisterAccess=podium_access,checkedAt=int(time.time()*1000))
             own=json.dumps(display,ensure_ascii=False,separators=(",",":"))
