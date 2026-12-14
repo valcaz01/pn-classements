@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T15:11:41+00:00",
+ "updated": "2026-12-14T15:16:12+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -60,12 +60,12 @@
     "value": 98
    },
    {
-    "name": "L.Chevalier30",
+    "name": "Kouukii",
     "value": 98
    },
    {
-    "name": "Kouukii",
-    "value": 97
+    "name": "L.Chevalier30",
+    "value": 98
    },
    {
     "name": "Astreu",
@@ -262,6 +262,10 @@
     "value": 3
    },
    {
+    "name": "Kouukii",
+    "value": 3
+   },
+   {
     "name": "Lewddon",
     "value": 3
    },
@@ -279,10 +283,6 @@
    },
    {
     "name": "fixy94",
-    "value": 2
-   },
-   {
-    "name": "Kouukii",
     "value": 2
    },
    {
@@ -331,7 +331,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 3650
+    "value": 3655
    },
    {
     "name": "andrew16a",
@@ -343,7 +343,7 @@
    },
    {
     "name": "apo4020",
-    "value": 2899
+    "value": 2904
    },
    {
     "name": "tiff34",
@@ -355,7 +355,7 @@
    },
    {
     "name": "Proxymore",
-    "value": 2205
+    "value": 2210
    },
    {
     "name": "Hectorr",
@@ -403,7 +403,7 @@
    },
    {
     "name": ".Libellule",
-    "value": 1279
+    "value": 1283
    },
    {
     "name": "Thomaaas28",
@@ -439,11 +439,11 @@
    },
    {
     "name": "Kouukii",
-    "value": 914
+    "value": 915
    },
    {
     "name": "xX_Reiina_Xx",
-    "value": 864
+    "value": 868
    },
    {
     "name": "Astreu",
@@ -521,11 +521,11 @@
   "week": [
    {
     "name": "Proxymore",
-    "value": 378
+    "value": 383
    },
    {
     "name": "apo4020",
-    "value": 302
+    "value": 307
    },
    {
     "name": "BiBiCHarBo",
@@ -561,15 +561,15 @@
    },
    {
     "name": "Pantheon_",
-    "value": 72
+    "value": 77
    },
    {
     "name": "xX_Reiina_Xx",
-    "value": 67
+    "value": 71
    },
    {
     "name": ".Libellule",
-    "value": 52
+    "value": 56
    },
    {
     "name": "VA2S",
@@ -629,6 +629,10 @@
    },
    {
     "name": "Freminet",
+    "value": 1
+   },
+   {
+    "name": "Kouukii",
     "value": 1
    }
   ]
