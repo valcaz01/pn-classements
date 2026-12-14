@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T05:37:01+00:00",
+ "updated": "2026-12-14T05:42:01+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -299,7 +299,7 @@
    },
    {
     "name": "Proxymore",
-    "value": 1839
+    "value": 1844
    },
    {
     "name": "Systex",
@@ -359,7 +359,7 @@
    },
    {
     "name": "Richesse",
-    "value": 1165
+    "value": 1170
    },
    {
     "name": "Monsieur-RF",
@@ -473,7 +473,7 @@
    },
    {
     "name": "Richesse",
-    "value": 32
+    "value": 37
    },
    {
     "name": "VA2S",
@@ -492,11 +492,11 @@
     "value": 22
    },
    {
-    "name": ".:Maye05:.",
-    "value": 11
+    "name": "Proxymore",
+    "value": 16
    },
    {
-    "name": "Proxymore",
+    "name": ".:Maye05:.",
     "value": 11
    },
    {
