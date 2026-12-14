@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T02:14:29+00:00",
+ "updated": "2026-12-14T02:19:01+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
    {
     "name": "BiBiCHarBo",
-    "value": 178
+    "value": 180
    },
    {
     "name": "habbo-160-3",
@@ -184,15 +184,15 @@
     "value": 27
    },
    {
+    "name": "Lewddon",
+    "value": 26
+   },
+   {
     "name": ".Dylan.",
     "value": 25
    },
    {
     "name": "_Rivens_",
-    "value": 24
-   },
-   {
-    "name": "Lewddon",
     "value": 24
    },
    {
@@ -210,6 +210,10 @@
     "value": 5
    },
    {
+    "name": "BiBiCHarBo",
+    "value": 4
+   },
+   {
     "name": "OnlyOneGuest",
     "value": 3
    },
@@ -222,7 +226,7 @@
     "value": 3
    },
    {
-    "name": "BiBiCHarBo",
+    "name": "Lewddon",
     "value": 2
    },
    {
@@ -259,7 +263,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 3604
+    "value": 3607
    },
    {
     "name": "Pantheon_",
@@ -279,7 +283,7 @@
    },
    {
     "name": "-Massimo-",
-    "value": 2309
+    "value": 2313
    },
    {
     "name": "tiff34",
@@ -355,7 +359,7 @@
    },
    {
     "name": "Richesse",
-    "value": 1137
+    "value": 1140
    },
    {
     "name": "Monsieur-RF",
@@ -453,7 +457,7 @@
   "week": [
    {
     "name": "BiBiCHarBo",
-    "value": 77
+    "value": 80
    },
    {
     "name": "tiff34",
@@ -481,7 +485,7 @@
    },
    {
     "name": "-Massimo-",
-    "value": 12
+    "value": 16
    },
    {
     "name": ".:Maye05:.",
@@ -493,7 +497,7 @@
    },
    {
     "name": "Richesse",
-    "value": 4
+    "value": 7
    },
    {
     "name": "kouage32",
