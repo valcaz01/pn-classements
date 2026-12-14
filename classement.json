@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T13:13:24+00:00",
+ "updated": "2026-12-14T13:18:10+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -303,7 +303,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 3556
+    "value": 3559
    },
    {
     "name": "dadou07",
@@ -311,7 +311,7 @@
    },
    {
     "name": "apo4020",
-    "value": 2822
+    "value": 2824
    },
    {
     "name": "tiff34",
@@ -501,7 +501,7 @@
    },
    {
     "name": "apo4020",
-    "value": 225
+    "value": 227
    },
    {
     "name": "habbo-160-3",
@@ -525,7 +525,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 78
+    "value": 81
    },
    {
     "name": "VA2S",
@@ -540,12 +540,16 @@
     "value": 22
    },
    {
-    "name": "Padre",
+    "name": "ydob",
+    "value": 16
+   },
+   {
+    "name": "Aaliyah.vlte",
     "value": 13
    },
    {
-    "name": "ydob",
-    "value": 12
+    "name": "Padre",
+    "value": 13
    },
    {
     "name": ".:Maye05:.",
@@ -554,10 +558,6 @@
    {
     "name": "Zebigboss13140",
     "value": 11
-   },
-   {
-    "name": "Aaliyah.vlte",
-    "value": 9
    },
    {
     "name": "Icarem",
