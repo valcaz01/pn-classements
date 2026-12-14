@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T14:35:43+00:00",
+ "updated": "2026-12-14T14:40:11+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -323,11 +323,11 @@
    },
    {
     "name": "Pantheon_",
-    "value": 3615
+    "value": 3619
    },
    {
     "name": "andrew16a",
-    "value": 3590
+    "value": 3594
    },
    {
     "name": "dadou07",
@@ -335,7 +335,7 @@
    },
    {
     "name": "apo4020",
-    "value": 2866
+    "value": 2868
    },
    {
     "name": "tiff34",
@@ -363,7 +363,7 @@
    },
    {
     "name": "Mr.Dino",
-    "value": 1823
+    "value": 1827
    },
    {
     "name": "L.Chevalier30",
@@ -398,12 +398,12 @@
     "value": 1276
    },
    {
-    "name": "halos34",
+    "name": ".Libellule",
     "value": 1257
    },
    {
-    "name": ".Libellule",
-    "value": 1253
+    "name": "halos34",
+    "value": 1257
    },
    {
     "name": "VA2S",
@@ -435,7 +435,7 @@
    },
    {
     "name": "xX_Reiina_Xx",
-    "value": 839
+    "value": 844
    },
    {
     "name": "Astreu",
@@ -517,7 +517,7 @@
    },
    {
     "name": "apo4020",
-    "value": 269
+    "value": 271
    },
    {
     "name": "BiBiCHarBo",
@@ -532,12 +532,12 @@
     "value": 138
    },
    {
-    "name": "dadou07",
+    "name": "andrew16a",
     "value": 116
    },
    {
-    "name": "andrew16a",
-    "value": 112
+    "name": "dadou07",
+    "value": 116
    },
    {
     "name": "tiff34",
@@ -553,19 +553,19 @@
    },
    {
     "name": "xX_Reiina_Xx",
-    "value": 42
+    "value": 47
+   },
+   {
+    "name": "Pantheon_",
+    "value": 41
    },
    {
     "name": "VA2S",
     "value": 38
    },
    {
-    "name": "Pantheon_",
-    "value": 37
-   },
-   {
     "name": ".Libellule",
-    "value": 26
+    "value": 30
    },
    {
     "name": "L.Chevalier30",
@@ -600,12 +600,12 @@
     "value": 11
    },
    {
-    "name": "Icarem",
-    "value": 7
+    "name": "Mr.Dino",
+    "value": 9
    },
    {
-    "name": "Mr.Dino",
-    "value": 5
+    "name": "Icarem",
+    "value": 7
    },
    {
     "name": "kouage32",
