@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T18:08:40+00:00",
+ "updated": "2026-12-14T18:13:10+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -383,7 +383,7 @@
    },
    {
     "name": "Proxymore",
-    "value": 2292
+    "value": 2297
    },
    {
     "name": "Hectorr",
@@ -482,12 +482,12 @@
     "value": 801
    },
    {
-    "name": "Zebra-",
+    "name": "juju141nam",
     "value": 765
    },
    {
-    "name": "juju141nam",
-    "value": 763
+    "name": "Zebra-",
+    "value": 765
    },
    {
     "name": "flo578",
@@ -549,7 +549,7 @@
   "week": [
    {
     "name": "Proxymore",
-    "value": 466
+    "value": 471
    },
    {
     "name": "apo4020",
@@ -674,6 +674,10 @@
    {
     "name": "kouage32",
     "value": 3
+   },
+   {
+    "name": "juju141nam",
+    "value": 2
    },
    {
     "name": "Systex",
