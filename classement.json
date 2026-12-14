@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T15:25:41+00:00",
+ "updated": "2026-12-14T15:30:14+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -113,7 +113,7 @@
    },
    {
     "name": "Systex",
-    "value": 57
+    "value": 59
    },
    {
     "name": "fym",
@@ -210,6 +210,10 @@
     "value": 10
    },
    {
+    "name": "Systex",
+    "value": 8
+   },
+   {
     "name": "Zebigboss13140",
     "value": 8
    },
@@ -228,10 +232,6 @@
    {
     "name": "tiff34",
     "value": 7
-   },
-   {
-    "name": "Systex",
-    "value": 6
    },
    {
     "name": "andrew16a",
@@ -335,7 +335,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 3664
+    "value": 3668
    },
    {
     "name": "andrew16a",
@@ -359,7 +359,7 @@
    },
    {
     "name": "Proxymore",
-    "value": 2219
+    "value": 2224
    },
    {
     "name": "Hectorr",
@@ -407,7 +407,7 @@
    },
    {
     "name": ".Libellule",
-    "value": 1288
+    "value": 1289
    },
    {
     "name": "Thomaaas28",
@@ -430,12 +430,12 @@
     "value": 1171
    },
    {
-    "name": "Monsieur-RF",
-    "value": 1014
+    "name": "thomas09249",
+    "value": 1017
    },
    {
-    "name": "thomas09249",
-    "value": 1013
+    "name": "Monsieur-RF",
+    "value": 1014
    },
    {
     "name": "Lovepanda",
@@ -447,7 +447,7 @@
    },
    {
     "name": "xX_Reiina_Xx",
-    "value": 878
+    "value": 882
    },
    {
     "name": "Astreu",
@@ -525,7 +525,7 @@
   "week": [
    {
     "name": "Proxymore",
-    "value": 392
+    "value": 397
    },
    {
     "name": "apo4020",
@@ -565,15 +565,15 @@
    },
    {
     "name": "Pantheon_",
-    "value": 86
+    "value": 90
    },
    {
     "name": "xX_Reiina_Xx",
-    "value": 81
+    "value": 85
    },
    {
     "name": ".Libellule",
-    "value": 61
+    "value": 62
    },
    {
     "name": "VA2S",
@@ -618,6 +618,10 @@
    {
     "name": "Icarem",
     "value": 7
+   },
+   {
+    "name": "thomas09249",
+    "value": 4
    },
    {
     "name": "kouage32",
