@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T05:22:32+00:00",
+ "updated": "2026-12-14T05:27:01+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -303,7 +303,7 @@
    },
    {
     "name": "Proxymore",
-    "value": 1830
+    "value": 1834
    },
    {
     "name": "Mr.Dino",
@@ -359,7 +359,7 @@
    },
    {
     "name": "Richesse",
-    "value": 1153
+    "value": 1158
    },
    {
     "name": "Monsieur-RF",
@@ -480,16 +480,16 @@
     "value": 27
    },
    {
+    "name": "Richesse",
+    "value": 25
+   },
+   {
     "name": "-:AQUA:-",
     "value": 22
    },
    {
     "name": "-Massimo-",
     "value": 22
-   },
-   {
-    "name": "Richesse",
-    "value": 20
    },
    {
     "name": ".:Maye05:.",
@@ -500,12 +500,12 @@
     "value": 11
    },
    {
-    "name": "kouage32",
-    "value": 3
+    "name": "Proxymore",
+    "value": 6
    },
    {
-    "name": "Proxymore",
-    "value": 2
+    "name": "kouage32",
+    "value": 3
    },
    {
     "name": "Systex",
