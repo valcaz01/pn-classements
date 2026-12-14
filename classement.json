@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T01:24:31+00:00",
+ "updated": "2026-12-14T01:29:00+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -247,7 +247,7 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 4385
+    "value": 4388
    },
    {
     "name": "Pantheon_",
@@ -255,7 +255,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 3566
+    "value": 3569
    },
    {
     "name": "andrew16a",
@@ -275,7 +275,7 @@
    },
    {
     "name": "tiff34",
-    "value": 2262
+    "value": 2266
    },
    {
     "name": "Hectorr",
@@ -431,7 +431,7 @@
    },
    {
     "name": "kouage32",
-    "value": 396
+    "value": 398
    },
    {
     "name": "Lewis.Jackson",
@@ -445,7 +445,11 @@
   "week": [
    {
     "name": "BiBiCHarBo",
-    "value": 39
+    "value": 42
+   },
+   {
+    "name": "tiff34",
+    "value": 28
    },
    {
     "name": "VA2S",
@@ -456,19 +460,15 @@
     "value": 27
    },
    {
-    "name": "tiff34",
-    "value": 24
-   },
-   {
     "name": "-:AQUA:-",
     "value": 22
    },
    {
-    "name": ".:Maye05:.",
-    "value": 11
+    "name": "habbo-160-3",
+    "value": 14
    },
    {
-    "name": "habbo-160-3",
+    "name": ".:Maye05:.",
     "value": 11
    },
    {
@@ -477,7 +477,11 @@
    },
    {
     "name": "Juni_",
-    "value": 2
+    "value": 6
+   },
+   {
+    "name": "kouage32",
+    "value": 3
    },
    {
     "name": "Systex",
@@ -485,10 +489,6 @@
    },
    {
     "name": "Freminet",
-    "value": 1
-   },
-   {
-    "name": "kouage32",
     "value": 1
    }
   ]
