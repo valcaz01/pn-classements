@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T16:33:40+00:00",
+ "updated": "2026-12-14T16:38:12+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -343,11 +343,11 @@
    },
    {
     "name": "Pantheon_",
-    "value": 3730
+    "value": 3735
    },
    {
     "name": "andrew16a",
-    "value": 3633
+    "value": 3637
    },
    {
     "name": "apo4020",
@@ -367,11 +367,11 @@
    },
    {
     "name": "Proxymore",
-    "value": 2278
+    "value": 2282
    },
    {
     "name": "Hectorr",
-    "value": 2049
+    "value": 2053
    },
    {
     "name": "Zebigboss13140",
@@ -439,7 +439,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 1054
+    "value": 1058
    },
    {
     "name": "Monsieur-RF",
@@ -533,7 +533,7 @@
   "week": [
    {
     "name": "Proxymore",
-    "value": 452
+    "value": 456
    },
    {
     "name": "apo4020",
@@ -549,11 +549,11 @@
    },
    {
     "name": "andrew16a",
-    "value": 155
+    "value": 159
    },
    {
     "name": "Pantheon_",
-    "value": 152
+    "value": 157
    },
    {
     "name": "habbo-160-3",
@@ -561,7 +561,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 126
+    "value": 130
    },
    {
     "name": "dadou07",
@@ -585,7 +585,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 41
+    "value": 45
    },
    {
     "name": "VA2S",
@@ -608,6 +608,10 @@
     "value": 22
    },
    {
+    "name": ".:Maye05:.",
+    "value": 17
+   },
+   {
     "name": "Mr.Dino",
     "value": 16
    },
@@ -618,10 +622,6 @@
    {
     "name": "Edri",
     "value": 15
-   },
-   {
-    "name": ".:Maye05:.",
-    "value": 13
    },
    {
     "name": "Padre",
