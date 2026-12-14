@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T03:11:04+00:00",
+ "updated": "2026-12-14T03:15:33+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -259,7 +259,7 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 4422
+    "value": 4427
    },
    {
     "name": "BiBiCHarBo",
@@ -465,7 +465,11 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 48
+    "value": 53
+   },
+   {
+    "name": "Juni_",
+    "value": 28
    },
    {
     "name": "VA2S",
@@ -474,10 +478,6 @@
    {
     "name": "andrew16a",
     "value": 27
-   },
-   {
-    "name": "Juni_",
-    "value": 24
    },
    {
     "name": "-:AQUA:-",
