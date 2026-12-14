@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T16:15:41+00:00",
+ "updated": "2026-12-14T16:20:10+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -144,11 +144,11 @@
     "value": 40
    },
    {
-    "name": "---Jayden---",
-    "value": 38
+    "name": "gotica",
+    "value": 39
    },
    {
-    "name": "gotica",
+    "name": "---Jayden---",
     "value": 38
    },
    {
@@ -290,6 +290,10 @@
     "value": 2
    },
    {
+    "name": "gotica",
+    "value": 2
+   },
+   {
     "name": "LorenzoVisconti",
     "value": 2
    },
@@ -303,10 +307,6 @@
    },
    {
     "name": "Edri",
-    "value": 1
-   },
-   {
-    "name": "gotica",
     "value": 1
    },
    {
@@ -343,11 +343,11 @@
    },
    {
     "name": "Pantheon_",
-    "value": 3712
+    "value": 3717
    },
    {
     "name": "andrew16a",
-    "value": 3624
+    "value": 3628
    },
    {
     "name": "apo4020",
@@ -367,11 +367,11 @@
    },
    {
     "name": "Proxymore",
-    "value": 2269
+    "value": 2270
    },
    {
     "name": "Hectorr",
-    "value": 2031
+    "value": 2035
    },
    {
     "name": "Zebigboss13140",
@@ -533,7 +533,7 @@
   "week": [
    {
     "name": "Proxymore",
-    "value": 442
+    "value": 443
    },
    {
     "name": "apo4020",
@@ -549,27 +549,27 @@
    },
    {
     "name": "andrew16a",
-    "value": 146
+    "value": 150
+   },
+   {
+    "name": "Pantheon_",
+    "value": 139
    },
    {
     "name": "habbo-160-3",
     "value": 138
    },
    {
-    "name": "Pantheon_",
-    "value": 134
-   },
-   {
     "name": "dadou07",
     "value": 116
    },
    {
-    "name": "tiff34",
-    "value": 110
+    "name": "Hectorr",
+    "value": 112
    },
    {
-    "name": "Hectorr",
-    "value": 108
+    "name": "tiff34",
+    "value": 110
    },
    {
     "name": "Juni_",
@@ -616,6 +616,10 @@
     "value": 16
    },
    {
+    "name": "Edri",
+    "value": 14
+   },
+   {
     "name": "Padre",
     "value": 13
    },
@@ -626,10 +630,6 @@
    {
     "name": "Zebigboss13140",
     "value": 11
-   },
-   {
-    "name": "Edri",
-    "value": 10
    },
    {
     "name": "Icarem",
