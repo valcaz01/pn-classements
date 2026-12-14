@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T07:49:31+00:00",
+ "updated": "2026-12-14T07:54:00+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
    {
     "name": "BiBiCHarBo",
-    "value": 181
+    "value": 183
    },
    {
     "name": "habbo-160-3",
@@ -49,7 +49,7 @@
    },
    {
     "name": "apo4020",
-    "value": 108
+    "value": 111
    },
    {
     "name": "LorenzoVisconti",
@@ -92,11 +92,11 @@
     "value": 71
    },
    {
-    "name": "flo578",
-    "value": 70
+    "name": "Richesse",
+    "value": 71
    },
    {
-    "name": "Richesse",
+    "name": "flo578",
     "value": 70
    },
    {
@@ -207,11 +207,19 @@
   "week": [
    {
     "name": "BiBiCHarBo",
-    "value": 5
+    "value": 7
    },
    {
     "name": "Zebigboss13140",
     "value": 5
+   },
+   {
+    "name": "Richesse",
+    "value": 4
+   },
+   {
+    "name": "apo4020",
+    "value": 3
    },
    {
     "name": "habbo-160-3",
@@ -223,10 +231,6 @@
    },
    {
     "name": "OnlyOneGuest",
-    "value": 3
-   },
-   {
-    "name": "Richesse",
     "value": 3
    },
    {
@@ -263,11 +267,11 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 4487
+    "value": 4491
    },
    {
     "name": "BiBiCHarBo",
-    "value": 3729
+    "value": 3732
    },
    {
     "name": "Pantheon_",
@@ -339,7 +343,7 @@
    },
    {
     "name": "Richesse",
-    "value": 1282
+    "value": 1286
    },
    {
     "name": "Thomaaas28",
@@ -461,11 +465,11 @@
   "week": [
    {
     "name": "BiBiCHarBo",
-    "value": 202
+    "value": 205
    },
    {
     "name": "Richesse",
-    "value": 149
+    "value": 153
    },
    {
     "name": "Proxymore",
@@ -473,7 +477,7 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 113
+    "value": 117
    },
    {
     "name": "Juni_",
