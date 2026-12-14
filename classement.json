@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T16:06:42+00:00",
+ "updated": "2026-12-14T16:11:13+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -17,7 +17,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 155
+    "value": 156
    },
    {
     "name": "charlie-XCX123",
@@ -29,7 +29,7 @@
    },
    {
     "name": "Icarem",
-    "value": 145
+    "value": 146
    },
    {
     "name": "andrew16a",
@@ -242,11 +242,15 @@
     "value": 5
    },
    {
-    "name": "L.Chevalier30",
+    "name": "Pantheon_",
+    "value": 5
+   },
+   {
+    "name": "Icarem",
     "value": 4
    },
    {
-    "name": "Pantheon_",
+    "name": "L.Chevalier30",
     "value": 4
    },
    {
@@ -259,10 +263,6 @@
    },
    {
     "name": "Hectorr",
-    "value": 3
-   },
-   {
-    "name": "Icarem",
     "value": 3
    },
    {
@@ -335,15 +335,15 @@
    },
    {
     "name": "Pantheon_",
-    "value": 3704
+    "value": 3708
    },
    {
     "name": "andrew16a",
-    "value": 3615
+    "value": 3619
    },
    {
     "name": "apo4020",
-    "value": 2938
+    "value": 2941
    },
    {
     "name": "dadou07",
@@ -359,11 +359,11 @@
    },
    {
     "name": "Proxymore",
-    "value": 2260
+    "value": 2264
    },
    {
     "name": "Hectorr",
-    "value": 2024
+    "value": 2028
    },
    {
     "name": "Zebigboss13140",
@@ -431,7 +431,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 1041
+    "value": 1045
    },
    {
     "name": "Monsieur-RF",
@@ -525,11 +525,11 @@
   "week": [
    {
     "name": "Proxymore",
-    "value": 433
+    "value": 437
    },
    {
     "name": "apo4020",
-    "value": 341
+    "value": 344
    },
    {
     "name": "BiBiCHarBo",
@@ -540,16 +540,16 @@
     "value": 245
    },
    {
+    "name": "andrew16a",
+    "value": 141
+   },
+   {
     "name": "habbo-160-3",
     "value": 138
    },
    {
-    "name": "andrew16a",
-    "value": 137
-   },
-   {
     "name": "Pantheon_",
-    "value": 126
+    "value": 130
    },
    {
     "name": "dadou07",
@@ -561,7 +561,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 101
+    "value": 105
    },
    {
     "name": "Juni_",
@@ -581,7 +581,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 28
+    "value": 32
    },
    {
     "name": "L.Chevalier30",
@@ -620,12 +620,12 @@
     "value": 11
    },
    {
-    "name": "Icarem",
-    "value": 7
+    "name": "Edri",
+    "value": 8
    },
    {
-    "name": "Edri",
-    "value": 4
+    "name": "Icarem",
+    "value": 7
    },
    {
     "name": "kouage32",
