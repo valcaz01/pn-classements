@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T21:08:38+00:00",
+ "updated": "2026-12-14T21:13:10+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -375,7 +375,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 3737
+    "value": 3741
    },
    {
     "name": "dadou07",
@@ -430,12 +430,12 @@
     "value": 1555
    },
    {
-    "name": "Shizuku",
-    "value": 1460
+    "name": "Richesse",
+    "value": 1461
    },
    {
-    "name": "Richesse",
-    "value": 1457
+    "name": "Shizuku",
+    "value": 1460
    },
    {
     "name": "fym",
@@ -479,7 +479,7 @@
    },
    {
     "name": "Lovepanda",
-    "value": 931
+    "value": 935
    },
    {
     "name": "xX_Reiina_Xx",
@@ -569,11 +569,11 @@
    },
    {
     "name": "Richesse",
-    "value": 324
+    "value": 328
    },
    {
     "name": "andrew16a",
-    "value": 259
+    "value": 263
    },
    {
     "name": "BiBiCHarBo",
@@ -672,6 +672,10 @@
     "value": 16
    },
    {
+    "name": "Lovepanda",
+    "value": 14
+   },
+   {
     "name": "Padre",
     "value": 13
    },
@@ -682,10 +686,6 @@
    {
     "name": "Zebigboss13140",
     "value": 11
-   },
-   {
-    "name": "Lovepanda",
-    "value": 10
    },
    {
     "name": "Icarem",
