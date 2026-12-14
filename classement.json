@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T00:35:01+00:00",
+ "updated": "2026-12-14T00:39:31+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -53,7 +53,7 @@
    },
    {
     "name": "LorenzoVisconti",
-    "value": 99
+    "value": 101
    },
    {
     "name": "Kouukii",
@@ -216,6 +216,10 @@
    {
     "name": "Systex",
     "value": 3
+   },
+   {
+    "name": "LorenzoVisconti",
+    "value": 2
    },
    {
     "name": "BiBiCHarBo",
