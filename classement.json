@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T17:28:13+00:00",
+ "updated": "2026-12-14T17:32:42+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -290,6 +290,10 @@
     "value": 3
    },
    {
+    "name": "ydob",
+    "value": 3
+   },
+   {
     "name": ".:Maye05:.",
     "value": 2
    },
@@ -311,10 +315,6 @@
    },
    {
     "name": "VA2S",
-    "value": 2
-   },
-   {
-    "name": "ydob",
     "value": 2
    },
    {
@@ -347,7 +347,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 3781
+    "value": 3782
    },
    {
     "name": "BiBiCHarBo",
@@ -355,7 +355,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 3669
+    "value": 3674
    },
    {
     "name": "apo4020",
@@ -363,7 +363,7 @@
    },
    {
     "name": "dadou07",
-    "value": 2927
+    "value": 2930
    },
    {
     "name": "tiff34",
@@ -379,7 +379,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 2100
+    "value": 2105
    },
    {
     "name": "Zebigboss13140",
@@ -411,7 +411,7 @@
    },
    {
     "name": "Shizuku",
-    "value": 1449
+    "value": 1453
    },
    {
     "name": "Richesse",
@@ -503,7 +503,7 @@
    },
    {
     "name": "---Jayden---",
-    "value": 500
+    "value": 505
    },
    {
     "name": "Enqueteur",
@@ -557,15 +557,15 @@
    },
    {
     "name": "Pantheon_",
-    "value": 203
+    "value": 204
    },
    {
     "name": "andrew16a",
-    "value": 191
+    "value": 196
    },
    {
     "name": "Hectorr",
-    "value": 177
+    "value": 182
    },
    {
     "name": "habbo-160-3",
@@ -573,7 +573,7 @@
    },
    {
     "name": "dadou07",
-    "value": 134
+    "value": 137
    },
    {
     "name": "tiff34",
@@ -597,7 +597,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 42
+    "value": 45
    },
    {
     "name": "VA2S",
@@ -608,16 +608,16 @@
     "value": 28
    },
    {
+    "name": "---Jayden---",
+    "value": 27
+   },
+   {
     "name": "L.Chevalier30",
     "value": 26
    },
    {
     "name": "Aaliyah.vlte",
     "value": 24
-   },
-   {
-    "name": "---Jayden---",
-    "value": 22
    },
    {
     "name": "-:AQUA:-",
@@ -656,12 +656,12 @@
     "value": 7
    },
    {
-    "name": "kouage32",
-    "value": 3
+    "name": "Shizuku",
+    "value": 6
    },
    {
-    "name": "Shizuku",
-    "value": 2
+    "name": "kouage32",
+    "value": 3
    },
    {
     "name": "Systex",
