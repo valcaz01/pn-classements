@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T09:32:31+00:00",
+ "updated": "2026-12-14T09:37:30+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -13,7 +13,7 @@
    },
    {
     "name": "tiff34",
-    "value": 173
+    "value": 176
    },
    {
     "name": "charlie-XCX123",
@@ -214,6 +214,10 @@
     "value": 7
    },
    {
+    "name": "tiff34",
+    "value": 6
+   },
+   {
     "name": "dadou07",
     "value": 5
    },
@@ -239,10 +243,6 @@
    },
    {
     "name": "Systex",
-    "value": 3
-   },
-   {
-    "name": "tiff34",
     "value": 3
    },
    {
@@ -287,11 +287,11 @@
    },
    {
     "name": "dadou07",
-    "value": 2850
+    "value": 2855
    },
    {
     "name": "apo4020",
-    "value": 2689
+    "value": 2694
    },
    {
     "name": "-Massimo-",
@@ -303,7 +303,7 @@
    },
    {
     "name": "Proxymore",
-    "value": 2035
+    "value": 2040
    },
    {
     "name": "Hectorr",
@@ -477,7 +477,7 @@
    },
    {
     "name": "Proxymore",
-    "value": 207
+    "value": 212
    },
    {
     "name": "habbo-160-3",
@@ -489,11 +489,11 @@
    },
    {
     "name": "apo4020",
-    "value": 92
+    "value": 97
    },
    {
     "name": "dadou07",
-    "value": 56
+    "value": 61
    },
    {
     "name": "tiff34",
