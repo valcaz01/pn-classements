@@ -23,6 +23,14 @@ def page(body):
 
 
 class DecisionTests(unittest.TestCase):
+    def test_long_reason_is_preserved_in_decision_and_receipt(self):
+        reason = "Un premier paragraphe. " * 120 + "\nFin du motif."
+        body = f'<div id="pn-review-cancel-{OID}"><div class="pn-review-reason">{reason}</div></div>'
+        self.assertEqual(requested_decision(parse(body), OID), ("cancel", reason))
+        receipt = result_message(dict(id=OID, state="cancel", kind="purchase", item="pe", amount=25, reason=reason))
+        self.assertIn(reason, parse(receipt).get_text())
+        self.assertIsNone(requested_decision(parse(body.replace(reason, "  ")), OID))
+
     def test_scoped_marker_reason_and_legacy(self):
         body = f'<div id="pn-review-cancel-{OID}"><div class="pn-review-reason">Pièce &lt;manquante&gt;</div></div>'
         self.assertEqual(requested_decision(parse(body), OID), ("cancel", "Pièce <manquante>"))

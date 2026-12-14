@@ -30,14 +30,14 @@ def requested_decision(content, oid):
             return state, None
         detail = card.select_one(".pn-review-reason")
         reason = detail.get_text("\n", strip=True) if detail else ""
-        return (state, reason) if 0 < len(reason) <= 500 else None
+        return (state, reason) if reason else None
     text = content.get_text(" ", strip=True)
     if text == f"Validation boutique PN · 1 PE · {oid}":
         return ("done", None)
     prefix = f"Refus boutique PN · 1 PE · {oid} · "
     if text.startswith(prefix):
         reason = text[len(prefix):].strip()
-        if 0 < len(reason) <= 500:
+        if reason:
             return ("cancel", reason)
     return None
 
