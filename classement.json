@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T05:51:31+00:00",
+ "updated": "2026-12-14T05:56:02+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -263,11 +263,11 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 4439
+    "value": 4444
    },
    {
     "name": "BiBiCHarBo",
-    "value": 3626
+    "value": 3631
    },
    {
     "name": "Pantheon_",
@@ -303,7 +303,7 @@
    },
    {
     "name": "Proxymore",
-    "value": 1852
+    "value": 1856
    },
    {
     "name": "Systex",
@@ -354,12 +354,12 @@
     "value": 1220
    },
    {
-    "name": "habbo22t",
-    "value": 1179
+    "name": "Richesse",
+    "value": 1182
    },
    {
-    "name": "Richesse",
-    "value": 1178
+    "name": "habbo22t",
+    "value": 1179
    },
    {
     "name": "Lewddon",
@@ -460,16 +460,16 @@
   ],
   "week": [
    {
+    "name": "BiBiCHarBo",
+    "value": 104
+   },
+   {
     "name": "Juni_",
     "value": 100
    },
    {
-    "name": "BiBiCHarBo",
-    "value": 99
-   },
-   {
     "name": "habbo-160-3",
-    "value": 65
+    "value": 70
    },
    {
     "name": "tiff34",
@@ -477,7 +477,11 @@
    },
    {
     "name": "Richesse",
-    "value": 45
+    "value": 49
+   },
+   {
+    "name": "Proxymore",
+    "value": 28
    },
    {
     "name": "VA2S",
@@ -486,10 +490,6 @@
    {
     "name": "andrew16a",
     "value": 27
-   },
-   {
-    "name": "Proxymore",
-    "value": 24
    },
    {
     "name": "-:AQUA:-",
