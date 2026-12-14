@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T14:31:13+00:00",
+ "updated": "2026-12-14T14:35:43+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -323,11 +323,11 @@
    },
    {
     "name": "Pantheon_",
-    "value": 3614
+    "value": 3615
    },
    {
     "name": "andrew16a",
-    "value": 3585
+    "value": 3590
    },
    {
     "name": "dadou07",
@@ -363,7 +363,7 @@
    },
    {
     "name": "Mr.Dino",
-    "value": 1819
+    "value": 1823
    },
    {
     "name": "L.Chevalier30",
@@ -403,7 +403,7 @@
    },
    {
     "name": ".Libellule",
-    "value": 1248
+    "value": 1253
    },
    {
     "name": "VA2S",
@@ -435,7 +435,7 @@
    },
    {
     "name": "xX_Reiina_Xx",
-    "value": 837
+    "value": 839
    },
    {
     "name": "Astreu",
@@ -536,12 +536,12 @@
     "value": 116
    },
    {
-    "name": "tiff34",
-    "value": 110
+    "name": "andrew16a",
+    "value": 112
    },
    {
-    "name": "andrew16a",
-    "value": 107
+    "name": "tiff34",
+    "value": 110
    },
    {
     "name": "Juni_",
@@ -553,7 +553,7 @@
    },
    {
     "name": "xX_Reiina_Xx",
-    "value": 40
+    "value": 42
    },
    {
     "name": "VA2S",
@@ -561,7 +561,11 @@
    },
    {
     "name": "Pantheon_",
-    "value": 36
+    "value": 37
+   },
+   {
+    "name": ".Libellule",
+    "value": 26
    },
    {
     "name": "L.Chevalier30",
@@ -578,10 +582,6 @@
    {
     "name": "-Massimo-",
     "value": 22
-   },
-   {
-    "name": ".Libellule",
-    "value": 21
    },
    {
     "name": "ydob",
@@ -604,6 +604,10 @@
     "value": 7
    },
    {
+    "name": "Mr.Dino",
+    "value": 5
+   },
+   {
     "name": "kouage32",
     "value": 3
    },
@@ -617,10 +621,6 @@
    },
    {
     "name": "Freminet",
-    "value": 1
-   },
-   {
-    "name": "Mr.Dino",
     "value": 1
    }
   ]
