@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T10:27:02+00:00",
+ "updated": "2026-12-14T10:31:32+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -267,7 +267,7 @@
   "total": [
    {
     "name": "Padre",
-    "value": 5730
+    "value": 5733
    },
    {
     "name": "habbo-160-3",
@@ -287,15 +287,15 @@
    },
    {
     "name": "dadou07",
-    "value": 2863
+    "value": 2867
    },
    {
     "name": "apo4020",
-    "value": 2741
+    "value": 2745
    },
    {
     "name": "tiff34",
-    "value": 2336
+    "value": 2338
    },
    {
     "name": "-Massimo-",
@@ -303,11 +303,11 @@
    },
    {
     "name": "Proxymore",
-    "value": 2089
+    "value": 2093
    },
    {
     "name": "Hectorr",
-    "value": 1924
+    "value": 1928
    },
    {
     "name": "Zebigboss13140",
@@ -469,7 +469,7 @@
   "week": [
    {
     "name": "Proxymore",
-    "value": 261
+    "value": 265
    },
    {
     "name": "Richesse",
@@ -481,7 +481,7 @@
    },
    {
     "name": "apo4020",
-    "value": 144
+    "value": 148
    },
    {
     "name": "habbo-160-3",
@@ -493,11 +493,11 @@
    },
    {
     "name": "tiff34",
-    "value": 98
+    "value": 100
    },
    {
     "name": "dadou07",
-    "value": 69
+    "value": 73
    },
    {
     "name": "VA2S",
@@ -524,7 +524,15 @@
     "value": 11
    },
    {
+    "name": "Hectorr",
+    "value": 5
+   },
+   {
     "name": "kouage32",
+    "value": 3
+   },
+   {
+    "name": "Padre",
     "value": 3
    },
    {
@@ -533,10 +541,6 @@
    },
    {
     "name": "Freminet",
-    "value": 1
-   },
-   {
-    "name": "Hectorr",
     "value": 1
    }
   ]
