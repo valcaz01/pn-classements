@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T02:01:01+00:00",
+ "updated": "2026-12-14T02:05:31+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -255,7 +255,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 3597
+    "value": 3600
    },
    {
     "name": "Pantheon_",
@@ -275,11 +275,11 @@
    },
    {
     "name": "-Massimo-",
-    "value": 2297
+    "value": 2300
    },
    {
     "name": "tiff34",
-    "value": 2289
+    "value": 2293
    },
    {
     "name": "Hectorr",
@@ -449,11 +449,11 @@
   "week": [
    {
     "name": "BiBiCHarBo",
-    "value": 70
+    "value": 73
    },
    {
     "name": "tiff34",
-    "value": 51
+    "value": 55
    },
    {
     "name": "habbo-160-3",
@@ -482,6 +482,10 @@
    {
     "name": "Zebigboss13140",
     "value": 11
+   },
+   {
+    "name": "-Massimo-",
+    "value": 3
    },
    {
     "name": "kouage32",
