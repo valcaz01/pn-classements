@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T00:21:29+00:00",
+ "updated": "2026-12-14T00:26:01+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -462,6 +462,10 @@
    {
     "name": "Systex",
     "value": 2
+   },
+   {
+    "name": "Freminet",
+    "value": 1
    },
    {
     "name": "habbo-160-3",
