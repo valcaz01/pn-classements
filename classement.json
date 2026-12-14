@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T07:17:29+00:00",
+ "updated": "2026-12-14T07:22:01+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -267,7 +267,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 3697
+    "value": 3702
    },
    {
     "name": "Pantheon_",
@@ -295,7 +295,7 @@
    },
    {
     "name": "Proxymore",
-    "value": 1926
+    "value": 1930
    },
    {
     "name": "Hectorr",
@@ -347,7 +347,7 @@
    },
    {
     "name": "Richesse",
-    "value": 1252
+    "value": 1256
    },
    {
     "name": ".Libellule",
@@ -461,19 +461,19 @@
   "week": [
    {
     "name": "BiBiCHarBo",
-    "value": 170
+    "value": 175
    },
    {
     "name": "Richesse",
-    "value": 119
+    "value": 123
+   },
+   {
+    "name": "Proxymore",
+    "value": 102
    },
    {
     "name": "Juni_",
     "value": 100
-   },
-   {
-    "name": "Proxymore",
-    "value": 98
    },
    {
     "name": "habbo-160-3",
