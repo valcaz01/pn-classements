@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T14:17:42+00:00",
+ "updated": "2026-12-14T14:22:10+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -319,11 +319,11 @@
    },
    {
     "name": "Pantheon_",
-    "value": 3612
+    "value": 3614
    },
    {
     "name": "andrew16a",
-    "value": 3572
+    "value": 3576
    },
    {
     "name": "dadou07",
@@ -399,7 +399,7 @@
    },
    {
     "name": ".Libellule",
-    "value": 1235
+    "value": 1239
    },
    {
     "name": "VA2S",
@@ -431,7 +431,7 @@
    },
    {
     "name": "xX_Reiina_Xx",
-    "value": 828
+    "value": 833
    },
    {
     "name": "Astreu",
@@ -540,12 +540,12 @@
     "value": 100
    },
    {
-    "name": "Hectorr",
-    "value": 96
+    "name": "andrew16a",
+    "value": 98
    },
    {
-    "name": "andrew16a",
-    "value": 94
+    "name": "Hectorr",
+    "value": 96
    },
    {
     "name": "VA2S",
@@ -553,11 +553,11 @@
    },
    {
     "name": "Pantheon_",
-    "value": 34
+    "value": 36
    },
    {
     "name": "xX_Reiina_Xx",
-    "value": 31
+    "value": 36
    },
    {
     "name": "L.Chevalier30",
@@ -584,16 +584,16 @@
     "value": 13
    },
    {
+    "name": ".Libellule",
+    "value": 12
+   },
+   {
     "name": ".:Maye05:.",
     "value": 11
    },
    {
     "name": "Zebigboss13140",
     "value": 11
-   },
-   {
-    "name": ".Libellule",
-    "value": 8
    },
    {
     "name": "Icarem",
