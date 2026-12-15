@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T21:42:40+00:00",
+ "updated": "2026-12-15T21:47:37+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -270,6 +270,10 @@
     "value": 8
    },
    {
+    "name": "Juni_",
+    "value": 7
+   },
+   {
     "name": "VA2S",
     "value": 7
    },
@@ -296,10 +300,6 @@
    {
     "name": "Shizuku",
     "value": 6
-   },
-   {
-    "name": "Juni_",
-    "value": 5
    },
    {
     "name": "L-Hood",
@@ -419,7 +419,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 4038
+    "value": 4041
    },
    {
     "name": "BiBiCHarBo",
@@ -443,7 +443,7 @@
    },
    {
     "name": "-Massimo-",
-    "value": 2388
+    "value": 2392
    },
    {
     "name": "Proxymore",
@@ -471,7 +471,7 @@
    },
    {
     "name": "Richesse",
-    "value": 1668
+    "value": 1672
    },
    {
     "name": "marinadrk",
@@ -499,7 +499,7 @@
    },
    {
     "name": "VA2S",
-    "value": 1334
+    "value": 1338
    },
    {
     "name": "Thomaaas28",
@@ -567,7 +567,7 @@
    },
    {
     "name": "Juni_",
-    "value": 699
+    "value": 700
    },
    {
     "name": ".:Maye05:.",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "andrew16a",
-    "value": 560
+    "value": 563
    },
    {
     "name": "apo4020",
@@ -621,7 +621,7 @@
    },
    {
     "name": "Richesse",
-    "value": 536
+    "value": 540
    },
    {
     "name": ".:Maye05:.",
@@ -637,7 +637,7 @@
    },
    {
     "name": "Juni_",
-    "value": 446
+    "value": 447
    },
    {
     "name": "BiBiCHarBo",
@@ -669,7 +669,7 @@
    },
    {
     "name": "VA2S",
-    "value": 142
+    "value": 146
    },
    {
     "name": "p@chk@",
@@ -689,7 +689,7 @@
    },
    {
     "name": "-Massimo-",
-    "value": 91
+    "value": 95
    },
    {
     "name": "Zebigboss13140",
