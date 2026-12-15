@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T16:29:40+00:00",
+ "updated": "2026-12-15T16:34:12+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -17,7 +17,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 158
+    "value": 160
    },
    {
     "name": "charlie-XCX123",
@@ -61,7 +61,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 103
+    "value": 104
    },
    {
     "name": "Kouukii",
@@ -242,11 +242,15 @@
     "value": 10
    },
    {
+    "name": "L.Chevalier30",
+    "value": 10
+   },
+   {
     "name": ".:Maye05:.",
     "value": 9
    },
    {
-    "name": "L.Chevalier30",
+    "name": "Pantheon_",
     "value": 9
    },
    {
@@ -256,10 +260,6 @@
    {
     "name": "Lewddon",
     "value": 8
-   },
-   {
-    "name": "Pantheon_",
-    "value": 7
    },
    {
     "name": "SongeLune",
@@ -423,7 +423,7 @@
    },
    {
     "name": "-Massimo-",
-    "value": 2331
+    "value": 2334
    },
    {
     "name": "Proxymore",
@@ -431,11 +431,11 @@
    },
    {
     "name": "Hectorr",
-    "value": 2146
+    "value": 2150
    },
    {
     "name": "L.Chevalier30",
-    "value": 1943
+    "value": 1947
    },
    {
     "name": "Zebigboss13140",
@@ -499,7 +499,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 1165
+    "value": 1170
    },
    {
     "name": "Monsieur-RF",
@@ -620,6 +620,10 @@
     "value": 313
    },
    {
+    "name": ".:Maye05:.",
+    "value": 275
+   },
+   {
     "name": "habbo-160-3",
     "value": 272
    },
@@ -628,16 +632,12 @@
     "value": 272
    },
    {
-    "name": ".:Maye05:.",
-    "value": 271
-   },
-   {
     "name": "L.Chevalier30",
-    "value": 266
+    "value": 270
    },
    {
     "name": "Hectorr",
-    "value": 223
+    "value": 227
    },
    {
     "name": "tiff34",
@@ -645,7 +645,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 152
+    "value": 157
    },
    {
     "name": "p@chk@",
@@ -697,7 +697,7 @@
    },
    {
     "name": "-Massimo-",
-    "value": 34
+    "value": 37
    },
    {
     "name": "Aaliyah.vlte",
