@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T00:35:42+00:00",
+ "updated": "2026-12-15T00:40:42+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -358,6 +358,10 @@
     "value": 1
    },
    {
+    "name": "SongeLune",
+    "value": 1
+   },
+   {
     "name": "xX_Reiina_Xx",
     "value": 1
    }
@@ -395,7 +399,7 @@
    },
    {
     "name": "tiff34",
-    "value": 2425
+    "value": 2426
    },
    {
     "name": "-Massimo-",
@@ -601,7 +605,7 @@
    },
    {
     "name": "tiff34",
-    "value": 187
+    "value": 188
    },
    {
     "name": "L.Chevalier30",
