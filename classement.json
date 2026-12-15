@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T18:06:38+00:00",
+ "updated": "2026-12-15T18:11:14+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -362,6 +362,10 @@
     "value": 2
    },
    {
+    "name": "xX_Reiina_Xx",
+    "value": 2
+   },
+   {
     "name": "Galactose",
     "value": 1
    },
@@ -379,10 +383,6 @@
    },
    {
     "name": "Proxymore",
-    "value": 1
-   },
-   {
-    "name": "xX_Reiina_Xx",
     "value": 1
    }
   ]
@@ -411,7 +411,7 @@
    },
    {
     "name": "dadou07",
-    "value": 3160
+    "value": 3164
    },
    {
     "name": "apo4020",
@@ -515,7 +515,7 @@
    },
    {
     "name": "xX_Reiina_Xx",
-    "value": 897
+    "value": 900
    },
    {
     "name": "Astreu",
@@ -578,12 +578,12 @@
     "value": 454
    },
    {
-    "name": "LorenzoVisconti",
+    "name": ".:Maye05:.",
     "value": 449
    },
    {
-    "name": ".:Maye05:.",
-    "value": 445
+    "name": "LorenzoVisconti",
+    "value": 449
    },
    {
     "name": "kouage32",
@@ -617,11 +617,11 @@
    },
    {
     "name": "dadou07",
-    "value": 369
+    "value": 373
    },
    {
     "name": ".:Maye05:.",
-    "value": 365
+    "value": 369
    },
    {
     "name": "Pantheon_",
@@ -653,7 +653,7 @@
    },
    {
     "name": "xX_Reiina_Xx",
-    "value": 100
+    "value": 103
    },
    {
     "name": "SongeLune",
@@ -701,7 +701,7 @@
    },
    {
     "name": "Lyoreea",
-    "value": 30
+    "value": 33
    },
    {
     "name": "Aaliyah.vlte",
