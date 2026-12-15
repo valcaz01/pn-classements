@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T18:30:10+00:00",
+ "updated": "2026-12-15T18:35:11+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -37,7 +37,7 @@
    },
    {
     "name": ".Libellule",
-    "value": 125
+    "value": 127
    },
    {
     "name": "apo4020",
@@ -65,7 +65,7 @@
    },
    {
     "name": "Astreu",
-    "value": 100
+    "value": 101
    },
    {
     "name": "Kouukii",
@@ -113,7 +113,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 61
+    "value": 62
    },
    {
     "name": "Zebigboss13140",
@@ -267,10 +267,18 @@
    },
    {
     "name": "Astreu",
+    "value": 7
+   },
+   {
+    "name": ".Libellule",
     "value": 6
    },
    {
     "name": "Gogoettiti",
+    "value": 6
+   },
+   {
+    "name": "Hectorr",
     "value": 6
    },
    {
@@ -280,10 +288,6 @@
    {
     "name": "Shizuku",
     "value": 6
-   },
-   {
-    "name": "Hectorr",
-    "value": 5
    },
    {
     "name": "Juni_",
@@ -300,10 +304,6 @@
    {
     "name": "VA2S",
     "value": 5
-   },
-   {
-    "name": ".Libellule",
-    "value": 4
    },
    {
     "name": "gotica",
@@ -351,6 +351,10 @@
    },
    {
     "name": "LesdixGaga",
+    "value": 2
+   },
+   {
+    "name": "Lunick",
     "value": 2
    },
    {
@@ -423,7 +427,7 @@
    },
    {
     "name": "-Massimo-",
-    "value": 2334
+    "value": 2338
    },
    {
     "name": "Proxymore",
@@ -483,7 +487,7 @@
    },
    {
     "name": "VA2S",
-    "value": 1261
+    "value": 1262
    },
    {
     "name": "halos34",
@@ -570,12 +574,12 @@
     "value": 490
    },
    {
-    "name": "elena6868",
-    "value": 460
+    "name": ".:Maye05:.",
+    "value": 462
    },
    {
-    "name": ".:Maye05:.",
-    "value": 457
+    "name": "elena6868",
+    "value": 460
    },
    {
     "name": "_.Flora._",
@@ -616,12 +620,12 @@
     "value": 434
    },
    {
-    "name": "dadou07",
+    "name": ".:Maye05:.",
     "value": 382
    },
    {
-    "name": ".:Maye05:.",
-    "value": 377
+    "name": "dadou07",
+    "value": 382
    },
    {
     "name": "Pantheon_",
@@ -669,7 +673,7 @@
    },
    {
     "name": "VA2S",
-    "value": 69
+    "value": 70
    },
    {
     "name": "Ela422",
@@ -684,6 +688,10 @@
     "value": 43
    },
    {
+    "name": "-Massimo-",
+    "value": 41
+   },
+   {
     "name": "Edri",
     "value": 40
    },
@@ -693,10 +701,6 @@
    },
    {
     "name": "---Jayden---",
-    "value": 37
-   },
-   {
-    "name": "-Massimo-",
     "value": 37
    },
    {
