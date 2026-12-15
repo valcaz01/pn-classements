@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T08:52:11+00:00",
+ "updated": "2026-12-15T08:55:10+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -407,7 +407,7 @@
    },
    {
     "name": "apo4020",
-    "value": 2996
+    "value": 2999
    },
    {
     "name": "tiff34",
@@ -427,7 +427,7 @@
    },
    {
     "name": "Zebigboss13140",
-    "value": 1885
+    "value": 1888
    },
    {
     "name": "Systex",
@@ -592,11 +592,11 @@
     "value": 482
    },
    {
-    "name": "andrew16a",
-    "value": 399
+    "name": "apo4020",
+    "value": 402
    },
    {
-    "name": "apo4020",
+    "name": "andrew16a",
     "value": 399
    },
    {
@@ -696,6 +696,10 @@
     "value": 22
    },
    {
+    "name": "Zebigboss13140",
+    "value": 22
+   },
+   {
     "name": "elena6868",
     "value": 20
    },
@@ -705,10 +709,6 @@
    },
    {
     "name": "ydob",
-    "value": 19
-   },
-   {
-    "name": "Zebigboss13140",
     "value": 19
    },
    {
