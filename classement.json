@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T11:11:38+00:00",
+ "updated": "2026-12-15T11:16:08+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -266,6 +266,10 @@
     "value": 6
    },
    {
+    "name": ".:Maye05:.",
+    "value": 5
+   },
+   {
     "name": "Hectorr",
     "value": 5
    },
@@ -284,10 +288,6 @@
    {
     "name": "VA2S",
     "value": 5
-   },
-   {
-    "name": ".:Maye05:.",
-    "value": 4
    },
    {
     "name": ".Libellule",
@@ -403,11 +403,11 @@
    },
    {
     "name": "dadou07",
-    "value": 3097
+    "value": 3101
    },
    {
     "name": "apo4020",
-    "value": 3076
+    "value": 3081
    },
    {
     "name": "tiff34",
@@ -588,12 +588,12 @@
     "value": 508
    },
    {
-    "name": "Proxymore",
-    "value": 482
+    "name": "apo4020",
+    "value": 484
    },
    {
-    "name": "apo4020",
-    "value": 479
+    "name": "Proxymore",
+    "value": 482
    },
    {
     "name": "Juni_",
@@ -609,7 +609,7 @@
    },
    {
     "name": "dadou07",
-    "value": 304
+    "value": 308
    },
    {
     "name": "habbo-160-3",
