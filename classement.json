@@ -1,8 +1,12 @@
 {
- "updated": "2026-12-15T13:27:41+00:00",
+ "updated": "2026-12-15T13:32:11+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
+   {
+    "name": "BiBiCHarBo",
+    "value": 191
+   },
    {
     "name": "habbo-160-3",
     "value": 189
@@ -10,10 +14,6 @@
    {
     "name": "tiff34",
     "value": 189
-   },
-   {
-    "name": "BiBiCHarBo",
-    "value": 188
    },
    {
     "name": "Pantheon_",
@@ -61,7 +61,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 101
+    "value": 102
    },
    {
     "name": "Kouukii",
@@ -214,6 +214,10 @@
     "value": 19
    },
    {
+    "name": "BiBiCHarBo",
+    "value": 17
+   },
+   {
     "name": "dadou07",
     "value": 17
    },
@@ -230,10 +234,6 @@
     "value": 15
    },
    {
-    "name": "BiBiCHarBo",
-    "value": 14
-   },
-   {
     "name": "Systex",
     "value": 14
    },
@@ -242,12 +242,12 @@
     "value": 10
    },
    {
-    "name": "Lewddon",
+    "name": "L.Chevalier30",
     "value": 8
    },
    {
-    "name": "L.Chevalier30",
-    "value": 7
+    "name": "Lewddon",
+    "value": 8
    },
    {
     "name": "Pantheon_",
@@ -391,11 +391,11 @@
    },
    {
     "name": "andrew16a",
-    "value": 3914
+    "value": 3918
    },
    {
     "name": "BiBiCHarBo",
-    "value": 3901
+    "value": 3903
    },
    {
     "name": "Pantheon_",
@@ -403,7 +403,7 @@
    },
    {
     "name": "apo4020",
-    "value": 3119
+    "value": 3122
    },
    {
     "name": "dadou07",
@@ -431,7 +431,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 1867
+    "value": 1870
    },
    {
     "name": "Systex",
@@ -585,7 +585,7 @@
   "week": [
    {
     "name": "apo4020",
-    "value": 522
+    "value": 525
    },
    {
     "name": "Richesse",
@@ -601,11 +601,11 @@
    },
    {
     "name": "andrew16a",
-    "value": 436
+    "value": 440
    },
    {
     "name": "BiBiCHarBo",
-    "value": 376
+    "value": 378
    },
    {
     "name": "dadou07",
@@ -624,16 +624,16 @@
     "value": 197
    },
    {
+    "name": "L.Chevalier30",
+    "value": 193
+   },
+   {
     "name": "tiff34",
     "value": 192
    },
    {
-    "name": "L.Chevalier30",
-    "value": 190
-   },
-   {
     "name": ".:Maye05:.",
-    "value": 132
+    "value": 136
    },
    {
     "name": "p@chk@",
