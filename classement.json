@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T04:20:40+00:00",
+ "updated": "2026-12-15T04:25:40+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -358,6 +358,10 @@
     "value": 1
    },
    {
+    "name": "iztsukii",
+    "value": 1
+   },
+   {
     "name": "juju141nam",
     "value": 1
    },
@@ -451,7 +455,7 @@
    },
    {
     "name": "Richesse",
-    "value": 1488
+    "value": 1493
    },
    {
     "name": "Shizuku",
@@ -562,12 +566,12 @@
     "value": 454
    },
    {
-    "name": "LorenzoVisconti",
-    "value": 449
+    "name": "Juni_",
+    "value": 451
    },
    {
-    "name": "Juni_",
-    "value": 446
+    "name": "LorenzoVisconti",
+    "value": 449
    },
    {
     "name": "kouage32",
@@ -589,7 +593,7 @@
    },
    {
     "name": "Richesse",
-    "value": 355
+    "value": 360
    },
    {
     "name": "apo4020",
@@ -608,12 +612,12 @@
     "value": 219
    },
    {
-    "name": "Hectorr",
-    "value": 197
+    "name": "Juni_",
+    "value": 198
    },
    {
-    "name": "Juni_",
-    "value": 193
+    "name": "Hectorr",
+    "value": 197
    },
    {
     "name": "tiff34",
@@ -636,12 +640,12 @@
     "value": 81
    },
    {
-    "name": ".:Maye05:.",
-    "value": 78
+    "name": "SongeLune",
+    "value": 81
    },
    {
-    "name": "SongeLune",
-    "value": 77
+    "name": ".:Maye05:.",
+    "value": 78
    },
    {
     "name": "VA2S",
@@ -677,7 +681,7 @@
    },
    {
     "name": "p@chk@",
-    "value": 26
+    "value": 27
    },
    {
     "name": "-:AQUA:-",
