@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T03:47:41+00:00",
+ "updated": "2026-12-15T03:52:11+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -567,7 +567,7 @@
    },
    {
     "name": "Juni_",
-    "value": 414
+    "value": 419
    },
    {
     "name": "kouage32",
@@ -617,7 +617,7 @@
    },
    {
     "name": "Juni_",
-    "value": 161
+    "value": 166
    },
    {
     "name": "L.Chevalier30",
@@ -653,7 +653,7 @@
    },
    {
     "name": "SongeLune",
-    "value": 54
+    "value": 55
    },
    {
     "name": "juju141nam",
@@ -749,6 +749,10 @@
    },
    {
     "name": "LolZyrops71",
+    "value": 1
+   },
+   {
+    "name": "p@chk@",
     "value": 1
    }
   ]
