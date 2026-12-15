@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-15T22:24:40+00:00",
+ "updated": "2026-12-15T22:29:09+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
+   {
+    "name": "tiff34",
+    "value": 192
+   },
    {
     "name": "BiBiCHarBo",
     "value": 191
    },
    {
-    "name": "tiff34",
-    "value": 190
-   },
-   {
     "name": "habbo-160-3",
-    "value": 189
+    "value": 191
    },
    {
     "name": "Pantheon_",
@@ -25,7 +25,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 154
+    "value": 155
    },
    {
     "name": "pevanq640",
@@ -105,7 +105,7 @@
    },
    {
     "name": "Zebigboss13140",
-    "value": 63
+    "value": 65
    },
    {
     "name": "girly12",
@@ -156,12 +156,12 @@
     "value": 40
    },
    {
-    "name": "Gogoettiti",
-    "value": 36
+    "name": "fixy94",
+    "value": 37
    },
    {
-    "name": "fixy94",
-    "value": 35
+    "name": "Gogoettiti",
+    "value": 36
    },
    {
     "name": "LesdixGaga",
@@ -215,27 +215,27 @@
    },
    {
     "name": "tiff34",
-    "value": 20
+    "value": 22
    },
    {
     "name": "Zebigboss13140",
-    "value": 19
+    "value": 21
    },
    {
     "name": "andrew16a",
-    "value": 17
+    "value": 18
    },
    {
     "name": "BiBiCHarBo",
     "value": 17
    },
    {
-    "name": "Systex",
-    "value": 16
+    "name": "habbo-160-3",
+    "value": 17
    },
    {
-    "name": "habbo-160-3",
-    "value": 15
+    "name": "Systex",
+    "value": 16
    },
    {
     "name": "L.Chevalier30",
@@ -286,6 +286,10 @@
     "value": 6
    },
    {
+    "name": "fixy94",
+    "value": 6
+   },
+   {
     "name": "Gogoettiti",
     "value": 6
    },
@@ -311,10 +315,6 @@
    },
    {
     "name": "Edri",
-    "value": 4
-   },
-   {
-    "name": "fixy94",
     "value": 4
    },
    {
@@ -419,7 +419,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 4073
+    "value": 4076
    },
    {
     "name": "BiBiCHarBo",
@@ -443,7 +443,7 @@
    },
    {
     "name": "-Massimo-",
-    "value": 2400
+    "value": 2401
    },
    {
     "name": "Proxymore",
@@ -491,7 +491,7 @@
    },
    {
     "name": "VA2S",
-    "value": 1365
+    "value": 1366
    },
    {
     "name": ".Libellule",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "andrew16a",
-    "value": 595
+    "value": 598
    },
    {
     "name": "Richesse",
@@ -665,7 +665,7 @@
    },
    {
     "name": "VA2S",
-    "value": 173
+    "value": 174
    },
    {
     "name": "thomas09249",
@@ -689,7 +689,7 @@
    },
    {
     "name": "-Massimo-",
-    "value": 103
+    "value": 104
    },
    {
     "name": "Zebigboss13140",
