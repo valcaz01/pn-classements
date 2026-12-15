@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T07:08:40+00:00",
+ "updated": "2026-12-15T07:13:09+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -8,12 +8,12 @@
     "value": 188
    },
    {
-    "name": "tiff34",
+    "name": "habbo-160-3",
     "value": 186
    },
    {
-    "name": "habbo-160-3",
-    "value": 183
+    "name": "tiff34",
+    "value": 186
    },
    {
     "name": "Pantheon_",
@@ -80,11 +80,11 @@
     "value": 88
    },
    {
-    "name": "Padre",
-    "value": 84
+    "name": "Richesse",
+    "value": 85
    },
    {
-    "name": "Richesse",
+    "name": "Padre",
     "value": 84
    },
    {
@@ -207,7 +207,7 @@
   "week": [
    {
     "name": "Richesse",
-    "value": 17
+    "value": 18
    },
    {
     "name": "tiff34",
@@ -222,6 +222,10 @@
     "value": 12
    },
    {
+    "name": "habbo-160-3",
+    "value": 12
+   },
+   {
     "name": "Systex",
     "value": 12
    },
@@ -232,10 +236,6 @@
    {
     "name": "andrew16a",
     "value": 11
-   },
-   {
-    "name": "habbo-160-3",
-    "value": 9
    },
    {
     "name": "Lewddon",
@@ -387,7 +387,7 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 4639
+    "value": 4640
    },
    {
     "name": "BiBiCHarBo",
@@ -447,7 +447,7 @@
    },
    {
     "name": "Richesse",
-    "value": 1629
+    "value": 1632
    },
    {
     "name": "girly12",
@@ -585,7 +585,7 @@
   "week": [
    {
     "name": "Richesse",
-    "value": 497
+    "value": 500
    },
    {
     "name": "Proxymore",
@@ -613,7 +613,7 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 265
+    "value": 266
    },
    {
     "name": "dadou07",
