@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T04:25:40+00:00",
+ "updated": "2026-12-15T04:30:13+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -455,7 +455,7 @@
    },
    {
     "name": "Richesse",
-    "value": 1493
+    "value": 1497
    },
    {
     "name": "Shizuku",
@@ -562,12 +562,12 @@
     "value": 460
    },
    {
-    "name": "_.Flora._",
-    "value": 454
+    "name": "Juni_",
+    "value": 455
    },
    {
-    "name": "Juni_",
-    "value": 451
+    "name": "_.Flora._",
+    "value": 454
    },
    {
     "name": "LorenzoVisconti",
@@ -593,7 +593,7 @@
    },
    {
     "name": "Richesse",
-    "value": 360
+    "value": 364
    },
    {
     "name": "apo4020",
@@ -613,7 +613,7 @@
    },
    {
     "name": "Juni_",
-    "value": 198
+    "value": 202
    },
    {
     "name": "Hectorr",
@@ -636,11 +636,11 @@
     "value": 94
    },
    {
-    "name": ".Libellule",
-    "value": 81
+    "name": "SongeLune",
+    "value": 85
    },
    {
-    "name": "SongeLune",
+    "name": ".Libellule",
     "value": 81
    },
    {
