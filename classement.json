@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T03:03:42+00:00",
+ "updated": "2026-12-15T03:08:41+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -446,12 +446,12 @@
     "value": 1555
    },
    {
-    "name": "Shizuku",
+    "name": "Richesse",
     "value": 1466
    },
    {
-    "name": "Richesse",
-    "value": 1465
+    "name": "Shizuku",
+    "value": 1466
    },
    {
     "name": "fym",
@@ -589,7 +589,7 @@
    },
    {
     "name": "Richesse",
-    "value": 332
+    "value": 333
    },
    {
     "name": "Pantheon_",
@@ -621,7 +621,7 @@
    },
    {
     "name": "Juni_",
-    "value": 118
+    "value": 123
    },
    {
     "name": "xX_Reiina_Xx",
