@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T20:15:41+00:00",
+ "updated": "2026-12-15T20:20:10+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -407,7 +407,7 @@
   "total": [
    {
     "name": "Padre",
-    "value": 5760
+    "value": 5765
    },
    {
     "name": "habbo-160-3",
@@ -423,11 +423,11 @@
    },
    {
     "name": "Pantheon_",
-    "value": 3957
+    "value": 3958
    },
    {
     "name": "dadou07",
-    "value": 3236
+    "value": 3240
    },
    {
     "name": "apo4020",
@@ -439,7 +439,7 @@
    },
    {
     "name": "-Massimo-",
-    "value": 2368
+    "value": 2372
    },
    {
     "name": "Proxymore",
@@ -571,7 +571,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 557
+    "value": 561
    },
    {
     "name": "---Jayden---",
@@ -625,11 +625,11 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 477
+    "value": 481
    },
    {
     "name": "dadou07",
-    "value": 445
+    "value": 449
    },
    {
     "name": "Juni_",
@@ -641,7 +641,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 379
+    "value": 380
    },
    {
     "name": "L.Chevalier30",
@@ -676,20 +676,20 @@
     "value": 115
    },
    {
+    "name": "SongeLune",
+    "value": 108
+   },
+   {
     "name": "xX_Reiina_Xx",
     "value": 108
    },
    {
-    "name": "SongeLune",
-    "value": 106
+    "name": "-Massimo-",
+    "value": 75
    },
    {
     "name": "Zebigboss13140",
     "value": 73
-   },
-   {
-    "name": "-Massimo-",
-    "value": 71
    },
    {
     "name": "Ela422",
@@ -716,12 +716,12 @@
     "value": 37
    },
    {
-    "name": "Lyoreea",
-    "value": 33
+    "name": "Padre",
+    "value": 35
    },
    {
-    "name": "Padre",
-    "value": 30
+    "name": "Lyoreea",
+    "value": 33
    },
    {
     "name": "Aaliyah.vlte",
