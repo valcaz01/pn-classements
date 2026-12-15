@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T03:52:11+00:00",
+ "updated": "2026-12-15T03:57:09+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -451,7 +451,7 @@
    },
    {
     "name": "Richesse",
-    "value": 1473
+    "value": 1478
    },
    {
     "name": "Shizuku",
@@ -567,7 +567,7 @@
    },
    {
     "name": "Juni_",
-    "value": 419
+    "value": 423
    },
    {
     "name": "kouage32",
@@ -588,12 +588,12 @@
     "value": 399
    },
    {
-    "name": "apo4020",
-    "value": 344
+    "name": "Richesse",
+    "value": 345
    },
    {
-    "name": "Richesse",
-    "value": 340
+    "name": "apo4020",
+    "value": 344
    },
    {
     "name": "Pantheon_",
@@ -617,7 +617,7 @@
    },
    {
     "name": "Juni_",
-    "value": 166
+    "value": 170
    },
    {
     "name": "L.Chevalier30",
@@ -648,12 +648,12 @@
     "value": 60
    },
    {
-    "name": "thomas09249",
-    "value": 56
+    "name": "SongeLune",
+    "value": 57
    },
    {
-    "name": "SongeLune",
-    "value": 55
+    "name": "thomas09249",
+    "value": 56
    },
    {
     "name": "juju141nam",
@@ -732,6 +732,10 @@
     "value": 7
    },
    {
+    "name": "p@chk@",
+    "value": 6
+   },
+   {
     "name": "Systex",
     "value": 5
    },
@@ -749,10 +753,6 @@
    },
    {
     "name": "LolZyrops71",
-    "value": 1
-   },
-   {
-    "name": "p@chk@",
     "value": 1
    }
   ]
