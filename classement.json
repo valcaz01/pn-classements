@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T02:35:11+00:00",
+ "updated": "2026-12-15T02:39:43+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -53,7 +53,7 @@
    },
    {
     "name": "LorenzoVisconti",
-    "value": 104
+    "value": 105
    },
    {
     "name": "dadou07",
@@ -69,7 +69,7 @@
    },
    {
     "name": "Astreu",
-    "value": 94
+    "value": 95
    },
    {
     "name": "halos34",
@@ -246,6 +246,10 @@
     "value": 6
    },
    {
+    "name": "LorenzoVisconti",
+    "value": 6
+   },
+   {
     "name": "Shizuku",
     "value": 6
    },
@@ -259,10 +263,6 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 5
-   },
-   {
-    "name": "LorenzoVisconti",
     "value": 5
    },
    {
@@ -344,6 +344,10 @@
    {
     "name": "Lyoreea",
     "value": 2
+   },
+   {
+    "name": "Astreu",
+    "value": 1
    },
    {
     "name": "juju141nam",
