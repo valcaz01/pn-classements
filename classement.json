@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T00:59:11+00:00",
+ "updated": "2026-12-15T01:03:42+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -712,6 +712,10 @@
     "value": 8
    },
    {
+    "name": "SongeLune",
+    "value": 8
+   },
+   {
     "name": "Icarem",
     "value": 7
    },
@@ -721,10 +725,6 @@
    },
    {
     "name": "kouage32",
-    "value": 3
-   },
-   {
-    "name": "SongeLune",
     "value": 3
    },
    {
