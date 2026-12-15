@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T11:25:11+00:00",
+ "updated": "2026-12-15T11:29:40+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -60,11 +60,11 @@
     "value": 105
    },
    {
-    "name": "Kouukii",
-    "value": 99
+    "name": "L.Chevalier30",
+    "value": 101
    },
    {
-    "name": "L.Chevalier30",
+    "name": "Kouukii",
     "value": 99
    },
    {
@@ -246,6 +246,10 @@
     "value": 8
    },
    {
+    "name": "L.Chevalier30",
+    "value": 7
+   },
+   {
     "name": "Pantheon_",
     "value": 7
    },
@@ -275,10 +279,6 @@
    },
    {
     "name": "Juni_",
-    "value": 5
-   },
-   {
-    "name": "L.Chevalier30",
     "value": 5
    },
    {
@@ -407,7 +407,7 @@
    },
    {
     "name": "apo4020",
-    "value": 3090
+    "value": 3094
    },
    {
     "name": "tiff34",
@@ -439,7 +439,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 1823
+    "value": 1825
    },
    {
     "name": "marinadrk",
@@ -539,7 +539,7 @@
    },
    {
     "name": "Juni_",
-    "value": 661
+    "value": 666
    },
    {
     "name": "Gogoettiti",
@@ -589,7 +589,7 @@
    },
    {
     "name": "apo4020",
-    "value": 493
+    "value": 497
    },
    {
     "name": "Proxymore",
@@ -597,7 +597,7 @@
    },
    {
     "name": "Juni_",
-    "value": 408
+    "value": 413
    },
    {
     "name": "andrew16a",
@@ -629,7 +629,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 146
+    "value": 148
    },
    {
     "name": "p@chk@",
@@ -637,7 +637,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 101
+    "value": 105
    },
    {
     "name": "xX_Reiina_Xx",
