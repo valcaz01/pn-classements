@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T23:24:10+00:00",
+ "updated": "2026-12-15T23:28:40+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -318,6 +318,10 @@
     "value": 5
    },
    {
+    "name": "p@chk@",
+    "value": 5
+   },
+   {
     "name": "Edri",
     "value": 4
    },
@@ -339,10 +343,6 @@
    },
    {
     "name": "Mr.Dino",
-    "value": 4
-   },
-   {
-    "name": "p@chk@",
     "value": 4
    },
    {
@@ -419,7 +419,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 4112
+    "value": 4115
    },
    {
     "name": "BiBiCHarBo",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "andrew16a",
-    "value": 634
+    "value": 637
    },
    {
     "name": "Richesse",
@@ -673,7 +673,7 @@
    },
    {
     "name": "p@chk@",
-    "value": 122
+    "value": 123
    },
    {
     "name": "Zebigboss13140",
