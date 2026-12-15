@@ -1,8 +1,12 @@
 {
- "updated": "2026-12-15T11:29:40+00:00",
+ "updated": "2026-12-15T11:34:38+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
+   {
+    "name": "habbo-160-3",
+    "value": 189
+   },
    {
     "name": "tiff34",
     "value": 189
@@ -10,10 +14,6 @@
    {
     "name": "BiBiCHarBo",
     "value": 188
-   },
-   {
-    "name": "habbo-160-3",
-    "value": 187
    },
    {
     "name": "Pantheon_",
@@ -218,16 +218,16 @@
     "value": 17
    },
    {
+    "name": "habbo-160-3",
+    "value": 15
+   },
+   {
     "name": "Zebigboss13140",
     "value": 15
    },
    {
     "name": "BiBiCHarBo",
     "value": 14
-   },
-   {
-    "name": "habbo-160-3",
-    "value": 13
    },
    {
     "name": "Systex",
@@ -407,7 +407,7 @@
    },
    {
     "name": "apo4020",
-    "value": 3094
+    "value": 3096
    },
    {
     "name": "tiff34",
@@ -439,7 +439,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 1825
+    "value": 1830
    },
    {
     "name": "marinadrk",
@@ -539,7 +539,7 @@
    },
    {
     "name": "Juni_",
-    "value": 666
+    "value": 671
    },
    {
     "name": "Gogoettiti",
@@ -589,7 +589,7 @@
    },
    {
     "name": "apo4020",
-    "value": 497
+    "value": 499
    },
    {
     "name": "Proxymore",
@@ -597,7 +597,7 @@
    },
    {
     "name": "Juni_",
-    "value": 413
+    "value": 418
    },
    {
     "name": "andrew16a",
@@ -629,7 +629,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 148
+    "value": 153
    },
    {
     "name": "p@chk@",
@@ -637,7 +637,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 105
+    "value": 110
    },
    {
     "name": "xX_Reiina_Xx",
