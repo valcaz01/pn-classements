@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T01:08:43+00:00",
+ "updated": "2026-12-15T01:13:41+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -696,15 +696,15 @@
     "value": 14
    },
    {
+    "name": "SongeLune",
+    "value": 14
+   },
+   {
     "name": "Padre",
     "value": 13
    },
    {
     "name": "irysse",
-    "value": 11
-   },
-   {
-    "name": "SongeLune",
     "value": 11
    },
    {
