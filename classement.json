@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T18:16:09+00:00",
+ "updated": "2026-12-15T18:21:09+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -64,12 +64,12 @@
     "value": 104
    },
    {
-    "name": "Kouukii",
+    "name": "Astreu",
     "value": 99
    },
    {
-    "name": "Astreu",
-    "value": 98
+    "name": "Kouukii",
+    "value": 99
    },
    {
     "name": "halos34",
@@ -278,6 +278,10 @@
     "value": 6
    },
    {
+    "name": "Astreu",
+    "value": 5
+   },
+   {
     "name": "Hectorr",
     "value": 5
    },
@@ -299,10 +303,6 @@
    },
    {
     "name": ".Libellule",
-    "value": 4
-   },
-   {
-    "name": "Astreu",
     "value": 4
    },
    {
@@ -411,7 +411,7 @@
    },
    {
     "name": "dadou07",
-    "value": 3168
+    "value": 3173
    },
    {
     "name": "apo4020",
@@ -617,7 +617,7 @@
    },
    {
     "name": "dadou07",
-    "value": 377
+    "value": 382
    },
    {
     "name": ".:Maye05:.",
