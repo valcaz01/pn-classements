@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T19:21:38+00:00",
+ "updated": "2026-12-15T19:26:10+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -72,11 +72,11 @@
     "value": 99
    },
    {
-    "name": "halos34",
-    "value": 90
+    "name": "Richesse",
+    "value": 92
    },
    {
-    "name": "Richesse",
+    "name": "halos34",
     "value": 90
    },
    {
@@ -207,7 +207,7 @@
   "week": [
    {
     "name": "Richesse",
-    "value": 23
+    "value": 25
    },
    {
     "name": "dadou07",
@@ -419,7 +419,7 @@
    },
    {
     "name": "dadou07",
-    "value": 3198
+    "value": 3202
    },
    {
     "name": "apo4020",
@@ -487,7 +487,7 @@
    },
    {
     "name": "VA2S",
-    "value": 1292
+    "value": 1297
    },
    {
     "name": "Thomaaas28",
@@ -571,7 +571,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 508
+    "value": 512
    },
    {
     "name": "Enqueteur",
@@ -625,11 +625,11 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 428
+    "value": 432
    },
    {
     "name": "dadou07",
-    "value": 407
+    "value": 411
    },
    {
     "name": "Pantheon_",
@@ -665,7 +665,7 @@
    },
    {
     "name": "VA2S",
-    "value": 100
+    "value": 105
    },
    {
     "name": "SongeLune",
@@ -764,12 +764,12 @@
     "value": 6
    },
    {
-    "name": "Systex",
+    "name": "doliess",
     "value": 5
    },
    {
-    "name": "doliess",
-    "value": 4
+    "name": "Systex",
+    "value": 5
    },
    {
     "name": "charlie-XCX123",
