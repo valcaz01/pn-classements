@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T08:13:40+00:00",
+ "updated": "2026-12-16T08:18:42+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -41,7 +41,7 @@
    },
    {
     "name": "apo4020",
-    "value": 118
+    "value": 120
    },
    {
     "name": "Shizuku",
@@ -238,6 +238,10 @@
     "value": 16
    },
    {
+    "name": "apo4020",
+    "value": 12
+   },
+   {
     "name": "L.Chevalier30",
     "value": 12
    },
@@ -247,10 +251,6 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 10
-   },
-   {
-    "name": "apo4020",
     "value": 10
    },
    {
@@ -435,7 +435,7 @@
    },
    {
     "name": "apo4020",
-    "value": 3138
+    "value": 3139
    },
    {
     "name": "tiff34",
@@ -625,7 +625,7 @@
    },
    {
     "name": "apo4020",
-    "value": 541
+    "value": 542
    },
    {
     "name": ".:Maye05:.",
