@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T00:22:55+00:00",
+ "updated": "2026-12-16T00:27:41+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -85,7 +85,7 @@
    },
    {
     "name": "Padre",
-    "value": 84
+    "value": 85
    },
    {
     "name": "Mi,hermano",
@@ -254,6 +254,10 @@
     "value": 10
    },
    {
+    "name": "SongeLune",
+    "value": 10
+   },
+   {
     "name": "thomas09249",
     "value": 10
    },
@@ -263,10 +267,6 @@
    },
    {
     "name": "Lewddon",
-    "value": 8
-   },
-   {
-    "name": "SongeLune",
     "value": 8
    },
    {
@@ -310,6 +310,10 @@
     "value": 6
    },
    {
+    "name": "ydob",
+    "value": 6
+   },
+   {
     "name": "L-Hood",
     "value": 5
    },
@@ -346,10 +350,6 @@
     "value": 4
    },
    {
-    "name": "ydob",
-    "value": 4
-   },
-   {
     "name": "---Jayden---",
     "value": 3
    },
@@ -371,6 +371,10 @@
    },
    {
     "name": "Lyoreea",
+    "value": 2
+   },
+   {
+    "name": "Padre",
     "value": 2
    },
    {
@@ -400,10 +404,6 @@
    {
     "name": "juju141nam",
     "value": 1
-   },
-   {
-    "name": "Padre",
-    "value": 1
    }
   ]
  },
@@ -411,7 +411,7 @@
   "total": [
    {
     "name": "Padre",
-    "value": 5823
+    "value": 5827
    },
    {
     "name": "habbo-160-3",
@@ -542,11 +542,11 @@
     "value": 818
    },
    {
-    "name": "juju141nam",
-    "value": 806
+    "name": "Juni_",
+    "value": 810
    },
    {
-    "name": "Juni_",
+    "name": "juju141nam",
     "value": 806
    },
    {
@@ -607,7 +607,7 @@
    },
    {
     "name": "kouage32",
-    "value": 412
+    "value": 413
    }
   ],
   "week": [
@@ -617,7 +617,7 @@
    },
    {
     "name": "Juni_",
-    "value": 553
+    "value": 557
    },
    {
     "name": "Richesse",
@@ -673,11 +673,11 @@
    },
    {
     "name": "p@chk@",
-    "value": 161
+    "value": 166
    },
    {
     "name": "SongeLune",
-    "value": 118
+    "value": 119
    },
    {
     "name": "Zebigboss13140",
@@ -697,7 +697,7 @@
    },
    {
     "name": "Padre",
-    "value": 93
+    "value": 97
    },
    {
     "name": "Ela422",
@@ -712,6 +712,10 @@
     "value": 43
    },
    {
+    "name": "tcharmil",
+    "value": 41
+   },
+   {
     "name": "Edri",
     "value": 40
    },
@@ -721,10 +725,6 @@
    },
    {
     "name": "---Jayden---",
-    "value": 37
-   },
-   {
-    "name": "tcharmil",
     "value": 37
    },
    {
@@ -757,7 +757,7 @@
    },
    {
     "name": "kouage32",
-    "value": 17
+    "value": 18
    },
    {
     "name": "Lovepanda",
