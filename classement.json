@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T23:16:41+00:00",
+ "updated": "2026-12-16T23:21:13+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -439,7 +439,7 @@
    },
    {
     "name": "-Massimo-",
-    "value": 2522
+    "value": 2526
    },
    {
     "name": "tiff34",
@@ -681,7 +681,7 @@
    },
    {
     "name": "-Massimo-",
-    "value": 225
+    "value": 229
    },
    {
     "name": ".Libellule",
@@ -796,6 +796,10 @@
     "value": 7
    },
    {
+    "name": "Riane",
+    "value": 6
+   },
+   {
     "name": "XxDarkSkullxX",
     "value": 6
    },
@@ -806,10 +810,6 @@
    {
     "name": "Systex",
     "value": 5
-   },
-   {
-    "name": "aymeoff",
-    "value": 4
    }
   ]
  }
