@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T15:45:13+00:00",
+ "updated": "2026-12-16T15:50:12+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -443,7 +443,7 @@
    },
    {
     "name": "-Massimo-",
-    "value": 2452
+    "value": 2454
    },
    {
     "name": "Proxymore",
@@ -459,7 +459,7 @@
    },
    {
     "name": "Zebigboss13140",
-    "value": 2000
+    "value": 2005
    },
    {
     "name": "Mr.Dino",
@@ -511,7 +511,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 1216
+    "value": 1221
    },
    {
     "name": "habbo22t",
@@ -571,7 +571,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 664
+    "value": 668
    },
    {
     "name": "Gogoettiti",
@@ -633,7 +633,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 584
+    "value": 588
    },
    {
     "name": "Pantheon_",
@@ -673,7 +673,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 203
+    "value": 208
    },
    {
     "name": "SongeLune",
@@ -689,7 +689,7 @@
    },
    {
     "name": "-Massimo-",
-    "value": 155
+    "value": 157
    },
    {
     "name": "Padre",
@@ -697,7 +697,7 @@
    },
    {
     "name": "Zebigboss13140",
-    "value": 135
+    "value": 140
    },
    {
     "name": "xX_Reiina_Xx",
@@ -800,15 +800,15 @@
     "value": 5
    },
    {
+    "name": "Loopita",
+    "value": 5
+   },
+   {
     "name": "Systex",
     "value": 5
    },
    {
     "name": "aymeoff",
-    "value": 3
-   },
-   {
-    "name": "charlie-XCX123",
     "value": 3
    }
   ]
