@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T11:29:13+00:00",
+ "updated": "2026-12-16T11:34:11+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -45,7 +45,7 @@
    },
    {
     "name": "dadou07",
-    "value": 120
+    "value": 121
    },
    {
     "name": "Shizuku",
@@ -211,7 +211,7 @@
    },
    {
     "name": "dadou07",
-    "value": 29
+    "value": 30
    },
    {
     "name": "tiff34",
@@ -270,6 +270,10 @@
     "value": 9
    },
    {
+    "name": "Juni_",
+    "value": 9
+   },
+   {
     "name": "LorenzoVisconti",
     "value": 9
    },
@@ -287,10 +291,6 @@
    },
    {
     "name": "charlie-XCX123",
-    "value": 7
-   },
-   {
-    "name": "Juni_",
     "value": 7
    },
    {
@@ -431,7 +431,7 @@
    },
    {
     "name": "dadou07",
-    "value": 3349
+    "value": 3353
    },
    {
     "name": "apo4020",
@@ -523,7 +523,7 @@
    },
    {
     "name": "Juni_",
-    "value": 1075
+    "value": 1076
    },
    {
     "name": "Monsieur-RF",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Juni_",
-    "value": 822
+    "value": 823
    },
    {
     "name": "Richesse",
@@ -629,7 +629,7 @@
    },
    {
     "name": "dadou07",
-    "value": 558
+    "value": 562
    },
    {
     "name": ".:Maye05:.",
@@ -704,12 +704,12 @@
     "value": 107
    },
    {
-    "name": "Ela422",
-    "value": 64
+    "name": "Lyoreea",
+    "value": 67
    },
    {
-    "name": "Lyoreea",
-    "value": 63
+    "name": "Ela422",
+    "value": 64
    },
    {
     "name": "L-Hood",
