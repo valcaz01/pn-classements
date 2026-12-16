@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T12:03:42+00:00",
+ "updated": "2026-12-16T12:08:43+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
    {
     "name": "tiff34",
-    "value": 196
+    "value": 197
    },
    {
     "name": "BiBiCHarBo",
@@ -41,7 +41,7 @@
    },
    {
     "name": "apo4020",
-    "value": 121
+    "value": 122
    },
    {
     "name": "dadou07",
@@ -215,7 +215,7 @@
    },
    {
     "name": "tiff34",
-    "value": 26
+    "value": 27
    },
    {
     "name": "andrew16a",
@@ -243,7 +243,7 @@
    },
    {
     "name": "apo4020",
-    "value": 13
+    "value": 14
    },
    {
     "name": "SongeLune",
@@ -435,11 +435,11 @@
    },
    {
     "name": "apo4020",
-    "value": 3280
+    "value": 3282
    },
    {
     "name": "tiff34",
-    "value": 2484
+    "value": 2487
    },
    {
     "name": "-Massimo-",
@@ -523,7 +523,7 @@
    },
    {
     "name": "Juni_",
-    "value": 1104
+    "value": 1107
    },
    {
     "name": "Monsieur-RF",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Juni_",
-    "value": 851
+    "value": 854
    },
    {
     "name": "Richesse",
@@ -621,7 +621,7 @@
    },
    {
     "name": "apo4020",
-    "value": 683
+    "value": 685
    },
    {
     "name": "andrew16a",
@@ -665,7 +665,7 @@
    },
    {
     "name": "tiff34",
-    "value": 246
+    "value": 249
    },
    {
     "name": "SongeLune",
@@ -752,6 +752,10 @@
     "value": 23
    },
    {
+    "name": "oxhabboxo02",
+    "value": 21
+   },
+   {
     "name": "elena6868",
     "value": 20
    },
@@ -762,10 +766,6 @@
    {
     "name": "kouage32",
     "value": 18
-   },
-   {
-    "name": "oxhabboxo02",
-    "value": 17
    },
    {
     "name": "ptdrasmou",
