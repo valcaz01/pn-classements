@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T10:50:14+00:00",
+ "updated": "2026-12-16T10:55:10+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -435,7 +435,7 @@
    },
    {
     "name": "apo4020",
-    "value": 3262
+    "value": 3267
    },
    {
     "name": "tiff34",
@@ -523,7 +523,7 @@
    },
    {
     "name": "Juni_",
-    "value": 1043
+    "value": 1044
    },
    {
     "name": "Monsieur-RF",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Juni_",
-    "value": 790
+    "value": 791
    },
    {
     "name": "Richesse",
@@ -621,7 +621,7 @@
    },
    {
     "name": "apo4020",
-    "value": 665
+    "value": 670
    },
    {
     "name": "andrew16a",
@@ -804,11 +804,11 @@
     "value": 3
    },
    {
-    "name": "@Octavio@",
-    "value": 1
+    "name": "lilas4200",
+    "value": 3
    },
    {
-    "name": "Freminet",
+    "name": "@Octavio@",
     "value": 1
    }
   ]
