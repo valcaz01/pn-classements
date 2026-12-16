@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T13:44:41+00:00",
+ "updated": "2026-12-16T13:49:40+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -20,12 +20,12 @@
     "value": 164
    },
    {
-    "name": "charlie-XCX123",
+    "name": "andrew16a",
     "value": 161
    },
    {
-    "name": "andrew16a",
-    "value": 160
+    "name": "charlie-XCX123",
+    "value": 161
    },
    {
     "name": "pevanq640",
@@ -37,7 +37,7 @@
    },
    {
     "name": ".Libellule",
-    "value": 129
+    "value": 130
    },
    {
     "name": "apo4020",
@@ -218,12 +218,12 @@
     "value": 27
    },
    {
-    "name": "Zebigboss13140",
+    "name": "andrew16a",
     "value": 24
    },
    {
-    "name": "andrew16a",
-    "value": 23
+    "name": "Zebigboss13140",
+    "value": 24
    },
    {
     "name": "BiBiCHarBo",
@@ -266,6 +266,10 @@
     "value": 10
    },
    {
+    "name": ".Libellule",
+    "value": 9
+   },
+   {
     "name": "fixy94",
     "value": 9
    },
@@ -276,10 +280,6 @@
    {
     "name": "LorenzoVisconti",
     "value": 9
-   },
-   {
-    "name": ".Libellule",
-    "value": 8
    },
    {
     "name": "Astreu",
@@ -423,7 +423,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 4012
+    "value": 4016
    },
    {
     "name": "BiBiCHarBo",
@@ -435,7 +435,7 @@
    },
    {
     "name": "apo4020",
-    "value": 3357
+    "value": 3359
    },
    {
     "name": "tiff34",
@@ -455,7 +455,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 2017
+    "value": 2018
    },
    {
     "name": "Zebigboss13140",
@@ -491,7 +491,7 @@
    },
    {
     "name": ".Libellule",
-    "value": 1394
+    "value": 1398
    },
    {
     "name": "VA2S",
@@ -617,7 +617,7 @@
    },
    {
     "name": "apo4020",
-    "value": 760
+    "value": 762
    },
    {
     "name": "Richesse",
@@ -640,16 +640,16 @@
     "value": 482
    },
    {
+    "name": "Pantheon_",
+    "value": 438
+   },
+   {
     "name": "BiBiCHarBo",
     "value": 434
    },
    {
-    "name": "Pantheon_",
-    "value": 434
-   },
-   {
     "name": "L.Chevalier30",
-    "value": 340
+    "value": 341
    },
    {
     "name": "habbo-160-3",
@@ -680,12 +680,12 @@
     "value": 175
    },
    {
-    "name": "tcharmil",
+    "name": ".Libellule",
     "value": 171
    },
    {
-    "name": ".Libellule",
-    "value": 167
+    "name": "tcharmil",
+    "value": 171
    },
    {
     "name": "-Massimo-",
