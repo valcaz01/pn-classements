@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T00:12:48+00:00",
+ "updated": "2026-12-16T00:17:38+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -411,7 +411,7 @@
   "total": [
    {
     "name": "Padre",
-    "value": 5815
+    "value": 5820
    },
    {
     "name": "habbo-160-3",
@@ -546,12 +546,12 @@
     "value": 806
    },
    {
-    "name": "MagicalArt",
+    "name": "Juni_",
     "value": 801
    },
    {
-    "name": "Juni_",
-    "value": 797
+    "name": "MagicalArt",
+    "value": 801
    },
    {
     "name": "Zebra-",
@@ -607,7 +607,7 @@
    },
    {
     "name": "kouage32",
-    "value": 407
+    "value": 411
    }
   ],
   "week": [
@@ -617,7 +617,7 @@
    },
    {
     "name": "Juni_",
-    "value": 544
+    "value": 548
    },
    {
     "name": "Richesse",
@@ -685,7 +685,7 @@
    },
    {
     "name": "SongeLune",
-    "value": 113
+    "value": 114
    },
    {
     "name": "xX_Reiina_Xx",
@@ -697,7 +697,7 @@
    },
    {
     "name": "Padre",
-    "value": 85
+    "value": 90
    },
    {
     "name": "Ela422",
@@ -733,7 +733,7 @@
    },
    {
     "name": "tcharmil",
-    "value": 28
+    "value": 33
    },
    {
     "name": "Aaliyah.vlte",
@@ -756,12 +756,12 @@
     "value": 19
    },
    {
-    "name": "Lovepanda",
-    "value": 14
+    "name": "kouage32",
+    "value": 16
    },
    {
-    "name": "kouage32",
-    "value": 12
+    "name": "Lovepanda",
+    "value": 14
    },
    {
     "name": "irysse",
@@ -774,6 +774,10 @@
    {
     "name": "Icarem",
     "value": 7
+   },
+   {
+    "name": "ctww",
+    "value": 6
    },
    {
     "name": "XxDarkSkullxX",
@@ -797,10 +801,6 @@
    },
    {
     "name": "@Octavio@",
-    "value": 1
-   },
-   {
-    "name": "ctww",
     "value": 1
    },
    {
