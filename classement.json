@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T12:27:42+00:00",
+ "updated": "2026-12-16T12:32:10+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -37,11 +37,11 @@
    },
    {
     "name": ".Libellule",
-    "value": 128
+    "value": 129
    },
    {
     "name": "apo4020",
-    "value": 122
+    "value": 124
    },
    {
     "name": "dadou07",
@@ -234,16 +234,16 @@
     "value": 20
    },
    {
+    "name": "apo4020",
+    "value": 16
+   },
+   {
     "name": "Systex",
     "value": 16
    },
    {
     "name": "L.Chevalier30",
     "value": 15
-   },
-   {
-    "name": "apo4020",
-    "value": 14
    },
    {
     "name": "SongeLune",
@@ -278,6 +278,10 @@
     "value": 9
    },
    {
+    "name": ".Libellule",
+    "value": 8
+   },
+   {
     "name": "Astreu",
     "value": 8
    },
@@ -288,10 +292,6 @@
    {
     "name": "VA2S",
     "value": 8
-   },
-   {
-    "name": ".Libellule",
-    "value": 7
    },
    {
     "name": "charlie-XCX123",
@@ -431,15 +431,15 @@
    },
    {
     "name": "dadou07",
-    "value": 3383
+    "value": 3388
    },
    {
     "name": "apo4020",
-    "value": 3300
+    "value": 3303
    },
    {
     "name": "tiff34",
-    "value": 2497
+    "value": 2498
    },
    {
     "name": "-Massimo-",
@@ -451,7 +451,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 2181
+    "value": 2185
    },
    {
     "name": "L.Chevalier30",
@@ -495,7 +495,7 @@
    },
    {
     "name": ".Libellule",
-    "value": 1342
+    "value": 1345
    },
    {
     "name": "fym",
@@ -523,7 +523,7 @@
    },
    {
     "name": "Juni_",
-    "value": 1126
+    "value": 1130
    },
    {
     "name": "Monsieur-RF",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Juni_",
-    "value": 873
+    "value": 877
    },
    {
     "name": "Richesse",
@@ -621,7 +621,7 @@
    },
    {
     "name": "apo4020",
-    "value": 703
+    "value": 706
    },
    {
     "name": "andrew16a",
@@ -629,7 +629,7 @@
    },
    {
     "name": "dadou07",
-    "value": 592
+    "value": 597
    },
    {
     "name": ".:Maye05:.",
@@ -656,12 +656,12 @@
     "value": 298
    },
    {
-    "name": "tiff34",
-    "value": 259
+    "name": "Hectorr",
+    "value": 262
    },
    {
-    "name": "Hectorr",
-    "value": 258
+    "name": "tiff34",
+    "value": 260
    },
    {
     "name": "p@chk@",
@@ -688,12 +688,12 @@
     "value": 154
    },
    {
-    "name": "Zebigboss13140",
-    "value": 116
+    "name": ".Libellule",
+    "value": 118
    },
    {
-    "name": ".Libellule",
-    "value": 115
+    "name": "Zebigboss13140",
+    "value": 116
    },
    {
     "name": "xX_Reiina_Xx",
