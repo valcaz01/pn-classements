@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T09:10:43+00:00",
+ "updated": "2026-12-16T09:15:43+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -362,6 +362,10 @@
     "value": 2
    },
    {
+    "name": "Galactose",
+    "value": 2
+   },
+   {
     "name": "LesdixGaga",
     "value": 2
    },
@@ -398,10 +402,6 @@
     "value": 1
    },
    {
-    "name": "Galactose",
-    "value": 1
-   },
-   {
     "name": "iztsukii",
     "value": 1
    }
@@ -435,7 +435,7 @@
    },
    {
     "name": "apo4020",
-    "value": 3190
+    "value": 3195
    },
    {
     "name": "tiff34",
@@ -625,7 +625,7 @@
    },
    {
     "name": "apo4020",
-    "value": 593
+    "value": 598
    },
    {
     "name": ".:Maye05:.",
