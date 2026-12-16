@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T05:54:42+00:00",
+ "updated": "2026-12-16T05:59:43+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -788,6 +788,10 @@
     "value": 5
    },
    {
+    "name": "ptdrasmou",
+    "value": 5
+   },
+   {
     "name": "Systex",
     "value": 5
    },
@@ -797,10 +801,6 @@
    },
    {
     "name": "charlie-XCX123",
-    "value": 3
-   },
-   {
-    "name": "ptdrasmou",
     "value": 3
    },
    {
