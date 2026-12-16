@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T18:25:42+00:00",
+ "updated": "2026-12-16T18:30:43+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -57,7 +57,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 110
+    "value": 113
    },
    {
     "name": "LorenzoVisconti",
@@ -234,15 +234,15 @@
     "value": 20
    },
    {
+    "name": "L.Chevalier30",
+    "value": 19
+   },
+   {
     "name": "Systex",
     "value": 19
    },
    {
     "name": "apo4020",
-    "value": 16
-   },
-   {
-    "name": "L.Chevalier30",
     "value": 16
    },
    {
@@ -431,7 +431,7 @@
    },
    {
     "name": "dadou07",
-    "value": 3501
+    "value": 3505
    },
    {
     "name": "apo4020",
@@ -443,7 +443,7 @@
    },
    {
     "name": "-Massimo-",
-    "value": 2481
+    "value": 2484
    },
    {
     "name": "Proxymore",
@@ -625,7 +625,7 @@
    },
    {
     "name": "dadou07",
-    "value": 711
+    "value": 715
    },
    {
     "name": "Richesse",
@@ -685,7 +685,7 @@
    },
    {
     "name": "-Massimo-",
-    "value": 184
+    "value": 187
    },
    {
     "name": "tcharmil",
