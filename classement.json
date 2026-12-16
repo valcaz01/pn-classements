@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T16:38:12+00:00",
+ "updated": "2026-12-16T16:43:12+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -40,16 +40,16 @@
     "value": 130
    },
    {
+    "name": "dadou07",
+    "value": 125
+   },
+   {
     "name": "apo4020",
     "value": 124
    },
    {
-    "name": "dadou07",
-    "value": 124
-   },
-   {
     "name": "Shizuku",
-    "value": 118
+    "value": 121
    },
    {
     "name": "Proxymore",
@@ -211,7 +211,7 @@
    },
    {
     "name": "dadou07",
-    "value": 33
+    "value": 34
    },
    {
     "name": "andrew16a",
@@ -282,6 +282,10 @@
     "value": 9
    },
    {
+    "name": "Shizuku",
+    "value": 9
+   },
+   {
     "name": "Astreu",
     "value": 8
    },
@@ -303,10 +307,6 @@
    },
    {
     "name": "Hectorr",
-    "value": 6
-   },
-   {
-    "name": "Shizuku",
     "value": 6
    },
    {
@@ -419,7 +419,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 4192
+    "value": 4197
    },
    {
     "name": "Pantheon_",
@@ -431,7 +431,7 @@
    },
    {
     "name": "dadou07",
-    "value": 3427
+    "value": 3431
    },
    {
     "name": "apo4020",
@@ -451,7 +451,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 2226
+    "value": 2231
    },
    {
     "name": "L.Chevalier30",
@@ -621,7 +621,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 714
+    "value": 719
    },
    {
     "name": "Richesse",
@@ -629,7 +629,7 @@
    },
    {
     "name": "dadou07",
-    "value": 637
+    "value": 641
    },
    {
     "name": ".:Maye05:.",
@@ -653,7 +653,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 303
+    "value": 308
    },
    {
     "name": "habbo-160-3",
