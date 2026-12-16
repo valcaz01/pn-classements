@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T10:26:10+00:00",
+ "updated": "2026-12-16T10:31:12+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -431,11 +431,11 @@
    },
    {
     "name": "dadou07",
-    "value": 3315
+    "value": 3320
    },
    {
     "name": "apo4020",
-    "value": 3241
+    "value": 3246
    },
    {
     "name": "tiff34",
@@ -523,7 +523,7 @@
    },
    {
     "name": "Juni_",
-    "value": 1020
+    "value": 1025
    },
    {
     "name": "Monsieur-RF",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Juni_",
-    "value": 767
+    "value": 772
    },
    {
     "name": "Richesse",
@@ -625,15 +625,15 @@
    },
    {
     "name": "apo4020",
-    "value": 644
+    "value": 649
+   },
+   {
+    "name": "dadou07",
+    "value": 529
    },
    {
     "name": ".:Maye05:.",
     "value": 525
-   },
-   {
-    "name": "dadou07",
-    "value": 524
    },
    {
     "name": "Proxymore",
