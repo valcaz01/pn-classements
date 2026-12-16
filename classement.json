@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T18:50:10+00:00",
+ "updated": "2026-12-16T18:54:42+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -423,7 +423,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 4078
+    "value": 4083
    },
    {
     "name": "BiBiCHarBo",
@@ -523,7 +523,7 @@
    },
    {
     "name": "Juni_",
-    "value": 1163
+    "value": 1167
    },
    {
     "name": "Monsieur-RF",
@@ -542,12 +542,12 @@
     "value": 905
    },
    {
-    "name": "Astreu",
-    "value": 818
+    "name": "juju141nam",
+    "value": 822
    },
    {
-    "name": "juju141nam",
-    "value": 817
+    "name": "Astreu",
+    "value": 818
    },
    {
     "name": "MagicalArt",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Juni_",
-    "value": 910
+    "value": 914
    },
    {
     "name": "apo4020",
@@ -637,7 +637,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 501
+    "value": 506
    },
    {
     "name": "Proxymore",
@@ -712,12 +712,12 @@
     "value": 64
    },
    {
-    "name": "L-Hood",
-    "value": 57
+    "name": "juju141nam",
+    "value": 59
    },
    {
-    "name": "juju141nam",
-    "value": 54
+    "name": "L-Hood",
+    "value": 57
    },
    {
     "name": "Shizuku",
@@ -744,6 +744,10 @@
     "value": 29
    },
    {
+    "name": "oxhabboxo02",
+    "value": 28
+   },
+   {
     "name": "Aaliyah.vlte",
     "value": 27
    },
@@ -754,10 +758,6 @@
    {
     "name": "kouage32",
     "value": 25
-   },
-   {
-    "name": "oxhabboxo02",
-    "value": 24
    },
    {
     "name": "-:AQUA:-",
@@ -809,7 +809,7 @@
    },
    {
     "name": "aymeoff",
-    "value": 3
+    "value": 4
    }
   ]
  }
