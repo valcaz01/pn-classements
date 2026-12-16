@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T14:09:12+00:00",
+ "updated": "2026-12-16T14:13:42+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -57,7 +57,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 109
+    "value": 110
    },
    {
     "name": "LorenzoVisconti",
@@ -238,12 +238,16 @@
     "value": 16
    },
    {
+    "name": "L.Chevalier30",
+    "value": 16
+   },
+   {
     "name": "Systex",
     "value": 16
    },
    {
-    "name": "L.Chevalier30",
-    "value": 15
+    "name": ".:Maye05:.",
+    "value": 13
    },
    {
     "name": "Pantheon_",
@@ -252,10 +256,6 @@
    {
     "name": "SongeLune",
     "value": 12
-   },
-   {
-    "name": ".:Maye05:.",
-    "value": 10
    },
    {
     "name": "Juni_",
@@ -419,11 +419,11 @@
    },
    {
     "name": "andrew16a",
-    "value": 4149
+    "value": 4153
    },
    {
     "name": "Pantheon_",
-    "value": 4035
+    "value": 4039
    },
    {
     "name": "BiBiCHarBo",
@@ -435,7 +435,7 @@
    },
    {
     "name": "apo4020",
-    "value": 3377
+    "value": 3381
    },
    {
     "name": "tiff34",
@@ -455,7 +455,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 2037
+    "value": 2040
    },
    {
     "name": "Zebigboss13140",
@@ -491,7 +491,7 @@
    },
    {
     "name": ".Libellule",
-    "value": 1416
+    "value": 1421
    },
    {
     "name": "VA2S",
@@ -617,7 +617,7 @@
    },
    {
     "name": "apo4020",
-    "value": 780
+    "value": 784
    },
    {
     "name": "Richesse",
@@ -625,7 +625,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 671
+    "value": 675
    },
    {
     "name": "dadou07",
@@ -641,7 +641,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 457
+    "value": 461
    },
    {
     "name": "BiBiCHarBo",
@@ -649,7 +649,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 360
+    "value": 363
    },
    {
     "name": "habbo-160-3",
@@ -665,7 +665,7 @@
    },
    {
     "name": "p@chk@",
-    "value": 254
+    "value": 258
    },
    {
     "name": "SongeLune",
@@ -673,7 +673,7 @@
    },
    {
     "name": ".Libellule",
-    "value": 189
+    "value": 194
    },
    {
     "name": "thomas09249",
