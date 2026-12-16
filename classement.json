@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T06:43:09+00:00",
+ "updated": "2026-12-16T06:48:11+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -48,12 +48,12 @@
     "value": 118
    },
    {
-    "name": "Proxymore",
-    "value": 115
+    "name": "dadou07",
+    "value": 116
    },
    {
-    "name": "dadou07",
-    "value": 113
+    "name": "Proxymore",
+    "value": 115
    },
    {
     "name": "LorenzoVisconti",
@@ -69,7 +69,7 @@
    },
    {
     "name": "Richesse",
-    "value": 101
+    "value": 102
    },
    {
     "name": "Kouukii",
@@ -207,7 +207,11 @@
   "week": [
    {
     "name": "Richesse",
-    "value": 34
+    "value": 35
+   },
+   {
+    "name": "dadou07",
+    "value": 25
    },
    {
     "name": "andrew16a",
@@ -216,10 +220,6 @@
    {
     "name": "tiff34",
     "value": 23
-   },
-   {
-    "name": "dadou07",
-    "value": 22
    },
    {
     "name": "Zebigboss13140",
@@ -471,7 +471,7 @@
    },
    {
     "name": "Richesse",
-    "value": 1805
+    "value": 1809
    },
    {
     "name": "marinadrk",
@@ -617,7 +617,7 @@
    },
    {
     "name": "Richesse",
-    "value": 673
+    "value": 677
    },
    {
     "name": "andrew16a",
