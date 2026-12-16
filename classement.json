@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T17:06:41+00:00",
+ "updated": "2026-12-16T17:11:42+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -487,7 +487,7 @@
    },
    {
     "name": "Shizuku",
-    "value": 1487
+    "value": 1491
    },
    {
     "name": ".Libellule",
@@ -716,15 +716,15 @@
     "value": 57
    },
    {
+    "name": "Shizuku",
+    "value": 44
+   },
+   {
     "name": "juju141nam",
     "value": 43
    },
    {
     "name": "Edri",
-    "value": 40
-   },
-   {
-    "name": "Shizuku",
     "value": 40
    },
    {
