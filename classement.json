@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T09:15:43+00:00",
+ "updated": "2026-12-16T09:20:40+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -41,7 +41,7 @@
    },
    {
     "name": "apo4020",
-    "value": 120
+    "value": 121
    },
    {
     "name": "Shizuku",
@@ -156,12 +156,12 @@
     "value": 40
    },
    {
-    "name": "fixy94",
-    "value": 37
+    "name": "Gogoettiti",
+    "value": 39
    },
    {
-    "name": "Gogoettiti",
-    "value": 36
+    "name": "fixy94",
+    "value": 37
    },
    {
     "name": "LesdixGaga",
@@ -243,6 +243,10 @@
    },
    {
     "name": "apo4020",
+    "value": 13
+   },
+   {
+    "name": "SongeLune",
     "value": 12
    },
    {
@@ -254,12 +258,12 @@
     "value": 10
    },
    {
-    "name": "SongeLune",
+    "name": "thomas09249",
     "value": 10
    },
    {
-    "name": "thomas09249",
-    "value": 10
+    "name": "Gogoettiti",
+    "value": 9
    },
    {
     "name": "LorenzoVisconti",
@@ -298,10 +302,6 @@
     "value": 6
    },
    {
-    "name": "Gogoettiti",
-    "value": 6
-   },
-   {
     "name": "Hectorr",
     "value": 6
    },
@@ -323,6 +323,10 @@
    },
    {
     "name": "Edri",
+    "value": 4
+   },
+   {
+    "name": "Galactose",
     "value": 4
    },
    {
@@ -359,10 +363,6 @@
    },
    {
     "name": "elena6868",
-    "value": 2
-   },
-   {
-    "name": "Galactose",
     "value": 2
    },
    {
@@ -435,7 +435,7 @@
    },
    {
     "name": "apo4020",
-    "value": 3195
+    "value": 3197
    },
    {
     "name": "tiff34",
@@ -625,7 +625,7 @@
    },
    {
     "name": "apo4020",
-    "value": 598
+    "value": 600
    },
    {
     "name": ".:Maye05:.",
