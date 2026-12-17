@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T20:20:14+00:00",
+ "updated": "2026-12-17T20:25:14+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -362,6 +362,10 @@
     "value": 4
    },
    {
+    "name": "irysse",
+    "value": 4
+   },
+   {
     "name": "juju141nam",
     "value": 4
    },
@@ -379,10 +383,6 @@
    },
    {
     "name": ".:Theo.:-",
-    "value": 3
-   },
-   {
-    "name": "irysse",
     "value": 3
    },
    {
@@ -475,7 +475,7 @@
    },
    {
     "name": "Juni_",
-    "value": 1794
+    "value": 1795
    },
    {
     "name": "marinadrk",
@@ -527,11 +527,11 @@
    },
    {
     "name": "Kouukii",
-    "value": 1123
+    "value": 1126
    },
    {
     "name": ".:Maye05:.",
-    "value": 1117
+    "value": 1122
    },
    {
     "name": "Monsieur-RF",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Juni_",
-    "value": 1541
+    "value": 1542
    },
    {
     "name": "andrew16a",
@@ -621,7 +621,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 1037
+    "value": 1042
    },
    {
     "name": "Richesse",
@@ -681,7 +681,7 @@
    },
    {
     "name": "p@chk@",
-    "value": 275
+    "value": 276
    },
    {
     "name": "VA2S",
@@ -693,7 +693,7 @@
    },
    {
     "name": "Kouukii",
-    "value": 209
+    "value": 212
    },
    {
     "name": "Padre",
