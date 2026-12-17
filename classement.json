@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T15:50:14+00:00",
+ "updated": "2026-12-17T15:55:14+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -419,11 +419,11 @@
    },
    {
     "name": "andrew16a",
-    "value": 4557
+    "value": 4562
    },
    {
     "name": "Pantheon_",
-    "value": 4307
+    "value": 4312
    },
    {
     "name": "BiBiCHarBo",
@@ -479,7 +479,7 @@
    },
    {
     "name": "Juni_",
-    "value": 1632
+    "value": 1635
    },
    {
     "name": "girly12",
@@ -495,7 +495,7 @@
    },
    {
     "name": ".Libellule",
-    "value": 1543
+    "value": 1545
    },
    {
     "name": "VA2S",
@@ -507,7 +507,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 1307
+    "value": 1308
    },
    {
     "name": "Thomaaas28",
@@ -613,11 +613,11 @@
   "week": [
    {
     "name": "Juni_",
-    "value": 1379
+    "value": 1382
    },
    {
     "name": "andrew16a",
-    "value": 1079
+    "value": 1084
    },
    {
     "name": ".:Maye05:.",
@@ -637,7 +637,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 730
+    "value": 735
    },
    {
     "name": "L.Chevalier30",
@@ -657,7 +657,7 @@
    },
    {
     "name": ".Libellule",
-    "value": 316
+    "value": 318
    },
    {
     "name": "Hectorr",
@@ -669,7 +669,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 294
+    "value": 295
    },
    {
     "name": "tiff34",
@@ -808,7 +808,7 @@
     "value": 15
    },
    {
-    "name": "ctww",
+    "name": ".:DaRk.GiRl:.",
     "value": 7
    }
   ]
