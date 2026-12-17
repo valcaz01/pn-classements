@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T17:00:14+00:00",
+ "updated": "2026-12-17T17:05:12+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -112,15 +112,15 @@
     "value": 69
    },
    {
+    "name": "Hectorr",
+    "value": 65
+   },
+   {
     "name": "girly12",
     "value": 62
    },
    {
     "name": "habbo22t",
-    "value": 62
-   },
-   {
-    "name": "Hectorr",
     "value": 62
    },
    {
@@ -294,6 +294,10 @@
     "value": 10
    },
    {
+    "name": "Hectorr",
+    "value": 9
+   },
+   {
     "name": "Kouukii",
     "value": 9
    },
@@ -327,10 +331,6 @@
    },
    {
     "name": "Galactose",
-    "value": 6
-   },
-   {
-    "name": "Hectorr",
     "value": 6
    },
    {
@@ -386,6 +386,10 @@
     "value": 3
    },
    {
+    "name": "xX_Reiina_Xx",
+    "value": 3
+   },
+   {
     "name": "guestx5556",
     "value": 2
    },
@@ -399,10 +403,6 @@
    },
    {
     "name": "ptdrasmou",
-    "value": 2
-   },
-   {
-    "name": "xX_Reiina_Xx",
     "value": 2
    }
   ]
@@ -451,7 +451,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 2234
+    "value": 2238
    },
    {
     "name": "L.Chevalier30",
@@ -475,7 +475,7 @@
    },
    {
     "name": "Juni_",
-    "value": 1688
+    "value": 1692
    },
    {
     "name": "marinadrk",
@@ -527,7 +527,7 @@
    },
    {
     "name": "Kouukii",
-    "value": 1025
+    "value": 1028
    },
    {
     "name": ".:Maye05:.",
@@ -543,7 +543,7 @@
    },
    {
     "name": "xX_Reiina_Xx",
-    "value": 917
+    "value": 921
    },
    {
     "name": "juju141nam",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Juni_",
-    "value": 1435
+    "value": 1439
    },
    {
     "name": "andrew16a",
@@ -665,7 +665,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 311
+    "value": 315
    },
    {
     "name": "habbo-160-3",
@@ -712,16 +712,16 @@
     "value": 164
    },
    {
+    "name": "xX_Reiina_Xx",
+    "value": 124
+   },
+   {
     "name": "Riane",
     "value": 122
    },
    {
-    "name": "xX_Reiina_Xx",
-    "value": 120
-   },
-   {
     "name": "Kouukii",
-    "value": 111
+    "value": 114
    },
    {
     "name": "kouage32",
@@ -756,6 +756,10 @@
     "value": 37
    },
    {
+    "name": "habbo9299",
+    "value": 32
+   },
+   {
     "name": "DatJah",
     "value": 31
    },
@@ -770,10 +774,6 @@
    {
     "name": "lilas4200",
     "value": 29
-   },
-   {
-    "name": "habbo9299",
-    "value": 28
    },
    {
     "name": "Aaliyah.vlte",
