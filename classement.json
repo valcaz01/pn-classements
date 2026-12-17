@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T20:45:12+00:00",
+ "updated": "2026-12-17T20:50:12+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -76,11 +76,11 @@
     "value": 102
    },
    {
-    "name": "halos34",
-    "value": 90
+    "name": "Lovepanda",
+    "value": 92
    },
    {
-    "name": "Lovepanda",
+    "name": "halos34",
     "value": 90
    },
    {
@@ -177,7 +177,7 @@
    },
    {
     "name": ".:Krustiz:.",
-    "value": 31
+    "value": 32
    },
    {
     "name": "Seew-",
@@ -310,6 +310,10 @@
     "value": 8
    },
    {
+    "name": "Lovepanda",
+    "value": 8
+   },
+   {
     "name": "-Massimo-",
     "value": 7
    },
@@ -330,11 +334,11 @@
     "value": 6
    },
    {
-    "name": "Galactose",
+    "name": "elena6868",
     "value": 6
    },
    {
-    "name": "Lovepanda",
+    "name": "Galactose",
     "value": 6
    },
    {
@@ -355,10 +359,6 @@
    },
    {
     "name": "Edri",
-    "value": 4
-   },
-   {
-    "name": "elena6868",
     "value": 4
    },
    {
@@ -439,7 +439,7 @@
    },
    {
     "name": "-Massimo-",
-    "value": 2654
+    "value": 2656
    },
    {
     "name": "tiff34",
@@ -475,7 +475,7 @@
    },
    {
     "name": "Juni_",
-    "value": 1812
+    "value": 1817
    },
    {
     "name": "marinadrk",
@@ -527,11 +527,11 @@
    },
    {
     "name": "Kouukii",
-    "value": 1143
+    "value": 1147
    },
    {
     "name": ".:Maye05:.",
-    "value": 1140
+    "value": 1145
    },
    {
     "name": "Monsieur-RF",
@@ -587,7 +587,7 @@
    },
    {
     "name": "elena6868",
-    "value": 506
+    "value": 509
    },
    {
     "name": "Enqueteur",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Juni_",
-    "value": 1559
+    "value": 1564
    },
    {
     "name": "andrew16a",
@@ -621,7 +621,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 1060
+    "value": 1065
    },
    {
     "name": "Richesse",
@@ -653,7 +653,7 @@
    },
    {
     "name": "-Massimo-",
-    "value": 357
+    "value": 359
    },
    {
     "name": "thomas09249",
@@ -673,7 +673,7 @@
    },
    {
     "name": "p@chk@",
-    "value": 290
+    "value": 295
    },
    {
     "name": "tiff34",
@@ -693,7 +693,7 @@
    },
    {
     "name": "Kouukii",
-    "value": 229
+    "value": 233
    },
    {
     "name": "Padre",
@@ -733,7 +733,7 @@
    },
    {
     "name": "elena6868",
-    "value": 66
+    "value": 69
    },
    {
     "name": "Ela422",
