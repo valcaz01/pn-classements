@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T07:53:09+00:00",
+ "updated": "2026-12-17T07:57:40+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -756,6 +756,10 @@
     "value": 31
    },
    {
+    "name": "Mathematiquemnt",
+    "value": 31
+   },
+   {
     "name": "oxhabboxo02",
     "value": 31
    },
@@ -777,10 +781,6 @@
    },
    {
     "name": "-:AQUA:-",
-    "value": 26
-   },
-   {
-    "name": "Mathematiquemnt",
     "value": 26
    },
    {
