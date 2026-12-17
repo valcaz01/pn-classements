@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T16:20:16+00:00",
+ "updated": "2026-12-17T16:25:13+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -419,7 +419,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 4582
+    "value": 4584
    },
    {
     "name": "Pantheon_",
@@ -474,12 +474,12 @@
     "value": 1838
    },
    {
-    "name": "marinadrk",
-    "value": 1655
+    "name": "Juni_",
+    "value": 1657
    },
    {
-    "name": "Juni_",
-    "value": 1653
+    "name": "marinadrk",
+    "value": 1655
    },
    {
     "name": "girly12",
@@ -507,7 +507,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 1331
+    "value": 1333
    },
    {
     "name": "Thomaaas28",
@@ -613,11 +613,11 @@
   "week": [
    {
     "name": "Juni_",
-    "value": 1400
+    "value": 1404
    },
    {
     "name": "andrew16a",
-    "value": 1104
+    "value": 1106
    },
    {
     "name": ".:Maye05:.",
@@ -656,11 +656,11 @@
     "value": 320
    },
    {
-    "name": ".Libellule",
-    "value": 318
+    "name": "thomas09249",
+    "value": 320
    },
    {
-    "name": "thomas09249",
+    "name": ".Libellule",
     "value": 318
    },
    {
@@ -809,7 +809,7 @@
    },
    {
     "name": ".:DaRk.GiRl:.",
-    "value": 8
+    "value": 9
    }
   ]
  }
