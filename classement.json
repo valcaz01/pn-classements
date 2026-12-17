@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T23:04:43+00:00",
+ "updated": "2026-12-17T23:09:42+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -411,15 +411,15 @@
   "total": [
    {
     "name": "Padre",
-    "value": 5971
+    "value": 5975
+   },
+   {
+    "name": "andrew16a",
+    "value": 4676
    },
    {
     "name": "habbo-160-3",
     "value": 4672
-   },
-   {
-    "name": "andrew16a",
-    "value": 4671
    },
    {
     "name": "Pantheon_",
@@ -467,7 +467,7 @@
    },
    {
     "name": "Juni_",
-    "value": 1940
+    "value": 1944
    },
    {
     "name": "Mr.Dino",
@@ -515,7 +515,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 1270
+    "value": 1275
    },
    {
     "name": "halos34",
@@ -523,7 +523,7 @@
    },
    {
     "name": "Kouukii",
-    "value": 1203
+    "value": 1208
    },
    {
     "name": "habbo22t",
@@ -613,15 +613,15 @@
   "week": [
    {
     "name": "Juni_",
-    "value": 1687
+    "value": 1691
    },
    {
     "name": "andrew16a",
-    "value": 1193
+    "value": 1198
    },
    {
     "name": ".:Maye05:.",
-    "value": 1190
+    "value": 1195
    },
    {
     "name": "Richesse",
@@ -653,7 +653,7 @@
    },
    {
     "name": "p@chk@",
-    "value": 397
+    "value": 402
    },
    {
     "name": "-Massimo-",
@@ -677,7 +677,7 @@
    },
    {
     "name": "Kouukii",
-    "value": 289
+    "value": 294
    },
    {
     "name": "tiff34",
@@ -688,16 +688,16 @@
     "value": 277
    },
    {
+    "name": "Padre",
+    "value": 245
+   },
+   {
     "name": "VA2S",
     "value": 242
    },
    {
-    "name": "Padre",
-    "value": 241
-   },
-   {
     "name": "ptdrasmou",
-    "value": 234
+    "value": 239
    },
    {
     "name": "SongeLune",
