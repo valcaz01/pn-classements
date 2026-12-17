@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T17:20:14+00:00",
+ "updated": "2026-12-17T17:25:12+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -411,7 +411,7 @@
   "total": [
    {
     "name": "Padre",
-    "value": 5915
+    "value": 5917
    },
    {
     "name": "habbo-160-3",
@@ -439,7 +439,7 @@
    },
    {
     "name": "-Massimo-",
-    "value": 2625
+    "value": 2630
    },
    {
     "name": "tiff34",
@@ -475,7 +475,7 @@
    },
    {
     "name": "Juni_",
-    "value": 1706
+    "value": 1711
    },
    {
     "name": "marinadrk",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Juni_",
-    "value": 1453
+    "value": 1458
    },
    {
     "name": "andrew16a",
@@ -657,7 +657,7 @@
    },
    {
     "name": "-Massimo-",
-    "value": 328
+    "value": 333
    },
    {
     "name": "Hectorr",
@@ -697,7 +697,7 @@
    },
    {
     "name": "Padre",
-    "value": 185
+    "value": 187
    },
    {
     "name": "tcharmil",
@@ -745,7 +745,7 @@
    },
    {
     "name": "habbo9299",
-    "value": 47
+    "value": 52
    },
    {
     "name": "Edri",
@@ -764,6 +764,10 @@
     "value": 31
    },
    {
+    "name": "Loopita",
+    "value": 31
+   },
+   {
     "name": "Mathematiquemnt",
     "value": 31
    },
@@ -773,10 +777,6 @@
    },
    {
     "name": "lilas4200",
-    "value": 29
-   },
-   {
-    "name": "Loopita",
     "value": 29
    },
    {
