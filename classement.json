@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T00:47:41+00:00",
+ "updated": "2026-12-17T00:52:12+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -370,6 +370,10 @@
     "value": 3
    },
    {
+    "name": "irysse",
+    "value": 3
+   },
+   {
     "name": "p@chk@",
     "value": 3
    },
@@ -383,10 +387,6 @@
    },
    {
     "name": "guestx5556",
-    "value": 2
-   },
-   {
-    "name": "irysse",
     "value": 2
    },
    {
@@ -411,7 +411,7 @@
   "total": [
    {
     "name": "Padre",
-    "value": 5903
+    "value": 5907
    },
    {
     "name": "habbo-160-3",
@@ -419,7 +419,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 4352
+    "value": 4357
    },
    {
     "name": "Pantheon_",
@@ -439,7 +439,7 @@
    },
    {
     "name": "-Massimo-",
-    "value": 2570
+    "value": 2574
    },
    {
     "name": "tiff34",
@@ -455,7 +455,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 2170
+    "value": 2173
    },
    {
     "name": "Zebigboss13140",
@@ -507,7 +507,7 @@
    },
    {
     "name": "Juni_",
-    "value": 1261
+    "value": 1266
    },
    {
     "name": "halos34",
@@ -567,7 +567,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 713
+    "value": 716
    },
    {
     "name": "Mi,hermano",
@@ -613,11 +613,11 @@
   "week": [
    {
     "name": "Juni_",
-    "value": 1008
+    "value": 1013
    },
    {
     "name": "andrew16a",
-    "value": 874
+    "value": 879
    },
    {
     "name": "apo4020",
@@ -633,7 +633,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 633
+    "value": 636
    },
    {
     "name": "Pantheon_",
@@ -641,7 +641,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 493
+    "value": 496
    },
    {
     "name": "Proxymore",
@@ -664,12 +664,12 @@
     "value": 279
    },
    {
-    "name": "p@chk@",
-    "value": 275
+    "name": "-Massimo-",
+    "value": 277
    },
    {
-    "name": "-Massimo-",
-    "value": 273
+    "name": "p@chk@",
+    "value": 275
    },
    {
     "name": "thomas09249",
@@ -693,7 +693,7 @@
    },
    {
     "name": "Padre",
-    "value": 173
+    "value": 177
    },
    {
     "name": "tcharmil",
