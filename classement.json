@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T07:04:41+00:00",
+ "updated": "2026-12-17T07:09:42+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -800,16 +800,16 @@
     "value": 12
    },
    {
+    "name": "Mathematiquemnt",
+    "value": 8
+   },
+   {
     "name": "ctww",
     "value": 7
    },
    {
     "name": "Icarem",
     "value": 7
-   },
-   {
-    "name": "XxDarkSkullxX",
-    "value": 6
    }
   ]
  }
