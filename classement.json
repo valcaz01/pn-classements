@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T17:40:13+00:00",
+ "updated": "2026-12-17T17:45:13+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -411,7 +411,7 @@
   "total": [
    {
     "name": "Padre",
-    "value": 5930
+    "value": 5934
    },
    {
     "name": "habbo-160-3",
@@ -693,7 +693,7 @@
    },
    {
     "name": "Padre",
-    "value": 200
+    "value": 204
    },
    {
     "name": "ptdrasmou",
@@ -752,16 +752,16 @@
     "value": 40
    },
    {
+    "name": "Loopita",
+    "value": 39
+   },
+   {
     "name": "Mr.Dino",
     "value": 38
    },
    {
     "name": "---Jayden---",
     "value": 37
-   },
-   {
-    "name": "Loopita",
-    "value": 34
    },
    {
     "name": "DatJah",
