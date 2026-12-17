@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T03:24:42+00:00",
+ "updated": "2026-12-17T03:29:43+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -463,7 +463,7 @@
    },
    {
     "name": "Richesse",
-    "value": 1929
+    "value": 1933
    },
    {
     "name": "Mr.Dino",
@@ -499,7 +499,7 @@
    },
    {
     "name": "Juni_",
-    "value": 1373
+    "value": 1377
    },
    {
     "name": "fym",
@@ -547,7 +547,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 835
+    "value": 839
    },
    {
     "name": "Astreu",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Juni_",
-    "value": 1120
+    "value": 1124
    },
    {
     "name": "andrew16a",
@@ -625,11 +625,11 @@
    },
    {
     "name": "Richesse",
-    "value": 797
+    "value": 801
    },
    {
     "name": ".:Maye05:.",
-    "value": 755
+    "value": 759
    },
    {
     "name": "dadou07",
@@ -713,7 +713,7 @@
    },
    {
     "name": "Riane",
-    "value": 94
+    "value": 96
    },
    {
     "name": "juju141nam",
@@ -733,7 +733,7 @@
    },
    {
     "name": "ptdrasmou",
-    "value": 45
+    "value": 50
    },
    {
     "name": "Edri",
@@ -792,6 +792,10 @@
     "value": 12
    },
    {
+    "name": "DatJah",
+    "value": 9
+   },
+   {
     "name": "ctww",
     "value": 7
    },
@@ -805,10 +809,6 @@
    },
    {
     "name": "doliess",
-    "value": 5
-   },
-   {
-    "name": "Systex",
     "value": 5
    }
   ]
