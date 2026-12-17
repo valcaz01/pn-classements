@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T20:00:13+00:00",
+ "updated": "2026-12-17T20:05:15+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -45,7 +45,7 @@
    },
    {
     "name": "Shizuku",
-    "value": 126
+    "value": 127
    },
    {
     "name": "apo4020",
@@ -184,15 +184,15 @@
     "value": 30
    },
    {
+    "name": "Juni_",
+    "value": 27
+   },
+   {
     "name": "toutoune-09",
     "value": 27
    },
    {
     "name": ".Dylan.",
-    "value": 26
-   },
-   {
-    "name": "Juni_",
     "value": 26
    },
    {
@@ -250,16 +250,16 @@
     "value": 20
    },
    {
+    "name": "Juni_",
+    "value": 20
+   },
+   {
     "name": "SongeLune",
     "value": 20
    },
    {
     "name": "thomas09249",
     "value": 20
-   },
-   {
-    "name": "Juni_",
-    "value": 19
    },
    {
     "name": "apo4020",
@@ -270,11 +270,11 @@
     "value": 15
    },
    {
-    "name": ".Libellule",
-    "value": 14
+    "name": "Shizuku",
+    "value": 15
    },
    {
-    "name": "Shizuku",
+    "name": ".Libellule",
     "value": 14
    },
    {
@@ -475,7 +475,7 @@
    },
    {
     "name": "Juni_",
-    "value": 1786
+    "value": 1789
    },
    {
     "name": "marinadrk",
@@ -483,7 +483,7 @@
    },
    {
     "name": "Shizuku",
-    "value": 1635
+    "value": 1637
    },
    {
     "name": "girly12",
@@ -527,11 +527,11 @@
    },
    {
     "name": "Kouukii",
-    "value": 1105
+    "value": 1110
    },
    {
     "name": ".:Maye05:.",
-    "value": 1097
+    "value": 1102
    },
    {
     "name": "Monsieur-RF",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Juni_",
-    "value": 1533
+    "value": 1536
    },
    {
     "name": "andrew16a",
@@ -621,7 +621,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 1017
+    "value": 1022
    },
    {
     "name": "Richesse",
@@ -697,7 +697,7 @@
    },
    {
     "name": "Kouukii",
-    "value": 191
+    "value": 196
    },
    {
     "name": "ptdrasmou",
@@ -705,7 +705,7 @@
    },
    {
     "name": "Shizuku",
-    "value": 188
+    "value": 190
    },
    {
     "name": "tcharmil",
