@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T21:50:13+00:00",
+ "updated": "2026-12-17T21:55:13+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -73,7 +73,7 @@
    },
    {
     "name": "Astreu",
-    "value": 102
+    "value": 104
    },
    {
     "name": "Lovepanda",
@@ -290,6 +290,10 @@
     "value": 11
    },
    {
+    "name": "Astreu",
+    "value": 10
+   },
+   {
     "name": "Icarem",
     "value": 10
    },
@@ -304,10 +308,6 @@
    {
     "name": "LorenzoVisconti",
     "value": 9
-   },
-   {
-    "name": "Astreu",
-    "value": 8
    },
    {
     "name": "Lovepanda",
@@ -342,6 +342,10 @@
     "value": 6
    },
    {
+    "name": "p@chk@",
+    "value": 6
+   },
+   {
     "name": "ydob",
     "value": 6
    },
@@ -367,10 +371,6 @@
    },
    {
     "name": "juju141nam",
-    "value": 4
-   },
-   {
-    "name": "p@chk@",
     "value": 4
    },
    {
@@ -419,11 +419,11 @@
    },
    {
     "name": "andrew16a",
-    "value": 4599
+    "value": 4603
    },
    {
     "name": "Pantheon_",
-    "value": 4322
+    "value": 4327
    },
    {
     "name": "BiBiCHarBo",
@@ -463,11 +463,11 @@
    },
    {
     "name": "Richesse",
-    "value": 2099
+    "value": 2104
    },
    {
     "name": "Juni_",
-    "value": 1870
+    "value": 1874
    },
    {
     "name": "Mr.Dino",
@@ -519,19 +519,19 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 1201
+    "value": 1206
    },
    {
     "name": "habbo22t",
     "value": 1179
    },
    {
-    "name": "Lewddon",
-    "value": 1171
+    "name": "Kouukii",
+    "value": 1173
    },
    {
-    "name": "Kouukii",
-    "value": 1168
+    "name": "Lewddon",
+    "value": 1171
    },
    {
     "name": "Monsieur-RF",
@@ -613,19 +613,19 @@
   "week": [
    {
     "name": "Juni_",
-    "value": 1617
+    "value": 1621
    },
    {
     "name": ".:Maye05:.",
-    "value": 1121
+    "value": 1126
    },
    {
     "name": "andrew16a",
-    "value": 1121
+    "value": 1125
    },
    {
     "name": "Richesse",
-    "value": 967
+    "value": 972
    },
    {
     "name": "apo4020",
@@ -637,7 +637,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 745
+    "value": 750
    },
    {
     "name": "L.Chevalier30",
@@ -685,7 +685,7 @@
    },
    {
     "name": "Kouukii",
-    "value": 254
+    "value": 259
    },
    {
     "name": "VA2S",
@@ -780,6 +780,10 @@
     "value": 31
    },
    {
+    "name": "-:AQUA:-",
+    "value": 29
+   },
+   {
     "name": "lilas4200",
     "value": 29
    },
@@ -790,10 +794,6 @@
    {
     "name": "ydob",
     "value": 27
-   },
-   {
-    "name": "-:AQUA:-",
-    "value": 26
    },
    {
     "name": "Lovepanda",
