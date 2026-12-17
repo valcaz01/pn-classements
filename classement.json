@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T22:20:13+00:00",
+ "updated": "2026-12-17T22:25:12+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -419,11 +419,11 @@
    },
    {
     "name": "andrew16a",
-    "value": 4627
+    "value": 4632
    },
    {
     "name": "Pantheon_",
-    "value": 4346
+    "value": 4351
    },
    {
     "name": "BiBiCHarBo",
@@ -463,11 +463,11 @@
    },
    {
     "name": "Richesse",
-    "value": 2125
+    "value": 2128
    },
    {
     "name": "Juni_",
-    "value": 1899
+    "value": 1904
    },
    {
     "name": "Mr.Dino",
@@ -519,7 +519,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 1226
+    "value": 1231
    },
    {
     "name": "Kouukii",
@@ -613,31 +613,31 @@
   "week": [
    {
     "name": "Juni_",
-    "value": 1646
+    "value": 1651
    },
    {
     "name": "andrew16a",
-    "value": 1149
+    "value": 1154
    },
    {
     "name": ".:Maye05:.",
-    "value": 1146
+    "value": 1151
    },
    {
     "name": "Richesse",
-    "value": 993
+    "value": 996
    },
    {
     "name": "apo4020",
     "value": 828
    },
    {
-    "name": "dadou07",
-    "value": 773
+    "name": "Pantheon_",
+    "value": 774
    },
    {
-    "name": "Pantheon_",
-    "value": 769
+    "name": "dadou07",
+    "value": 773
    },
    {
     "name": "L.Chevalier30",
@@ -657,7 +657,7 @@
    },
    {
     "name": "p@chk@",
-    "value": 353
+    "value": 358
    },
    {
     "name": "thomas09249",
@@ -696,16 +696,16 @@
     "value": 234
    },
    {
+    "name": "ptdrasmou",
+    "value": 208
+   },
+   {
     "name": "Padre",
     "value": 207
    },
    {
     "name": "Shizuku",
     "value": 204
-   },
-   {
-    "name": "ptdrasmou",
-    "value": 203
    },
    {
     "name": "tcharmil",
@@ -756,6 +756,10 @@
     "value": 48
    },
    {
+    "name": "-:AQUA:-",
+    "value": 42
+   },
+   {
     "name": "Edri",
     "value": 40
    },
@@ -769,10 +773,6 @@
    },
    {
     "name": "---Jayden---",
-    "value": 37
-   },
-   {
-    "name": "-:AQUA:-",
     "value": 37
    },
    {
