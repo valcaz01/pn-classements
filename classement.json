@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T07:43:39+00:00",
+ "updated": "2026-12-17T07:48:07+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -36,12 +36,12 @@
     "value": 149
    },
    {
-    "name": ".Libellule",
-    "value": 130
+    "name": "dadou07",
+    "value": 133
    },
    {
-    "name": "dadou07",
-    "value": 129
+    "name": ".Libellule",
+    "value": 130
    },
    {
     "name": "apo4020",
@@ -211,7 +211,7 @@
    },
    {
     "name": "dadou07",
-    "value": 38
+    "value": 42
    },
    {
     "name": "andrew16a",
@@ -789,7 +789,7 @@
    },
    {
     "name": "Mathematiquemnt",
-    "value": 20
+    "value": 22
    },
    {
     "name": "Lovepanda",
