@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T03:04:45+00:00",
+ "updated": "2026-12-17T03:09:42+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -9,7 +9,7 @@
    },
    {
     "name": "tiff34",
-    "value": 200
+    "value": 202
    },
    {
     "name": "habbo-160-3",
@@ -173,7 +173,7 @@
    },
    {
     "name": "Lewddon",
-    "value": 34
+    "value": 35
    },
    {
     "name": ".:Krustiz:.",
@@ -219,7 +219,7 @@
    },
    {
     "name": "tiff34",
-    "value": 30
+    "value": 32
    },
    {
     "name": "Zebigboss13140",
@@ -274,12 +274,12 @@
     "value": 11
    },
    {
-    "name": "Shizuku",
+    "name": "Lewddon",
     "value": 11
    },
    {
-    "name": "Lewddon",
-    "value": 10
+    "name": "Shizuku",
+    "value": 11
    },
    {
     "name": "VA2S",
@@ -427,7 +427,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 3995
+    "value": 3996
    },
    {
     "name": "dadou07",
@@ -463,7 +463,7 @@
    },
    {
     "name": "Richesse",
-    "value": 1919
+    "value": 1921
    },
    {
     "name": "Mr.Dino",
@@ -499,7 +499,7 @@
    },
    {
     "name": "Juni_",
-    "value": 1358
+    "value": 1360
    },
    {
     "name": "fym",
@@ -546,12 +546,12 @@
     "value": 850
    },
    {
-    "name": "Astreu",
-    "value": 819
+    "name": ".:Maye05:.",
+    "value": 820
    },
    {
-    "name": ".:Maye05:.",
-    "value": 815
+    "name": "Astreu",
+    "value": 819
    },
    {
     "name": "MagicalArt",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Juni_",
-    "value": 1105
+    "value": 1107
    },
    {
     "name": "andrew16a",
@@ -625,11 +625,11 @@
    },
    {
     "name": "Richesse",
-    "value": 787
+    "value": 789
    },
    {
     "name": ".:Maye05:.",
-    "value": 735
+    "value": 740
    },
    {
     "name": "dadou07",
@@ -649,7 +649,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 470
+    "value": 471
    },
    {
     "name": "Hectorr",
@@ -717,7 +717,7 @@
    },
    {
     "name": "Riane",
-    "value": 80
+    "value": 81
    },
    {
     "name": "elena6868",
@@ -748,6 +748,10 @@
     "value": 34
    },
    {
+    "name": "ptdrasmou",
+    "value": 32
+   },
+   {
     "name": "oxhabboxo02",
     "value": 31
    },
@@ -757,10 +761,6 @@
    },
    {
     "name": "Aaliyah.vlte",
-    "value": 27
-   },
-   {
-    "name": "ptdrasmou",
     "value": 27
    },
    {
