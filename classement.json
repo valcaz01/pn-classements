@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T15:12:14+00:00",
+ "updated": "2026-12-17T15:17:11+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -101,7 +101,7 @@
    },
    {
     "name": "Systex",
-    "value": 71
+    "value": 74
    },
    {
     "name": "flo578",
@@ -230,6 +230,10 @@
     "value": 28
    },
    {
+    "name": "Systex",
+    "value": 23
+   },
+   {
     "name": "Pantheon_",
     "value": 22
    },
@@ -247,10 +251,6 @@
    },
    {
     "name": "SongeLune",
-    "value": 20
-   },
-   {
-    "name": "Systex",
     "value": 20
    },
    {
@@ -419,11 +419,11 @@
    },
    {
     "name": "andrew16a",
-    "value": 4520
+    "value": 4525
    },
    {
     "name": "Pantheon_",
-    "value": 4270
+    "value": 4275
    },
    {
     "name": "BiBiCHarBo",
@@ -495,7 +495,7 @@
    },
    {
     "name": ".Libellule",
-    "value": 1505
+    "value": 1510
    },
    {
     "name": "VA2S",
@@ -617,7 +617,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 1042
+    "value": 1047
    },
    {
     "name": ".:Maye05:.",
@@ -637,7 +637,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 693
+    "value": 698
    },
    {
     "name": "L.Chevalier30",
@@ -664,16 +664,16 @@
     "value": 298
    },
    {
+    "name": ".Libellule",
+    "value": 283
+   },
+   {
     "name": "tiff34",
     "value": 280
    },
    {
     "name": "thomas09249",
     "value": 279
-   },
-   {
-    "name": ".Libellule",
-    "value": 278
    },
    {
     "name": "p@chk@",
