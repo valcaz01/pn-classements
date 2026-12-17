@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T12:03:41+00:00",
+ "updated": "2026-12-17T12:08:42+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -41,7 +41,7 @@
    },
    {
     "name": ".Libellule",
-    "value": 130
+    "value": 132
    },
    {
     "name": "apo4020",
@@ -200,7 +200,7 @@
     "value": 24
    },
    {
-    "name": "_.Flora._",
+    "name": "-Massimo-",
     "value": 23
    }
   ],
@@ -270,6 +270,10 @@
     "value": 12
    },
    {
+    "name": ".Libellule",
+    "value": 11
+   },
+   {
     "name": "Gogoettiti",
     "value": 11
    },
@@ -284,10 +288,6 @@
    {
     "name": "VA2S",
     "value": 10
-   },
-   {
-    "name": ".Libellule",
-    "value": 9
    },
    {
     "name": "LorenzoVisconti",
@@ -334,16 +334,16 @@
     "value": 6
    },
    {
+    "name": "-Massimo-",
+    "value": 5
+   },
+   {
     "name": "L-Hood",
     "value": 5
    },
    {
     "name": "OnlyOneGuest",
     "value": 5
-   },
-   {
-    "name": "-Massimo-",
-    "value": 4
    },
    {
     "name": "Edri",
@@ -431,7 +431,7 @@
    },
    {
     "name": "dadou07",
-    "value": 3517
+    "value": 3521
    },
    {
     "name": "apo4020",
@@ -439,7 +439,7 @@
    },
    {
     "name": "-Massimo-",
-    "value": 2598
+    "value": 2600
    },
    {
     "name": "tiff34",
@@ -633,7 +633,7 @@
    },
    {
     "name": "dadou07",
-    "value": 727
+    "value": 731
    },
    {
     "name": "Pantheon_",
@@ -657,7 +657,7 @@
    },
    {
     "name": "-Massimo-",
-    "value": 301
+    "value": 303
    },
    {
     "name": "habbo-160-3",
