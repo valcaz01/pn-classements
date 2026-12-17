@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T06:02:41+00:00",
+ "updated": "2026-12-17T06:07:10+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -234,6 +234,10 @@
     "value": 21
    },
    {
+    "name": ".:Maye05:.",
+    "value": 20
+   },
+   {
     "name": "habbo-160-3",
     "value": 20
    },
@@ -244,10 +248,6 @@
    {
     "name": "SongeLune",
     "value": 19
-   },
-   {
-    "name": ".:Maye05:.",
-    "value": 18
    },
    {
     "name": "Pantheon_",
@@ -491,7 +491,7 @@
    },
    {
     "name": "Juni_",
-    "value": 1508
+    "value": 1511
    },
    {
     "name": ".Libellule",
@@ -531,7 +531,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 983
+    "value": 985
    },
    {
     "name": "Kouukii",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Juni_",
-    "value": 1255
+    "value": 1258
    },
    {
     "name": "Richesse",
@@ -621,7 +621,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 903
+    "value": 905
    },
    {
     "name": "andrew16a",
@@ -709,7 +709,7 @@
    },
    {
     "name": "ptdrasmou",
-    "value": 140
+    "value": 144
    },
    {
     "name": "xX_Reiina_Xx",
