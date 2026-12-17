@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T17:45:13+00:00",
+ "updated": "2026-12-17T17:50:14+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -85,7 +85,7 @@
    },
    {
     "name": "Padre",
-    "value": 86
+    "value": 87
    },
    {
     "name": "Mr.Dino",
@@ -192,15 +192,15 @@
     "value": 26
    },
    {
+    "name": ".:Maye05:.",
+    "value": 25
+   },
+   {
     "name": "-Massimo-",
     "value": 24
    },
    {
     "name": "_Rivens_",
-    "value": 24
-   },
-   {
-    "name": "Juni_",
     "value": 24
    }
   ],
@@ -230,6 +230,10 @@
     "value": 28
    },
    {
+    "name": ".:Maye05:.",
+    "value": 23
+   },
+   {
     "name": "Pantheon_",
     "value": 23
    },
@@ -240,10 +244,6 @@
    {
     "name": "L.Chevalier30",
     "value": 21
-   },
-   {
-    "name": ".:Maye05:.",
-    "value": 20
    },
    {
     "name": "habbo-160-3",
@@ -366,6 +366,10 @@
     "value": 4
    },
    {
+    "name": "Padre",
+    "value": 4
+   },
+   {
     "name": "---Jayden---",
     "value": 3
    },
@@ -375,10 +379,6 @@
    },
    {
     "name": "p@chk@",
-    "value": 3
-   },
-   {
-    "name": "Padre",
     "value": 3
    },
    {
@@ -411,7 +411,7 @@
   "total": [
    {
     "name": "Padre",
-    "value": 5934
+    "value": 5937
    },
    {
     "name": "habbo-160-3",
@@ -531,7 +531,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 1016
+    "value": 1018
    },
    {
     "name": "Monsieur-RF",
@@ -621,7 +621,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 936
+    "value": 938
    },
    {
     "name": "Richesse",
@@ -693,7 +693,7 @@
    },
    {
     "name": "Padre",
-    "value": 204
+    "value": 207
    },
    {
     "name": "ptdrasmou",
@@ -764,11 +764,11 @@
     "value": 37
    },
    {
-    "name": "DatJah",
-    "value": 31
+    "name": "Mathematiquemnt",
+    "value": 32
    },
    {
-    "name": "Mathematiquemnt",
+    "name": "DatJah",
     "value": 31
    },
    {
