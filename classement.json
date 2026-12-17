@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T15:25:44+00:00",
+ "updated": "2026-12-17T15:30:44+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -165,7 +165,7 @@
    },
    {
     "name": "LesdixGaga",
-    "value": 36
+    "value": 37
    },
    {
     "name": "juju141nam",
@@ -346,6 +346,10 @@
     "value": 5
    },
    {
+    "name": "LesdixGaga",
+    "value": 5
+   },
+   {
     "name": "OnlyOneGuest",
     "value": 5
    },
@@ -359,10 +363,6 @@
    },
    {
     "name": "juju141nam",
-    "value": 4
-   },
-   {
-    "name": "LesdixGaga",
     "value": 4
    },
    {
@@ -419,11 +419,11 @@
    },
    {
     "name": "andrew16a",
-    "value": 4533
+    "value": 4538
    },
    {
     "name": "Pantheon_",
-    "value": 4283
+    "value": 4288
    },
    {
     "name": "BiBiCHarBo",
@@ -459,7 +459,7 @@
    },
    {
     "name": "Zebigboss13140",
-    "value": 2120
+    "value": 2125
    },
    {
     "name": "Richesse",
@@ -482,12 +482,12 @@
     "value": 1618
    },
    {
-    "name": "Shizuku",
-    "value": 1613
+    "name": "Juni_",
+    "value": 1614
    },
    {
-    "name": "Juni_",
-    "value": 1609
+    "name": "Shizuku",
+    "value": 1613
    },
    {
     "name": "Icarem",
@@ -495,7 +495,7 @@
    },
    {
     "name": ".Libellule",
-    "value": 1519
+    "value": 1524
    },
    {
     "name": "VA2S",
@@ -613,11 +613,11 @@
   "week": [
    {
     "name": "Juni_",
-    "value": 1356
+    "value": 1361
    },
    {
     "name": "andrew16a",
-    "value": 1055
+    "value": 1060
    },
    {
     "name": ".:Maye05:.",
@@ -637,7 +637,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 706
+    "value": 711
    },
    {
     "name": "L.Chevalier30",
@@ -665,7 +665,7 @@
    },
    {
     "name": ".Libellule",
-    "value": 292
+    "value": 297
    },
    {
     "name": "thomas09249",
@@ -681,7 +681,7 @@
    },
    {
     "name": "Zebigboss13140",
-    "value": 255
+    "value": 260
    },
    {
     "name": "VA2S",
