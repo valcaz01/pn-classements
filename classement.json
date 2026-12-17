@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T22:39:44+00:00",
+ "updated": "2026-12-17T22:44:44+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -69,7 +69,7 @@
    },
    {
     "name": "Kouukii",
-    "value": 105
+    "value": 107
    },
    {
     "name": "Astreu",
@@ -282,6 +282,10 @@
     "value": 12
    },
    {
+    "name": "Kouukii",
+    "value": 12
+   },
+   {
     "name": "Lewddon",
     "value": 11
    },
@@ -295,10 +299,6 @@
    },
    {
     "name": "Icarem",
-    "value": 10
-   },
-   {
-    "name": "Kouukii",
     "value": 10
    },
    {
@@ -411,7 +411,7 @@
   "total": [
    {
     "name": "Padre",
-    "value": 5950
+    "value": 5954
    },
    {
     "name": "habbo-160-3",
@@ -419,7 +419,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 4646
+    "value": 4651
    },
    {
     "name": "Pantheon_",
@@ -458,16 +458,16 @@
     "value": 2175
    },
    {
+    "name": "Richesse",
+    "value": 2145
+   },
+   {
     "name": "Zebigboss13140",
     "value": 2142
    },
    {
-    "name": "Richesse",
-    "value": 2140
-   },
-   {
     "name": "Juni_",
-    "value": 1918
+    "value": 1923
    },
    {
     "name": "Mr.Dino",
@@ -519,7 +519,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 1245
+    "value": 1250
    },
    {
     "name": "Kouukii",
@@ -613,19 +613,19 @@
   "week": [
    {
     "name": "Juni_",
-    "value": 1665
+    "value": 1670
    },
    {
     "name": "andrew16a",
-    "value": 1168
+    "value": 1173
    },
    {
     "name": ".:Maye05:.",
-    "value": 1165
+    "value": 1170
    },
    {
     "name": "Richesse",
-    "value": 1008
+    "value": 1013
    },
    {
     "name": "apo4020",
@@ -653,7 +653,7 @@
    },
    {
     "name": "p@chk@",
-    "value": 372
+    "value": 377
    },
    {
     "name": "-Massimo-",
@@ -697,11 +697,11 @@
    },
    {
     "name": "Padre",
-    "value": 220
+    "value": 224
    },
    {
     "name": "ptdrasmou",
-    "value": 220
+    "value": 224
    },
    {
     "name": "Shizuku",
@@ -744,16 +744,16 @@
     "value": 61
    },
    {
+    "name": "-:AQUA:-",
+    "value": 58
+   },
+   {
     "name": "L-Hood",
     "value": 57
    },
    {
     "name": ".:DaRk.GiRl:.",
     "value": 55
-   },
-   {
-    "name": "-:AQUA:-",
-    "value": 53
    },
    {
     "name": "Mathematiquemnt",
