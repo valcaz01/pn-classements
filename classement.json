@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T14:52:12+00:00",
+ "updated": "2026-12-17T14:57:14+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -41,7 +41,7 @@
    },
    {
     "name": ".Libellule",
-    "value": 134
+    "value": 135
    },
    {
     "name": "apo4020",
@@ -144,6 +144,10 @@
     "value": 45
    },
    {
+    "name": "gotica",
+    "value": 44
+   },
+   {
     "name": "fixy94",
     "value": 43
    },
@@ -153,10 +157,6 @@
    },
    {
     "name": "Gogoettiti",
-    "value": 41
-   },
-   {
-    "name": "gotica",
     "value": 41
    },
    {
@@ -267,7 +267,7 @@
    },
    {
     "name": ".Libellule",
-    "value": 13
+    "value": 14
    },
    {
     "name": "fixy94",
@@ -299,6 +299,10 @@
    },
    {
     "name": "charlie-XCX123",
+    "value": 7
+   },
+   {
+    "name": "gotica",
     "value": 7
    },
    {
@@ -351,10 +355,6 @@
    },
    {
     "name": "elena6868",
-    "value": 4
-   },
-   {
-    "name": "gotica",
     "value": 4
    },
    {
@@ -419,11 +419,11 @@
    },
    {
     "name": "andrew16a",
-    "value": 4508
+    "value": 4511
    },
    {
     "name": "Pantheon_",
-    "value": 4250
+    "value": 4255
    },
    {
     "name": "BiBiCHarBo",
@@ -495,7 +495,7 @@
    },
    {
     "name": ".Libellule",
-    "value": 1492
+    "value": 1494
    },
    {
     "name": "VA2S",
@@ -507,7 +507,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 1277
+    "value": 1282
    },
    {
     "name": "Thomaaas28",
@@ -617,7 +617,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 1030
+    "value": 1033
    },
    {
     "name": ".:Maye05:.",
@@ -637,7 +637,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 673
+    "value": 678
    },
    {
     "name": "L.Chevalier30",
@@ -672,12 +672,12 @@
     "value": 275
    },
    {
-    "name": ".Libellule",
-    "value": 265
+    "name": "thomas09249",
+    "value": 269
    },
    {
-    "name": "thomas09249",
-    "value": 264
+    "name": ".Libellule",
+    "value": 267
    },
    {
     "name": "Zebigboss13140",
