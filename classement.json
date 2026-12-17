@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T16:30:13+00:00",
+ "updated": "2026-12-17T16:35:17+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -68,12 +68,12 @@
     "value": 108
    },
    {
-    "name": "Astreu",
-    "value": 102
+    "name": "Kouukii",
+    "value": 104
    },
    {
-    "name": "Kouukii",
-    "value": 101
+    "name": "Astreu",
+    "value": 102
    },
    {
     "name": "halos34",
@@ -109,7 +109,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 68
+    "value": 69
    },
    {
     "name": "girly12",
@@ -255,7 +255,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 19
+    "value": 20
    },
    {
     "name": "Juni_",
@@ -288,6 +288,10 @@
    {
     "name": "VA2S",
     "value": 10
+   },
+   {
+    "name": "Kouukii",
+    "value": 9
    },
    {
     "name": "LorenzoVisconti",
@@ -327,10 +331,6 @@
    },
    {
     "name": "Hectorr",
-    "value": 6
-   },
-   {
-    "name": "Kouukii",
     "value": 6
    },
    {
@@ -431,7 +431,7 @@
    },
    {
     "name": "dadou07",
-    "value": 3556
+    "value": 3558
    },
    {
     "name": "apo4020",
@@ -475,7 +475,7 @@
    },
    {
     "name": "Juni_",
-    "value": 1662
+    "value": 1666
    },
    {
     "name": "marinadrk",
@@ -507,7 +507,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 1336
+    "value": 1340
    },
    {
     "name": "Thomaaas28",
@@ -535,7 +535,7 @@
    },
    {
     "name": "Kouukii",
-    "value": 1011
+    "value": 1013
    },
    {
     "name": "Lovepanda",
@@ -599,7 +599,7 @@
    },
    {
     "name": "kouage32",
-    "value": 475
+    "value": 478
    },
    {
     "name": "_.Flora._",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Juni_",
-    "value": 1409
+    "value": 1413
    },
    {
     "name": "andrew16a",
@@ -633,7 +633,7 @@
    },
    {
     "name": "dadou07",
-    "value": 766
+    "value": 768
    },
    {
     "name": "Pantheon_",
@@ -653,7 +653,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 323
+    "value": 327
    },
    {
     "name": "-Massimo-",
@@ -721,7 +721,7 @@
    },
    {
     "name": "Kouukii",
-    "value": 97
+    "value": 99
    },
    {
     "name": "juju141nam",
@@ -729,7 +729,7 @@
    },
    {
     "name": "kouage32",
-    "value": 80
+    "value": 83
    },
    {
     "name": "elena6868",
