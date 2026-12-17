@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T03:48:41+00:00",
+ "updated": "2026-12-17T03:53:42+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -427,7 +427,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 4012
+    "value": 4016
    },
    {
     "name": "dadou07",
@@ -463,7 +463,7 @@
    },
    {
     "name": "Richesse",
-    "value": 1948
+    "value": 1952
    },
    {
     "name": "Mr.Dino",
@@ -499,7 +499,7 @@
    },
    {
     "name": "Juni_",
-    "value": 1395
+    "value": 1400
    },
    {
     "name": "fym",
@@ -543,7 +543,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 856
+    "value": 861
    },
    {
     "name": "juju141nam",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Juni_",
-    "value": 1142
+    "value": 1147
    },
    {
     "name": "andrew16a",
@@ -625,11 +625,11 @@
    },
    {
     "name": "Richesse",
-    "value": 816
+    "value": 820
    },
    {
     "name": ".:Maye05:.",
-    "value": 776
+    "value": 781
    },
    {
     "name": "dadou07",
@@ -645,7 +645,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 487
+    "value": 491
    },
    {
     "name": "Proxymore",
@@ -725,7 +725,7 @@
    },
    {
     "name": "ptdrasmou",
-    "value": 65
+    "value": 66
    },
    {
     "name": "Ela422",
@@ -752,6 +752,10 @@
     "value": 34
    },
    {
+    "name": "DatJah",
+    "value": 31
+   },
+   {
     "name": "oxhabboxo02",
     "value": 31
    },
@@ -761,10 +765,6 @@
    },
    {
     "name": "Aaliyah.vlte",
-    "value": 27
-   },
-   {
-    "name": "DatJah",
     "value": 27
    },
    {
