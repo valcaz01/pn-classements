@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T19:45:10+00:00",
+ "updated": "2026-12-17T19:50:13+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -463,7 +463,7 @@
    },
    {
     "name": "Richesse",
-    "value": 2066
+    "value": 2068
    },
    {
     "name": "Mr.Dino",
@@ -475,7 +475,7 @@
    },
    {
     "name": "Juni_",
-    "value": 1772
+    "value": 1776
    },
    {
     "name": "marinadrk",
@@ -483,7 +483,7 @@
    },
    {
     "name": "Shizuku",
-    "value": 1620
+    "value": 1625
    },
    {
     "name": "girly12",
@@ -527,11 +527,11 @@
    },
    {
     "name": "Kouukii",
-    "value": 1092
+    "value": 1097
    },
    {
     "name": ".:Maye05:.",
-    "value": 1082
+    "value": 1087
    },
    {
     "name": "Monsieur-RF",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Juni_",
-    "value": 1519
+    "value": 1523
    },
    {
     "name": "andrew16a",
@@ -621,11 +621,11 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 1002
+    "value": 1007
    },
    {
     "name": "Richesse",
-    "value": 934
+    "value": 936
    },
    {
     "name": "apo4020",
@@ -701,11 +701,11 @@
    },
    {
     "name": "Kouukii",
-    "value": 178
+    "value": 183
    },
    {
     "name": "Shizuku",
-    "value": 173
+    "value": 178
    },
    {
     "name": "tcharmil",
@@ -749,11 +749,11 @@
    },
    {
     "name": ".:DaRk.GiRl:.",
-    "value": 45
+    "value": 49
    },
    {
     "name": "Mathematiquemnt",
-    "value": 45
+    "value": 48
    },
    {
     "name": "Edri",
