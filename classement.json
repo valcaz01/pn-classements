@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T10:43:42+00:00",
+ "updated": "2026-12-17T10:48:44+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -73,7 +73,7 @@
    },
    {
     "name": "Kouukii",
-    "value": 99
+    "value": 101
    },
    {
     "name": "halos34",
@@ -322,6 +322,10 @@
     "value": 6
    },
    {
+    "name": "Kouukii",
+    "value": 6
+   },
+   {
     "name": "Lovepanda",
     "value": 6
    },
@@ -355,10 +359,6 @@
    },
    {
     "name": "juju141nam",
-    "value": 4
-   },
-   {
-    "name": "Kouukii",
     "value": 4
    },
    {
@@ -535,7 +535,7 @@
    },
    {
     "name": "Kouukii",
-    "value": 952
+    "value": 953
    },
    {
     "name": "Lovepanda",
@@ -745,7 +745,7 @@
    },
    {
     "name": "Kouukii",
-    "value": 38
+    "value": 39
    },
    {
     "name": "---Jayden---",
