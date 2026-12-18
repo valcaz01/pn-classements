@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T20:01:17+00:00",
+ "updated": "2026-12-18T20:06:15+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -41,7 +41,7 @@
    },
    {
     "name": ".Libellule",
-    "value": 136
+    "value": 138
    },
    {
     "name": "Shizuku",
@@ -56,12 +56,12 @@
     "value": 121
    },
    {
-    "name": "L.Chevalier30",
+    "name": "Kouukii",
     "value": 119
    },
    {
-    "name": "Kouukii",
-    "value": 117
+    "name": "L.Chevalier30",
+    "value": 119
    },
    {
     "name": "Proxymore",
@@ -259,11 +259,15 @@
    },
    {
     "name": "Kouukii",
-    "value": 22
+    "value": 24
    },
    {
     "name": "SongeLune",
     "value": 20
+   },
+   {
+    "name": ".Libellule",
+    "value": 17
    },
    {
     "name": "Shizuku",
@@ -272,10 +276,6 @@
    {
     "name": "apo4020",
     "value": 16
-   },
-   {
-    "name": ".Libellule",
-    "value": 15
    },
    {
     "name": "Gogoettiti",
@@ -302,6 +302,10 @@
     "value": 11
    },
    {
+    "name": "Edri",
+    "value": 11
+   },
+   {
     "name": "Lewddon",
     "value": 11
    },
@@ -312,10 +316,6 @@
    {
     "name": "ydob",
     "value": 11
-   },
-   {
-    "name": "Edri",
-    "value": 10
    },
    {
     "name": "elena6868",
@@ -451,7 +451,7 @@
    },
    {
     "name": "Juni_",
-    "value": 2483
+    "value": 2487
    },
    {
     "name": "Proxymore",
@@ -479,7 +479,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 1805
+    "value": 1808
    },
    {
     "name": "marinadrk",
@@ -499,7 +499,7 @@
    },
    {
     "name": ".Libellule",
-    "value": 1545
+    "value": 1548
    },
    {
     "name": "VA2S",
@@ -511,7 +511,7 @@
    },
    {
     "name": "Kouukii",
-    "value": 1419
+    "value": 1422
    },
    {
     "name": "fym",
@@ -613,11 +613,11 @@
   "week": [
    {
     "name": "Juni_",
-    "value": 2230
+    "value": 2234
    },
    {
     "name": ".:Maye05:.",
-    "value": 1725
+    "value": 1728
    },
    {
     "name": "andrew16a",
@@ -653,7 +653,7 @@
    },
    {
     "name": "Kouukii",
-    "value": 505
+    "value": 508
    },
    {
     "name": "Proxymore",
@@ -676,12 +676,12 @@
     "value": 326
    },
    {
-    "name": "ptdrasmou",
+    "name": ".Libellule",
     "value": 321
    },
    {
-    "name": ".Libellule",
-    "value": 318
+    "name": "ptdrasmou",
+    "value": 321
    },
    {
     "name": "tiff34",
