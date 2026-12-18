@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T02:39:44+00:00",
+ "updated": "2026-12-18T02:44:45+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -65,7 +65,7 @@
    },
    {
     "name": "LorenzoVisconti",
-    "value": 110
+    "value": 112
    },
    {
     "name": "Kouukii",
@@ -278,6 +278,10 @@
     "value": 14
    },
    {
+    "name": "LorenzoVisconti",
+    "value": 13
+   },
+   {
     "name": "fixy94",
     "value": 12
    },
@@ -287,10 +291,6 @@
    },
    {
     "name": "Lewddon",
-    "value": 11
-   },
-   {
-    "name": "LorenzoVisconti",
     "value": 11
    },
    {
@@ -415,7 +415,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 4854
+    "value": 4859
    },
    {
     "name": "habbo-160-3",
@@ -459,7 +459,7 @@
    },
    {
     "name": "Richesse",
-    "value": 2161
+    "value": 2166
    },
    {
     "name": "Zebigboss13140",
@@ -467,7 +467,7 @@
    },
    {
     "name": "Juni_",
-    "value": 2109
+    "value": 2113
    },
    {
     "name": "Mr.Dino",
@@ -499,7 +499,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 1466
+    "value": 1471
    },
    {
     "name": "VA2S",
@@ -591,7 +591,7 @@
    },
    {
     "name": "p@chk@",
-    "value": 505
+    "value": 510
    },
    {
     "name": "Enqueteur",
@@ -613,19 +613,19 @@
   "week": [
    {
     "name": "Juni_",
-    "value": 1856
+    "value": 1860
    },
    {
     "name": ".:Maye05:.",
-    "value": 1386
+    "value": 1391
    },
    {
     "name": "andrew16a",
-    "value": 1376
+    "value": 1381
    },
    {
     "name": "Richesse",
-    "value": 1029
+    "value": 1034
    },
    {
     "name": "apo4020",
@@ -641,7 +641,7 @@
    },
    {
     "name": "p@chk@",
-    "value": 505
+    "value": 510
    },
    {
     "name": "BiBiCHarBo",
