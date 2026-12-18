@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T21:31:14+00:00",
+ "updated": "2026-12-18T21:36:17+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -374,6 +374,10 @@
     "value": 5
    },
    {
+    "name": "kouage32",
+    "value": 5
+   },
+   {
     "name": "L-Hood",
     "value": 5
    },
@@ -387,10 +391,6 @@
    },
    {
     "name": "juju141nam",
-    "value": 4
-   },
-   {
-    "name": "kouage32",
     "value": 4
    },
    {
@@ -423,7 +423,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 4397
+    "value": 4401
    },
    {
     "name": "BiBiCHarBo",
@@ -579,7 +579,7 @@
    },
    {
     "name": "kouage32",
-    "value": 601
+    "value": 603
    },
    {
     "name": "Gogoettiti",
@@ -637,7 +637,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 820
+    "value": 824
    },
    {
     "name": "p@chk@",
@@ -713,7 +713,7 @@
    },
    {
     "name": "kouage32",
-    "value": 206
+    "value": 208
    },
    {
     "name": "Shizuku",
