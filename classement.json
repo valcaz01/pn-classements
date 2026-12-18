@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T18:51:13+00:00",
+ "updated": "2026-12-18T18:56:14+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -427,7 +427,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 4111
+    "value": 4115
    },
    {
     "name": "dadou07",
@@ -451,7 +451,7 @@
    },
    {
     "name": "Juni_",
-    "value": 2458
+    "value": 2461
    },
    {
     "name": "Proxymore",
@@ -479,7 +479,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 1753
+    "value": 1755
    },
    {
     "name": "marinadrk",
@@ -511,7 +511,7 @@
    },
    {
     "name": "Kouukii",
-    "value": 1393
+    "value": 1398
    },
    {
     "name": "fym",
@@ -539,7 +539,7 @@
    },
    {
     "name": "xX_Reiina_Xx",
-    "value": 958
+    "value": 960
    },
    {
     "name": "Lovepanda",
@@ -567,7 +567,7 @@
    },
    {
     "name": "p@chk@",
-    "value": 740
+    "value": 743
    },
    {
     "name": "charlie-XCX123",
@@ -613,11 +613,11 @@
   "week": [
    {
     "name": "Juni_",
-    "value": 2205
+    "value": 2208
    },
    {
     "name": ".:Maye05:.",
-    "value": 1673
+    "value": 1675
    },
    {
     "name": "andrew16a",
@@ -641,23 +641,23 @@
    },
    {
     "name": "p@chk@",
-    "value": 740
+    "value": 743
    },
    {
     "name": "BiBiCHarBo",
-    "value": 586
+    "value": 590
    },
    {
     "name": "L.Chevalier30",
     "value": 545
    },
    {
-    "name": "Proxymore",
-    "value": 482
+    "name": "Kouukii",
+    "value": 484
    },
    {
-    "name": "Kouukii",
-    "value": 479
+    "name": "Proxymore",
+    "value": 482
    },
    {
     "name": "thomas09249",
@@ -709,7 +709,7 @@
    },
    {
     "name": "M4g1c",
-    "value": 208
+    "value": 212
    },
    {
     "name": "kouage32",
@@ -725,11 +725,11 @@
    },
    {
     "name": "xX_Reiina_Xx",
-    "value": 161
+    "value": 163
    },
    {
     "name": "Riane",
-    "value": 130
+    "value": 133
    },
    {
     "name": "Jobijoba",
@@ -784,6 +784,10 @@
     "value": 37
    },
    {
+    "name": "Mymyish",
+    "value": 36
+   },
+   {
     "name": "ydob",
     "value": 35
    },
@@ -793,10 +797,6 @@
    },
    {
     "name": "DatJah",
-    "value": 31
-   },
-   {
-    "name": "Mymyish",
     "value": 31
    },
    {
