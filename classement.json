@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T19:56:15+00:00",
+ "updated": "2026-12-18T20:01:17+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -41,7 +41,7 @@
    },
    {
     "name": ".Libellule",
-    "value": 135
+    "value": 136
    },
    {
     "name": "Shizuku",
@@ -274,12 +274,12 @@
     "value": 16
    },
    {
-    "name": "Gogoettiti",
+    "name": ".Libellule",
     "value": 15
    },
    {
-    "name": ".Libellule",
-    "value": 14
+    "name": "Gogoettiti",
+    "value": 15
    },
    {
     "name": "LorenzoVisconti",
@@ -451,7 +451,7 @@
    },
    {
     "name": "Juni_",
-    "value": 2479
+    "value": 2483
    },
    {
     "name": "Proxymore",
@@ -479,7 +479,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 1800
+    "value": 1805
    },
    {
     "name": "marinadrk",
@@ -511,7 +511,7 @@
    },
    {
     "name": "Kouukii",
-    "value": 1417
+    "value": 1419
    },
    {
     "name": "fym",
@@ -613,11 +613,11 @@
   "week": [
    {
     "name": "Juni_",
-    "value": 2226
+    "value": 2230
    },
    {
     "name": ".:Maye05:.",
-    "value": 1720
+    "value": 1725
    },
    {
     "name": "andrew16a",
@@ -653,7 +653,7 @@
    },
    {
     "name": "Kouukii",
-    "value": 503
+    "value": 505
    },
    {
     "name": "Proxymore",
@@ -776,15 +776,15 @@
     "value": 48
    },
    {
+    "name": "ydob",
+    "value": 42
+   },
+   {
     "name": "Mymyish",
     "value": 40
    },
    {
     "name": "Mr.Dino",
-    "value": 38
-   },
-   {
-    "name": "ydob",
     "value": 38
    },
    {
