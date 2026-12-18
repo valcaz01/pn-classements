@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T07:47:15+00:00",
+ "updated": "2026-12-18T07:52:13+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -53,7 +53,7 @@
    },
    {
     "name": "Richesse",
-    "value": 116
+    "value": 119
    },
    {
     "name": "L.Chevalier30",
@@ -207,7 +207,7 @@
   "week": [
    {
     "name": "Richesse",
-    "value": 49
+    "value": 52
    },
    {
     "name": "dadou07",
@@ -334,6 +334,10 @@
     "value": 7
    },
    {
+    "name": "Edri",
+    "value": 6
+   },
+   {
     "name": "Ela422",
     "value": 6
    },
@@ -356,10 +360,6 @@
    {
     "name": "ydob",
     "value": 6
-   },
-   {
-    "name": "Edri",
-    "value": 5
    },
    {
     "name": "irysse",
@@ -451,7 +451,7 @@
    },
    {
     "name": "Juni_",
-    "value": 2364
+    "value": 2368
    },
    {
     "name": "Proxymore",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Juni_",
-    "value": 2111
+    "value": 2115
    },
    {
     "name": ".:Maye05:.",
@@ -669,7 +669,7 @@
    },
    {
     "name": "ptdrasmou",
-    "value": 319
+    "value": 321
    },
    {
     "name": ".Libellule",
@@ -713,7 +713,7 @@
    },
    {
     "name": "M4g1c",
-    "value": 167
+    "value": 172
    },
    {
     "name": "Lyoreea",
@@ -769,7 +769,7 @@
    },
    {
     "name": "Edri",
-    "value": 50
+    "value": 53
    },
    {
     "name": "Loopita",
