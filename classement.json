@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T22:01:17+00:00",
+ "updated": "2026-12-18T22:06:16+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -21,7 +21,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 179
+    "value": 180
    },
    {
     "name": "charlie-XCX123",
@@ -136,16 +136,16 @@
     "value": 50
    },
    {
+    "name": "VA2S",
+    "value": 49
+   },
+   {
     "name": "fixy94",
     "value": 47
    },
    {
     "name": "Monsieur-RF",
     "value": 47
-   },
-   {
-    "name": "VA2S",
-    "value": 46
    },
    {
     "name": "Gogoettiti",
@@ -238,11 +238,11 @@
     "value": 37
    },
    {
-    "name": "habbo-160-3",
-    "value": 28
+    "name": "Pantheon_",
+    "value": 29
    },
    {
-    "name": "Pantheon_",
+    "name": "habbo-160-3",
     "value": 28
    },
    {
@@ -290,6 +290,10 @@
     "value": 15
    },
    {
+    "name": "VA2S",
+    "value": 14
+   },
+   {
     "name": "LorenzoVisconti",
     "value": 13
    },
@@ -311,10 +315,6 @@
    },
    {
     "name": "Lewddon",
-    "value": 11
-   },
-   {
-    "name": "VA2S",
     "value": 11
    },
    {
@@ -523,7 +523,7 @@
    },
    {
     "name": "halos34",
-    "value": 1266
+    "value": 1268
    },
    {
     "name": "habbo22t",
@@ -804,11 +804,11 @@
     "value": 31
    },
    {
-    "name": "lilas4200",
-    "value": 29
+    "name": "rayane975",
+    "value": 31
    },
    {
-    "name": "Lovepanda",
+    "name": "lilas4200",
     "value": 29
    }
   ]
