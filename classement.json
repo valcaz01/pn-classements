@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T19:51:14+00:00",
+ "updated": "2026-12-18T19:56:15+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -9,7 +9,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 214
+    "value": 216
    },
    {
     "name": "habbo-160-3",
@@ -45,7 +45,7 @@
    },
    {
     "name": "Shizuku",
-    "value": 127
+    "value": 129
    },
    {
     "name": "apo4020",
@@ -223,7 +223,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 40
+    "value": 42
    },
    {
     "name": ".:Maye05:.",
@@ -266,15 +266,15 @@
     "value": 20
    },
    {
+    "name": "Shizuku",
+    "value": 17
+   },
+   {
     "name": "apo4020",
     "value": 16
    },
    {
     "name": "Gogoettiti",
-    "value": 15
-   },
-   {
-    "name": "Shizuku",
     "value": 15
    },
    {
@@ -310,12 +310,16 @@
     "value": 11
    },
    {
-    "name": "elena6868",
-    "value": 10
+    "name": "ydob",
+    "value": 11
    },
    {
     "name": "Edri",
-    "value": 9
+    "value": 10
+   },
+   {
+    "name": "elena6868",
+    "value": 10
    },
    {
     "name": "Hectorr",
@@ -323,10 +327,6 @@
    },
    {
     "name": "Lovepanda",
-    "value": 9
-   },
-   {
-    "name": "ydob",
     "value": 9
    },
    {
@@ -431,7 +431,7 @@
    },
    {
     "name": "dadou07",
-    "value": 3653
+    "value": 3655
    },
    {
     "name": "apo4020",
@@ -479,7 +479,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 1797
+    "value": 1800
    },
    {
     "name": "marinadrk",
@@ -539,7 +539,7 @@
    },
    {
     "name": "xX_Reiina_Xx",
-    "value": 987
+    "value": 988
    },
    {
     "name": "Lovepanda",
@@ -617,7 +617,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 1717
+    "value": 1720
    },
    {
     "name": "andrew16a",
@@ -629,7 +629,7 @@
    },
    {
     "name": "dadou07",
-    "value": 863
+    "value": 865
    },
    {
     "name": "apo4020",
@@ -725,7 +725,7 @@
    },
    {
     "name": "xX_Reiina_Xx",
-    "value": 190
+    "value": 191
    },
    {
     "name": "Riane",
@@ -784,12 +784,12 @@
     "value": 38
    },
    {
-    "name": "---Jayden---",
-    "value": 37
+    "name": "ydob",
+    "value": 38
    },
    {
-    "name": "ydob",
-    "value": 35
+    "name": "---Jayden---",
+    "value": 37
    },
    {
     "name": "oxhabboxo02",
