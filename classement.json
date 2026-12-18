@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T20:46:16+00:00",
+ "updated": "2026-12-18T20:51:14+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -290,6 +290,10 @@
     "value": 13
    },
    {
+    "name": "ydob",
+    "value": 13
+   },
+   {
     "name": "fixy94",
     "value": 12
    },
@@ -311,10 +315,6 @@
    },
    {
     "name": "VA2S",
-    "value": 11
-   },
-   {
-    "name": "ydob",
     "value": 11
    },
    {
@@ -423,7 +423,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 4356
+    "value": 4361
    },
    {
     "name": "BiBiCHarBo",
@@ -443,7 +443,7 @@
    },
    {
     "name": "Richesse",
-    "value": 2542
+    "value": 2543
    },
    {
     "name": "tiff34",
@@ -451,7 +451,7 @@
    },
    {
     "name": "Juni_",
-    "value": 2524
+    "value": 2525
    },
    {
     "name": "Proxymore",
@@ -467,7 +467,7 @@
    },
    {
     "name": "Zebigboss13140",
-    "value": 2146
+    "value": 2151
    },
    {
     "name": "Mr.Dino",
@@ -495,7 +495,7 @@
    },
    {
     "name": ".Libellule",
-    "value": 1576
+    "value": 1581
    },
    {
     "name": "Icarem",
@@ -503,7 +503,7 @@
    },
    {
     "name": "VA2S",
-    "value": 1434
+    "value": 1437
    },
    {
     "name": "thomas09249",
@@ -563,7 +563,7 @@
    },
    {
     "name": "p@chk@",
-    "value": 752
+    "value": 757
    },
    {
     "name": "flo578",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Juni_",
-    "value": 2271
+    "value": 2272
    },
    {
     "name": ".:Maye05:.",
@@ -625,7 +625,7 @@
    },
    {
     "name": "Richesse",
-    "value": 1410
+    "value": 1411
    },
    {
     "name": "dadou07",
@@ -637,11 +637,11 @@
    },
    {
     "name": "Pantheon_",
-    "value": 779
+    "value": 784
    },
    {
     "name": "p@chk@",
-    "value": 752
+    "value": 757
    },
    {
     "name": "BiBiCHarBo",
@@ -669,7 +669,7 @@
    },
    {
     "name": ".Libellule",
-    "value": 349
+    "value": 354
    },
    {
     "name": "habbo-160-3",
@@ -688,12 +688,12 @@
     "value": 296
    },
    {
-    "name": "Padre",
-    "value": 285
+    "name": "Zebigboss13140",
+    "value": 286
    },
    {
-    "name": "Zebigboss13140",
-    "value": 281
+    "name": "Padre",
+    "value": 285
    },
    {
     "name": "tcharmil",
@@ -701,7 +701,7 @@
    },
    {
     "name": "VA2S",
-    "value": 242
+    "value": 245
    },
    {
     "name": "SongeLune",
@@ -744,12 +744,12 @@
     "value": 87
    },
    {
-    "name": "-:AQUA:-",
-    "value": 73
+    "name": "Edri",
+    "value": 76
    },
    {
-    "name": "Edri",
-    "value": 71
+    "name": "-:AQUA:-",
+    "value": 73
    },
    {
     "name": "Ela422",
