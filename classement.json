@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T17:41:13+00:00",
+ "updated": "2026-12-18T17:46:12+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -17,7 +17,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 184
+    "value": 185
    },
    {
     "name": "Pantheon_",
@@ -219,7 +219,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 47
+    "value": 48
    },
    {
     "name": "BiBiCHarBo",
@@ -334,6 +334,10 @@
     "value": 7
    },
    {
+    "name": "Galactose",
+    "value": 7
+   },
+   {
     "name": "gotica",
     "value": 7
    },
@@ -351,10 +355,6 @@
    },
    {
     "name": "elena6868",
-    "value": 6
-   },
-   {
-    "name": "Galactose",
     "value": 6
    },
    {
@@ -479,7 +479,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 1688
+    "value": 1693
    },
    {
     "name": "marinadrk",
@@ -543,7 +543,7 @@
    },
    {
     "name": "Lovepanda",
-    "value": 947
+    "value": 950
    },
    {
     "name": "juju141nam",
@@ -579,7 +579,7 @@
    },
    {
     "name": "kouage32",
-    "value": 598
+    "value": 601
    },
    {
     "name": "Gogoettiti",
@@ -617,7 +617,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 1608
+    "value": 1613
    },
    {
     "name": "andrew16a",
@@ -708,12 +708,12 @@
     "value": 234
    },
    {
-    "name": "Shizuku",
-    "value": 204
+    "name": "kouage32",
+    "value": 206
    },
    {
-    "name": "kouage32",
-    "value": 203
+    "name": "Shizuku",
+    "value": 204
    },
    {
     "name": "Lyoreea",
@@ -800,12 +800,12 @@
     "value": 29
    },
    {
-    "name": "Aaliyah.vlte",
-    "value": 27
+    "name": "Lovepanda",
+    "value": 29
    },
    {
-    "name": "Lovepanda",
-    "value": 26
+    "name": "Aaliyah.vlte",
+    "value": 27
    },
    {
     "name": "manon4567",
