@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T14:58:12+00:00",
+ "updated": "2026-12-18T15:03:14+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -318,6 +318,10 @@
     "value": 9
    },
    {
+    "name": "Edri",
+    "value": 8
+   },
+   {
     "name": "Lovepanda",
     "value": 8
    },
@@ -327,10 +331,6 @@
    },
    {
     "name": "charlie-XCX123",
-    "value": 7
-   },
-   {
-    "name": "Edri",
     "value": 7
    },
    {
