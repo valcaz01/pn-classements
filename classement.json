@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T03:04:44+00:00",
+ "updated": "2026-12-18T03:09:44+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -181,7 +181,7 @@
    },
    {
     "name": "Juni_",
-    "value": 30
+    "value": 31
    },
    {
     "name": "Seew-",
@@ -243,7 +243,7 @@
    },
    {
     "name": "Juni_",
-    "value": 23
+    "value": 24
    },
    {
     "name": "Systex",
@@ -350,6 +350,10 @@
     "value": 6
    },
    {
+    "name": "irysse",
+    "value": 5
+   },
+   {
     "name": "L-Hood",
     "value": 5
    },
@@ -370,11 +374,11 @@
     "value": 4
    },
    {
-    "name": "irysse",
+    "name": "juju141nam",
     "value": 4
    },
    {
-    "name": "juju141nam",
+    "name": "tcharmil",
     "value": 4
    },
    {
@@ -391,10 +395,6 @@
    },
    {
     "name": "ptdrasmou",
-    "value": 3
-   },
-   {
-    "name": "tcharmil",
     "value": 3
    },
    {
@@ -455,7 +455,7 @@
    },
    {
     "name": "Richesse",
-    "value": 2182
+    "value": 2187
    },
    {
     "name": "L.Chevalier30",
@@ -467,7 +467,7 @@
    },
    {
     "name": "Juni_",
-    "value": 2130
+    "value": 2134
    },
    {
     "name": "Mr.Dino",
@@ -499,7 +499,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 1490
+    "value": 1495
    },
    {
     "name": "VA2S",
@@ -579,7 +579,7 @@
    },
    {
     "name": "p@chk@",
-    "value": 530
+    "value": 534
    },
    {
     "name": "elena6868",
@@ -613,11 +613,11 @@
   "week": [
    {
     "name": "Juni_",
-    "value": 1877
+    "value": 1881
    },
    {
     "name": ".:Maye05:.",
-    "value": 1410
+    "value": 1415
    },
    {
     "name": "andrew16a",
@@ -625,7 +625,7 @@
    },
    {
     "name": "Richesse",
-    "value": 1050
+    "value": 1055
    },
    {
     "name": "apo4020",
@@ -641,7 +641,7 @@
    },
    {
     "name": "p@chk@",
-    "value": 530
+    "value": 534
    },
    {
     "name": "BiBiCHarBo",
@@ -709,7 +709,7 @@
    },
    {
     "name": "tcharmil",
-    "value": 174
+    "value": 177
    },
    {
     "name": "Lyoreea",
