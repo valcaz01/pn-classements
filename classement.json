@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T22:31:16+00:00",
+ "updated": "2026-12-18T22:36:15+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -519,7 +519,7 @@
    },
    {
     "name": "halos34",
-    "value": 1287
+    "value": 1291
    },
    {
     "name": "Thomaaas28",
@@ -800,16 +800,16 @@
     "value": 37
    },
    {
+    "name": "halos34",
+    "value": 34
+   },
+   {
     "name": "oxhabboxo02",
     "value": 32
    },
    {
     "name": "DatJah",
     "value": 31
-   },
-   {
-    "name": "halos34",
-    "value": 30
    }
   ]
  }
