@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T20:36:14+00:00",
+ "updated": "2026-12-18T20:41:17+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -21,7 +21,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 176
+    "value": 177
    },
    {
     "name": "charlie-XCX123",
@@ -246,15 +246,15 @@
     "value": 27
    },
    {
+    "name": "Pantheon_",
+    "value": 26
+   },
+   {
     "name": "Systex",
     "value": 26
    },
    {
     "name": "L.Chevalier30",
-    "value": 25
-   },
-   {
-    "name": "Pantheon_",
     "value": 25
    },
    {
@@ -451,7 +451,7 @@
    },
    {
     "name": "Juni_",
-    "value": 2514
+    "value": 2519
    },
    {
     "name": "Proxymore",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Juni_",
-    "value": 2261
+    "value": 2266
    },
    {
     "name": ".:Maye05:.",
