@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T04:14:41+00:00",
+ "updated": "2026-12-18T04:19:40+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -181,7 +181,7 @@
    },
    {
     "name": "Juni_",
-    "value": 31
+    "value": 32
    },
    {
     "name": ".:Maye05:.",
@@ -238,12 +238,12 @@
     "value": 25
    },
    {
-    "name": "Pantheon_",
+    "name": "Juni_",
     "value": 25
    },
    {
-    "name": "Juni_",
-    "value": 24
+    "name": "Pantheon_",
+    "value": 25
    },
    {
     "name": "Systex",
@@ -298,6 +298,10 @@
     "value": 11
    },
    {
+    "name": "p@chk@",
+    "value": 11
+   },
+   {
     "name": "VA2S",
     "value": 11
    },
@@ -307,10 +311,6 @@
    },
    {
     "name": "Hectorr",
-    "value": 9
-   },
-   {
-    "name": "p@chk@",
     "value": 9
    },
    {
@@ -459,7 +459,7 @@
    },
    {
     "name": "Juni_",
-    "value": 2196
+    "value": 2199
    },
    {
     "name": "L.Chevalier30",
@@ -499,7 +499,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 1542
+    "value": 1543
    },
    {
     "name": "VA2S",
@@ -575,7 +575,7 @@
    },
    {
     "name": "p@chk@",
-    "value": 589
+    "value": 592
    },
    {
     "name": "Gogoettiti",
@@ -613,11 +613,11 @@
   "week": [
    {
     "name": "Juni_",
-    "value": 1943
+    "value": 1946
    },
    {
     "name": ".:Maye05:.",
-    "value": 1462
+    "value": 1463
    },
    {
     "name": "andrew16a",
@@ -641,7 +641,7 @@
    },
    {
     "name": "p@chk@",
-    "value": 589
+    "value": 592
    },
    {
     "name": "BiBiCHarBo",
@@ -700,12 +700,12 @@
     "value": 242
    },
    {
-    "name": "SongeLune",
-    "value": 234
+    "name": "tcharmil",
+    "value": 238
    },
    {
-    "name": "tcharmil",
-    "value": 233
+    "name": "SongeLune",
+    "value": 234
    },
    {
     "name": "Shizuku",
@@ -732,12 +732,12 @@
     "value": 108
    },
    {
-    "name": "juju141nam",
+    "name": "Jobijoba",
     "value": 87
    },
    {
-    "name": "Jobijoba",
-    "value": 82
+    "name": "juju141nam",
+    "value": 87
    },
    {
     "name": "elena6868",
