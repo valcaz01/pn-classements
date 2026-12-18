@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T04:58:12+00:00",
+ "updated": "2026-12-18T05:02:42+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -354,6 +354,10 @@
     "value": 6
    },
    {
+    "name": "Edri",
+    "value": 5
+   },
+   {
     "name": "irysse",
     "value": 5
    },
@@ -372,10 +376,6 @@
    {
     "name": "Padre",
     "value": 5
-   },
-   {
-    "name": "Edri",
-    "value": 4
    },
    {
     "name": "juju141nam",
@@ -455,11 +455,11 @@
    },
    {
     "name": "Richesse",
-    "value": 2230
+    "value": 2234
    },
    {
     "name": "Juni_",
-    "value": 2225
+    "value": 2230
    },
    {
     "name": "L.Chevalier30",
@@ -491,7 +491,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 1569
+    "value": 1574
    },
    {
     "name": "Icarem",
@@ -613,11 +613,11 @@
   "week": [
    {
     "name": "Juni_",
-    "value": 1972
+    "value": 1977
    },
    {
     "name": ".:Maye05:.",
-    "value": 1489
+    "value": 1494
    },
    {
     "name": "andrew16a",
@@ -625,7 +625,7 @@
    },
    {
     "name": "Richesse",
-    "value": 1098
+    "value": 1102
    },
    {
     "name": "apo4020",
@@ -721,7 +721,7 @@
    },
    {
     "name": "M4g1c",
-    "value": 152
+    "value": 154
    },
    {
     "name": "Riane",
