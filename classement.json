@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T02:29:47+00:00",
+ "updated": "2026-12-18T02:34:44+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -17,7 +17,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 180
+    "value": 181
    },
    {
     "name": "Pantheon_",
@@ -52,6 +52,10 @@
     "value": 124
    },
    {
+    "name": "Richesse",
+    "value": 116
+   },
+   {
     "name": "L.Chevalier30",
     "value": 115
    },
@@ -60,12 +64,8 @@
     "value": 115
    },
    {
-    "name": "Richesse",
-    "value": 115
-   },
-   {
     "name": "LorenzoVisconti",
-    "value": 108
+    "value": 109
    },
    {
     "name": "Kouukii",
@@ -206,16 +206,16 @@
   ],
   "week": [
    {
+    "name": "Richesse",
+    "value": 49
+   },
+   {
     "name": "dadou07",
     "value": 48
    },
    {
-    "name": "Richesse",
-    "value": 48
-   },
-   {
     "name": "andrew16a",
-    "value": 43
+    "value": 44
    },
    {
     "name": "tiff34",
@@ -302,11 +302,11 @@
     "value": 10
    },
    {
-    "name": "Hectorr",
-    "value": 9
+    "name": "LorenzoVisconti",
+    "value": 10
    },
    {
-    "name": "LorenzoVisconti",
+    "name": "Hectorr",
     "value": 9
    },
    {
@@ -415,7 +415,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 4851
+    "value": 4853
    },
    {
     "name": "habbo-160-3",
@@ -467,7 +467,7 @@
    },
    {
     "name": "Juni_",
-    "value": 2099
+    "value": 2104
    },
    {
     "name": "Mr.Dino",
@@ -499,7 +499,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 1456
+    "value": 1461
    },
    {
     "name": "VA2S",
@@ -590,16 +590,16 @@
     "value": 513
    },
    {
+    "name": "p@chk@",
+    "value": 500
+   },
+   {
     "name": "Enqueteur",
     "value": 499
    },
    {
     "name": "kouage32",
     "value": 497
-   },
-   {
-    "name": "p@chk@",
-    "value": 495
    },
    {
     "name": "Postillon",
@@ -613,15 +613,15 @@
   "week": [
    {
     "name": "Juni_",
-    "value": 1846
+    "value": 1851
    },
    {
     "name": ".:Maye05:.",
-    "value": 1376
+    "value": 1381
    },
    {
     "name": "andrew16a",
-    "value": 1373
+    "value": 1375
    },
    {
     "name": "Richesse",
@@ -644,12 +644,12 @@
     "value": 501
    },
    {
-    "name": "L.Chevalier30",
-    "value": 498
+    "name": "p@chk@",
+    "value": 500
    },
    {
-    "name": "p@chk@",
-    "value": 495
+    "name": "L.Chevalier30",
+    "value": 498
    },
    {
     "name": "Proxymore",
