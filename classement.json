@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18T21:11:14+00:00",
+ "updated": "2026-12-18T21:16:13+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
    {
     "name": "tiff34",
-    "value": 222
+    "value": 224
    },
    {
     "name": "BiBiCHarBo",
@@ -215,7 +215,7 @@
    },
    {
     "name": "tiff34",
-    "value": 52
+    "value": 54
    },
    {
     "name": "andrew16a",
@@ -286,15 +286,15 @@
     "value": 15
    },
    {
+    "name": "ydob",
+    "value": 15
+   },
+   {
     "name": "LorenzoVisconti",
     "value": 13
    },
    {
     "name": "p@chk@",
-    "value": 13
-   },
-   {
-    "name": "ydob",
     "value": 13
    },
    {
@@ -423,7 +423,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 4377
+    "value": 4382
    },
    {
     "name": "BiBiCHarBo",
@@ -443,7 +443,7 @@
    },
    {
     "name": "Richesse",
-    "value": 2563
+    "value": 2567
    },
    {
     "name": "Juni_",
@@ -621,7 +621,7 @@
    },
    {
     "name": "Richesse",
-    "value": 1431
+    "value": 1435
    },
    {
     "name": "andrew16a",
@@ -637,7 +637,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 800
+    "value": 805
    },
    {
     "name": "p@chk@",
