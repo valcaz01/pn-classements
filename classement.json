@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T15:35:17+00:00",
+ "updated": "2026-12-19T15:40:15+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -9,7 +9,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 219
+    "value": 221
    },
    {
     "name": "habbo-160-3",
@@ -222,15 +222,15 @@
     "value": 56
    },
    {
+    "name": "BiBiCHarBo",
+    "value": 47
+   },
+   {
     "name": "Juni_",
     "value": 46
    },
    {
     "name": ".:Maye05:.",
-    "value": 45
-   },
-   {
-    "name": "BiBiCHarBo",
     "value": 45
    },
    {
@@ -423,7 +423,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 4410
+    "value": 4414
    },
    {
     "name": "BiBiCHarBo",
@@ -439,7 +439,7 @@
    },
    {
     "name": "Juni_",
-    "value": 2861
+    "value": 2865
    },
    {
     "name": "Richesse",
@@ -503,7 +503,7 @@
    },
    {
     "name": "halos34",
-    "value": 1472
+    "value": 1477
    },
    {
     "name": "thomas09249",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Juni_",
-    "value": 2608
+    "value": 2612
    },
    {
     "name": ".:Maye05:.",
@@ -633,7 +633,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 833
+    "value": 837
    },
    {
     "name": "apo4020",
@@ -712,12 +712,12 @@
     "value": 234
    },
    {
-    "name": "M4g1c",
+    "name": "halos34",
     "value": 220
    },
    {
-    "name": "halos34",
-    "value": 215
+    "name": "M4g1c",
+    "value": 220
    },
    {
     "name": "Shizuku",
