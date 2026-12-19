@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T14:35:16+00:00",
+ "updated": "2026-12-19T14:40:15+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -73,7 +73,7 @@
    },
    {
     "name": "Astreu",
-    "value": 107
+    "value": 108
    },
    {
     "name": "Lovepanda",
@@ -298,6 +298,10 @@
     "value": 15
    },
    {
+    "name": "Astreu",
+    "value": 14
+   },
+   {
     "name": "p@chk@",
     "value": 14
    },
@@ -306,15 +310,15 @@
     "value": 14
    },
    {
-    "name": "Astreu",
-    "value": 13
-   },
-   {
     "name": "Edri",
     "value": 11
    },
    {
     "name": "elena6868",
+    "value": 11
+   },
+   {
+    "name": "kouage32",
     "value": 11
    },
    {
@@ -327,10 +331,6 @@
    },
    {
     "name": "gotica",
-    "value": 10
-   },
-   {
-    "name": "kouage32",
     "value": 10
    },
    {
@@ -431,7 +431,7 @@
    },
    {
     "name": "dadou07",
-    "value": 3829
+    "value": 3832
    },
    {
     "name": "apo4020",
@@ -571,7 +571,7 @@
    },
    {
     "name": "kouage32",
-    "value": 737
+    "value": 740
    },
    {
     "name": "charlie-XCX123",
@@ -583,7 +583,7 @@
    },
    {
     "name": "elena6868",
-    "value": 620
+    "value": 622
    },
    {
     "name": "Gogoettiti",
@@ -629,7 +629,7 @@
    },
    {
     "name": "dadou07",
-    "value": 1039
+    "value": 1042
    },
    {
     "name": "Pantheon_",
@@ -681,7 +681,7 @@
    },
    {
     "name": "kouage32",
-    "value": 342
+    "value": 345
    },
    {
     "name": "Hectorr",
@@ -733,7 +733,7 @@
    },
    {
     "name": "elena6868",
-    "value": 180
+    "value": 182
    },
    {
     "name": "rayane975",
@@ -748,12 +748,12 @@
     "value": 99
    },
    {
-    "name": "Edri",
-    "value": 92
+    "name": "-:AQUA:-",
+    "value": 95
    },
    {
-    "name": "-:AQUA:-",
-    "value": 90
+    "name": "Edri",
+    "value": 92
    },
    {
     "name": "juju141nam",
