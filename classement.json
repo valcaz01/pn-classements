@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T11:40:16+00:00",
+ "updated": "2026-12-19T11:45:15+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -45,7 +45,7 @@
    },
    {
     "name": "Richesse",
-    "value": 133
+    "value": 135
    },
    {
     "name": "Shizuku",
@@ -207,7 +207,7 @@
   "week": [
    {
     "name": "Richesse",
-    "value": 66
+    "value": 68
    },
    {
     "name": "dadou07",
@@ -390,6 +390,10 @@
     "value": 5
    },
    {
+    "name": "rayane975",
+    "value": 5
+   },
+   {
     "name": "juju141nam",
     "value": 4
    },
@@ -400,10 +404,6 @@
    {
     "name": "Piingouin.",
     "value": 4
-   },
-   {
-    "name": "---Jayden---",
-    "value": 3
    }
   ]
  },
@@ -431,7 +431,7 @@
    },
    {
     "name": "dadou07",
-    "value": 3774
+    "value": 3775
    },
    {
     "name": "apo4020",
@@ -439,7 +439,7 @@
    },
    {
     "name": "Juni_",
-    "value": 2761
+    "value": 2765
    },
    {
     "name": "-Massimo-",
@@ -447,7 +447,7 @@
    },
    {
     "name": "Richesse",
-    "value": 2692
+    "value": 2694
    },
    {
     "name": "tiff34",
@@ -471,7 +471,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 1990
+    "value": 1993
    },
    {
     "name": "Mr.Dino",
@@ -613,11 +613,11 @@
   "week": [
    {
     "name": "Juni_",
-    "value": 2508
+    "value": 2512
    },
    {
     "name": ".:Maye05:.",
-    "value": 1910
+    "value": 1913
    },
    {
     "name": "andrew16a",
@@ -625,11 +625,11 @@
    },
    {
     "name": "Richesse",
-    "value": 1560
+    "value": 1562
    },
    {
     "name": "dadou07",
-    "value": 984
+    "value": 985
    },
    {
     "name": "apo4020",
