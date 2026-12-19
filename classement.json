@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T23:20:16+00:00",
+ "updated": "2026-12-19T23:25:15+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -13,7 +13,7 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 204
+    "value": 208
    },
    {
     "name": "andrew16a",
@@ -73,7 +73,7 @@
    },
    {
     "name": "Astreu",
-    "value": 109
+    "value": 110
    },
    {
     "name": "Lovepanda",
@@ -140,6 +140,10 @@
     "value": 50
    },
    {
+    "name": "fixy94",
+    "value": 49
+   },
+   {
     "name": "gotica",
     "value": 49
    },
@@ -149,10 +153,6 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 47
-   },
-   {
-    "name": "fixy94",
     "value": 47
    },
    {
@@ -242,12 +242,12 @@
     "value": 36
    },
    {
-    "name": "thomas09249",
-    "value": 33
+    "name": "habbo-160-3",
+    "value": 34
    },
    {
-    "name": "habbo-160-3",
-    "value": 30
+    "name": "thomas09249",
+    "value": 33
    },
    {
     "name": "Systex",
@@ -278,6 +278,10 @@
     "value": 19
    },
    {
+    "name": "fixy94",
+    "value": 18
+   },
+   {
     "name": "p@chk@",
     "value": 17
    },
@@ -290,16 +294,12 @@
     "value": 16
    },
    {
-    "name": "fixy94",
+    "name": "Astreu",
     "value": 16
    },
    {
     "name": "Icarem",
     "value": 16
-   },
-   {
-    "name": "Astreu",
-    "value": 15
    },
    {
     "name": "Gogoettiti",
@@ -551,7 +551,7 @@
    },
    {
     "name": "p@chk@",
-    "value": 899
+    "value": 904
    },
    {
     "name": "Astreu",
@@ -566,11 +566,11 @@
     "value": 765
    },
    {
-    "name": "flo578",
-    "value": 750
+    "name": "kouage32",
+    "value": 753
    },
    {
-    "name": "kouage32",
+    "name": "flo578",
     "value": 750
    },
    {
@@ -637,7 +637,7 @@
    },
    {
     "name": "p@chk@",
-    "value": 899
+    "value": 904
    },
    {
     "name": "apo4020",
@@ -669,7 +669,7 @@
    },
    {
     "name": "ptdrasmou",
-    "value": 437
+    "value": 441
    },
    {
     "name": "habbo-160-3",
@@ -681,7 +681,7 @@
    },
    {
     "name": "kouage32",
-    "value": 355
+    "value": 358
    },
    {
     "name": "Hectorr",
