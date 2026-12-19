@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T09:50:15+00:00",
+ "updated": "2026-12-19T09:55:13+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -28,12 +28,12 @@
     "value": 164
    },
    {
-    "name": "Icarem",
-    "value": 154
+    "name": "dadou07",
+    "value": 155
    },
    {
-    "name": "dadou07",
-    "value": 153
+    "name": "Icarem",
+    "value": 154
    },
    {
     "name": "pevanq640",
@@ -152,15 +152,15 @@
     "value": 47
    },
    {
+    "name": "gotica",
+    "value": 46
+   },
+   {
     "name": "Gogoettiti",
     "value": 45
    },
    {
     "name": ".:Maye05:.",
-    "value": 44
-   },
-   {
-    "name": "gotica",
     "value": 44
    },
    {
@@ -211,7 +211,7 @@
    },
    {
     "name": "dadou07",
-    "value": 62
+    "value": 64
    },
    {
     "name": "tiff34",
@@ -330,6 +330,10 @@
     "value": 9
    },
    {
+    "name": "gotica",
+    "value": 9
+   },
+   {
     "name": "Hectorr",
     "value": 9
    },
@@ -342,8 +346,8 @@
     "value": 8
    },
    {
-    "name": "gotica",
-    "value": 7
+    "name": "kouage32",
+    "value": 8
    },
    {
     "name": "LesdixGaga",
@@ -355,10 +359,6 @@
    },
    {
     "name": "Ela422",
-    "value": 6
-   },
-   {
-    "name": "kouage32",
     "value": 6
    },
    {
@@ -394,15 +394,15 @@
     "value": 4
    },
    {
+    "name": "Mathematiquemnt",
+    "value": 4
+   },
+   {
     "name": "Piingouin.",
     "value": 4
    },
    {
     "name": "---Jayden---",
-    "value": 3
-   },
-   {
-    "name": ".:Theo.:-",
     "value": 3
    }
   ]
@@ -431,7 +431,7 @@
    },
    {
     "name": "dadou07",
-    "value": 3724
+    "value": 3727
    },
    {
     "name": "apo4020",
@@ -579,7 +579,7 @@
    },
    {
     "name": "kouage32",
-    "value": 658
+    "value": 661
    },
    {
     "name": "Gogoettiti",
@@ -629,7 +629,7 @@
    },
    {
     "name": "dadou07",
-    "value": 934
+    "value": 937
    },
    {
     "name": "apo4020",
@@ -696,12 +696,12 @@
     "value": 285
    },
    {
-    "name": "tcharmil",
-    "value": 264
+    "name": "kouage32",
+    "value": 266
    },
    {
-    "name": "kouage32",
-    "value": 263
+    "name": "tcharmil",
+    "value": 264
    },
    {
     "name": "VA2S",
@@ -756,11 +756,11 @@
     "value": 73
    },
    {
-    "name": "Ela422",
-    "value": 64
+    "name": "Mathematiquemnt",
+    "value": 65
    },
    {
-    "name": "Mathematiquemnt",
+    "name": "Ela422",
     "value": 64
    },
    {
