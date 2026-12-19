@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T01:36:15+00:00",
+ "updated": "2026-12-19T01:41:14+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -415,11 +415,11 @@
    },
    {
     "name": "andrew16a",
-    "value": 4997
+    "value": 5002
    },
    {
     "name": "habbo-160-3",
-    "value": 4732
+    "value": 4737
    },
    {
     "name": "Pantheon_",
@@ -443,11 +443,11 @@
    },
    {
     "name": "Richesse",
-    "value": 2645
+    "value": 2650
    },
    {
     "name": "Juni_",
-    "value": 2632
+    "value": 2636
    },
    {
     "name": "tiff34",
@@ -471,7 +471,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 1905
+    "value": 1910
    },
    {
     "name": "Mr.Dino",
@@ -506,12 +506,12 @@
     "value": 1439
    },
    {
-    "name": "thomas09249",
-    "value": 1434
+    "name": "halos34",
+    "value": 1438
    },
    {
-    "name": "halos34",
-    "value": 1433
+    "name": "thomas09249",
+    "value": 1434
    },
    {
     "name": "Kouukii",
@@ -613,19 +613,19 @@
   "week": [
    {
     "name": "Juni_",
-    "value": 2379
+    "value": 2383
    },
    {
     "name": ".:Maye05:.",
-    "value": 1825
+    "value": 1830
    },
    {
     "name": "andrew16a",
-    "value": 1519
+    "value": 1524
    },
    {
     "name": "Richesse",
-    "value": 1513
+    "value": 1518
    },
    {
     "name": "dadou07",
@@ -668,16 +668,16 @@
     "value": 421
    },
    {
+    "name": "habbo-160-3",
+    "value": 363
+   },
+   {
     "name": ".Libellule",
     "value": 359
    },
    {
-    "name": "habbo-160-3",
-    "value": 358
-   },
-   {
     "name": "ptdrasmou",
-    "value": 347
+    "value": 351
    },
    {
     "name": "Hectorr",
@@ -729,7 +729,7 @@
    },
    {
     "name": "halos34",
-    "value": 176
+    "value": 181
    },
    {
     "name": "Riane",
