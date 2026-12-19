@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T09:05:46+00:00",
+ "updated": "2026-12-19T09:10:44+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -326,6 +326,10 @@
     "value": 10
    },
    {
+    "name": "Galactose",
+    "value": 9
+   },
+   {
     "name": "Hectorr",
     "value": 9
    },
@@ -336,10 +340,6 @@
    {
     "name": "-Massimo-",
     "value": 8
-   },
-   {
-    "name": "Galactose",
-    "value": 7
    },
    {
     "name": "gotica",
@@ -358,6 +358,10 @@
     "value": 6
    },
    {
+    "name": "kouage32",
+    "value": 6
+   },
+   {
     "name": "ptdrasmou",
     "value": 6
    },
@@ -371,10 +375,6 @@
    },
    {
     "name": "irysse",
-    "value": 5
-   },
-   {
-    "name": "kouage32",
     "value": 5
    },
    {
@@ -427,7 +427,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 4136
+    "value": 4141
    },
    {
     "name": "dadou07",
@@ -451,7 +451,7 @@
    },
    {
     "name": "tiff34",
-    "value": 2549
+    "value": 2551
    },
    {
     "name": "Proxymore",
@@ -499,7 +499,7 @@
    },
    {
     "name": "Icarem",
-    "value": 1558
+    "value": 1560
    },
    {
     "name": "halos34",
@@ -579,7 +579,7 @@
    },
    {
     "name": "kouage32",
-    "value": 616
+    "value": 620
    },
    {
     "name": "Gogoettiti",
@@ -645,7 +645,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 611
+    "value": 616
    },
    {
     "name": "L.Chevalier30",
@@ -685,7 +685,7 @@
    },
    {
     "name": "tiff34",
-    "value": 312
+    "value": 314
    },
    {
     "name": "Zebigboss13140",
@@ -709,7 +709,7 @@
    },
    {
     "name": "kouage32",
-    "value": 221
+    "value": 225
    },
    {
     "name": "M4g1c",
