@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T20:20:14+00:00",
+ "updated": "2026-12-19T20:25:16+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -415,7 +415,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 5361
+    "value": 5365
    },
    {
     "name": "habbo-160-3",
@@ -431,7 +431,7 @@
    },
    {
     "name": "dadou07",
-    "value": 3883
+    "value": 3886
    },
    {
     "name": "apo4020",
@@ -543,7 +543,7 @@
    },
    {
     "name": "Lovepanda",
-    "value": 953
+    "value": 958
    },
    {
     "name": "juju141nam",
@@ -621,7 +621,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 1883
+    "value": 1887
    },
    {
     "name": "Richesse",
@@ -629,7 +629,7 @@
    },
    {
     "name": "dadou07",
-    "value": 1093
+    "value": 1096
    },
    {
     "name": "Pantheon_",
@@ -808,8 +808,8 @@
     "value": 37
    },
    {
-    "name": "manon4567",
-    "value": 36
+    "name": "Lovepanda",
+    "value": 37
    }
   ]
  }
