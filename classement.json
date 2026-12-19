@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T20:10:16+00:00",
+ "updated": "2026-12-19T20:15:14+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -29,7 +29,7 @@
    },
    {
     "name": "dadou07",
-    "value": 163
+    "value": 164
    },
    {
     "name": "Icarem",
@@ -77,7 +77,7 @@
    },
    {
     "name": "Lovepanda",
-    "value": 94
+    "value": 96
    },
    {
     "name": "halos34",
@@ -207,7 +207,7 @@
   "week": [
    {
     "name": "dadou07",
-    "value": 72
+    "value": 73
    },
    {
     "name": "Richesse",
@@ -314,6 +314,10 @@
     "value": 12
    },
    {
+    "name": "Lovepanda",
+    "value": 12
+   },
+   {
     "name": "Edri",
     "value": 11
    },
@@ -331,10 +335,6 @@
    },
    {
     "name": "gotica",
-    "value": 10
-   },
-   {
-    "name": "Lovepanda",
     "value": 10
    },
    {
@@ -431,7 +431,7 @@
    },
    {
     "name": "dadou07",
-    "value": 3874
+    "value": 3878
    },
    {
     "name": "apo4020",
@@ -543,7 +543,7 @@
    },
    {
     "name": "Lovepanda",
-    "value": 950
+    "value": 952
    },
    {
     "name": "juju141nam",
@@ -629,7 +629,7 @@
    },
    {
     "name": "dadou07",
-    "value": 1084
+    "value": 1088
    },
    {
     "name": "Pantheon_",
