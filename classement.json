@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T22:30:17+00:00",
+ "updated": "2026-12-19T22:35:18+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -278,6 +278,10 @@
     "value": 19
    },
    {
+    "name": "p@chk@",
+    "value": 17
+   },
+   {
     "name": "Shizuku",
     "value": 17
    },
@@ -291,10 +295,6 @@
    },
    {
     "name": "Icarem",
-    "value": 16
-   },
-   {
-    "name": "p@chk@",
     "value": 16
    },
    {
@@ -415,11 +415,11 @@
    },
    {
     "name": "andrew16a",
-    "value": 5471
+    "value": 5476
    },
    {
     "name": "habbo-160-3",
-    "value": 4770
+    "value": 4774
    },
    {
     "name": "Pantheon_",
@@ -551,7 +551,7 @@
    },
    {
     "name": "p@chk@",
-    "value": 855
+    "value": 857
    },
    {
     "name": "Astreu",
@@ -621,7 +621,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 1993
+    "value": 1998
    },
    {
     "name": "Richesse",
@@ -637,7 +637,7 @@
    },
    {
     "name": "p@chk@",
-    "value": 855
+    "value": 857
    },
    {
     "name": "apo4020",
@@ -673,7 +673,7 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 396
+    "value": 400
    },
    {
     "name": ".Libellule",
