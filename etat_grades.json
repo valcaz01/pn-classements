@@ -277,7 +277,7 @@
   "grade": null,
   "humeur": "&",
   "pseudo": "m007b",
-  "verifie": "2026-12-19T07:50:13+00:00"
+  "verifie": "2026-12-19T12:55:15+00:00"
  },
  "11138739": {
   "alertes": {},
@@ -389,7 +389,7 @@
   "grade": null,
   "humeur": "648",
   "pseudo": "Horcrux",
-  "verifie": "2026-12-19T07:50:13+00:00"
+  "verifie": "2026-12-19T12:55:15+00:00"
  },
  "11609224": {
   "alertes": {},
@@ -729,7 +729,7 @@
   "grade": null,
   "humeur": "Ex webmaster de fansites & Doyen Habbo",
   "pseudo": "SHUMI",
-  "verifie": "2026-12-19T07:55:15+00:00"
+  "verifie": "2026-12-19T12:55:15+00:00"
  },
  "13019743": {
   "alertes": {},
@@ -781,11 +781,11 @@
  },
  "13202994": {
   "alertes": {},
-  "depuis": null,
-  "grade": null,
-  "humeur": "[PN] Recrue",
+  "depuis": "2026-12-18T23:00:00+00:00",
+  "grade": "cadet",
+  "humeur": "[PN] Cadet",
   "pseudo": "rayane975",
-  "verifie": "2026-12-19T10:00:14+00:00"
+  "verifie": "2026-12-19T12:55:15+00:00"
  },
  "13203529": {
   "alertes": {},
@@ -1025,7 +1025,7 @@
   "grade": null,
   "humeur": " comprends plus rien à Habbo.",
   "pseudo": "galsouu",
-  "verifie": "2026-12-19T07:50:13+00:00"
+  "verifie": "2026-12-19T12:55:15+00:00"
  },
  "13753353": {
   "alertes": {},
@@ -1226,6 +1226,14 @@
   "humeur": "",
   "pseudo": "lilian290",
   "verifie": "2026-12-19T10:50:14+00:00"
+ },
+ "14366102": {
+  "alertes": {},
+  "depuis": null,
+  "grade": null,
+  "humeur": "",
+  "pseudo": "Clococarty",
+  "verifie": "2026-12-19T12:55:15+00:00"
  },
  "14367666": {
   "alertes": {},
@@ -2983,7 +2991,7 @@
   "grade": null,
   "humeur": "adjudant chef gendarmerie nationale",
   "pseudo": "guiguiletueur",
-  "verifie": "2026-12-19T07:50:13+00:00"
+  "verifie": "2026-12-19T12:55:15+00:00"
  },
  "1968222": {
   "alertes": {},
@@ -3567,7 +3575,7 @@
   "grade": null,
   "humeur": "Raïna Raï - Zina",
   "pseudo": "Ubisofftt",
-  "verifie": "2026-12-19T07:50:13+00:00"
+  "verifie": "2026-12-19T12:55:15+00:00"
  },
  "20853263": {
   "alertes": {},
@@ -4714,7 +4722,7 @@
   "grade": null,
   "humeur": "[R.F] Citoyen",
   "pseudo": "Guide001",
-  "verifie": "2026-12-19T07:50:13+00:00"
+  "verifie": "2026-12-19T12:55:15+00:00"
  },
  "22629022": {
   "alertes": {},
@@ -4834,7 +4842,7 @@
   "grade": null,
   "humeur": "Maud",
   "pseudo": "BelieveInloveL",
-  "verifie": "2026-12-19T07:50:13+00:00"
+  "verifie": "2026-12-19T12:55:15+00:00"
  },
  "22769809": {
   "alertes": {},
@@ -5989,7 +5997,7 @@
   "grade": null,
   "humeur": "Propriétaire du Bar One-Eyed Jack's",
   "pseudo": "PayeToWin",
-  "verifie": "2026-12-19T07:50:13+00:00"
+  "verifie": "2026-12-19T12:55:15+00:00"
  },
  "2382071": {
   "alertes": {},
@@ -6365,7 +6373,7 @@
   "grade": null,
   "humeur": "» I was meant to be beautiful »",
   "pseudo": "Horton",
-  "verifie": "2026-12-19T07:50:13+00:00"
+  "verifie": "2026-12-19T12:55:15+00:00"
  },
  "24026980": {
   "alertes": {},
@@ -6462,6 +6470,14 @@
   "humeur": "Le roi, la loi, La liberté",
   "pseudo": "bilele_94",
   "verifie": "2026-12-19T08:10:14+00:00"
+ },
+ "24054533": {
+  "alertes": {},
+  "depuis": null,
+  "grade": null,
+  "humeur": "ccc",
+  "pseudo": "Jinxette45",
+  "verifie": "2026-12-19T12:55:15+00:00"
  },
  "24056302": {
   "alertes": {},
@@ -7453,7 +7469,7 @@
   "grade": null,
   "humeur": "",
   "pseudo": "-Sniper-Lulu",
-  "verifie": "2026-12-19T07:50:13+00:00"
+  "verifie": "2026-12-19T12:55:15+00:00"
  },
  "24415878": {
   "alertes": {},
@@ -8069,7 +8085,7 @@
   "grade": null,
   "humeur": "",
   "pseudo": "23538",
-  "verifie": "2026-12-19T07:50:13+00:00"
+  "verifie": "2026-12-19T12:55:15+00:00"
  },
  "24589915": {
   "alertes": {},
@@ -8461,7 +8477,7 @@
   "grade": null,
   "humeur": "[PN] Recrue",
   "pseudo": "doliess",
-  "verifie": "2026-12-19T07:55:15+00:00"
+  "verifie": "2026-12-19T12:55:15+00:00"
  },
  "24698812": {
   "alertes": {},
@@ -8691,7 +8707,7 @@
   "grade": null,
   "humeur": "DEMiSSIONnER",
   "pseudo": "wassim2019",
-  "verifie": "2026-12-19T07:50:13+00:00"
+  "verifie": "2026-12-19T12:55:15+00:00"
  },
  "24760981": {
   "alertes": {},
@@ -8732,6 +8748,14 @@
   "humeur": "",
   "pseudo": "Rsv.P0TABLE",
   "verifie": "2026-12-19T09:55:13+00:00"
+ },
+ "24785561": {
+  "alertes": {},
+  "depuis": null,
+  "grade": null,
+  "humeur": "wewe",
+  "pseudo": ":Skunk.",
+  "verifie": "2026-12-19T12:55:15+00:00"
  },
  "24789692": {
   "alertes": {},
@@ -9383,7 +9407,7 @@
   "grade": null,
   "humeur": "tueur2raciste.",
   "pseudo": "LEPLUSFORT-",
-  "verifie": "2026-12-19T07:50:13+00:00"
+  "verifie": "2026-12-19T12:55:15+00:00"
  },
  "24987637": {
   "alertes": {},
@@ -9995,7 +10019,7 @@
   "grade": null,
   "humeur": "Le couteau le plus aiguisé du tiroir",
   "pseudo": "clayster44",
-  "verifie": "2026-12-19T07:50:13+00:00"
+  "verifie": "2026-12-19T12:55:15+00:00"
  },
  "25181266": {
   "alertes": {},
@@ -10019,7 +10043,7 @@
   "grade": null,
   "humeur": "",
   "pseudo": "Death.-",
-  "verifie": "2026-12-19T07:55:15+00:00"
+  "verifie": "2026-12-19T12:55:15+00:00"
  },
  "25181787": {
   "alertes": {},
@@ -11403,7 +11427,7 @@
   "grade": null,
   "humeur": "Le négociateur fou",
   "pseudo": "Dody",
-  "verifie": "2026-12-19T07:50:13+00:00"
+  "verifie": "2026-12-19T12:55:15+00:00"
  },
  "25457989": {
   "alertes": {},
@@ -11419,7 +11443,7 @@
   "grade": null,
   "humeur": "[R.F] Soldate",
   "pseudo": "minie",
-  "verifie": "2026-12-19T07:55:15+00:00"
+  "verifie": "2026-12-19T12:55:15+00:00"
  },
  "25461455": {
   "alertes": {},
@@ -11515,7 +11539,7 @@
   "grade": null,
   "humeur": "miss my boo",
   "pseudo": "nwsyr",
-  "verifie": "2026-12-19T07:50:13+00:00"
+  "verifie": "2026-12-19T12:55:15+00:00"
  },
  "25472434": {
   "alertes": {},
@@ -12447,7 +12471,7 @@
   "grade": null,
   "humeur": "[R.F] Policier",
   "pseudo": "Louiiiis21",
-  "verifie": "2026-12-19T07:55:15+00:00"
+  "verifie": "2026-12-19T12:55:15+00:00"
  },
  "25608422": {
   "alertes": {},
@@ -12471,7 +12495,7 @@
   "grade": null,
   "humeur": "",
   "pseudo": "Anne2008",
-  "verifie": "2026-12-19T07:50:13+00:00"
+  "verifie": "2026-12-19T12:55:15+00:00"
  },
  "25611376": {
   "alertes": {
@@ -13647,7 +13671,7 @@
   "grade": null,
   "humeur": "",
   "pseudo": "Jokbare",
-  "verifie": "2026-12-19T07:55:15+00:00"
+  "verifie": "2026-12-19T12:55:15+00:00"
  },
  "25736915": {
   "alertes": {},
@@ -14035,7 +14059,7 @@
   "grade": null,
   "humeur": "",
   "pseudo": "Eazy_",
-  "verifie": "2026-12-19T07:50:13+00:00"
+  "verifie": "2026-12-19T12:55:15+00:00"
  },
  "25772459": {
   "alertes": {},
@@ -14091,7 +14115,7 @@
   "grade": null,
   "humeur": "[C.I.A.] Agent-Elite",
   "pseudo": "Athena.Nova",
-  "verifie": "2026-12-19T07:50:13+00:00"
+  "verifie": "2026-12-19T12:55:15+00:00"
  },
  "25774771": {
   "alertes": {},
@@ -15299,7 +15323,7 @@
   "grade": null,
   "humeur": "j'aime la vie !!",
   "pseudo": "loulou_3108",
-  "verifie": "2026-12-19T07:55:15+00:00"
+  "verifie": "2026-12-19T12:55:15+00:00"
  },
  "25889054": {
   "alertes": {},
@@ -15499,7 +15523,7 @@
   "grade": null,
   "humeur": "-",
   "pseudo": "LumEaVoid",
-  "verifie": "2026-12-19T07:55:15+00:00"
+  "verifie": "2026-12-19T12:55:15+00:00"
  },
  "25898884": {
   "alertes": {},
@@ -15755,7 +15779,7 @@
   "grade": null,
   "humeur": "Sold out",
   "pseudo": "Variateur",
-  "verifie": "2026-12-19T07:50:13+00:00"
+  "verifie": "2026-12-19T12:55:15+00:00"
  },
  "25910369": {
   "alertes": {},
@@ -16087,7 +16111,7 @@
   "grade": null,
   "humeur": "Pas bonjour ! <3",
   "pseudo": "Siyasisi",
-  "verifie": "2026-12-19T07:50:13+00:00"
+  "verifie": "2026-12-19T12:55:15+00:00"
  },
  "25925714": {
   "alertes": {},
@@ -16159,7 +16183,7 @@
   "grade": null,
   "humeur": "",
   "pseudo": "Serpiente",
-  "verifie": "2026-12-19T07:50:13+00:00"
+  "verifie": "2026-12-19T12:55:15+00:00"
  },
  "25929572": {
   "alertes": {},
@@ -16387,7 +16411,7 @@
   "grade": null,
   "humeur": "",
   "pseudo": "4as",
-  "verifie": "2026-12-19T07:50:13+00:00"
+  "verifie": "2026-12-19T12:55:15+00:00"
  },
  "25936042": {
   "alertes": {
@@ -16527,7 +16551,7 @@
   "grade": null,
   "humeur": "Quel hasard l'a voulu? #M|",
   "pseudo": "Cyrilouw",
-  "verifie": "2026-12-19T07:50:13+00:00"
+  "verifie": "2026-12-19T12:55:15+00:00"
  },
  "25940914": {
   "alertes": {},
@@ -17231,7 +17255,7 @@
   "grade": null,
   "humeur": "10euro la coupe",
   "pseudo": "hamid.coiffure",
-  "verifie": "2026-12-19T07:50:13+00:00"
+  "verifie": "2026-12-19T12:55:15+00:00"
  },
  "25962133": {
   "alertes": {},
@@ -17971,7 +17995,7 @@
   "grade": null,
   "humeur": "Bienveillant 2-3 jours par semaine.",
   "pseudo": "_BIENVEILLANCE_",
-  "verifie": "2026-12-19T07:50:13+00:00"
+  "verifie": "2026-12-19T12:55:15+00:00"
  },
  "25980962": {
   "alertes": {},
@@ -18555,7 +18579,7 @@
   "grade": null,
   "humeur": "[C.I.A.] Agent [GST]",
   "pseudo": "OMGjude",
-  "verifie": "2026-12-19T07:50:13+00:00"
+  "verifie": "2026-12-19T12:55:15+00:00"
  },
  "25990605": {
   "alertes": {
@@ -19006,7 +19030,7 @@
   "grade": null,
   "humeur": "Amoureuse de l'amour |",
   "pseudo": "carmenousse",
-  "verifie": "2026-12-19T07:50:13+00:00"
+  "verifie": "2026-12-19T12:55:15+00:00"
  },
  "25999069": {
   "alertes": {},
@@ -19930,7 +19954,7 @@
   "grade": null,
   "humeur": "",
   "pseudo": "bhabbod-200-4",
-  "verifie": "2026-12-19T07:50:13+00:00"
+  "verifie": "2026-12-19T12:55:15+00:00"
  },
  "26011832": {
   "alertes": {},
@@ -20730,7 +20754,7 @@
   "grade": null,
   "humeur": "",
   "pseudo": "IIl",
-  "verifie": "2026-12-19T07:50:13+00:00"
+  "verifie": "2026-12-19T12:55:15+00:00"
  },
  "26024903": {
   "alertes": {},
@@ -21466,7 +21490,7 @@
   "grade": null,
   "humeur": "",
   "pseudo": "dd2026",
-  "verifie": "2026-12-19T07:50:13+00:00"
+  "verifie": "2026-12-19T12:55:15+00:00"
  },
  "26034562": {
   "alertes": {
@@ -21714,7 +21738,7 @@
   "grade": null,
   "humeur": "",
   "pseudo": "Doule",
-  "verifie": "2026-12-19T07:50:13+00:00"
+  "verifie": "2026-12-19T12:55:15+00:00"
  },
  "26037393": {
   "alertes": {},
@@ -22350,7 +22374,7 @@
   "grade": null,
   "humeur": "",
   "pseudo": "ShumiTheTr@v",
-  "verifie": "2026-12-19T07:50:13+00:00"
+  "verifie": "2026-12-19T12:55:15+00:00"
  },
  "26041816": {
   "alertes": {},
@@ -22358,7 +22382,7 @@
   "grade": null,
   "humeur": "",
   "pseudo": "Blairw",
-  "verifie": "2026-12-19T07:50:13+00:00"
+  "verifie": "2026-12-19T12:55:15+00:00"
  },
  "26041863": {
   "alertes": {},
@@ -22738,7 +22762,7 @@
   "grade": null,
   "humeur": ".",
   "pseudo": "ladypink.",
-  "verifie": "2026-12-19T07:50:13+00:00"
+  "verifie": "2026-12-19T12:55:15+00:00"
  },
  "26042538": {
   "alertes": {},
@@ -22982,7 +23006,7 @@
   "grade": null,
   "humeur": "",
   "pseudo": "lamelly",
-  "verifie": "2026-12-19T07:50:13+00:00"
+  "verifie": "2026-12-19T12:55:15+00:00"
  },
  "26042776": {
   "alertes": {},
@@ -23994,7 +24018,7 @@
   "grade": null,
   "humeur": "[PN] Recrue",
   "pseudo": "habbo-8j-20",
-  "verifie": "2026-12-19T07:50:13+00:00"
+  "verifie": "2026-12-19T12:55:15+00:00"
  },
  "26043527": {
   "alertes": {},
@@ -24042,7 +24066,7 @@
   "grade": null,
   "humeur": "",
   "pseudo": "JulieDa",
-  "verifie": "2026-12-19T07:50:13+00:00"
+  "verifie": "2026-12-19T12:55:15+00:00"
  },
  "26043562": {
   "alertes": {},
@@ -24500,7 +24524,7 @@
   "grade": null,
   "humeur": "Dnd",
   "pseudo": "Hdhsmss",
-  "verifie": "2026-12-19T07:50:13+00:00"
+  "verifie": "2026-12-19T12:55:15+00:00"
  },
  "26044014": {
   "alertes": {},
@@ -25732,7 +25756,7 @@
   "grade": null,
   "humeur": "billet bleu n'éclaircit pas le ciel",
   "pseudo": "akimboCOD",
-  "verifie": "2026-12-19T07:50:13+00:00"
+  "verifie": "2026-12-19T12:55:15+00:00"
  },
  "26045158": {
   "alertes": {},
@@ -25884,7 +25908,7 @@
   "grade": null,
   "humeur": "[PN] Cadet",
   "pseudo": "chrlptcc",
-  "verifie": "2026-12-19T07:50:13+00:00"
+  "verifie": "2026-12-19T12:55:15+00:00"
  },
  "26045243": {
   "alertes": {},
@@ -27800,7 +27824,7 @@
   "grade": null,
   "humeur": "",
   "pseudo": "habbo-762-2",
-  "verifie": "2026-12-19T07:55:15+00:00"
+  "verifie": "2026-12-19T12:55:15+00:00"
  },
  "26046676": {
   "alertes": {},
@@ -28064,7 +28088,7 @@
   "grade": null,
   "humeur": "",
   "pseudo": "souchsou",
-  "verifie": "2026-12-19T07:55:15+00:00"
+  "verifie": "2026-12-19T12:55:15+00:00"
  },
  "26046882": {
   "alertes": {},
@@ -28240,7 +28264,7 @@
   "grade": null,
   "humeur": "",
   "pseudo": "habbo2-j08-5",
-  "verifie": "2026-12-19T07:55:15+00:00"
+  "verifie": "2026-12-19T12:55:15+00:00"
  },
  "26047010": {
   "alertes": {},
@@ -28424,7 +28448,7 @@
   "grade": null,
   "humeur": "",
   "pseudo": "paulodu14",
-  "verifie": "2026-12-19T07:50:13+00:00"
+  "verifie": "2026-12-19T12:55:15+00:00"
  },
  "2709157": {
   "alertes": {},
@@ -28664,7 +28688,7 @@
   "grade": null,
   "humeur": "WESH",
   "pseudo": ".:chtitepombang:.",
-  "verifie": "2026-12-19T07:50:13+00:00"
+  "verifie": "2026-12-19T12:55:15+00:00"
  },
  "4057115": {
   "alertes": {},
@@ -28992,7 +29016,7 @@
   "grade": null,
   "humeur": "",
   "pseudo": "Eternelle",
-  "verifie": "2026-12-19T07:50:13+00:00"
+  "verifie": "2026-12-19T12:55:15+00:00"
  },
  "5554475": {
   "alertes": {},
@@ -29512,7 +29536,7 @@
   "grade": null,
   "humeur": "Californien.",
   "pseudo": "lebogoss1997",
-  "verifie": "2026-12-19T07:50:13+00:00"
+  "verifie": "2026-12-19T12:55:15+00:00"
  },
  "8024187": {
   "alertes": {},
@@ -29712,7 +29736,7 @@
   "grade": null,
   "humeur": "— T0X1C — crikey",
   "pseudo": "9.1.6.0.0",
-  "verifie": "2026-12-19T07:55:15+00:00"
+  "verifie": "2026-12-19T12:55:15+00:00"
  },
  "8928074": {
   "alertes": {},
