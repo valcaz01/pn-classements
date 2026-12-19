@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T23:25:15+00:00",
+ "updated": "2026-12-19T23:30:14+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -13,7 +13,7 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 208
+    "value": 210
    },
    {
     "name": "andrew16a",
@@ -73,7 +73,7 @@
    },
    {
     "name": "Astreu",
-    "value": 110
+    "value": 111
    },
    {
     "name": "Lovepanda",
@@ -136,12 +136,12 @@
     "value": 53
    },
    {
-    "name": "MagicalArt",
+    "name": "fixy94",
     "value": 50
    },
    {
-    "name": "fixy94",
-    "value": 49
+    "name": "MagicalArt",
+    "value": 50
    },
    {
     "name": "gotica",
@@ -238,12 +238,12 @@
     "value": 45
    },
    {
-    "name": "Pantheon_",
+    "name": "habbo-160-3",
     "value": 36
    },
    {
-    "name": "habbo-160-3",
-    "value": 34
+    "name": "Pantheon_",
+    "value": 36
    },
    {
     "name": "thomas09249",
@@ -270,6 +270,10 @@
     "value": 19
    },
    {
+    "name": "fixy94",
+    "value": 19
+   },
+   {
     "name": "LorenzoVisconti",
     "value": 19
    },
@@ -278,8 +282,8 @@
     "value": 19
    },
    {
-    "name": "fixy94",
-    "value": 18
+    "name": "Astreu",
+    "value": 17
    },
    {
     "name": "p@chk@",
@@ -291,10 +295,6 @@
    },
    {
     "name": "apo4020",
-    "value": 16
-   },
-   {
-    "name": "Astreu",
     "value": 16
    },
    {
@@ -419,7 +419,7 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 4786
+    "value": 4790
    },
    {
     "name": "Pantheon_",
@@ -551,7 +551,7 @@
    },
    {
     "name": "p@chk@",
-    "value": 904
+    "value": 909
    },
    {
     "name": "Astreu",
@@ -567,7 +567,7 @@
    },
    {
     "name": "kouage32",
-    "value": 753
+    "value": 756
    },
    {
     "name": "flo578",
@@ -637,7 +637,7 @@
    },
    {
     "name": "p@chk@",
-    "value": 904
+    "value": 909
    },
    {
     "name": "apo4020",
@@ -669,11 +669,11 @@
    },
    {
     "name": "ptdrasmou",
-    "value": 441
+    "value": 446
    },
    {
     "name": "habbo-160-3",
-    "value": 412
+    "value": 416
    },
    {
     "name": ".Libellule",
@@ -681,7 +681,7 @@
    },
    {
     "name": "kouage32",
-    "value": 358
+    "value": 361
    },
    {
     "name": "Hectorr",
