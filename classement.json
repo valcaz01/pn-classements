@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T14:30:14+00:00",
+ "updated": "2026-12-19T14:35:16+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -73,7 +73,7 @@
    },
    {
     "name": "Astreu",
-    "value": 106
+    "value": 107
    },
    {
     "name": "Lovepanda",
@@ -307,7 +307,7 @@
    },
    {
     "name": "Astreu",
-    "value": 12
+    "value": 13
    },
    {
     "name": "Edri",
@@ -366,6 +366,10 @@
     "value": 6
    },
    {
+    "name": "irysse",
+    "value": 6
+   },
+   {
     "name": "ptdrasmou",
     "value": 6
    },
@@ -376,10 +380,6 @@
    {
     "name": "xX_Reiina_Xx",
     "value": 6
-   },
-   {
-    "name": "irysse",
-    "value": 5
    },
    {
     "name": "L-Hood",
@@ -431,7 +431,7 @@
    },
    {
     "name": "dadou07",
-    "value": 3824
+    "value": 3829
    },
    {
     "name": "apo4020",
@@ -471,7 +471,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 2144
+    "value": 2146
    },
    {
     "name": "Mr.Dino",
@@ -571,7 +571,7 @@
    },
    {
     "name": "kouage32",
-    "value": 732
+    "value": 737
    },
    {
     "name": "charlie-XCX123",
@@ -583,7 +583,7 @@
    },
    {
     "name": "elena6868",
-    "value": 617
+    "value": 620
    },
    {
     "name": "Gogoettiti",
@@ -617,7 +617,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 2064
+    "value": 2066
    },
    {
     "name": "andrew16a",
@@ -629,7 +629,7 @@
    },
    {
     "name": "dadou07",
-    "value": 1034
+    "value": 1039
    },
    {
     "name": "Pantheon_",
@@ -681,7 +681,7 @@
    },
    {
     "name": "kouage32",
-    "value": 337
+    "value": 342
    },
    {
     "name": "Hectorr",
@@ -733,7 +733,7 @@
    },
    {
     "name": "elena6868",
-    "value": 177
+    "value": 180
    },
    {
     "name": "rayane975",
@@ -752,12 +752,12 @@
     "value": 92
    },
    {
-    "name": "juju141nam",
-    "value": 87
+    "name": "-:AQUA:-",
+    "value": 90
    },
    {
-    "name": "-:AQUA:-",
-    "value": 85
+    "name": "juju141nam",
+    "value": 87
    },
    {
     "name": "Mathematiquemnt",
