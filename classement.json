@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T20:10:15+00:00",
+ "updated": "2026-12-20T20:15:17+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -49,7 +49,7 @@
    },
    {
     "name": "Shizuku",
-    "value": 129
+    "value": 130
    },
    {
     "name": "apo4020",
@@ -290,15 +290,15 @@
     "value": 19
    },
    {
+    "name": "Shizuku",
+    "value": 18
+   },
+   {
     "name": "VA2S",
     "value": 18
    },
    {
     "name": "Icarem",
-    "value": 17
-   },
-   {
-    "name": "Shizuku",
     "value": 17
    },
    {
@@ -411,7 +411,7 @@
   "total": [
    {
     "name": "Padre",
-    "value": 6046
+    "value": 6050
    },
    {
     "name": "andrew16a",
@@ -439,7 +439,7 @@
    },
    {
     "name": "Juni_",
-    "value": 3407
+    "value": 3409
    },
    {
     "name": "Richesse",
@@ -575,7 +575,7 @@
    },
    {
     "name": "elena6868",
-    "value": 729
+    "value": 734
    },
    {
     "name": "charlie-XCX123",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Juni_",
-    "value": 3154
+    "value": 3156
    },
    {
     "name": "andrew16a",
@@ -692,12 +692,12 @@
     "value": 339
    },
    {
-    "name": "tiff34",
-    "value": 319
+    "name": "Padre",
+    "value": 320
    },
    {
-    "name": "Padre",
-    "value": 316
+    "name": "tiff34",
+    "value": 319
    },
    {
     "name": "xX_Reiina_Xx",
@@ -705,7 +705,7 @@
    },
    {
     "name": "elena6868",
-    "value": 289
+    "value": 294
    },
    {
     "name": "VA2S",
@@ -720,11 +720,11 @@
     "value": 260
    },
    {
-    "name": "halos34",
-    "value": 243
+    "name": "M4g1c",
+    "value": 248
    },
    {
-    "name": "M4g1c",
+    "name": "halos34",
     "value": 243
    },
    {
