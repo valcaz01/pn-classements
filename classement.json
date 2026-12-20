@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T23:05:16+00:00",
+ "updated": "2026-12-20T23:10:18+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -219,7 +219,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 5852
+    "value": 5856
    },
    {
     "name": "habbo-160-3",
@@ -235,11 +235,11 @@
    },
    {
     "name": "dadou07",
-    "value": 4189
+    "value": 4194
    },
    {
     "name": "Juni_",
-    "value": 3520
+    "value": 3523
    },
    {
     "name": "apo4020",
@@ -359,7 +359,7 @@
    },
    {
     "name": "kouage32",
-    "value": 871
+    "value": 873
    },
    {
     "name": "Astreu",
@@ -403,7 +403,7 @@
    },
    {
     "name": "ptdrasmou",
-    "value": 503
+    "value": 507
    },
    {
     "name": "Enqueteur",
@@ -417,35 +417,43 @@
   "week": [
    {
     "name": "-:AQUA:-",
-    "value": 5
-   },
-   {
-    "name": "kouage32",
-    "value": 5
+    "value": 10
    },
    {
     "name": "dadou07",
-    "value": 4
+    "value": 9
+   },
+   {
+    "name": "kouage32",
+    "value": 7
+   },
+   {
+    "name": "ptdrasmou",
+    "value": 7
+   },
+   {
+    "name": "andrew16a",
+    "value": 6
+   },
+   {
+    "name": "Dissolution",
+    "value": 6
+   },
+   {
+    "name": "Juni_",
+    "value": 6
+   },
+   {
+    "name": "CroquantMathis",
+    "value": 5
+   },
+   {
+    "name": "ydob",
+    "value": 5
    },
    {
     "name": "Pantheon_",
     "value": 4
-   },
-   {
-    "name": "Juni_",
-    "value": 3
-   },
-   {
-    "name": "ptdrasmou",
-    "value": 3
-   },
-   {
-    "name": "andrew16a",
-    "value": 2
-   },
-   {
-    "name": "Dissolution",
-    "value": 2
    }
   ]
  }
