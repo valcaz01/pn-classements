@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T10:04:17+00:00",
+ "updated": "2026-12-20T10:09:15+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -25,7 +25,7 @@
    },
    {
     "name": "dadou07",
-    "value": 167
+    "value": 168
    },
    {
     "name": "charlie-XCX123",
@@ -33,7 +33,7 @@
    },
    {
     "name": "Icarem",
-    "value": 158
+    "value": 159
    },
    {
     "name": "pevanq640",
@@ -207,7 +207,7 @@
   "week": [
    {
     "name": "dadou07",
-    "value": 76
+    "value": 77
    },
    {
     "name": "Richesse",
@@ -290,15 +290,15 @@
     "value": 19
    },
    {
+    "name": "Icarem",
+    "value": 17
+   },
+   {
     "name": "Shizuku",
     "value": 17
    },
    {
     "name": "apo4020",
-    "value": 16
-   },
-   {
-    "name": "Icarem",
     "value": 16
    },
    {
@@ -322,6 +322,10 @@
     "value": 12
    },
    {
+    "name": "Edri",
+    "value": 12
+   },
+   {
     "name": "elena6868",
     "value": 12
    },
@@ -332,10 +336,6 @@
    {
     "name": "Lovepanda",
     "value": 12
-   },
-   {
-    "name": "Edri",
-    "value": 11
    },
    {
     "name": "Galactose",
@@ -431,7 +431,7 @@
    },
    {
     "name": "dadou07",
-    "value": 4031
+    "value": 4033
    },
    {
     "name": "apo4020",
@@ -471,7 +471,7 @@
    },
    {
     "name": "Zebigboss13140",
-    "value": 2194
+    "value": 2195
    },
    {
     "name": "Mr.Dino",
@@ -495,7 +495,7 @@
    },
    {
     "name": "Icarem",
-    "value": 1608
+    "value": 1612
    },
    {
     "name": ".Libellule",
@@ -629,7 +629,7 @@
    },
    {
     "name": "dadou07",
-    "value": 1241
+    "value": 1243
    },
    {
     "name": "p@chk@",
@@ -685,7 +685,7 @@
    },
    {
     "name": "Zebigboss13140",
-    "value": 329
+    "value": 330
    },
    {
     "name": "Hectorr",
@@ -752,12 +752,12 @@
     "value": 138
    },
    {
-    "name": "-:AQUA:-",
-    "value": 122
+    "name": "Mathematiquemnt",
+    "value": 124
    },
    {
-    "name": "Mathematiquemnt",
-    "value": 120
+    "name": "-:AQUA:-",
+    "value": 122
    },
    {
     "name": "Jobijoba",
@@ -772,15 +772,15 @@
     "value": 64
    },
    {
+    "name": "Icarem",
+    "value": 64
+   },
+   {
     "name": "habbo9299",
     "value": 61
    },
    {
     "name": ".:DaRk.GiRl:.",
-    "value": 60
-   },
-   {
-    "name": "Icarem",
     "value": 60
    },
    {
