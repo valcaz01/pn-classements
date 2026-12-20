@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T03:00:49+00:00",
+ "updated": "2026-12-20T03:05:49+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -262,11 +262,11 @@
     "value": 25
    },
    {
-    "name": "SongeLune",
-    "value": 20
+    "name": "ydob",
+    "value": 21
    },
    {
-    "name": "ydob",
+    "name": "SongeLune",
     "value": 20
    },
    {
@@ -439,7 +439,7 @@
    },
    {
     "name": "Juni_",
-    "value": 2943
+    "value": 2948
    },
    {
     "name": "Richesse",
@@ -467,7 +467,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 2172
+    "value": 2176
    },
    {
     "name": "Zebigboss13140",
@@ -535,7 +535,7 @@
    },
    {
     "name": "p@chk@",
-    "value": 1077
+    "value": 1082
    },
    {
     "name": "Monsieur-RF",
@@ -613,11 +613,11 @@
   "week": [
    {
     "name": "Juni_",
-    "value": 2690
+    "value": 2695
    },
    {
     "name": ".:Maye05:.",
-    "value": 2092
+    "value": 2096
    },
    {
     "name": "andrew16a",
@@ -633,7 +633,7 @@
    },
    {
     "name": "p@chk@",
-    "value": 1077
+    "value": 1082
    },
    {
     "name": "Pantheon_",
@@ -789,7 +789,7 @@
    },
    {
     "name": "ydob",
-    "value": 51
+    "value": 53
    },
    {
     "name": "Loopita",
