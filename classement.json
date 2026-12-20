@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T21:40:17+00:00",
+ "updated": "2026-12-20T21:45:17+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -358,6 +358,10 @@
     "value": 9
    },
    {
+    "name": "tcharmil",
+    "value": 9
+   },
+   {
     "name": "-:AQUA:-",
     "value": 8
    },
@@ -394,10 +398,6 @@
     "value": 6
    },
    {
-    "name": "tcharmil",
-    "value": 6
-   },
-   {
     "name": "Hengist",
     "value": 5
    },
@@ -415,7 +415,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 5772
+    "value": 5777
    },
    {
     "name": "habbo-160-3",
@@ -435,7 +435,7 @@
    },
    {
     "name": "Juni_",
-    "value": 3452
+    "value": 3456
    },
    {
     "name": "apo4020",
@@ -463,7 +463,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 2234
+    "value": 2239
    },
    {
     "name": "L.Chevalier30",
@@ -613,15 +613,15 @@
   "week": [
    {
     "name": "Juni_",
-    "value": 3199
+    "value": 3203
    },
    {
     "name": "andrew16a",
-    "value": 2294
+    "value": 2299
    },
    {
     "name": ".:Maye05:.",
-    "value": 2154
+    "value": 2159
    },
    {
     "name": "Richesse",
@@ -713,7 +713,7 @@
    },
    {
     "name": "tcharmil",
-    "value": 265
+    "value": 266
    },
    {
     "name": "juju141nam",
