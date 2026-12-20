@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T10:54:48+00:00",
+ "updated": "2026-12-20T10:59:47+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -362,6 +362,10 @@
     "value": 8
    },
    {
+    "name": "-:AQUA:-",
+    "value": 7
+   },
+   {
     "name": "Mr.Dino",
     "value": 7
    },
@@ -380,10 +384,6 @@
    {
     "name": "xX_Reiina_Xx",
     "value": 6
-   },
-   {
-    "name": "-:AQUA:-",
-    "value": 5
    },
    {
     "name": "juju141nam",
@@ -431,7 +431,7 @@
    },
    {
     "name": "dadou07",
-    "value": 4041
+    "value": 4046
    },
    {
     "name": "apo4020",
@@ -629,7 +629,7 @@
    },
    {
     "name": "dadou07",
-    "value": 1251
+    "value": 1256
    },
    {
     "name": "p@chk@",
@@ -753,7 +753,7 @@
    },
    {
     "name": "-:AQUA:-",
-    "value": 128
+    "value": 131
    },
    {
     "name": "Mathematiquemnt",
