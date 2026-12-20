@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T18:20:18+00:00",
+ "updated": "2026-12-20T18:25:16+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -411,7 +411,7 @@
   "total": [
    {
     "name": "Padre",
-    "value": 6042
+    "value": 6046
    },
    {
     "name": "andrew16a",
@@ -431,7 +431,7 @@
    },
    {
     "name": "dadou07",
-    "value": 4121
+    "value": 4122
    },
    {
     "name": "apo4020",
@@ -455,7 +455,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 2372
+    "value": 2377
    },
    {
     "name": "Proxymore",
@@ -547,7 +547,7 @@
    },
    {
     "name": "juju141nam",
-    "value": 1001
+    "value": 1003
    },
    {
     "name": "Lovepanda",
@@ -629,7 +629,7 @@
    },
    {
     "name": "dadou07",
-    "value": 1331
+    "value": 1332
    },
    {
     "name": "p@chk@",
@@ -677,7 +677,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 449
+    "value": 454
    },
    {
     "name": "habbo-160-3",
@@ -696,12 +696,12 @@
     "value": 318
    },
    {
-    "name": "xX_Reiina_Xx",
-    "value": 314
+    "name": "Padre",
+    "value": 316
    },
    {
-    "name": "Padre",
-    "value": 312
+    "name": "xX_Reiina_Xx",
+    "value": 314
    },
    {
     "name": "elena6868",
@@ -721,7 +721,7 @@
    },
    {
     "name": "juju141nam",
-    "value": 238
+    "value": 240
    },
    {
     "name": "SongeLune",
@@ -776,6 +776,10 @@
     "value": 70
    },
    {
+    "name": "ydob",
+    "value": 65
+   },
+   {
     "name": "Ela422",
     "value": 64
    },
@@ -785,10 +789,6 @@
    },
    {
     "name": "habbo9299",
-    "value": 61
-   },
-   {
-    "name": "ydob",
     "value": 61
    },
    {
