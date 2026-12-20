@@ -1,7 +1,7 @@
 {
  "initialized": true,
  "calendar": "monday",
- "week_start": "2026-12-14",
+ "week_start": "2026-12-21",
  "last_totals": {
   "xp": {
    "21840576": 34,
@@ -124,7 +124,7 @@
    "25033881": 32,
    "24280779": 3,
    "26044879": 2,
-   "25611376": 53,
+   "25611376": 54,
    "24136170": 4,
    "26010825": 4,
    "24684439": 2,
@@ -188,8 +188,8 @@
    "21049155": 1500,
    "24092980": 379,
    "23988287": 1618,
-   "24917362": 4645,
-   "24092801": 5850,
+   "24917362": 4649,
+   "24092801": 5852,
    "24907041": 153,
    "23694357": 4358,
    "24136170": 126,
@@ -240,7 +240,7 @@
    "26042543": 1,
    "22784383": 5,
    "25429666": 39,
-   "26027138": 4185,
+   "26027138": 4189,
    "24057271": 141,
    "16224039": 6,
    "14289499": 22,
@@ -337,7 +337,7 @@
    "25598496": 325,
    "26044626": 119,
    "24198681": 1558,
-   "25987696": 866,
+   "25987696": 871,
    "25719980": 54,
    "26044932": 3,
    "26044946": 21,
@@ -386,7 +386,7 @@
    "23366551": 35,
    "25477531": 320,
    "26046253": 6,
-   "26045885": 3517,
+   "26045885": 3520,
    "26046257": 59,
    "22872643": 2295,
    "26045845": 116,
@@ -395,7 +395,7 @@
    "24115298": 99,
    "24688396": 8,
    "26046122": 5,
-   "25861674": 233,
+   "25861674": 238,
    "26046426": 27,
    "25833440": 1,
    "25883343": 1,
@@ -405,7 +405,7 @@
    "24696003": 5,
    "26046674": 4,
    "26046689": 7,
-   "15084440": 500,
+   "15084440": 503,
    "24626788": 29,
    "25768406": 32,
    "26046379": 141,
@@ -432,664 +432,49 @@
    "23010176": 31,
    "26022675": 10,
    "22575314": 40,
-   "26047475": 19
+   "26047475": 19,
+   "26037763": 2
   }
  },
  "week_values": {
   "xp": {
-   "12675056": {
-    "name": "Zebigboss13140",
-    "value": 52
-   },
-   "14571294": {
-    "name": "Systex",
-    "value": 28
-   },
-   "23694357": {
-    "name": "BiBiCHarBo",
-    "value": 55
-   },
-   "25132880": {
-    "name": "OnlyOneGuest",
-    "value": 5
-   },
    "25611376": {
     "name": "VA2S",
-    "value": 18
-   },
-   "25812129": {
-    "name": "LorenzoVisconti",
-    "value": 24
-   },
-   "22223455": {
-    "name": "tiff34",
-    "value": 71
-   },
-   "24115298": {
-    "name": "ydob",
-    "value": 25
-   },
-   "26045885": {
-    "name": "Juni_",
-    "value": 65
-   },
-   "25653869": {
-    "name": "Richesse",
-    "value": 70
-   },
-   "23995645": {
-    "name": "Lewddon",
-    "value": 18
-   },
-   "25834382": {
-    "name": "habbo-160-3",
-    "value": 38
-   },
-   "24200316": {
-    "name": "apo4020",
-    "value": 16
-   },
-   "26027138": {
-    "name": "dadou07",
-    "value": 87
-   },
-   "26034562": {
-    "name": "Hectorr",
-    "value": 14
-   },
-   "26042683": {
-    "name": "Padre",
-    "value": 7
-   },
-   "24092801": {
-    "name": "andrew16a",
-    "value": 67
-   },
-   "25844830": {
-    "name": "Proxymore",
-    "value": 6
-   },
-   "23988287": {
-    "name": "Icarem",
-    "value": 17
-   },
-   "25921917": {
-    "name": "L.Chevalier30",
-    "value": 25
-   },
-   "24917362": {
-    "name": "Pantheon_",
-    "value": 40
-   },
-   "25362944": {
-    "name": "Gogoettiti",
-    "value": 19
-   },
-   "23725484": {
-    "name": "fixy94",
-    "value": 19
-   },
-   "25357971": {
-    "name": ".Libellule",
-    "value": 22
-   },
-   "17378365": {
-    "name": "Shizuku",
-    "value": 20
-   },
-   "26014254": {
-    "name": "Kouukii",
-    "value": 31
-   },
-   "26043205": {
-    "name": "xX_Reiina_Xx",
-    "value": 11
-   },
-   "24198681": {
-    "name": "thomas09249",
-    "value": 37
-   },
-   "25989293": {
-    "name": "gotica",
-    "value": 13
-   },
-   "24168494": {
-    "name": "Edri",
-    "value": 12
-   },
-   "22872643": {
-    "name": ".:Maye05:.",
-    "value": 53
-   },
-   "25990605": {
-    "name": "Lyoreea",
-    "value": 2
-   },
-   "25775092": {
-    "name": "---Jayden---",
-    "value": 3
-   },
-   "25598496": {
-    "name": "L-Hood",
-    "value": 5
-   },
-   "25986654": {
-    "name": "juju141nam",
-    "value": 8
-   },
-   "25782895": {
-    "name": "Lovepanda",
-    "value": 14
-   },
-   "25033881": {
-    "name": "elena6868",
-    "value": 16
-   },
-   "22783723": {
-    "name": "charlie-XCX123",
-    "value": 12
-   },
-   "26027500": {
-    "name": "Ela422",
-    "value": 6
-   },
-   "24825594": {
-    "name": "SongeLune",
-    "value": 20
-   },
-   "24897142": {
-    "name": "Astreu",
-    "value": 19
-   },
-   "25971159": {
-    "name": "p@chk@",
-    "value": 19
-   },
-   "25479726": {
-    "name": "iztsukii",
     "value": 1
-   },
-   "21650059": {
-    "name": "Galactose",
-    "value": 9
-   },
-   "24093078": {
-    "name": "LesdixGaga",
-    "value": 10
-   },
-   "26018335": {
-    "name": "Lunick",
-    "value": 4
-   },
-   "24057271": {
-    "name": ".Dylan.",
-    "value": 2
-   },
-   "24696003": {
-    "name": "doliess",
-    "value": 2
-   },
-   "26018544": {
-    "name": "-Massimo-",
-    "value": 8
-   },
-   "25768408": {
-    "name": "Mr.Dino",
-    "value": 7
-   },
-   "25477531": {
-    "name": "tcharmil",
-    "value": 9
-   },
-   "15084440": {
-    "name": "ptdrasmou",
-    "value": 8
-   },
-   "25442902": {
-    "name": "irysse",
-    "value": 6
-   },
-   "25474004": {
-    "name": "guestx5556",
-    "value": 3
-   },
-   "25269720": {
-    "name": "Mathematiquemnt",
-    "value": 4
-   },
-   "26046379": {
-    "name": "Riane",
-    "value": 1
-   },
-   "1968222": {
-    "name": ".:DaRk.GiRl:.",
-    "value": 2
-   },
-   "22954234": {
-    "name": ".:Theo.:-",
-    "value": 3
-   },
-   "21840576": {
-    "name": ".:Krustiz:.",
-    "value": 3
-   },
-   "25927693": {
-    "name": "NnMoiJsuisCoach",
-    "value": 2
-   },
-   "25861674": {
-    "name": "-:AQUA:-",
-    "value": 8
-   },
-   "25987696": {
-    "name": "kouage32",
-    "value": 13
-   },
-   "13522038": {
-    "name": "M4g1c",
-    "value": 4
-   },
-   "24092980": {
-    "name": "Piingouin.",
-    "value": 4
-   },
-   "15766113": {
-    "name": "flo578",
-    "value": 4
-   },
-   "26047039": {
-    "name": "Mymyish",
-    "value": 2
-   },
-   "19702134": {
-    "name": "MonsieurFox",
-    "value": 2
-   },
-   "13202994": {
-    "name": "rayane975",
-    "value": 9
-   },
-   "26047080": {
-    "name": "Yovaee",
-    "value": 2
-   },
-   "21049155": {
-    "name": "halos34",
-    "value": 2
-   },
-   "26002817": {
-    "name": "Hengist",
-    "value": 5
-   },
-   "7846370": {
-    "name": "X-loan-X",
-    "value": 2
-   },
-   "22225472": {
-    "name": "Znoudaa",
-    "value": 2
-   },
-   "26046896": {
-    "name": "-.Kimato.-",
-    "value": 2
-   },
-   "25283182": {
-    "name": "Mads-_-",
-    "value": 1
-   },
-   "26047475": {
-    "name": "XxEldiabloXx",
-    "value": 2
-   },
-   "22575314": {
-    "name": "-Kaweed",
-    "value": 2
    }
   },
   "pr": {
-   "25834382": {
-    "name": "habbo-160-3",
-    "value": 426
-   },
-   "23694357": {
-    "name": "BiBiCHarBo",
-    "value": 833
-   },
    "24092801": {
     "name": "andrew16a",
-    "value": 2372
-   },
-   "12675056": {
-    "name": "Zebigboss13140",
-    "value": 339
-   },
-   "25611376": {
-    "name": "VA2S",
-    "value": 269
-   },
-   "22872643": {
-    "name": ".:Maye05:.",
-    "value": 2215
-   },
-   "14571294": {
-    "name": "Systex",
-    "value": 10
-   },
-   "22223455": {
-    "name": "tiff34",
-    "value": 319
-   },
-   "25861674": {
-    "name": "-:AQUA:-",
-    "value": 233
-   },
-   "24136170": {
-    "name": "Freminet",
-    "value": 1
-   },
-   "25987696": {
-    "name": "kouage32",
-    "value": 471
-   },
-   "26045885": {
-    "name": "Juni_",
-    "value": 3264
-   },
-   "26018544": {
-    "name": "-Massimo-",
-    "value": 456
-   },
-   "25653869": {
-    "name": "Richesse",
-    "value": 1669
-   },
-   "25844830": {
-    "name": "Proxymore",
-    "value": 490
-   },
-   "24200316": {
-    "name": "apo4020",
-    "value": 828
-   },
-   "26027138": {
-    "name": "dadou07",
-    "value": 1395
-   },
-   "26034562": {
-    "name": "Hectorr",
-    "value": 503
-   },
-   "26042683": {
-    "name": "Padre",
-    "value": 334
-   },
-   "24115298": {
-    "name": "ydob",
-    "value": 79
-   },
-   "23988287": {
-    "name": "Icarem",
-    "value": 70
-   },
-   "26046426": {
-    "name": "Aaliyah.vlte",
-    "value": 27
+    "value": 2
    },
    "24917362": {
     "name": "Pantheon_",
-    "value": 1068
-   },
-   "25921917": {
-    "name": "L.Chevalier30",
-    "value": 545
-   },
-   "26043205": {
-    "name": "xX_Reiina_Xx",
-    "value": 314
-   },
-   "25357971": {
-    "name": ".Libellule",
-    "value": 412
-   },
-   "25768408": {
-    "name": "Mr.Dino",
-    "value": 40
-   },
-   "17378365": {
-    "name": "Shizuku",
-    "value": 217
-   },
-   "26014254": {
-    "name": "Kouukii",
-    "value": 526
-   },
-   "24198681": {
-    "name": "thomas09249",
-    "value": 545
-   },
-   "24168494": {
-    "name": "Edri",
-    "value": 139
-   },
-   "25775092": {
-    "name": "---Jayden---",
-    "value": 37
-   },
-   "25990605": {
-    "name": "Lyoreea",
-    "value": 200
-   },
-   "25833440": {
-    "name": "@Octavio@",
-    "value": 1
-   },
-   "25598496": {
-    "name": "L-Hood",
-    "value": 57
-   },
-   "25986654": {
-    "name": "juju141nam",
-    "value": 260
-   },
-   "25442902": {
-    "name": "irysse",
-    "value": 21
-   },
-   "25883343": {
-    "name": "LolZyrops71",
-    "value": 1
-   },
-   "25782895": {
-    "name": "Lovepanda",
-    "value": 73
-   },
-   "25033881": {
-    "name": "elena6868",
-    "value": 313
-   },
-   "26027500": {
-    "name": "Ela422",
-    "value": 64
-   },
-   "22783723": {
-    "name": "charlie-XCX123",
-    "value": 3
-   },
-   "24825594": {
-    "name": "SongeLune",
-    "value": 234
-   },
-   "25971159": {
-    "name": "p@chk@",
-    "value": 1254
-   },
-   "24674816": {
-    "name": "XxDarkSkullxX",
-    "value": 6
-   },
-   "24057271": {
-    "name": ".Dylan.",
-    "value": 22
-   },
-   "24696003": {
-    "name": "doliess",
-    "value": 5
-   },
-   "26046674": {
-    "name": "aymeoff",
     "value": 4
    },
-   "25477531": {
-    "name": "tcharmil",
-    "value": 280
+   "26027138": {
+    "name": "dadou07",
+    "value": 4
    },
-   "26046689": {
-    "name": "ctww",
-    "value": 7
+   "26045885": {
+    "name": "Juni_",
+    "value": 3
+   },
+   "25987696": {
+    "name": "kouage32",
+    "value": 5
    },
    "15084440": {
     "name": "ptdrasmou",
-    "value": 500
+    "value": 3
    },
-   "24626788": {
-    "name": "lilas4200",
-    "value": 29
-   },
-   "25768406": {
-    "name": "oxhabboxo02",
-    "value": 32
-   },
-   "26045845": {
-    "name": "Loopita",
-    "value": 48
-   },
-   "26046379": {
-    "name": "Riane",
-    "value": 141
-   },
-   "24897142": {
-    "name": "Astreu",
-    "value": 33
-   },
-   "21678027": {
-    "name": "DatJah",
-    "value": 31
-   },
-   "26002799": {
-    "name": "habbo9299",
-    "value": 61
-   },
-   "25269720": {
-    "name": "Mathematiquemnt",
-    "value": 180
-   },
-   "26046551": {
-    "name": "Jobijoba",
-    "value": 99
-   },
-   "1968222": {
-    "name": ".:DaRk.GiRl:.",
-    "value": 61
-   },
-   "22954234": {
-    "name": ".:Theo.:-",
-    "value": 11
-   },
-   "26046257": {
-    "name": "Gwendolineo",
-    "value": 8
-   },
-   "13522038": {
-    "name": "M4g1c",
-    "value": 255
-   },
-   "25508985": {
-    "name": "manon4567",
-    "value": 36
-   },
-   "26047039": {
-    "name": "Mymyish",
-    "value": 45
-   },
-   "19702134": {
-    "name": "MonsieurFox",
-    "value": 12
-   },
-   "26047074": {
-    "name": "Tintin62",
-    "value": 13
-   },
-   "13202994": {
-    "name": "rayane975",
-    "value": 157
-   },
-   "26047080": {
-    "name": "Yovaee",
-    "value": 72
-   },
-   "21049155": {
-    "name": "halos34",
-    "value": 243
-   },
-   "25474004": {
-    "name": "guestx5556",
-    "value": 13
-   },
-   "23569821": {
-    "name": "Heezia",
-    "value": 23
-   },
-   "22225472": {
-    "name": "Znoudaa",
-    "value": 45
-   },
-   "26002817": {
-    "name": "Hengist",
+   "25861674": {
+    "name": "-:AQUA:-",
     "value": 5
    },
-   "25989293": {
-    "name": "gotica",
-    "value": 15
-   },
-   "21069529": {
-    "name": "pxfelixxq89",
-    "value": 5
-   },
-   "25255968": {
-    "name": "tcharlize20",
-    "value": 6
-   },
-   "7846370": {
-    "name": "X-loan-X",
-    "value": 24
-   },
-   "25935803": {
-    "name": "trapatiqueEsso",
-    "value": 9
-   },
-   "26042196": {
-    "name": "-Tsukiri-",
-    "value": 11
-   },
-   "26046896": {
-    "name": "-.Kimato.-",
-    "value": 14
-   },
-   "23010176": {
-    "name": "Alcronos",
-    "value": 31
-   },
-   "26022675": {
-    "name": "mickey012803",
-    "value": 10
-   },
-   "22575314": {
-    "name": "-Kaweed",
-    "value": 40
-   },
-   "26047475": {
-    "name": "XxEldiabloXx",
-    "value": 19
+   "26037763": {
+    "name": "Dissolution",
+    "value": 2
    }
   }
  }
