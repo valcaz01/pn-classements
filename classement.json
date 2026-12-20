@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T23:25:17+00:00",
+ "updated": "2026-12-20T23:30:16+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -25,7 +25,7 @@
    },
    {
     "name": "dadou07",
-    "value": 178
+    "value": 180
    },
    {
     "name": "charlie-XCX123",
@@ -206,6 +206,10 @@
   ],
   "week": [
    {
+    "name": "dadou07",
+    "value": 2
+   },
+   {
     "name": "VA2S",
     "value": 1
    }
@@ -235,11 +239,11 @@
    },
    {
     "name": "dadou07",
-    "value": 4205
+    "value": 4209
    },
    {
     "name": "Juni_",
-    "value": 3537
+    "value": 3542
    },
    {
     "name": "apo4020",
@@ -267,7 +271,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 2301
+    "value": 2306
    },
    {
     "name": "L.Chevalier30",
@@ -315,7 +319,7 @@
    },
    {
     "name": "VA2S",
-    "value": 1471
+    "value": 1475
    },
    {
     "name": "Kouukii",
@@ -395,7 +399,7 @@
    },
    {
     "name": "ptdrasmou",
-    "value": 519
+    "value": 524
    },
    {
     "name": "---Jayden---",
@@ -416,44 +420,44 @@
   ],
   "week": [
    {
-    "name": "dadou07",
-    "value": 20
+    "name": "Juni_",
+    "value": 25
    },
    {
-    "name": "Juni_",
-    "value": 20
+    "name": "dadou07",
+    "value": 24
    },
    {
     "name": "Dissolution",
-    "value": 19
+    "value": 24
    },
    {
     "name": "ptdrasmou",
-    "value": 19
+    "value": 24
    },
    {
     "name": "ydob",
-    "value": 17
+    "value": 22
    },
    {
     "name": "-:AQUA:-",
-    "value": 12
+    "value": 17
+   },
+   {
+    "name": "VA2S",
+    "value": 14
    },
    {
     "name": "Niinii_",
     "value": 12
    },
    {
-    "name": "VA2S",
-    "value": 10
+    "name": ".:Maye05:.",
+    "value": 11
    },
    {
     "name": "kouage32",
     "value": 7
-   },
-   {
-    "name": ".:Maye05:.",
-    "value": 6
    },
    {
     "name": "andrew16a",
