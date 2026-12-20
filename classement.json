@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T10:29:46+00:00",
+ "updated": "2026-12-20T10:34:46+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -382,6 +382,10 @@
     "value": 6
    },
    {
+    "name": "-:AQUA:-",
+    "value": 5
+   },
+   {
     "name": "juju141nam",
     "value": 5
    },
@@ -396,10 +400,6 @@
    {
     "name": "Padre",
     "value": 5
-   },
-   {
-    "name": "-:AQUA:-",
-    "value": 4
    },
    {
     "name": "flo578",
@@ -551,7 +551,7 @@
    },
    {
     "name": "juju141nam",
-    "value": 955
+    "value": 956
    },
    {
     "name": "Astreu",
@@ -733,7 +733,7 @@
    },
    {
     "name": "juju141nam",
-    "value": 192
+    "value": 193
    },
    {
     "name": "xX_Reiina_Xx",
