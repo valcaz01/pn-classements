@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T14:54:46+00:00",
+ "updated": "2026-12-20T14:59:47+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -89,7 +89,7 @@
    },
    {
     "name": "Padre",
-    "value": 88
+    "value": 90
    },
    {
     "name": "thomas09249",
@@ -374,6 +374,10 @@
     "value": 7
    },
    {
+    "name": "Padre",
+    "value": 7
+   },
+   {
     "name": "Ela422",
     "value": 6
    },
@@ -395,10 +399,6 @@
    },
    {
     "name": "OnlyOneGuest",
-    "value": 5
-   },
-   {
-    "name": "Padre",
     "value": 5
    },
    {
@@ -431,7 +431,7 @@
    },
    {
     "name": "dadou07",
-    "value": 4090
+    "value": 4092
    },
    {
     "name": "apo4020",
@@ -439,7 +439,7 @@
    },
    {
     "name": "Juni_",
-    "value": 3325
+    "value": 3330
    },
    {
     "name": "Richesse",
@@ -455,7 +455,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 2327
+    "value": 2332
    },
    {
     "name": "Proxymore",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Juni_",
-    "value": 3072
+    "value": 3077
    },
    {
     "name": ".:Maye05:.",
@@ -629,7 +629,7 @@
    },
    {
     "name": "dadou07",
-    "value": 1300
+    "value": 1302
    },
    {
     "name": "p@chk@",
@@ -681,7 +681,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 404
+    "value": 409
    },
    {
     "name": ".Libellule",
@@ -741,7 +741,7 @@
    },
    {
     "name": "-:AQUA:-",
-    "value": 168
+    "value": 172
    },
    {
     "name": "Mathematiquemnt",
