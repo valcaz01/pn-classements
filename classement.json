@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T23:45:17+00:00",
+ "updated": "2026-12-20T23:50:16+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -223,7 +223,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 5858
+    "value": 5861
    },
    {
     "name": "habbo-160-3",
@@ -243,7 +243,7 @@
    },
    {
     "name": "Juni_",
-    "value": 3556
+    "value": 3561
    },
    {
     "name": "apo4020",
@@ -267,7 +267,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 2319
+    "value": 2324
    },
    {
     "name": "Proxymore",
@@ -319,7 +319,7 @@
    },
    {
     "name": "VA2S",
-    "value": 1484
+    "value": 1488
    },
    {
     "name": "Kouukii",
@@ -399,7 +399,7 @@
    },
    {
     "name": "ptdrasmou",
-    "value": 537
+    "value": 541
    },
    {
     "name": "---Jayden---",
@@ -421,14 +421,18 @@
   "week": [
    {
     "name": "Juni_",
-    "value": 39
-   },
-   {
-    "name": "Dissolution",
-    "value": 37
+    "value": 44
    },
    {
     "name": "ptdrasmou",
+    "value": 41
+   },
+   {
+    "name": "Dissolution",
+    "value": 40
+   },
+   {
+    "name": "-:AQUA:-",
     "value": 37
    },
    {
@@ -436,20 +440,16 @@
     "value": 34
    },
    {
-    "name": "-:AQUA:-",
-    "value": 32
+    "name": ".:Maye05:.",
+    "value": 29
    },
    {
     "name": "dadou07",
     "value": 27
    },
    {
-    "name": ".:Maye05:.",
-    "value": 24
-   },
-   {
     "name": "VA2S",
-    "value": 23
+    "value": 27
    },
    {
     "name": "Niinii_",
@@ -457,7 +457,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 8
+    "value": 11
    },
    {
     "name": "CroquantMathis",
