@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T00:40:19+00:00",
+ "updated": "2026-12-20T00:45:16+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -136,15 +136,15 @@
     "value": 53
    },
    {
+    "name": "VA2S",
+    "value": 51
+   },
+   {
     "name": "fixy94",
     "value": 50
    },
    {
     "name": "MagicalArt",
-    "value": 50
-   },
-   {
-    "name": "VA2S",
     "value": 50
    },
    {
@@ -302,11 +302,11 @@
     "value": 16
    },
    {
-    "name": "Gogoettiti",
-    "value": 15
+    "name": "VA2S",
+    "value": 16
    },
    {
-    "name": "VA2S",
+    "name": "Gogoettiti",
     "value": 15
    },
    {
@@ -511,7 +511,7 @@
    },
    {
     "name": "VA2S",
-    "value": 1439
+    "value": 1442
    },
    {
     "name": "Kouukii",
@@ -542,12 +542,12 @@
     "value": 988
    },
    {
-    "name": "Lovepanda",
-    "value": 976
+    "name": "p@chk@",
+    "value": 977
    },
    {
-    "name": "p@chk@",
-    "value": 972
+    "name": "Lovepanda",
+    "value": 976
    },
    {
     "name": "juju141nam",
@@ -607,7 +607,7 @@
    },
    {
     "name": "ptdrasmou",
-    "value": 484
+    "value": 486
    }
   ],
   "week": [
@@ -637,7 +637,7 @@
    },
    {
     "name": "p@chk@",
-    "value": 972
+    "value": 977
    },
    {
     "name": "apo4020",
@@ -661,7 +661,7 @@
    },
    {
     "name": "ptdrasmou",
-    "value": 484
+    "value": 486
    },
    {
     "name": "Proxymore",
@@ -705,7 +705,7 @@
    },
    {
     "name": "VA2S",
-    "value": 247
+    "value": 250
    },
    {
     "name": "halos34",
