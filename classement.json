@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T21:15:17+00:00",
+ "updated": "2026-12-20T21:20:17+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -128,6 +128,10 @@
     "value": 62
    },
    {
+    "name": ".:Maye05:.",
+    "value": 54
+   },
+   {
     "name": "fym",
     "value": 53
    },
@@ -138,10 +142,6 @@
    {
     "name": "VA2S",
     "value": 53
-   },
-   {
-    "name": ".:Maye05:.",
-    "value": 51
    },
    {
     "name": "fixy94",
@@ -230,12 +230,12 @@
     "value": 55
    },
    {
-    "name": "Zebigboss13140",
+    "name": ".:Maye05:.",
     "value": 52
    },
    {
-    "name": ".:Maye05:.",
-    "value": 49
+    "name": "Zebigboss13140",
+    "value": 52
    },
    {
     "name": "habbo-160-3",
@@ -415,7 +415,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 5747
+    "value": 5752
    },
    {
     "name": "habbo-160-3",
@@ -467,7 +467,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 2214
+    "value": 2217
    },
    {
     "name": "Zebigboss13140",
@@ -617,11 +617,11 @@
    },
    {
     "name": "andrew16a",
-    "value": 2269
+    "value": 2274
    },
    {
     "name": ".:Maye05:.",
-    "value": 2134
+    "value": 2137
    },
    {
     "name": "Richesse",
