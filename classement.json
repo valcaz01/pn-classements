@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T11:39:45+00:00",
+ "updated": "2026-12-20T11:44:46+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -370,6 +370,10 @@
     "value": 7
    },
    {
+    "name": "xX_Reiina_Xx",
+    "value": 7
+   },
+   {
     "name": "Ela422",
     "value": 6
    },
@@ -379,10 +383,6 @@
    },
    {
     "name": "tcharmil",
-    "value": 6
-   },
-   {
-    "name": "xX_Reiina_Xx",
     "value": 6
    },
    {
@@ -543,7 +543,7 @@
    },
    {
     "name": "xX_Reiina_Xx",
-    "value": 988
+    "value": 989
    },
    {
     "name": "Lovepanda",
@@ -737,7 +737,7 @@
    },
    {
     "name": "xX_Reiina_Xx",
-    "value": 191
+    "value": 192
    },
    {
     "name": "rayane975",
