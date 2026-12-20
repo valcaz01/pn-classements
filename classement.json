@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T21:35:17+00:00",
+ "updated": "2026-12-20T21:40:17+00:00",
  "week_start": "2026-12-14",
  "xp": {
   "total": [
@@ -64,12 +64,12 @@
     "value": 123
    },
    {
-    "name": "L.Chevalier30",
-    "value": 119
+    "name": "Proxymore",
+    "value": 120
    },
    {
-    "name": "Proxymore",
-    "value": 116
+    "name": "L.Chevalier30",
+    "value": 119
    },
    {
     "name": "Astreu",
@@ -390,6 +390,10 @@
     "value": 6
    },
    {
+    "name": "Proxymore",
+    "value": 6
+   },
+   {
     "name": "tcharmil",
     "value": 6
    },
@@ -399,10 +403,6 @@
    },
    {
     "name": "L-Hood",
-    "value": 5
-   },
-   {
-    "name": "OnlyOneGuest",
     "value": 5
    }
   ]
@@ -415,7 +415,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 5767
+    "value": 5772
    },
    {
     "name": "habbo-160-3",
@@ -423,7 +423,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 4598
+    "value": 4603
    },
    {
     "name": "BiBiCHarBo",
@@ -435,7 +435,7 @@
    },
    {
     "name": "Juni_",
-    "value": 3447
+    "value": 3452
    },
    {
     "name": "apo4020",
@@ -463,7 +463,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 2230
+    "value": 2234
    },
    {
     "name": "L.Chevalier30",
@@ -613,15 +613,15 @@
   "week": [
    {
     "name": "Juni_",
-    "value": 3194
+    "value": 3199
    },
    {
     "name": "andrew16a",
-    "value": 2289
+    "value": 2294
    },
    {
     "name": ".:Maye05:.",
-    "value": 2150
+    "value": 2154
    },
    {
     "name": "Richesse",
@@ -637,7 +637,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 1021
+    "value": 1026
    },
    {
     "name": "BiBiCHarBo",
@@ -713,7 +713,7 @@
    },
    {
     "name": "tcharmil",
-    "value": 264
+    "value": 265
    },
    {
     "name": "juju141nam",
