@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T16:57:21+00:00",
+ "updated": "2026-12-21T17:02:48+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -77,7 +77,7 @@
    },
    {
     "name": "Lovepanda",
-    "value": 100
+    "value": 101
    },
    {
     "name": "Zebigboss13140",
@@ -246,6 +246,10 @@
     "value": 3
    },
    {
+    "name": "Lovepanda",
+    "value": 3
+   },
+   {
     "name": "Richesse",
     "value": 3
    },
@@ -271,10 +275,6 @@
    },
    {
     "name": "LesdixGaga",
-    "value": 2
-   },
-   {
-    "name": "Lovepanda",
     "value": 2
    },
    {
@@ -319,7 +319,7 @@
    },
    {
     "name": "dadou07",
-    "value": 4656
+    "value": 4660
    },
    {
     "name": "BiBiCHarBo",
@@ -327,7 +327,7 @@
    },
    {
     "name": "Juni_",
-    "value": 3869
+    "value": 3871
    },
    {
     "name": "apo4020",
@@ -431,7 +431,7 @@
    },
    {
     "name": "xX_Reiina_Xx",
-    "value": 1130
+    "value": 1136
    },
    {
     "name": "juju141nam",
@@ -454,11 +454,11 @@
     "value": 898
    },
    {
-    "name": "elena6868",
-    "value": 809
+    "name": "ptdrasmou",
+    "value": 814
    },
    {
-    "name": "ptdrasmou",
+    "name": "elena6868",
     "value": 809
    },
    {
@@ -505,15 +505,15 @@
   "week": [
    {
     "name": "dadou07",
-    "value": 471
+    "value": 475
    },
    {
     "name": "Juni_",
-    "value": 352
+    "value": 354
    },
    {
     "name": "ptdrasmou",
-    "value": 309
+    "value": 314
    },
    {
     "name": "andrew16a",
@@ -541,7 +541,7 @@
    },
    {
     "name": "Heezia",
-    "value": 66
+    "value": 67
    },
    {
     "name": "elena6868",
@@ -584,6 +584,10 @@
     "value": 28
    },
    {
+    "name": "xX_Reiina_Xx",
+    "value": 25
+   },
+   {
     "name": "Kouukii",
     "value": 21
    },
@@ -596,10 +600,6 @@
     "value": 20
    },
    {
-    "name": "xX_Reiina_Xx",
-    "value": 19
-   },
-   {
     "name": "Niinii_",
     "value": 18
    },
@@ -609,7 +609,7 @@
    },
    {
     "name": ".Dylan.",
-    "value": 6
+    "value": 9
    },
    {
     "name": "Lovepanda",
