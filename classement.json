@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T07:09:18+00:00",
+ "updated": "2026-12-21T07:14:19+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -410,11 +410,11 @@
     "value": 711
    },
    {
-    "name": "Gogoettiti",
-    "value": 563
+    "name": "ptdrasmou",
+    "value": 565
    },
    {
-    "name": "ptdrasmou",
+    "name": "Gogoettiti",
     "value": 563
    },
    {
@@ -448,12 +448,12 @@
     "value": 100
    },
    {
-    "name": "Juni_",
-    "value": 64
+    "name": "ptdrasmou",
+    "value": 65
    },
    {
-    "name": "ptdrasmou",
-    "value": 63
+    "name": "Juni_",
+    "value": 64
    },
    {
     "name": "Dissolution",
@@ -480,6 +480,10 @@
     "value": 18
    },
    {
+    "name": "Mathematiquemnt",
+    "value": 8
+   },
+   {
     "name": "CroquantMathis",
     "value": 7
    },
@@ -494,10 +498,6 @@
    {
     "name": "Pantheon_",
     "value": 4
-   },
-   {
-    "name": "Mathematiquemnt",
-    "value": 3
    }
   ]
  }
