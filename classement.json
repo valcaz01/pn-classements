@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T21:16:53+00:00",
+ "updated": "2026-12-21T21:22:21+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -347,7 +347,7 @@
    },
    {
     "name": "dadou07",
-    "value": 4833
+    "value": 4838
    },
    {
     "name": "habbo-160-3",
@@ -435,7 +435,7 @@
    },
    {
     "name": "VA2S",
-    "value": 1507
+    "value": 1512
    },
    {
     "name": "halos34",
@@ -541,7 +541,7 @@
   "week": [
    {
     "name": "dadou07",
-    "value": 648
+    "value": 653
    },
    {
     "name": "Juni_",
@@ -600,6 +600,10 @@
     "value": 56
    },
    {
+    "name": "VA2S",
+    "value": 51
+   },
+   {
     "name": "BiBiCHarBo",
     "value": 50
    },
@@ -610,10 +614,6 @@
    {
     "name": "Astreu",
     "value": 47
-   },
-   {
-    "name": "VA2S",
-    "value": 46
    },
    {
     "name": "Dissolution",
