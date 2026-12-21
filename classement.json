@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T21:42:20+00:00",
+ "updated": "2026-12-21T21:47:19+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -25,7 +25,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 195
+    "value": 196
    },
    {
     "name": "charlie-XCX123",
@@ -238,6 +238,10 @@
     "value": 5
    },
    {
+    "name": "Pantheon_",
+    "value": 5
+   },
+   {
     "name": "tiff34",
     "value": 5
    },
@@ -247,10 +251,6 @@
    },
    {
     "name": "Edri",
-    "value": 4
-   },
-   {
-    "name": "Pantheon_",
     "value": 4
    },
    {
@@ -347,7 +347,7 @@
    },
    {
     "name": "dadou07",
-    "value": 4852
+    "value": 4857
    },
    {
     "name": "habbo-160-3",
@@ -383,7 +383,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 2523
+    "value": 2524
    },
    {
     "name": "Hectorr",
@@ -411,7 +411,7 @@
    },
    {
     "name": "Shizuku",
-    "value": 1681
+    "value": 1682
    },
    {
     "name": "thomas09249",
@@ -423,7 +423,7 @@
    },
    {
     "name": ".Libellule",
-    "value": 1651
+    "value": 1652
    },
    {
     "name": "girly12",
@@ -435,7 +435,7 @@
    },
    {
     "name": "VA2S",
-    "value": 1528
+    "value": 1533
    },
    {
     "name": "halos34",
@@ -541,7 +541,7 @@
   "week": [
    {
     "name": "dadou07",
-    "value": 667
+    "value": 672
    },
    {
     "name": "Juni_",
@@ -552,12 +552,12 @@
     "value": 360
    },
    {
-    "name": ".:Maye05:.",
-    "value": 228
+    "name": "Heezia",
+    "value": 230
    },
    {
-    "name": "Heezia",
-    "value": 225
+    "name": ".:Maye05:.",
+    "value": 229
    },
    {
     "name": "andrew16a",
@@ -593,7 +593,7 @@
    },
    {
     "name": "VA2S",
-    "value": 67
+    "value": 72
    },
    {
     "name": "Mathematiquemnt",
@@ -649,7 +649,7 @@
    },
    {
     "name": "Shizuku",
-    "value": 17
+    "value": 18
    },
    {
     "name": "Richesse",
@@ -661,7 +661,7 @@
    },
    {
     "name": ".Libellule",
-    "value": 12
+    "value": 13
    },
    {
     "name": ".Dylan.",
