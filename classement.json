@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T20:46:19+00:00",
+ "updated": "2026-12-21T20:51:18+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -132,12 +132,12 @@
     "value": 62
    },
    {
-    "name": "Piingouin.",
-    "value": 57
+    "name": "VA2S",
+    "value": 58
    },
    {
-    "name": "VA2S",
-    "value": 56
+    "name": "Piingouin.",
+    "value": 57
    },
    {
     "name": "fym",
@@ -238,6 +238,10 @@
     "value": 5
    },
    {
+    "name": "VA2S",
+    "value": 5
+   },
+   {
     "name": "charlie-XCX123",
     "value": 4
    },
@@ -279,10 +283,6 @@
    },
    {
     "name": "Lovepanda",
-    "value": 3
-   },
-   {
-    "name": "VA2S",
     "value": 3
    },
    {
@@ -347,7 +347,7 @@
    },
    {
     "name": "dadou07",
-    "value": 4808
+    "value": 4811
    },
    {
     "name": "habbo-160-3",
@@ -415,7 +415,7 @@
    },
    {
     "name": "Shizuku",
-    "value": 1666
+    "value": 1671
    },
    {
     "name": "marinadrk",
@@ -439,7 +439,7 @@
    },
    {
     "name": "VA2S",
-    "value": 1490
+    "value": 1493
    },
    {
     "name": "Kouukii",
@@ -541,7 +541,7 @@
   "week": [
    {
     "name": "dadou07",
-    "value": 623
+    "value": 626
    },
    {
     "name": "Juni_",
@@ -557,7 +557,7 @@
    },
    {
     "name": "Heezia",
-    "value": 183
+    "value": 188
    },
    {
     "name": "andrew16a",
@@ -596,6 +596,10 @@
     "value": 56
    },
    {
+    "name": "Mathematiquemnt",
+    "value": 51
+   },
+   {
     "name": "BiBiCHarBo",
     "value": 50
    },
@@ -605,10 +609,6 @@
    },
    {
     "name": "Astreu",
-    "value": 47
-   },
-   {
-    "name": "Mathematiquemnt",
     "value": 47
    },
    {
@@ -633,7 +633,7 @@
    },
    {
     "name": "VA2S",
-    "value": 29
+    "value": 32
    },
    {
     "name": "Hectorr",
@@ -656,6 +656,14 @@
     "value": 9
    },
    {
+    "name": "mickey012803",
+    "value": 8
+   },
+   {
+    "name": "Shizuku",
+    "value": 7
+   },
+   {
     "name": "Edri",
     "value": 6
    },
@@ -668,19 +676,11 @@
     "value": 3
    },
    {
-    "name": "mickey012803",
-    "value": 3
-   },
-   {
     "name": "XxEldiabloXx",
     "value": 3
    },
    {
     "name": "bhabbod8-4-5-5",
-    "value": 2
-   },
-   {
-    "name": "Shizuku",
     "value": 2
    },
    {
