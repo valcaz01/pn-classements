@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-21T00:56:15+00:00",
+ "updated": "2026-12-21T01:01:19+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
    {
     "name": "tiff34",
-    "value": 241
+    "value": 243
    },
    {
     "name": "BiBiCHarBo",
@@ -210,6 +210,10 @@
     "value": 2
    },
    {
+    "name": "tiff34",
+    "value": 2
+   },
+   {
     "name": "VA2S",
     "value": 1
    }
@@ -223,7 +227,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 5922
+    "value": 5927
    },
    {
     "name": "habbo-160-3",
@@ -267,7 +271,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 2340
+    "value": 2345
    },
    {
     "name": "Proxymore",
@@ -421,11 +425,11 @@
   "week": [
    {
     "name": "-:AQUA:-",
-    "value": 92
+    "value": 97
    },
    {
     "name": "andrew16a",
-    "value": 72
+    "value": 77
    },
    {
     "name": "Juni_",
@@ -437,7 +441,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 45
+    "value": 50
    },
    {
     "name": "Dissolution",
