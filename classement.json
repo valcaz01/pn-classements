@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T21:01:48+00:00",
+ "updated": "2026-12-21T21:06:48+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -21,7 +21,7 @@
    },
    {
     "name": "dadou07",
-    "value": 196
+    "value": 197
    },
    {
     "name": "Pantheon_",
@@ -133,7 +133,7 @@
    },
    {
     "name": "VA2S",
-    "value": 58
+    "value": 59
    },
    {
     "name": "Piingouin.",
@@ -207,7 +207,7 @@
   "week": [
    {
     "name": "dadou07",
-    "value": 18
+    "value": 19
    },
    {
     "name": ".:Maye05:.",
@@ -230,15 +230,15 @@
     "value": 6
    },
    {
+    "name": "VA2S",
+    "value": 6
+   },
+   {
     "name": "apo4020",
     "value": 5
    },
    {
     "name": "tiff34",
-    "value": 5
-   },
-   {
-    "name": "VA2S",
     "value": 5
    },
    {
@@ -347,7 +347,7 @@
    },
    {
     "name": "dadou07",
-    "value": 4821
+    "value": 4825
    },
    {
     "name": "habbo-160-3",
@@ -435,7 +435,7 @@
    },
    {
     "name": "VA2S",
-    "value": 1502
+    "value": 1505
    },
    {
     "name": "halos34",
@@ -541,7 +541,7 @@
   "week": [
    {
     "name": "dadou07",
-    "value": 636
+    "value": 640
    },
    {
     "name": "Juni_",
@@ -557,7 +557,7 @@
    },
    {
     "name": "Heezia",
-    "value": 196
+    "value": 201
    },
    {
     "name": "andrew16a",
@@ -612,12 +612,12 @@
     "value": 47
    },
    {
-    "name": "Dissolution",
-    "value": 42
+    "name": "VA2S",
+    "value": 44
    },
    {
-    "name": "VA2S",
-    "value": 41
+    "name": "Dissolution",
+    "value": 42
    },
    {
     "name": "CroquantMathis",
