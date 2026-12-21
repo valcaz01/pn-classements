@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T12:33:51+00:00",
+ "updated": "2026-12-21T12:38:47+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -49,7 +49,7 @@
    },
    {
     "name": "Shizuku",
-    "value": 132
+    "value": 134
    },
    {
     "name": "apo4020",
@@ -246,6 +246,10 @@
     "value": 2
    },
    {
+    "name": "Shizuku",
+    "value": 2
+   },
+   {
     "name": "gotica",
     "value": 1
    },
@@ -275,7 +279,7 @@
    },
    {
     "name": "dadou07",
-    "value": 4475
+    "value": 4480
    },
    {
     "name": "BiBiCHarBo",
@@ -283,7 +287,7 @@
    },
    {
     "name": "Juni_",
-    "value": 3617
+    "value": 3622
    },
    {
     "name": "apo4020",
@@ -418,12 +422,12 @@
     "value": 801
    },
    {
-    "name": "Zebra-",
-    "value": 765
+    "name": "elena6868",
+    "value": 769
    },
    {
-    "name": "elena6868",
-    "value": 764
+    "name": "Zebra-",
+    "value": 765
    },
    {
     "name": "flo578",
@@ -465,7 +469,7 @@
    },
    {
     "name": "dadou07",
-    "value": 290
+    "value": 295
    },
    {
     "name": "andrew16a",
@@ -476,11 +480,11 @@
     "value": 114
    },
    {
-    "name": "-:AQUA:-",
-    "value": 100
+    "name": "Juni_",
+    "value": 105
    },
    {
-    "name": "Juni_",
+    "name": "-:AQUA:-",
     "value": 100
    },
    {
@@ -504,6 +508,10 @@
     "value": 35
    },
    {
+    "name": "CroquantMathis",
+    "value": 30
+   },
+   {
     "name": "Mathematiquemnt",
     "value": 29
    },
@@ -512,20 +520,16 @@
     "value": 29
    },
    {
-    "name": "CroquantMathis",
-    "value": 25
-   },
-   {
     "name": "Niinii_",
     "value": 18
    },
    {
-    "name": "L-Hood",
-    "value": 14
+    "name": "elena6868",
+    "value": 16
    },
    {
-    "name": "elena6868",
-    "value": 11
+    "name": "L-Hood",
+    "value": 14
    },
    {
     "name": "kouage32",
