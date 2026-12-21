@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T17:59:17+00:00",
+ "updated": "2026-12-21T18:04:53+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -327,11 +327,11 @@
    },
    {
     "name": "dadou07",
-    "value": 4708
+    "value": 4709
    },
    {
     "name": "Pantheon_",
-    "value": 4665
+    "value": 4666
    },
    {
     "name": "BiBiCHarBo",
@@ -339,7 +339,7 @@
    },
    {
     "name": "Juni_",
-    "value": 3914
+    "value": 3920
    },
    {
     "name": "apo4020",
@@ -363,7 +363,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 2439
+    "value": 2440
    },
    {
     "name": "Proxymore",
@@ -517,11 +517,11 @@
   "week": [
    {
     "name": "dadou07",
-    "value": 523
+    "value": 524
    },
    {
     "name": "Juni_",
-    "value": 397
+    "value": 403
    },
    {
     "name": "ptdrasmou",
@@ -533,7 +533,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 144
+    "value": 145
    },
    {
     "name": "apo4020",
@@ -549,7 +549,7 @@
    },
    {
     "name": "Heezia",
-    "value": 76
+    "value": 77
    },
    {
     "name": "kouage32",
@@ -604,11 +604,11 @@
     "value": 28
    },
    {
-    "name": "Hectorr",
-    "value": 20
+    "name": "Pantheon_",
+    "value": 21
    },
    {
-    "name": "Pantheon_",
+    "name": "Hectorr",
     "value": 20
    },
    {
@@ -628,11 +628,11 @@
     "value": 5
    },
    {
-    "name": "gotica",
-    "value": 1
+    "name": "irysse",
+    "value": 3
    },
    {
-    "name": "irysse",
+    "name": "gotica",
     "value": 1
    }
   ]
