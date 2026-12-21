@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T16:52:21+00:00",
+ "updated": "2026-12-21T16:57:21+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -101,7 +101,7 @@
    },
    {
     "name": "Juni_",
-    "value": 76
+    "value": 77
    },
    {
     "name": "Mr.Dino",
@@ -218,11 +218,11 @@
     "value": 5
    },
    {
-    "name": "charlie-XCX123",
-    "value": 4
+    "name": "Juni_",
+    "value": 5
    },
    {
-    "name": "Juni_",
+    "name": "charlie-XCX123",
     "value": 4
    },
    {
@@ -319,7 +319,7 @@
    },
    {
     "name": "dadou07",
-    "value": 4653
+    "value": 4656
    },
    {
     "name": "BiBiCHarBo",
@@ -327,7 +327,7 @@
    },
    {
     "name": "Juni_",
-    "value": 3866
+    "value": 3869
    },
    {
     "name": "apo4020",
@@ -431,7 +431,7 @@
    },
    {
     "name": "xX_Reiina_Xx",
-    "value": 1126
+    "value": 1130
    },
    {
     "name": "juju141nam",
@@ -459,7 +459,7 @@
    },
    {
     "name": "ptdrasmou",
-    "value": 804
+    "value": 809
    },
    {
     "name": "MagicalArt",
@@ -505,15 +505,15 @@
   "week": [
    {
     "name": "dadou07",
-    "value": 468
+    "value": 471
    },
    {
     "name": "Juni_",
-    "value": 349
+    "value": 352
    },
    {
     "name": "ptdrasmou",
-    "value": 304
+    "value": 309
    },
    {
     "name": "andrew16a",
@@ -541,7 +541,7 @@
    },
    {
     "name": "Heezia",
-    "value": 61
+    "value": 66
    },
    {
     "name": "elena6868",
@@ -569,7 +569,7 @@
    },
    {
     "name": "CoreyTaylor",
-    "value": 35
+    "value": 37
    },
    {
     "name": "Mathematiquemnt",
@@ -596,24 +596,24 @@
     "value": 20
    },
    {
-    "name": "Niinii_",
-    "value": 18
+    "name": "xX_Reiina_Xx",
+    "value": 19
    },
    {
-    "name": "xX_Reiina_Xx",
-    "value": 15
+    "name": "Niinii_",
+    "value": 18
    },
    {
     "name": "L-Hood",
     "value": 14
    },
    {
-    "name": "Lovepanda",
-    "value": 5
+    "name": ".Dylan.",
+    "value": 6
    },
    {
-    "name": ".Dylan.",
-    "value": 2
+    "name": "Lovepanda",
+    "value": 5
    }
   ]
  }
