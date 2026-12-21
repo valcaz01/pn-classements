@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T12:43:51+00:00",
+ "updated": "2026-12-21T12:48:47+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -279,7 +279,7 @@
    },
    {
     "name": "dadou07",
-    "value": 4484
+    "value": 4489
    },
    {
     "name": "BiBiCHarBo",
@@ -287,7 +287,7 @@
    },
    {
     "name": "Juni_",
-    "value": 3626
+    "value": 3631
    },
    {
     "name": "apo4020",
@@ -464,12 +464,12 @@
   ],
   "week": [
    {
-    "name": "ptdrasmou",
-    "value": 301
+    "name": "dadou07",
+    "value": 304
    },
    {
-    "name": "dadou07",
-    "value": 299
+    "name": "ptdrasmou",
+    "value": 301
    },
    {
     "name": "andrew16a",
@@ -481,7 +481,7 @@
    },
    {
     "name": "Juni_",
-    "value": 109
+    "value": 114
    },
    {
     "name": "-:AQUA:-",
@@ -500,16 +500,16 @@
     "value": 41
    },
    {
+    "name": "CroquantMathis",
+    "value": 39
+   },
+   {
     "name": "ydob",
     "value": 38
    },
    {
     "name": "apo4020",
     "value": 35
-   },
-   {
-    "name": "CroquantMathis",
-    "value": 34
    },
    {
     "name": "Mathematiquemnt",
