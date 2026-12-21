@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T17:18:20+00:00",
+ "updated": "2026-12-21T17:23:20+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -20,12 +20,12 @@
     "value": 210
    },
    {
-    "name": "Pantheon_",
+    "name": "dadou07",
     "value": 193
    },
    {
-    "name": "dadou07",
-    "value": 192
+    "name": "Pantheon_",
+    "value": 193
    },
    {
     "name": "charlie-XCX123",
@@ -128,12 +128,12 @@
     "value": 62
    },
    {
-    "name": "VA2S",
+    "name": ".:Maye05:.",
     "value": 56
    },
    {
-    "name": ".:Maye05:.",
-    "value": 55
+    "name": "VA2S",
+    "value": 56
    },
    {
     "name": "fym",
@@ -207,7 +207,7 @@
   "week": [
    {
     "name": "dadou07",
-    "value": 14
+    "value": 15
    },
    {
     "name": "andrew16a",
@@ -290,6 +290,10 @@
     "value": 2
    },
    {
+    "name": ".:Maye05:.",
+    "value": 1
+   },
+   {
     "name": ".Dylan.",
     "value": 1
    },
@@ -319,7 +323,7 @@
    },
    {
     "name": "dadou07",
-    "value": 4673
+    "value": 4676
    },
    {
     "name": "Pantheon_",
@@ -331,7 +335,7 @@
    },
    {
     "name": "Juni_",
-    "value": 3877
+    "value": 3882
    },
    {
     "name": "apo4020",
@@ -411,7 +415,7 @@
    },
    {
     "name": "Kouukii",
-    "value": 1470
+    "value": 1475
    },
    {
     "name": "fym",
@@ -435,7 +439,7 @@
    },
    {
     "name": "xX_Reiina_Xx",
-    "value": 1151
+    "value": 1156
    },
    {
     "name": "juju141nam",
@@ -459,7 +463,7 @@
    },
    {
     "name": "ptdrasmou",
-    "value": 828
+    "value": 833
    },
    {
     "name": "elena6868",
@@ -509,15 +513,15 @@
   "week": [
    {
     "name": "dadou07",
-    "value": 488
+    "value": 491
    },
    {
     "name": "Juni_",
-    "value": 360
+    "value": 365
    },
    {
     "name": "ptdrasmou",
-    "value": 328
+    "value": 333
    },
    {
     "name": "andrew16a",
@@ -560,15 +564,15 @@
     "value": 47
    },
    {
+    "name": "xX_Reiina_Xx",
+    "value": 45
+   },
+   {
     "name": "Dissolution",
     "value": 42
    },
    {
     "name": "CroquantMathis",
-    "value": 40
-   },
-   {
-    "name": "xX_Reiina_Xx",
     "value": 40
    },
    {
@@ -581,7 +585,7 @@
    },
    {
     "name": "Kouukii",
-    "value": 30
+    "value": 35
    },
    {
     "name": "Mathematiquemnt",
