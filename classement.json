@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T14:08:21+00:00",
+ "updated": "2026-12-21T14:13:17+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -258,15 +258,15 @@
     "value": 2
    },
    {
-    "name": "gotica",
-    "value": 1
-   },
-   {
     "name": "kouage32",
-    "value": 1
+    "value": 2
    },
    {
     "name": "Lunick",
+    "value": 2
+   },
+   {
+    "name": "gotica",
     "value": 1
    }
   ]
@@ -291,7 +291,7 @@
    },
    {
     "name": "dadou07",
-    "value": 4551
+    "value": 4555
    },
    {
     "name": "BiBiCHarBo",
@@ -299,11 +299,11 @@
    },
    {
     "name": "Juni_",
-    "value": 3709
+    "value": 3713
    },
    {
     "name": "apo4020",
-    "value": 3499
+    "value": 3504
    },
    {
     "name": "Richesse",
@@ -419,7 +419,7 @@
    },
    {
     "name": "kouage32",
-    "value": 914
+    "value": 918
    },
    {
     "name": "Astreu",
@@ -477,7 +477,7 @@
   "week": [
    {
     "name": "dadou07",
-    "value": 366
+    "value": 370
    },
    {
     "name": "ptdrasmou",
@@ -485,7 +485,7 @@
    },
    {
     "name": "Juni_",
-    "value": 192
+    "value": 196
    },
    {
     "name": "andrew16a",
@@ -501,7 +501,11 @@
    },
    {
     "name": "apo4020",
-    "value": 74
+    "value": 79
+   },
+   {
+    "name": "kouage32",
+    "value": 52
    },
    {
     "name": "elena6868",
@@ -510,10 +514,6 @@
    {
     "name": "BiBiCHarBo",
     "value": 50
-   },
-   {
-    "name": "kouage32",
-    "value": 48
    },
    {
     "name": "Dissolution",
