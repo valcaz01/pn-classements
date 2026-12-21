@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T03:37:49+00:00",
+ "updated": "2026-12-21T03:42:45+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -144,11 +144,11 @@
     "value": 53
    },
    {
-    "name": "fixy94",
-    "value": 50
+    "name": "gotica",
+    "value": 51
    },
    {
-    "name": "gotica",
+    "name": "fixy94",
     "value": 50
    },
    {
@@ -216,6 +216,10 @@
    {
     "name": "tiff34",
     "value": 2
+   },
+   {
+    "name": "gotica",
+    "value": 1
    },
    {
     "name": "Richesse",
