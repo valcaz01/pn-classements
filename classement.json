@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-21T21:52:18+00:00",
+ "updated": "2026-12-21T21:57:48+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
    {
     "name": "tiff34",
-    "value": 246
+    "value": 247
    },
    {
     "name": "BiBiCHarBo",
@@ -121,7 +121,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 64
+    "value": 66
    },
    {
     "name": "girly12",
@@ -149,7 +149,7 @@
    },
    {
     "name": "fixy94",
-    "value": 50
+    "value": 51
    },
    {
     "name": "MagicalArt",
@@ -211,7 +211,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 9
+    "value": 11
    },
    {
     "name": "Richesse",
@@ -230,6 +230,10 @@
     "value": 6
    },
    {
+    "name": "tiff34",
+    "value": 6
+   },
+   {
     "name": "VA2S",
     "value": 6
    },
@@ -239,10 +243,6 @@
    },
    {
     "name": "Pantheon_",
-    "value": 5
-   },
-   {
-    "name": "tiff34",
     "value": 5
    },
    {
@@ -330,6 +330,10 @@
     "value": 1
    },
    {
+    "name": "fixy94",
+    "value": 1
+   },
+   {
     "name": "guest77145",
     "value": 1
    },
@@ -375,7 +379,7 @@
    },
    {
     "name": "Juni_",
-    "value": 3988
+    "value": 3992
    },
    {
     "name": "apo4020",
@@ -423,7 +427,7 @@
    },
    {
     "name": "Shizuku",
-    "value": 1682
+    "value": 1684
    },
    {
     "name": "thomas09249",
@@ -557,7 +561,7 @@
    },
    {
     "name": "Juni_",
-    "value": 471
+    "value": 475
    },
    {
     "name": "ptdrasmou",
@@ -565,7 +569,7 @@
    },
    {
     "name": "Heezia",
-    "value": 235
+    "value": 240
    },
    {
     "name": ".:Maye05:.",
@@ -652,15 +656,15 @@
     "value": 20
    },
    {
+    "name": "Shizuku",
+    "value": 20
+   },
+   {
     "name": "mickey012803",
     "value": 18
    },
    {
     "name": "Niinii_",
-    "value": 18
-   },
-   {
-    "name": "Shizuku",
     "value": 18
    },
    {
