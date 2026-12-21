@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T17:08:18+00:00",
+ "updated": "2026-12-21T17:13:16+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -201,7 +201,7 @@
    },
    {
     "name": ".Dylan.",
-    "value": 27
+    "value": 28
    }
   ],
   "week": [
@@ -290,6 +290,10 @@
     "value": 2
    },
    {
+    "name": ".Dylan.",
+    "value": 1
+   },
+   {
     "name": "Astreu",
     "value": 1
    },
@@ -315,7 +319,7 @@
    },
    {
     "name": "dadou07",
-    "value": 4665
+    "value": 4668
    },
    {
     "name": "Pantheon_",
@@ -327,7 +331,7 @@
    },
    {
     "name": "Juni_",
-    "value": 3871
+    "value": 3872
    },
    {
     "name": "apo4020",
@@ -407,7 +411,7 @@
    },
    {
     "name": "Kouukii",
-    "value": 1461
+    "value": 1465
    },
    {
     "name": "fym",
@@ -431,7 +435,7 @@
    },
    {
     "name": "xX_Reiina_Xx",
-    "value": 1141
+    "value": 1146
    },
    {
     "name": "juju141nam",
@@ -455,7 +459,7 @@
    },
    {
     "name": "ptdrasmou",
-    "value": 819
+    "value": 824
    },
    {
     "name": "elena6868",
@@ -505,15 +509,15 @@
   "week": [
    {
     "name": "dadou07",
-    "value": 480
+    "value": 483
    },
    {
     "name": "Juni_",
-    "value": 354
+    "value": 355
    },
    {
     "name": "ptdrasmou",
-    "value": 319
+    "value": 324
    },
    {
     "name": "andrew16a",
@@ -573,7 +577,7 @@
    },
    {
     "name": "xX_Reiina_Xx",
-    "value": 30
+    "value": 35
    },
    {
     "name": "Mathematiquemnt",
@@ -589,7 +593,7 @@
    },
    {
     "name": "Kouukii",
-    "value": 21
+    "value": 25
    },
    {
     "name": "Hectorr",
