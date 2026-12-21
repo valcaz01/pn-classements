@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T05:18:19+00:00",
+ "updated": "2026-12-21T05:23:47+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -383,7 +383,7 @@
    },
    {
     "name": "Astreu",
-    "value": 868
+    "value": 872
    },
    {
     "name": "MagicalArt",
@@ -472,12 +472,12 @@
     "value": 27
    },
    {
-    "name": "Niinii_",
-    "value": 18
+    "name": "Astreu",
+    "value": 21
    },
    {
-    "name": "Astreu",
-    "value": 17
+    "name": "Niinii_",
+    "value": 18
    },
    {
     "name": "CroquantMathis",
