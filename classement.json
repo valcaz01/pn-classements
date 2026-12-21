@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T17:28:49+00:00",
+ "updated": "2026-12-21T17:33:47+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -327,7 +327,7 @@
    },
    {
     "name": "dadou07",
-    "value": 4681
+    "value": 4686
    },
    {
     "name": "Pantheon_",
@@ -339,7 +339,7 @@
    },
    {
     "name": "Juni_",
-    "value": 3886
+    "value": 3891
    },
    {
     "name": "apo4020",
@@ -363,7 +363,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 2412
+    "value": 2416
    },
    {
     "name": "Proxymore",
@@ -419,7 +419,7 @@
    },
    {
     "name": "Kouukii",
-    "value": 1480
+    "value": 1485
    },
    {
     "name": "fym",
@@ -467,7 +467,7 @@
    },
    {
     "name": "ptdrasmou",
-    "value": 838
+    "value": 842
    },
    {
     "name": "elena6868",
@@ -517,27 +517,27 @@
   "week": [
    {
     "name": "dadou07",
-    "value": 496
+    "value": 501
    },
    {
     "name": "Juni_",
-    "value": 369
+    "value": 374
    },
    {
     "name": "ptdrasmou",
-    "value": 338
+    "value": 342
    },
    {
     "name": "andrew16a",
     "value": 176
    },
    {
-    "name": "apo4020",
-    "value": 119
+    "name": ".:Maye05:.",
+    "value": 121
    },
    {
-    "name": ".:Maye05:.",
-    "value": 117
+    "name": "apo4020",
+    "value": 119
    },
    {
     "name": "thomas09249",
@@ -572,15 +572,15 @@
     "value": 47
    },
    {
+    "name": "Kouukii",
+    "value": 45
+   },
+   {
     "name": "Dissolution",
     "value": 42
    },
    {
     "name": "CroquantMathis",
-    "value": 40
-   },
-   {
-    "name": "Kouukii",
     "value": 40
    },
    {
