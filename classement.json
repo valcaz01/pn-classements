@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T12:23:48+00:00",
+ "updated": "2026-12-21T12:28:47+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -81,7 +81,7 @@
    },
    {
     "name": "Zebigboss13140",
-    "value": 96
+    "value": 97
    },
    {
     "name": "halos34",
@@ -100,12 +100,12 @@
     "value": 79
    },
    {
-    "name": "Mr.Dino",
+    "name": "Juni_",
     "value": 76
    },
    {
-    "name": "Juni_",
-    "value": 75
+    "name": "Mr.Dino",
+    "value": 76
    },
    {
     "name": "Mi,hermano",
@@ -214,6 +214,10 @@
     "value": 6
    },
    {
+    "name": "Juni_",
+    "value": 4
+   },
+   {
     "name": "tiff34",
     "value": 4
    },
@@ -230,10 +234,6 @@
     "value": 3
    },
    {
-    "name": "Juni_",
-    "value": 3
-   },
-   {
     "name": "Richesse",
     "value": 3
    },
@@ -247,6 +247,10 @@
    },
    {
     "name": "VA2S",
+    "value": 1
+   },
+   {
+    "name": "Zebigboss13140",
     "value": 1
    }
   ]
@@ -271,7 +275,7 @@
    },
    {
     "name": "dadou07",
-    "value": 4465
+    "value": 4470
    },
    {
     "name": "BiBiCHarBo",
@@ -279,7 +283,7 @@
    },
    {
     "name": "Juni_",
-    "value": 3610
+    "value": 3613
    },
    {
     "name": "apo4020",
@@ -383,7 +387,7 @@
    },
    {
     "name": "xX_Reiina_Xx",
-    "value": 1111
+    "value": 1113
    },
    {
     "name": "juju141nam",
@@ -419,7 +423,7 @@
    },
    {
     "name": "elena6868",
-    "value": 757
+    "value": 760
    },
    {
     "name": "flo578",
@@ -461,7 +465,7 @@
    },
    {
     "name": "dadou07",
-    "value": 280
+    "value": 285
    },
    {
     "name": "andrew16a",
@@ -477,7 +481,7 @@
    },
    {
     "name": "Juni_",
-    "value": 93
+    "value": 96
    },
    {
     "name": "BiBiCHarBo",
@@ -509,7 +513,7 @@
    },
    {
     "name": "CroquantMathis",
-    "value": 18
+    "value": 23
    },
    {
     "name": "Niinii_",
@@ -520,6 +524,10 @@
     "value": 14
    },
    {
+    "name": "elena6868",
+    "value": 7
+   },
+   {
     "name": "kouage32",
     "value": 7
    },
@@ -528,12 +536,12 @@
     "value": 6
    },
    {
-    "name": "elena6868",
+    "name": "Pantheon_",
     "value": 4
    },
    {
-    "name": "Pantheon_",
-    "value": 4
+    "name": "xX_Reiina_Xx",
+    "value": 2
    }
   ]
  }
