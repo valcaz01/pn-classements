@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T16:36:17+00:00",
+ "updated": "2026-12-21T16:41:50+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -73,15 +73,15 @@
    },
    {
     "name": "Astreu",
-    "value": 113
+    "value": 114
+   },
+   {
+    "name": "Lovepanda",
+    "value": 100
    },
    {
     "name": "Zebigboss13140",
     "value": 100
-   },
-   {
-    "name": "Lovepanda",
-    "value": 98
    },
    {
     "name": "halos34",
@@ -197,7 +197,7 @@
    },
    {
     "name": "xX_Reiina_Xx",
-    "value": 29
+    "value": 30
    },
    {
     "name": ".Dylan.",
@@ -274,6 +274,10 @@
     "value": 2
    },
    {
+    "name": "Lovepanda",
+    "value": 2
+   },
+   {
     "name": "Lunick",
     "value": 2
    },
@@ -282,7 +286,15 @@
     "value": 2
    },
    {
+    "name": "Astreu",
+    "value": 1
+   },
+   {
     "name": "gotica",
+    "value": 1
+   },
+   {
+    "name": "xX_Reiina_Xx",
     "value": 1
    }
   ]
@@ -307,7 +319,7 @@
    },
    {
     "name": "dadou07",
-    "value": 4639
+    "value": 4643
    },
    {
     "name": "BiBiCHarBo",
@@ -315,7 +327,7 @@
    },
    {
     "name": "Juni_",
-    "value": 3850
+    "value": 3855
    },
    {
     "name": "apo4020",
@@ -431,7 +443,7 @@
    },
    {
     "name": "Lovepanda",
-    "value": 998
+    "value": 999
    },
    {
     "name": "kouage32",
@@ -439,7 +451,7 @@
    },
    {
     "name": "Astreu",
-    "value": 897
+    "value": 898
    },
    {
     "name": "elena6868",
@@ -493,11 +505,11 @@
   "week": [
    {
     "name": "dadou07",
-    "value": 454
+    "value": 458
    },
    {
     "name": "Juni_",
-    "value": 333
+    "value": 338
    },
    {
     "name": "ptdrasmou",
@@ -532,16 +544,16 @@
     "value": 56
    },
    {
+    "name": "Heezia",
+    "value": 51
+   },
+   {
     "name": "BiBiCHarBo",
     "value": 50
    },
    {
     "name": "Astreu",
-    "value": 46
-   },
-   {
-    "name": "Heezia",
-    "value": 46
+    "value": 47
    },
    {
     "name": "Dissolution",
@@ -568,6 +580,10 @@
     "value": 28
    },
    {
+    "name": "CoreyTaylor",
+    "value": 24
+   },
+   {
     "name": "Kouukii",
     "value": 21
    },
@@ -578,10 +594,6 @@
    {
     "name": "Pantheon_",
     "value": 20
-   },
-   {
-    "name": "CoreyTaylor",
-    "value": 19
    },
    {
     "name": "Niinii_",
@@ -597,7 +609,7 @@
    },
    {
     "name": "Lovepanda",
-    "value": 4
+    "value": 5
    }
   ]
  }
