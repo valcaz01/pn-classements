@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T09:05:47+00:00",
+ "updated": "2026-12-21T09:10:51+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -45,7 +45,7 @@
    },
    {
     "name": "Richesse",
-    "value": 138
+    "value": 140
    },
    {
     "name": "Shizuku",
@@ -218,15 +218,15 @@
     "value": 3
    },
    {
+    "name": "Richesse",
+    "value": 3
+   },
+   {
     "name": "tiff34",
     "value": 2
    },
    {
     "name": "gotica",
-    "value": 1
-   },
-   {
-    "name": "Richesse",
     "value": 1
    },
    {
@@ -259,7 +259,7 @@
    },
    {
     "name": "dadou07",
-    "value": 4280
+    "value": 4284
    },
    {
     "name": "Juni_",
@@ -415,7 +415,7 @@
    },
    {
     "name": "ptdrasmou",
-    "value": 675
+    "value": 680
    },
    {
     "name": "Gogoettiti",
@@ -441,7 +441,7 @@
   "week": [
    {
     "name": "ptdrasmou",
-    "value": 175
+    "value": 180
    },
    {
     "name": "andrew16a",
@@ -457,7 +457,7 @@
    },
    {
     "name": "dadou07",
-    "value": 95
+    "value": 99
    },
    {
     "name": "Juni_",
