@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T18:25:16+00:00",
+ "updated": "2026-12-21T18:30:19+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -120,16 +120,16 @@
     "value": 70
    },
    {
+    "name": ".:Maye05:.",
+    "value": 62
+   },
+   {
     "name": "girly12",
     "value": 62
    },
    {
     "name": "habbo22t",
     "value": 62
-   },
-   {
-    "name": ".:Maye05:.",
-    "value": 60
    },
    {
     "name": "Piingouin.",
@@ -210,16 +210,16 @@
     "value": 15
    },
    {
+    "name": ".:Maye05:.",
+    "value": 7
+   },
+   {
     "name": "andrew16a",
     "value": 6
    },
    {
     "name": "Juni_",
     "value": 6
-   },
-   {
-    "name": ".:Maye05:.",
-    "value": 5
    },
    {
     "name": "apo4020",
@@ -282,6 +282,10 @@
     "value": 2
    },
    {
+    "name": "Heezia",
+    "value": 2
+   },
+   {
     "name": "kouage32",
     "value": 2
    },
@@ -327,11 +331,11 @@
    },
    {
     "name": "dadou07",
-    "value": 4719
+    "value": 4724
    },
    {
     "name": "Pantheon_",
-    "value": 4686
+    "value": 4691
    },
    {
     "name": "BiBiCHarBo",
@@ -339,7 +343,7 @@
    },
    {
     "name": "Juni_",
-    "value": 3932
+    "value": 3936
    },
    {
     "name": "apo4020",
@@ -467,7 +471,7 @@
    },
    {
     "name": "ptdrasmou",
-    "value": 853
+    "value": 856
    },
    {
     "name": "elena6868",
@@ -517,15 +521,15 @@
   "week": [
    {
     "name": "dadou07",
-    "value": 534
+    "value": 539
    },
    {
     "name": "Juni_",
-    "value": 415
+    "value": 419
    },
    {
     "name": "ptdrasmou",
-    "value": 353
+    "value": 356
    },
    {
     "name": "andrew16a",
@@ -576,12 +580,12 @@
     "value": 47
    },
    {
-    "name": "Dissolution",
-    "value": 42
+    "name": "Pantheon_",
+    "value": 46
    },
    {
-    "name": "Pantheon_",
-    "value": 41
+    "name": "Dissolution",
+    "value": 42
    },
    {
     "name": "CroquantMathis",
@@ -597,7 +601,7 @@
    },
    {
     "name": "j0hnnyzi",
-    "value": 36
+    "value": 37
    },
    {
     "name": "Mathematiquemnt",
@@ -625,7 +629,7 @@
    },
    {
     "name": "Edri",
-    "value": 5
+    "value": 6
    },
    {
     "name": "Lovepanda",
