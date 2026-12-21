@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T14:13:17+00:00",
+ "updated": "2026-12-21T14:18:18+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -93,7 +93,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 86
+    "value": 88
    },
    {
     "name": "Systex",
@@ -266,6 +266,10 @@
     "value": 2
    },
    {
+    "name": "thomas09249",
+    "value": 2
+   },
+   {
     "name": "gotica",
     "value": 1
    }
@@ -291,7 +295,7 @@
    },
    {
     "name": "dadou07",
-    "value": 4555
+    "value": 4560
    },
    {
     "name": "BiBiCHarBo",
@@ -299,11 +303,11 @@
    },
    {
     "name": "Juni_",
-    "value": 3713
+    "value": 3718
    },
    {
     "name": "apo4020",
-    "value": 3504
+    "value": 3509
    },
    {
     "name": "Richesse",
@@ -319,7 +323,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 2427
+    "value": 2432
    },
    {
     "name": ".:Maye05:.",
@@ -367,7 +371,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 1558
+    "value": 1560
    },
    {
     "name": "halos34",
@@ -419,7 +423,7 @@
    },
    {
     "name": "kouage32",
-    "value": 918
+    "value": 923
    },
    {
     "name": "Astreu",
@@ -427,7 +431,7 @@
    },
    {
     "name": "elena6868",
-    "value": 804
+    "value": 809
    },
    {
     "name": "MagicalArt",
@@ -477,7 +481,7 @@
   "week": [
    {
     "name": "dadou07",
-    "value": 370
+    "value": 375
    },
    {
     "name": "ptdrasmou",
@@ -485,7 +489,7 @@
    },
    {
     "name": "Juni_",
-    "value": 196
+    "value": 201
    },
    {
     "name": "andrew16a",
@@ -501,15 +505,15 @@
    },
    {
     "name": "apo4020",
-    "value": 79
+    "value": 84
    },
    {
     "name": "kouage32",
-    "value": 52
+    "value": 57
    },
    {
     "name": "elena6868",
-    "value": 51
+    "value": 56
    },
    {
     "name": "BiBiCHarBo",
@@ -548,6 +552,10 @@
     "value": 14
    },
    {
+    "name": "Hectorr",
+    "value": 6
+   },
+   {
     "name": "Heezia",
     "value": 6
    },
@@ -560,8 +568,8 @@
     "value": 4
    },
    {
-    "name": "Hectorr",
-    "value": 1
+    "name": "thomas09249",
+    "value": 2
    }
   ]
  }
