@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T22:34:50+00:00",
+ "updated": "2026-12-21T22:40:16+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -379,7 +379,7 @@
    },
    {
     "name": "Juni_",
-    "value": 4023
+    "value": 4029
    },
    {
     "name": "apo4020",
@@ -451,7 +451,7 @@
    },
    {
     "name": "VA2S",
-    "value": 1558
+    "value": 1562
    },
    {
     "name": "halos34",
@@ -471,7 +471,7 @@
    },
    {
     "name": "p@chk@",
-    "value": 1271
+    "value": 1274
    },
    {
     "name": "xX_Reiina_Xx",
@@ -507,7 +507,7 @@
    },
    {
     "name": "ptdrasmou",
-    "value": 870
+    "value": 875
    },
    {
     "name": "elena6868",
@@ -561,15 +561,15 @@
    },
    {
     "name": "Juni_",
-    "value": 506
+    "value": 512
    },
    {
     "name": "ptdrasmou",
-    "value": 370
+    "value": 375
    },
    {
     "name": "Heezia",
-    "value": 271
+    "value": 276
    },
    {
     "name": ".:Maye05:.",
@@ -588,12 +588,12 @@
     "value": 115
    },
    {
-    "name": "-:AQUA:-",
-    "value": 100
+    "name": "VA2S",
+    "value": 101
    },
    {
-    "name": "VA2S",
-    "value": 97
+    "name": "-:AQUA:-",
+    "value": 100
    },
    {
     "name": "j0hnnyzi",
@@ -656,6 +656,10 @@
     "value": 20
    },
    {
+    "name": "p@chk@",
+    "value": 20
+   },
+   {
     "name": "Shizuku",
     "value": 20
    },
@@ -666,10 +670,6 @@
    {
     "name": "Niinii_",
     "value": 18
-   },
-   {
-    "name": "p@chk@",
-    "value": 17
    },
    {
     "name": "Richesse",
