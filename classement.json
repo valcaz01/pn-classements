@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T05:28:48+00:00",
+ "updated": "2026-12-21T05:33:48+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -379,7 +379,7 @@
    },
    {
     "name": "Astreu",
-    "value": 875
+    "value": 880
    },
    {
     "name": "kouage32",
@@ -464,16 +464,16 @@
     "value": 38
    },
    {
+    "name": "Astreu",
+    "value": 29
+   },
+   {
     "name": "VA2S",
     "value": 29
    },
    {
     "name": "dadou07",
     "value": 27
-   },
-   {
-    "name": "Astreu",
-    "value": 24
    },
    {
     "name": "Niinii_",
