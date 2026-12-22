@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T10:44:18+00:00",
+ "updated": "2026-12-22T10:49:50+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -387,7 +387,7 @@
    },
    {
     "name": "dadou07",
-    "value": 5110
+    "value": 5115
    },
    {
     "name": "habbo-160-3",
@@ -395,7 +395,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 4735
+    "value": 4740
    },
    {
     "name": "BiBiCHarBo",
@@ -403,11 +403,11 @@
    },
    {
     "name": "Juni_",
-    "value": 4148
+    "value": 4151
    },
    {
     "name": "apo4020",
-    "value": 3609
+    "value": 3612
    },
    {
     "name": "Richesse",
@@ -581,7 +581,7 @@
   "week": [
    {
     "name": "dadou07",
-    "value": 925
+    "value": 930
    },
    {
     "name": "Heezia",
@@ -593,7 +593,7 @@
    },
    {
     "name": "Juni_",
-    "value": 631
+    "value": 634
    },
    {
     "name": ".:Maye05:.",
@@ -605,7 +605,7 @@
    },
    {
     "name": "apo4020",
-    "value": 184
+    "value": 187
    },
    {
     "name": "andrew16a",
@@ -624,12 +624,12 @@
     "value": 100
    },
    {
-    "name": "j0hnnyzi",
-    "value": 93
+    "name": "Pantheon_",
+    "value": 95
    },
    {
-    "name": "Pantheon_",
-    "value": 90
+    "name": "j0hnnyzi",
+    "value": 93
    },
    {
     "name": "xX_Reiina_Xx",
@@ -732,6 +732,10 @@
     "value": 9
    },
    {
+    "name": ":::A:::UNICORN",
+    "value": 8
+   },
+   {
     "name": "Edri",
     "value": 6
    },
@@ -742,10 +746,6 @@
    {
     "name": "Lovepanda",
     "value": 5
-   },
-   {
-    "name": ":::A:::UNICORN",
-    "value": 3
    },
    {
     "name": "gotica",
