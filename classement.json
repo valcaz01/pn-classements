@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T19:39:20+00:00",
+ "updated": "2026-12-22T19:44:51+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -36,12 +36,12 @@
     "value": 157
    },
    {
-    "name": "pevanq640",
-    "value": 153
+    "name": "Richesse",
+    "value": 154
    },
    {
-    "name": "Richesse",
-    "value": 152
+    "name": "pevanq640",
+    "value": 153
    },
    {
     "name": ".Libellule",
@@ -124,16 +124,16 @@
     "value": 70
    },
    {
+    "name": "VA2S",
+    "value": 63
+   },
+   {
     "name": "girly12",
     "value": 62
    },
    {
     "name": "habbo22t",
     "value": 62
-   },
-   {
-    "name": "VA2S",
-    "value": 61
    },
    {
     "name": "Piingouin.",
@@ -218,12 +218,16 @@
     "value": 17
    },
    {
+    "name": "Richesse",
+    "value": 17
+   },
+   {
     "name": "BiBiCHarBo",
     "value": 16
    },
    {
-    "name": "Richesse",
-    "value": 15
+    "name": "VA2S",
+    "value": 10
    },
    {
     "name": "apo4020",
@@ -255,10 +259,6 @@
    },
    {
     "name": "Pantheon_",
-    "value": 8
-   },
-   {
-    "name": "VA2S",
     "value": 8
    },
    {
@@ -403,7 +403,7 @@
    },
    {
     "name": "dadou07",
-    "value": 5415
+    "value": 5416
    },
    {
     "name": "habbo-160-3",
@@ -419,7 +419,7 @@
    },
    {
     "name": "Juni_",
-    "value": 4476
+    "value": 4482
    },
    {
     "name": "apo4020",
@@ -491,7 +491,7 @@
    },
    {
     "name": "VA2S",
-    "value": 1596
+    "value": 1597
    },
    {
     "name": "halos34",
@@ -535,7 +535,7 @@
    },
    {
     "name": "Heezia",
-    "value": 1166
+    "value": 1170
    },
    {
     "name": "juju141nam",
@@ -597,15 +597,15 @@
   "week": [
    {
     "name": "dadou07",
-    "value": 1230
+    "value": 1231
    },
    {
     "name": "Heezia",
-    "value": 1144
+    "value": 1148
    },
    {
     "name": "Juni_",
-    "value": 959
+    "value": 965
    },
    {
     "name": "ptdrasmou",
@@ -645,15 +645,15 @@
    },
    {
     "name": "VA2S",
-    "value": 135
+    "value": 136
+   },
+   {
+    "name": "-Kaweed",
+    "value": 127
    },
    {
     "name": "Mathematiquemnt",
     "value": 123
-   },
-   {
-    "name": "-Kaweed",
-    "value": 122
    },
    {
     "name": "j0hnnyzi",
@@ -740,12 +740,12 @@
     "value": 25
    },
    {
-    "name": "bhabbod8-4-5-5",
-    "value": 20
+    "name": "habbo7645",
+    "value": 23
    },
    {
-    "name": "habbo7645",
-    "value": 18
+    "name": "bhabbod8-4-5-5",
+    "value": 20
    },
    {
     "name": "mickey012803",
