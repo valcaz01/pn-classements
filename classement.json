@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T12:24:48+00:00",
+ "updated": "2026-12-22T12:29:52+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -407,7 +407,7 @@
    },
    {
     "name": "Juni_",
-    "value": 4233
+    "value": 4238
    },
    {
     "name": "apo4020",
@@ -439,7 +439,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 2277
+    "value": 2279
    },
    {
     "name": "Zebigboss13140",
@@ -471,7 +471,7 @@
    },
    {
     "name": "Icarem",
-    "value": 1620
+    "value": 1623
    },
    {
     "name": "girly12",
@@ -495,7 +495,7 @@
    },
    {
     "name": "kouage32",
-    "value": 1300
+    "value": 1305
    },
    {
     "name": "p@chk@",
@@ -597,7 +597,7 @@
    },
    {
     "name": "Juni_",
-    "value": 716
+    "value": 721
    },
    {
     "name": ".:Maye05:.",
@@ -605,7 +605,7 @@
    },
    {
     "name": "kouage32",
-    "value": 434
+    "value": 439
    },
    {
     "name": "apo4020",
@@ -648,12 +648,12 @@
     "value": 62
    },
    {
-    "name": "elena6868",
-    "value": 56
+    "name": "L.Chevalier30",
+    "value": 57
    },
    {
-    "name": "L.Chevalier30",
-    "value": 55
+    "name": "elena6868",
+    "value": 56
    },
    {
     "name": "zepek93140",
@@ -752,6 +752,10 @@
     "value": 5
    },
    {
+    "name": "Icarem",
+    "value": 5
+   },
+   {
     "name": "Lovepanda",
     "value": 5
    },
@@ -773,10 +777,6 @@
    },
    {
     "name": "chefpierrodu",
-    "value": 2
-   },
-   {
-    "name": "Icarem",
     "value": 2
    }
   ]
