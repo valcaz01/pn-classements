@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-22T20:22:51+00:00",
+ "updated": "2026-12-22T20:28:20+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
    {
     "name": "tiff34",
-    "value": 251
+    "value": 253
    },
    {
     "name": "BiBiCHarBo",
@@ -227,7 +227,7 @@
    },
    {
     "name": "tiff34",
-    "value": 10
+    "value": 12
    },
    {
     "name": "VA2S",
@@ -395,7 +395,7 @@
   "total": [
    {
     "name": "Padre",
-    "value": 6100
+    "value": 6104
    },
    {
     "name": "andrew16a",
@@ -419,19 +419,19 @@
    },
    {
     "name": "Juni_",
-    "value": 4517
+    "value": 4523
    },
    {
     "name": "apo4020",
     "value": 3757
    },
    {
-    "name": "-Massimo-",
-    "value": 2833
+    "name": "Richesse",
+    "value": 2836
    },
    {
-    "name": "Richesse",
-    "value": 2830
+    "name": "-Massimo-",
+    "value": 2833
    },
    {
     "name": ".:Maye05:.",
@@ -511,7 +511,7 @@
    },
    {
     "name": "p@chk@",
-    "value": 1299
+    "value": 1303
    },
    {
     "name": "ptdrasmou",
@@ -527,7 +527,7 @@
    },
    {
     "name": "Heezia",
-    "value": 1202
+    "value": 1207
    },
    {
     "name": "habbo22t",
@@ -601,11 +601,11 @@
    },
    {
     "name": "Heezia",
-    "value": 1180
+    "value": 1185
    },
    {
     "name": "Juni_",
-    "value": 1000
+    "value": 1006
    },
    {
     "name": "ptdrasmou",
@@ -641,7 +641,7 @@
    },
    {
     "name": "-Kaweed",
-    "value": 163
+    "value": 168
    },
    {
     "name": "VA2S",
@@ -673,7 +673,7 @@
    },
    {
     "name": "Loopita",
-    "value": 79
+    "value": 82
    },
    {
     "name": "elena6868",
@@ -688,16 +688,16 @@
     "value": 52
    },
    {
+    "name": "p@chk@",
+    "value": 49
+   },
+   {
     "name": "Kouukii",
     "value": 48
    },
    {
     "name": "Astreu",
     "value": 47
-   },
-   {
-    "name": "p@chk@",
-    "value": 45
    },
    {
     "name": "Dissolution",
@@ -716,6 +716,10 @@
     "value": 40
    },
    {
+    "name": "Padre",
+    "value": 40
+   },
+   {
     "name": "habbo7645",
     "value": 39
    },
@@ -724,20 +728,16 @@
     "value": 37
    },
    {
-    "name": "Padre",
-    "value": 36
+    "name": "L-Hood",
+    "value": 35
    },
    {
-    "name": "L-Hood",
+    "name": "Richesse",
     "value": 35
    },
    {
     "name": "Hectorr",
     "value": 34
-   },
-   {
-    "name": "Richesse",
-    "value": 29
    },
    {
     "name": ".Libellule",
