@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T05:45:45+00:00",
+ "updated": "2026-12-22T05:50:49+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -358,6 +358,10 @@
     "value": 1
    },
    {
+    "name": "OthmaneDz",
+    "value": 1
+   },
+   {
     "name": "sami75.19",
     "value": 1
    }
@@ -375,7 +379,7 @@
    },
    {
     "name": "dadou07",
-    "value": 4879
+    "value": 4882
    },
    {
     "name": "habbo-160-3",
@@ -407,7 +411,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 2698
+    "value": 2703
    },
    {
     "name": "tiff34",
@@ -491,7 +495,7 @@
    },
    {
     "name": "kouage32",
-    "value": 1192
+    "value": 1197
    },
    {
     "name": "habbo22t",
@@ -503,7 +507,7 @@
    },
    {
     "name": "ptdrasmou",
-    "value": 1138
+    "value": 1143
    },
    {
     "name": "juju141nam",
@@ -547,7 +551,7 @@
    },
    {
     "name": "Heezia",
-    "value": 645
+    "value": 650
    },
    {
     "name": "Gogoettiti",
@@ -569,15 +573,15 @@
   "week": [
    {
     "name": "dadou07",
-    "value": 694
+    "value": 697
    },
    {
     "name": "ptdrasmou",
-    "value": 638
+    "value": 643
    },
    {
     "name": "Heezia",
-    "value": 623
+    "value": 628
    },
    {
     "name": "Juni_",
@@ -585,11 +589,11 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 403
+    "value": 408
    },
    {
     "name": "kouage32",
-    "value": 326
+    "value": 331
    },
    {
     "name": "andrew16a",
@@ -672,6 +676,10 @@
     "value": 20
    },
    {
+    "name": "OthmaneDz",
+    "value": 20
+   },
+   {
     "name": "Shizuku",
     "value": 20
    },
@@ -685,10 +693,6 @@
    },
    {
     "name": "Colonel_Famby",
-    "value": 16
-   },
-   {
-    "name": "OthmaneDz",
     "value": 16
    },
    {
