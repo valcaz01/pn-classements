@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T20:11:51+00:00",
+ "updated": "2026-12-22T20:17:22+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -278,6 +278,10 @@
     "value": 6
    },
    {
+    "name": "ydob",
+    "value": 5
+   },
+   {
     "name": "charlie-XCX123",
     "value": 4
    },
@@ -298,10 +302,6 @@
     "value": 4
    },
    {
-    "name": "ydob",
-    "value": 4
-   },
-   {
     "name": "Zebigboss13140",
     "value": 4
    },
@@ -316,6 +316,10 @@
    {
     "name": "Lovepanda",
     "value": 3
+   },
+   {
+    "name": ".Dylan.",
+    "value": 2
    },
    {
     "name": "gotica",
@@ -343,10 +347,6 @@
    },
    {
     "name": "-Massimo-",
-    "value": 1
-   },
-   {
-    "name": ".Dylan.",
     "value": 1
    },
    {
@@ -395,7 +395,7 @@
   "total": [
    {
     "name": "Padre",
-    "value": 6090
+    "value": 6095
    },
    {
     "name": "andrew16a",
@@ -419,7 +419,7 @@
    },
    {
     "name": "Juni_",
-    "value": 4507
+    "value": 4512
    },
    {
     "name": "apo4020",
@@ -515,7 +515,7 @@
    },
    {
     "name": "p@chk@",
-    "value": 1289
+    "value": 1293
    },
    {
     "name": "Thomaaas28",
@@ -527,7 +527,7 @@
    },
    {
     "name": "Heezia",
-    "value": 1194
+    "value": 1200
    },
    {
     "name": "habbo22t",
@@ -601,11 +601,11 @@
    },
    {
     "name": "Heezia",
-    "value": 1172
+    "value": 1178
    },
    {
     "name": "Juni_",
-    "value": 990
+    "value": 995
    },
    {
     "name": "ptdrasmou",
@@ -641,7 +641,7 @@
    },
    {
     "name": "-Kaweed",
-    "value": 153
+    "value": 158
    },
    {
     "name": "VA2S",
@@ -673,7 +673,7 @@
    },
    {
     "name": "Loopita",
-    "value": 72
+    "value": 77
    },
    {
     "name": "elena6868",
@@ -716,6 +716,10 @@
     "value": 39
    },
    {
+    "name": "p@chk@",
+    "value": 39
+   },
+   {
     "name": "CoreyTaylor",
     "value": 37
    },
@@ -724,12 +728,12 @@
     "value": 35
    },
    {
-    "name": "p@chk@",
-    "value": 35
-   },
-   {
     "name": "Hectorr",
     "value": 34
+   },
+   {
+    "name": "Padre",
+    "value": 31
    },
    {
     "name": "Richesse",
@@ -738,10 +742,6 @@
    {
     "name": ".Libellule",
     "value": 27
-   },
-   {
-    "name": "Padre",
-    "value": 26
    },
    {
     "name": "OthmaneDz",
