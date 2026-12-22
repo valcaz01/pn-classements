@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T13:54:20+00:00",
+ "updated": "2026-12-22T13:59:22+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -391,7 +391,7 @@
    },
    {
     "name": "dadou07",
-    "value": 5260
+    "value": 5265
    },
    {
     "name": "habbo-160-3",
@@ -407,11 +407,11 @@
    },
    {
     "name": "Juni_",
-    "value": 4309
+    "value": 4314
    },
    {
     "name": "apo4020",
-    "value": 3696
+    "value": 3701
    },
    {
     "name": "Richesse",
@@ -419,7 +419,7 @@
    },
    {
     "name": "-Massimo-",
-    "value": 2763
+    "value": 2768
    },
    {
     "name": ".:Maye05:.",
@@ -491,7 +491,7 @@
    },
    {
     "name": "kouage32",
-    "value": 1384
+    "value": 1389
    },
    {
     "name": "fym",
@@ -507,7 +507,7 @@
    },
    {
     "name": "ptdrasmou",
-    "value": 1257
+    "value": 1262
    },
    {
     "name": "xX_Reiina_Xx",
@@ -539,7 +539,7 @@
    },
    {
     "name": "Heezia",
-    "value": 853
+    "value": 858
    },
    {
     "name": "elena6868",
@@ -585,23 +585,23 @@
   "week": [
    {
     "name": "dadou07",
-    "value": 1075
+    "value": 1080
    },
    {
     "name": "Heezia",
-    "value": 831
+    "value": 836
    },
    {
     "name": "Juni_",
-    "value": 792
+    "value": 797
    },
    {
     "name": "ptdrasmou",
-    "value": 757
+    "value": 762
    },
    {
     "name": "kouage32",
-    "value": 518
+    "value": 523
    },
    {
     "name": ".:Maye05:.",
@@ -609,7 +609,7 @@
    },
    {
     "name": "apo4020",
-    "value": 271
+    "value": 276
    },
    {
     "name": "andrew16a",
@@ -716,6 +716,10 @@
     "value": 18
    },
    {
+    "name": "-Massimo-",
+    "value": 16
+   },
+   {
     "name": "Colonel_Famby",
     "value": 16
    },
@@ -740,8 +744,8 @@
     "value": 13
    },
    {
-    "name": "-Massimo-",
-    "value": 11
+    "name": "Loopita",
+    "value": 10
    },
    {
     "name": ".Dylan.",
@@ -757,10 +761,6 @@
    },
    {
     "name": "horacepoutine",
-    "value": 5
-   },
-   {
-    "name": "Loopita",
     "value": 5
    },
    {
