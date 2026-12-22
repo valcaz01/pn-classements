@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T06:25:49+00:00",
+ "updated": "2026-12-22T06:30:49+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -9,7 +9,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 236
+    "value": 239
    },
    {
     "name": "habbo-160-3",
@@ -214,16 +214,16 @@
     "value": 14
    },
    {
+    "name": "BiBiCHarBo",
+    "value": 10
+   },
+   {
     "name": "Richesse",
     "value": 9
    },
    {
     "name": "Juni_",
     "value": 8
-   },
-   {
-    "name": "BiBiCHarBo",
-    "value": 7
    },
    {
     "name": "kouage32",
@@ -379,7 +379,7 @@
    },
    {
     "name": "dadou07",
-    "value": 4909
+    "value": 4913
    },
    {
     "name": "habbo-160-3",
@@ -391,7 +391,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 4408
+    "value": 4410
    },
    {
     "name": "Juni_",
@@ -411,7 +411,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 2737
+    "value": 2742
    },
    {
     "name": "tiff34",
@@ -490,20 +490,20 @@
     "value": 1276
    },
    {
+    "name": "kouage32",
+    "value": 1204
+   },
+   {
     "name": "xX_Reiina_Xx",
     "value": 1201
    },
    {
-    "name": "kouage32",
-    "value": 1199
+    "name": "ptdrasmou",
+    "value": 1182
    },
    {
     "name": "habbo22t",
     "value": 1179
-   },
-   {
-    "name": "ptdrasmou",
-    "value": 1177
    },
    {
     "name": "Lewddon",
@@ -551,7 +551,7 @@
    },
    {
     "name": "Heezia",
-    "value": 680
+    "value": 685
    },
    {
     "name": "Gogoettiti",
@@ -573,15 +573,15 @@
   "week": [
    {
     "name": "dadou07",
-    "value": 724
+    "value": 728
    },
    {
     "name": "ptdrasmou",
-    "value": 677
+    "value": 682
    },
    {
     "name": "Heezia",
-    "value": 658
+    "value": 663
    },
    {
     "name": "Juni_",
@@ -589,11 +589,11 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 442
+    "value": 447
    },
    {
     "name": "kouage32",
-    "value": 333
+    "value": 338
    },
    {
     "name": "andrew16a",
@@ -637,7 +637,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 50
+    "value": 52
    },
    {
     "name": "Kouukii",
