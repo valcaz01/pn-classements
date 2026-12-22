@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T16:25:20+00:00",
+ "updated": "2026-12-22T16:30:50+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -395,7 +395,7 @@
    },
    {
     "name": "dadou07",
-    "value": 5385
+    "value": 5390
    },
    {
     "name": "habbo-160-3",
@@ -411,7 +411,7 @@
    },
    {
     "name": "Juni_",
-    "value": 4440
+    "value": 4443
    },
    {
     "name": "apo4020",
@@ -439,7 +439,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 2360
+    "value": 2364
    },
    {
     "name": "Proxymore",
@@ -459,11 +459,11 @@
    },
    {
     "name": "thomas09249",
-    "value": 1737
+    "value": 1743
    },
    {
     "name": "Shizuku",
-    "value": 1712
+    "value": 1717
    },
    {
     "name": "marinadrk",
@@ -534,12 +534,12 @@
     "value": 1014
    },
    {
-    "name": "Lovepanda",
-    "value": 999
+    "name": "Heezia",
+    "value": 1000
    },
    {
-    "name": "Heezia",
-    "value": 996
+    "name": "Lovepanda",
+    "value": 999
    },
    {
     "name": "Astreu",
@@ -589,15 +589,15 @@
   "week": [
    {
     "name": "dadou07",
-    "value": 1200
+    "value": 1205
    },
    {
     "name": "Heezia",
-    "value": 974
+    "value": 978
    },
    {
     "name": "Juni_",
-    "value": 923
+    "value": 926
    },
    {
     "name": "ptdrasmou",
@@ -617,7 +617,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 179
+    "value": 185
    },
    {
     "name": "andrew16a",
@@ -625,7 +625,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 138
+    "value": 142
    },
    {
     "name": "Pantheon_",
@@ -668,15 +668,15 @@
     "value": 54
    },
    {
+    "name": "Shizuku",
+    "value": 53
+   },
+   {
     "name": "zepek93140",
     "value": 52
    },
    {
     "name": "Kouukii",
-    "value": 48
-   },
-   {
-    "name": "Shizuku",
     "value": 48
    },
    {
@@ -712,15 +712,15 @@
     "value": 28
    },
    {
+    "name": "L-Hood",
+    "value": 25
+   },
+   {
     "name": "OthmaneDz",
     "value": 25
    },
    {
     "name": "bhabbod8-4-5-5",
-    "value": 20
-   },
-   {
-    "name": "L-Hood",
     "value": 20
    },
    {
