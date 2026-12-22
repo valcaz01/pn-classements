@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T09:35:50+00:00",
+ "updated": "2026-12-22T09:41:17+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -383,7 +383,7 @@
    },
    {
     "name": "dadou07",
-    "value": 5055
+    "value": 5060
    },
    {
     "name": "habbo-160-3",
@@ -399,7 +399,7 @@
    },
    {
     "name": "Juni_",
-    "value": 4092
+    "value": 4097
    },
    {
     "name": "apo4020",
@@ -577,7 +577,7 @@
   "week": [
    {
     "name": "dadou07",
-    "value": 870
+    "value": 875
    },
    {
     "name": "Heezia",
@@ -589,7 +589,7 @@
    },
    {
     "name": "Juni_",
-    "value": 575
+    "value": 580
    },
    {
     "name": ".:Maye05:.",
@@ -700,6 +700,10 @@
     "value": 18
    },
    {
+    "name": "bhabbod8-4-5-5",
+    "value": 17
+   },
+   {
     "name": "Colonel_Famby",
     "value": 16
    },
@@ -710,10 +714,6 @@
    {
     "name": "Richesse",
     "value": 15
-   },
-   {
-    "name": "bhabbod8-4-5-5",
-    "value": 14
    },
    {
     "name": "L-Hood",
