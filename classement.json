@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T15:47:20+00:00",
+ "updated": "2026-12-22T15:52:53+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -49,7 +49,7 @@
    },
    {
     "name": "Shizuku",
-    "value": 136
+    "value": 137
    },
    {
     "name": "apo4020",
@@ -61,7 +61,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 125
+    "value": 126
    },
    {
     "name": "Proxymore",
@@ -97,7 +97,7 @@
    },
    {
     "name": "Juni_",
-    "value": 87
+    "value": 88
    },
    {
     "name": "Systex",
@@ -215,7 +215,7 @@
    },
    {
     "name": "Juni_",
-    "value": 15
+    "value": 16
    },
    {
     "name": "BiBiCHarBo",
@@ -246,6 +246,10 @@
     "value": 7
    },
    {
+    "name": "L.Chevalier30",
+    "value": 7
+   },
+   {
     "name": "thomas09249",
     "value": 7
    },
@@ -258,16 +262,16 @@
     "value": 6
    },
    {
-    "name": "L.Chevalier30",
-    "value": 6
-   },
-   {
     "name": "VA2S",
     "value": 6
    },
    {
     "name": "xX_Reiina_Xx",
     "value": 6
+   },
+   {
+    "name": "Shizuku",
+    "value": 5
    },
    {
     "name": "charlie-XCX123",
@@ -287,10 +291,6 @@
    },
    {
     "name": "Proxymore",
-    "value": 4
-   },
-   {
-    "name": "Shizuku",
     "value": 4
    },
    {
@@ -395,7 +395,7 @@
    },
    {
     "name": "dadou07",
-    "value": 5367
+    "value": 5373
    },
    {
     "name": "habbo-160-3",
@@ -411,7 +411,7 @@
    },
    {
     "name": "Juni_",
-    "value": 4406
+    "value": 4410
    },
    {
     "name": "apo4020",
@@ -439,7 +439,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 2351
+    "value": 2355
    },
    {
     "name": "Proxymore",
@@ -459,7 +459,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 1712
+    "value": 1716
    },
    {
     "name": "Shizuku",
@@ -539,7 +539,7 @@
    },
    {
     "name": "Heezia",
-    "value": 960
+    "value": 966
    },
    {
     "name": "Astreu",
@@ -589,15 +589,15 @@
   "week": [
    {
     "name": "dadou07",
-    "value": 1182
+    "value": 1188
    },
    {
     "name": "Heezia",
-    "value": 938
+    "value": 944
    },
    {
     "name": "Juni_",
-    "value": 889
+    "value": 893
    },
    {
     "name": "ptdrasmou",
@@ -621,7 +621,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 154
+    "value": 158
    },
    {
     "name": "Pantheon_",
@@ -629,7 +629,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 129
+    "value": 133
    },
    {
     "name": "xX_Reiina_Xx",
