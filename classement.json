@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T00:50:48+00:00",
+ "updated": "2026-12-22T00:55:48+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -680,16 +680,16 @@
     "value": 15
    },
    {
+    "name": "Colonel_Famby",
+    "value": 14
+   },
+   {
     "name": "L-Hood",
     "value": 14
    },
    {
     "name": ".Libellule",
     "value": 13
-   },
-   {
-    "name": "Colonel_Famby",
-    "value": 10
    },
    {
     "name": ".Dylan.",
