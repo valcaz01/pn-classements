@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-22T20:06:21+00:00",
+ "updated": "2026-12-22T20:11:51+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
    {
     "name": "tiff34",
-    "value": 250
+    "value": 251
    },
    {
     "name": "BiBiCHarBo",
@@ -25,7 +25,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 199
+    "value": 200
    },
    {
     "name": "charlie-XCX123",
@@ -226,6 +226,10 @@
     "value": 16
    },
    {
+    "name": "tiff34",
+    "value": 10
+   },
+   {
     "name": "VA2S",
     "value": 10
    },
@@ -238,11 +242,11 @@
     "value": 9
    },
    {
-    "name": "thomas09249",
+    "name": "Pantheon_",
     "value": 9
    },
    {
-    "name": "tiff34",
+    "name": "thomas09249",
     "value": 9
    },
    {
@@ -255,10 +259,6 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 8
-   },
-   {
-    "name": "Pantheon_",
     "value": 8
    },
    {
@@ -395,7 +395,7 @@
   "total": [
    {
     "name": "Padre",
-    "value": 6085
+    "value": 6090
    },
    {
     "name": "andrew16a",
@@ -419,7 +419,7 @@
    },
    {
     "name": "Juni_",
-    "value": 4503
+    "value": 4507
    },
    {
     "name": "apo4020",
@@ -491,7 +491,7 @@
    },
    {
     "name": "VA2S",
-    "value": 1605
+    "value": 1607
    },
    {
     "name": "halos34",
@@ -527,7 +527,7 @@
    },
    {
     "name": "Heezia",
-    "value": 1189
+    "value": 1194
    },
    {
     "name": "habbo22t",
@@ -601,11 +601,11 @@
    },
    {
     "name": "Heezia",
-    "value": 1167
+    "value": 1172
    },
    {
     "name": "Juni_",
-    "value": 986
+    "value": 990
    },
    {
     "name": "ptdrasmou",
@@ -641,11 +641,11 @@
    },
    {
     "name": "-Kaweed",
-    "value": 147
+    "value": 153
    },
    {
     "name": "VA2S",
-    "value": 144
+    "value": 146
    },
    {
     "name": "Pantheon_",
@@ -673,7 +673,7 @@
    },
    {
     "name": "Loopita",
-    "value": 69
+    "value": 72
    },
    {
     "name": "elena6868",
@@ -712,11 +712,11 @@
     "value": 40
    },
    {
-    "name": "CoreyTaylor",
-    "value": 37
+    "name": "habbo7645",
+    "value": 39
    },
    {
-    "name": "habbo7645",
+    "name": "CoreyTaylor",
     "value": 37
    },
    {
@@ -740,12 +740,12 @@
     "value": 27
    },
    {
-    "name": "OthmaneDz",
-    "value": 25
+    "name": "Padre",
+    "value": 26
    },
    {
-    "name": "Padre",
-    "value": 21
+    "name": "OthmaneDz",
+    "value": 25
    },
    {
     "name": "bhabbod8-4-5-5",
@@ -773,7 +773,7 @@
    },
    {
     "name": ".Dylan.",
-    "value": 9
+    "value": 12
    },
    {
     "name": ":::A:::UNICORN",
