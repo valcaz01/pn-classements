@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T14:20:53+00:00",
+ "updated": "2026-12-22T14:26:20+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -391,7 +391,7 @@
    },
    {
     "name": "dadou07",
-    "value": 5286
+    "value": 5291
    },
    {
     "name": "habbo-160-3",
@@ -407,7 +407,7 @@
    },
    {
     "name": "Juni_",
-    "value": 4334
+    "value": 4338
    },
    {
     "name": "apo4020",
@@ -415,11 +415,11 @@
    },
    {
     "name": "Richesse",
-    "value": 2819
+    "value": 2824
    },
    {
     "name": "-Massimo-",
-    "value": 2785
+    "value": 2791
    },
    {
     "name": ".:Maye05:.",
@@ -491,7 +491,7 @@
    },
    {
     "name": "kouage32",
-    "value": 1409
+    "value": 1414
    },
    {
     "name": "fym",
@@ -539,7 +539,7 @@
    },
    {
     "name": "Heezia",
-    "value": 879
+    "value": 884
    },
    {
     "name": "elena6868",
@@ -585,15 +585,15 @@
   "week": [
    {
     "name": "dadou07",
-    "value": 1101
+    "value": 1106
    },
    {
     "name": "Heezia",
-    "value": 857
+    "value": 862
    },
    {
     "name": "Juni_",
-    "value": 817
+    "value": 821
    },
    {
     "name": "ptdrasmou",
@@ -601,7 +601,7 @@
    },
    {
     "name": "kouage32",
-    "value": 543
+    "value": 548
    },
    {
     "name": ".:Maye05:.",
@@ -668,16 +668,20 @@
     "value": 47
    },
    {
+    "name": "-Kaweed",
+    "value": 45
+   },
+   {
     "name": "Dissolution",
     "value": 42
    },
    {
-    "name": "-Kaweed",
+    "name": "CroquantMathis",
     "value": 40
    },
    {
-    "name": "CroquantMathis",
-    "value": 40
+    "name": "-Massimo-",
+    "value": 39
    },
    {
     "name": "ydob",
@@ -696,12 +700,12 @@
     "value": 34
    },
    {
-    "name": "-Massimo-",
-    "value": 33
-   },
-   {
     "name": "OthmaneDz",
     "value": 25
+   },
+   {
+    "name": "Richesse",
+    "value": 23
    },
    {
     "name": "bhabbod8-4-5-5",
@@ -721,10 +725,6 @@
    },
    {
     "name": "Niinii_",
-    "value": 18
-   },
-   {
-    "name": "Richesse",
     "value": 18
    },
    {
