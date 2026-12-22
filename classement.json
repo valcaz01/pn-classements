@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T19:50:22+00:00",
+ "updated": "2026-12-22T19:55:50+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -395,7 +395,7 @@
   "total": [
    {
     "name": "Padre",
-    "value": 6069
+    "value": 6074
    },
    {
     "name": "andrew16a",
@@ -419,7 +419,7 @@
    },
    {
     "name": "Juni_",
-    "value": 4487
+    "value": 4492
    },
    {
     "name": "apo4020",
@@ -491,7 +491,7 @@
    },
    {
     "name": "VA2S",
-    "value": 1602
+    "value": 1605
    },
    {
     "name": "halos34",
@@ -526,12 +526,12 @@
     "value": 1226
    },
    {
-    "name": "habbo22t",
-    "value": 1179
+    "name": "Heezia",
+    "value": 1181
    },
    {
-    "name": "Heezia",
-    "value": 1176
+    "name": "habbo22t",
+    "value": 1179
    },
    {
     "name": "Lewddon",
@@ -601,11 +601,11 @@
    },
    {
     "name": "Heezia",
-    "value": 1154
+    "value": 1159
    },
    {
     "name": "Juni_",
-    "value": 970
+    "value": 975
    },
    {
     "name": "ptdrasmou",
@@ -641,15 +641,15 @@
    },
    {
     "name": "VA2S",
-    "value": 141
+    "value": 144
+   },
+   {
+    "name": "-Kaweed",
+    "value": 138
    },
    {
     "name": "Pantheon_",
     "value": 138
-   },
-   {
-    "name": "-Kaweed",
-    "value": 133
    },
    {
     "name": "Mathematiquemnt",
@@ -729,7 +729,7 @@
    },
    {
     "name": "habbo7645",
-    "value": 28
+    "value": 33
    },
    {
     "name": "Richesse",
@@ -768,6 +768,10 @@
     "value": 15
    },
    {
+    "name": "Padre",
+    "value": 10
+   },
+   {
     "name": ".Dylan.",
     "value": 9
    },
@@ -785,10 +789,6 @@
    },
    {
     "name": "Lovepanda",
-    "value": 5
-   },
-   {
-    "name": "Padre",
     "value": 5
    },
    {
