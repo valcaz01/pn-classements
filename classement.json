@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T08:08:19+00:00",
+ "updated": "2026-12-22T08:13:17+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -53,7 +53,7 @@
    },
    {
     "name": "apo4020",
-    "value": 129
+    "value": 131
    },
    {
     "name": "Kouukii",
@@ -230,6 +230,10 @@
     "value": 8
    },
    {
+    "name": "apo4020",
+    "value": 7
+   },
+   {
     "name": "andrew16a",
     "value": 6
    },
@@ -240,10 +244,6 @@
    {
     "name": "VA2S",
     "value": 6
-   },
-   {
-    "name": "apo4020",
-    "value": 5
    },
    {
     "name": "Pantheon_",
@@ -326,6 +326,10 @@
     "value": 2
    },
    {
+    "name": "zepek93140",
+    "value": 2
+   },
+   {
     "name": ".Dylan.",
     "value": 1
    },
@@ -379,7 +383,7 @@
    },
    {
     "name": "dadou07",
-    "value": 4993
+    "value": 4998
    },
    {
     "name": "habbo-160-3",
@@ -395,11 +399,11 @@
    },
    {
     "name": "Juni_",
-    "value": 4085
+    "value": 4086
    },
    {
     "name": "apo4020",
-    "value": 3544
+    "value": 3545
    },
    {
     "name": "Richesse",
@@ -495,7 +499,7 @@
    },
    {
     "name": "kouage32",
-    "value": 1234
+    "value": 1238
    },
    {
     "name": "xX_Reiina_Xx",
@@ -535,7 +539,7 @@
    },
    {
     "name": "Heezia",
-    "value": 776
+    "value": 781
    },
    {
     "name": "Zebra-",
@@ -573,11 +577,11 @@
   "week": [
    {
     "name": "dadou07",
-    "value": 808
+    "value": 813
    },
    {
     "name": "Heezia",
-    "value": 754
+    "value": 759
    },
    {
     "name": "ptdrasmou",
@@ -585,7 +589,7 @@
    },
    {
     "name": "Juni_",
-    "value": 568
+    "value": 569
    },
    {
     "name": ".:Maye05:.",
@@ -593,7 +597,7 @@
    },
    {
     "name": "kouage32",
-    "value": 368
+    "value": 372
    },
    {
     "name": "andrew16a",
@@ -605,7 +609,7 @@
    },
    {
     "name": "apo4020",
-    "value": 119
+    "value": 120
    },
    {
     "name": "VA2S",
@@ -656,11 +660,11 @@
     "value": 40
    },
    {
-    "name": "ydob",
-    "value": 39
+    "name": "zepek93140",
+    "value": 40
    },
    {
-    "name": "zepek93140",
+    "name": "ydob",
     "value": 39
    },
    {
