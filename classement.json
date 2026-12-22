@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T15:58:20+00:00",
+ "updated": "2026-12-22T16:03:49+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -13,7 +13,7 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 215
+    "value": 220
    },
    {
     "name": "andrew16a",
@@ -85,7 +85,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 93
+    "value": 94
    },
    {
     "name": "halos34",
@@ -238,7 +238,15 @@
     "value": 9
    },
    {
+    "name": "habbo-160-3",
+    "value": 8
+   },
+   {
     "name": "Pantheon_",
+    "value": 8
+   },
+   {
+    "name": "thomas09249",
     "value": 8
    },
    {
@@ -247,10 +255,6 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 7
-   },
-   {
-    "name": "thomas09249",
     "value": 7
    },
    {
@@ -304,10 +308,6 @@
    {
     "name": "zepek93140",
     "value": 4
-   },
-   {
-    "name": "habbo-160-3",
-    "value": 3
    },
    {
     "name": "Lovepanda",
@@ -399,7 +399,7 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 4800
+    "value": 4801
    },
    {
     "name": "Pantheon_",
@@ -411,7 +411,7 @@
    },
    {
     "name": "Juni_",
-    "value": 4414
+    "value": 4419
    },
    {
     "name": "apo4020",
@@ -459,11 +459,11 @@
    },
    {
     "name": "thomas09249",
-    "value": 1721
+    "value": 1725
    },
    {
     "name": "Shizuku",
-    "value": 1688
+    "value": 1693
    },
    {
     "name": "marinadrk",
@@ -539,7 +539,7 @@
    },
    {
     "name": "Heezia",
-    "value": 971
+    "value": 975
    },
    {
     "name": "Astreu",
@@ -593,11 +593,11 @@
    },
    {
     "name": "Heezia",
-    "value": 949
+    "value": 953
    },
    {
     "name": "Juni_",
-    "value": 897
+    "value": 902
    },
    {
     "name": "ptdrasmou",
@@ -621,7 +621,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 163
+    "value": 167
    },
    {
     "name": "L.Chevalier30",
@@ -704,16 +704,16 @@
     "value": 34
    },
    {
+    "name": "Shizuku",
+    "value": 29
+   },
+   {
     "name": "Richesse",
     "value": 28
    },
    {
     "name": "OthmaneDz",
     "value": 25
-   },
-   {
-    "name": "Shizuku",
-    "value": 24
    },
    {
     "name": "bhabbod8-4-5-5",
