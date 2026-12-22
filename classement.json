@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T20:44:51+00:00",
+ "updated": "2026-12-22T20:50:21+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -76,12 +76,12 @@
     "value": 114
    },
    {
-    "name": "Lovepanda",
-    "value": 101
+    "name": "Zebigboss13140",
+    "value": 102
    },
    {
-    "name": "Zebigboss13140",
-    "value": 100
+    "name": "Lovepanda",
+    "value": 101
    },
    {
     "name": "thomas09249",
@@ -278,6 +278,10 @@
     "value": 6
    },
    {
+    "name": "Zebigboss13140",
+    "value": 6
+   },
+   {
     "name": "Edri",
     "value": 5
    },
@@ -303,10 +307,6 @@
    },
    {
     "name": "Proxymore",
-    "value": 4
-   },
-   {
-    "name": "Zebigboss13140",
     "value": 4
    },
    {
@@ -399,11 +399,11 @@
   "total": [
    {
     "name": "Padre",
-    "value": 6119
+    "value": 6124
    },
    {
     "name": "andrew16a",
-    "value": 6029
+    "value": 6034
    },
    {
     "name": "dadou07",
@@ -418,11 +418,11 @@
     "value": 4783
    },
    {
-    "name": "BiBiCHarBo",
-    "value": 4537
+    "name": "Juni_",
+    "value": 4540
    },
    {
-    "name": "Juni_",
+    "name": "BiBiCHarBo",
     "value": 4537
    },
    {
@@ -431,7 +431,7 @@
    },
    {
     "name": "-Massimo-",
-    "value": 2846
+    "value": 2848
    },
    {
     "name": "Richesse",
@@ -515,7 +515,7 @@
    },
    {
     "name": "p@chk@",
-    "value": 1316
+    "value": 1322
    },
    {
     "name": "ptdrasmou",
@@ -531,7 +531,7 @@
    },
    {
     "name": "Heezia",
-    "value": 1221
+    "value": 1223
    },
    {
     "name": "habbo22t",
@@ -605,11 +605,11 @@
    },
    {
     "name": "Heezia",
-    "value": 1199
+    "value": 1201
    },
    {
     "name": "Juni_",
-    "value": 1020
+    "value": 1023
    },
    {
     "name": "ptdrasmou",
@@ -637,11 +637,11 @@
    },
    {
     "name": "-Kaweed",
-    "value": 184
+    "value": 190
    },
    {
     "name": "andrew16a",
-    "value": 179
+    "value": 184
    },
    {
     "name": "BiBiCHarBo",
@@ -673,7 +673,7 @@
    },
    {
     "name": "-Massimo-",
-    "value": 95
+    "value": 97
    },
    {
     "name": "Loopita",
@@ -681,15 +681,15 @@
    },
    {
     "name": "p@chk@",
-    "value": 62
+    "value": 68
+   },
+   {
+    "name": "Padre",
+    "value": 60
    },
    {
     "name": "elena6868",
     "value": 56
-   },
-   {
-    "name": "Padre",
-    "value": 55
    },
    {
     "name": "Shizuku",
