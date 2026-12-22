@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T23:32:50+00:00",
+ "updated": "2026-12-22T23:38:20+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -266,12 +266,12 @@
     "value": 8
    },
    {
-    "name": "L.Chevalier30",
+    "name": "Heezia",
     "value": 8
    },
    {
-    "name": "Heezia",
-    "value": 7
+    "name": "L.Chevalier30",
+    "value": 8
    },
    {
     "name": "Shizuku",
@@ -411,7 +411,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 6128
+    "value": 6133
    },
    {
     "name": "dadou07",
@@ -427,7 +427,7 @@
    },
    {
     "name": "Juni_",
-    "value": 4593
+    "value": 4598
    },
    {
     "name": "BiBiCHarBo",
@@ -439,7 +439,7 @@
    },
    {
     "name": "-Massimo-",
-    "value": 2863
+    "value": 2869
    },
    {
     "name": ".:Maye05:.",
@@ -467,7 +467,7 @@
    },
    {
     "name": "Zebigboss13140",
-    "value": 2210
+    "value": 2214
    },
    {
     "name": "Mr.Dino",
@@ -519,7 +519,7 @@
    },
    {
     "name": "Heezia",
-    "value": 1371
+    "value": 1374
    },
    {
     "name": "p@chk@",
@@ -609,7 +609,7 @@
   "week": [
    {
     "name": "Heezia",
-    "value": 1349
+    "value": 1352
    },
    {
     "name": "dadou07",
@@ -617,7 +617,7 @@
    },
    {
     "name": "Juni_",
-    "value": 1076
+    "value": 1081
    },
    {
     "name": "ptdrasmou",
@@ -637,7 +637,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 278
+    "value": 283
    },
    {
     "name": "thomas09249",
@@ -668,20 +668,20 @@
     "value": 123
    },
    {
+    "name": "Loopita",
+    "value": 120
+   },
+   {
+    "name": "-Massimo-",
+    "value": 118
+   },
+   {
     "name": "j0hnnyzi",
     "value": 117
    },
    {
-    "name": "Loopita",
-    "value": 115
-   },
-   {
     "name": "xX_Reiina_Xx",
     "value": 115
-   },
-   {
-    "name": "-Massimo-",
-    "value": 112
    },
    {
     "name": "p@chk@",
@@ -792,16 +792,16 @@
     "value": 12
    },
    {
+    "name": "Zebigboss13140",
+    "value": 10
+   },
+   {
     "name": ":::A:::UNICORN",
     "value": 8
    },
    {
     "name": "Edri",
     "value": 7
-   },
-   {
-    "name": "Zebigboss13140",
-    "value": 6
    },
    {
     "name": "horacepoutine",
