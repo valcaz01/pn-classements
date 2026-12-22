@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T12:34:49+00:00",
+ "updated": "2026-12-22T12:40:21+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -53,7 +53,7 @@
    },
    {
     "name": "apo4020",
-    "value": 132
+    "value": 133
    },
    {
     "name": "Kouukii",
@@ -97,7 +97,7 @@
    },
    {
     "name": "Juni_",
-    "value": 86
+    "value": 87
    },
    {
     "name": "Systex",
@@ -193,7 +193,7 @@
    },
    {
     "name": "xX_Reiina_Xx",
-    "value": 33
+    "value": 34
    },
    {
     "name": "kouage32",
@@ -215,7 +215,7 @@
    },
    {
     "name": "Juni_",
-    "value": 14
+    "value": 15
    },
    {
     "name": "BiBiCHarBo",
@@ -226,16 +226,16 @@
     "value": 12
    },
    {
+    "name": "apo4020",
+    "value": 9
+   },
+   {
     "name": "kouage32",
     "value": 9
    },
    {
     "name": "tiff34",
     "value": 9
-   },
-   {
-    "name": "apo4020",
-    "value": 8
    },
    {
     "name": "Pantheon_",
@@ -251,6 +251,10 @@
    },
    {
     "name": "thomas09249",
+    "value": 5
+   },
+   {
+    "name": "xX_Reiina_Xx",
     "value": 5
    },
    {
@@ -279,10 +283,6 @@
    },
    {
     "name": "Shizuku",
-    "value": 4
-   },
-   {
-    "name": "xX_Reiina_Xx",
     "value": 4
    },
    {
@@ -407,11 +407,11 @@
    },
    {
     "name": "Juni_",
-    "value": 4242
+    "value": 4247
    },
    {
     "name": "apo4020",
-    "value": 3646
+    "value": 3649
    },
    {
     "name": "Richesse",
@@ -439,7 +439,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 2280
+    "value": 2283
    },
    {
     "name": "Zebigboss13140",
@@ -495,7 +495,7 @@
    },
    {
     "name": "kouage32",
-    "value": 1310
+    "value": 1315
    },
    {
     "name": "p@chk@",
@@ -597,7 +597,7 @@
    },
    {
     "name": "Juni_",
-    "value": 725
+    "value": 730
    },
    {
     "name": ".:Maye05:.",
@@ -605,11 +605,11 @@
    },
    {
     "name": "kouage32",
-    "value": 444
+    "value": 449
    },
    {
     "name": "apo4020",
-    "value": 221
+    "value": 224
    },
    {
     "name": "andrew16a",
@@ -649,7 +649,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 58
+    "value": 61
    },
    {
     "name": "elena6868",
