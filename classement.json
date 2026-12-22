@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T14:15:49+00:00",
+ "updated": "2026-12-22T14:20:53+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -391,7 +391,7 @@
    },
    {
     "name": "dadou07",
-    "value": 5281
+    "value": 5286
    },
    {
     "name": "habbo-160-3",
@@ -407,19 +407,19 @@
    },
    {
     "name": "Juni_",
-    "value": 4329
+    "value": 4334
    },
    {
     "name": "apo4020",
-    "value": 3706
+    "value": 3707
    },
    {
     "name": "Richesse",
-    "value": 2816
+    "value": 2819
    },
    {
     "name": "-Massimo-",
-    "value": 2782
+    "value": 2785
    },
    {
     "name": ".:Maye05:.",
@@ -491,7 +491,7 @@
    },
    {
     "name": "kouage32",
-    "value": 1404
+    "value": 1409
    },
    {
     "name": "fym",
@@ -507,7 +507,7 @@
    },
    {
     "name": "ptdrasmou",
-    "value": 1268
+    "value": 1271
    },
    {
     "name": "xX_Reiina_Xx",
@@ -539,7 +539,7 @@
    },
    {
     "name": "Heezia",
-    "value": 874
+    "value": 879
    },
    {
     "name": "elena6868",
@@ -585,23 +585,23 @@
   "week": [
    {
     "name": "dadou07",
-    "value": 1096
+    "value": 1101
    },
    {
     "name": "Heezia",
-    "value": 852
+    "value": 857
    },
    {
     "name": "Juni_",
-    "value": 812
+    "value": 817
    },
    {
     "name": "ptdrasmou",
-    "value": 768
+    "value": 771
    },
    {
     "name": "kouage32",
-    "value": 538
+    "value": 543
    },
    {
     "name": ".:Maye05:.",
@@ -609,7 +609,7 @@
    },
    {
     "name": "apo4020",
-    "value": 281
+    "value": 282
    },
    {
     "name": "andrew16a",
@@ -672,6 +672,10 @@
     "value": 42
    },
    {
+    "name": "-Kaweed",
+    "value": 40
+   },
+   {
     "name": "CroquantMathis",
     "value": 40
    },
@@ -684,10 +688,6 @@
     "value": 37
    },
    {
-    "name": "-Kaweed",
-    "value": 35
-   },
-   {
     "name": "p@chk@",
     "value": 35
    },
@@ -697,7 +697,7 @@
    },
    {
     "name": "-Massimo-",
-    "value": 30
+    "value": 33
    },
    {
     "name": "OthmaneDz",
@@ -724,16 +724,16 @@
     "value": 18
    },
    {
+    "name": "Richesse",
+    "value": 18
+   },
+   {
     "name": "Colonel_Famby",
     "value": 16
    },
    {
     "name": "tcharmil",
     "value": 16
-   },
-   {
-    "name": "Richesse",
-    "value": 15
    },
    {
     "name": "L-Hood",
