@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T11:00:18+00:00",
+ "updated": "2026-12-22T11:05:48+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -64,12 +64,12 @@
     "value": 124
    },
    {
-    "name": "LorenzoVisconti",
+    "name": "L.Chevalier30",
     "value": 123
    },
    {
-    "name": "L.Chevalier30",
-    "value": 120
+    "name": "LorenzoVisconti",
+    "value": 123
    },
    {
     "name": "Astreu",
@@ -266,6 +266,10 @@
     "value": 4
    },
    {
+    "name": "L.Chevalier30",
+    "value": 4
+   },
+   {
     "name": "Piingouin.",
     "value": 4
    },
@@ -362,10 +366,6 @@
     "value": 1
    },
    {
-    "name": "L.Chevalier30",
-    "value": 1
-   },
-   {
     "name": "NnMoiJsuisCoach",
     "value": 1
    },
@@ -391,7 +391,7 @@
    },
    {
     "name": "dadou07",
-    "value": 5124
+    "value": 5130
    },
    {
     "name": "habbo-160-3",
@@ -399,7 +399,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 4751
+    "value": 4756
    },
    {
     "name": "BiBiCHarBo",
@@ -407,11 +407,11 @@
    },
    {
     "name": "Juni_",
-    "value": 4160
+    "value": 4164
    },
    {
     "name": "apo4020",
-    "value": 3623
+    "value": 3624
    },
    {
     "name": "Richesse",
@@ -439,7 +439,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 2222
+    "value": 2225
    },
    {
     "name": "Zebigboss13140",
@@ -585,7 +585,7 @@
   "week": [
    {
     "name": "dadou07",
-    "value": 939
+    "value": 945
    },
    {
     "name": "Heezia",
@@ -597,7 +597,7 @@
    },
    {
     "name": "Juni_",
-    "value": 643
+    "value": 647
    },
    {
     "name": ".:Maye05:.",
@@ -609,7 +609,7 @@
    },
    {
     "name": "apo4020",
-    "value": 198
+    "value": 199
    },
    {
     "name": "andrew16a",
@@ -620,12 +620,12 @@
     "value": 122
    },
    {
-    "name": "VA2S",
-    "value": 109
+    "name": "Pantheon_",
+    "value": 111
    },
    {
-    "name": "Pantheon_",
-    "value": 106
+    "name": "VA2S",
+    "value": 109
    },
    {
     "name": "-:AQUA:-",
@@ -757,6 +757,10 @@
    },
    {
     "name": "irysse",
+    "value": 3
+   },
+   {
+    "name": "L.Chevalier30",
     "value": 3
    },
    {
