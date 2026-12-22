@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T00:06:48+00:00",
+ "updated": "2026-12-22T00:12:18+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -242,6 +242,10 @@
     "value": 5
    },
    {
+    "name": "Heezia",
+    "value": 5
+   },
+   {
     "name": "Pantheon_",
     "value": 5
    },
@@ -255,10 +259,6 @@
    },
    {
     "name": "Edri",
-    "value": 4
-   },
-   {
-    "name": "Heezia",
     "value": 4
    },
    {
@@ -395,7 +395,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 2567
+    "value": 2572
    },
    {
     "name": "tiff34",
@@ -499,7 +499,7 @@
    },
    {
     "name": "kouage32",
-    "value": 979
+    "value": 983
    },
    {
     "name": "Astreu",
@@ -507,7 +507,7 @@
    },
    {
     "name": "ptdrasmou",
-    "value": 879
+    "value": 882
    },
    {
     "name": "elena6868",
@@ -565,15 +565,15 @@
    },
    {
     "name": "ptdrasmou",
-    "value": 379
+    "value": 382
    },
    {
     "name": "Heezia",
-    "value": 348
+    "value": 352
    },
    {
     "name": ".:Maye05:.",
-    "value": 272
+    "value": 277
    },
    {
     "name": "andrew16a",
@@ -589,7 +589,7 @@
    },
    {
     "name": "kouage32",
-    "value": 113
+    "value": 117
    },
    {
     "name": "VA2S",
