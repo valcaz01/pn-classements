@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T16:33:11+00:00",
+ "updated": "2026-12-23T16:38:42+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -21,7 +21,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 214
+    "value": 215
    },
    {
     "name": "Pantheon_",
@@ -259,7 +259,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 10
+    "value": 11
    },
    {
     "name": "L.Chevalier30",
@@ -410,16 +410,16 @@
  "pr": {
   "total": [
    {
+    "name": "Padre",
+    "value": 6201
+   },
+   {
     "name": "andrew16a",
     "value": 6198
    },
    {
-    "name": "Padre",
-    "value": 6196
-   },
-   {
     "name": "dadou07",
-    "value": 5828
+    "value": 5831
    },
    {
     "name": "Pantheon_",
@@ -475,7 +475,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 1901
+    "value": 1903
    },
    {
     "name": "Mr.Dino",
@@ -487,7 +487,7 @@
    },
    {
     "name": "Heezia",
-    "value": 1811
+    "value": 1816
    },
    {
     "name": "Shizuku",
@@ -527,7 +527,7 @@
    },
    {
     "name": "p@chk@",
-    "value": 1413
+    "value": 1418
    },
    {
     "name": "fym",
@@ -613,11 +613,11 @@
   "week": [
    {
     "name": "Heezia",
-    "value": 1789
+    "value": 1794
    },
    {
     "name": "dadou07",
-    "value": 1643
+    "value": 1646
    },
    {
     "name": "Juni_",
@@ -645,19 +645,19 @@
    },
    {
     "name": "thomas09249",
-    "value": 343
+    "value": 345
    },
    {
     "name": "BiBiCHarBo",
     "value": 242
    },
    {
-    "name": "-Kaweed",
-    "value": 235
+    "name": "Loopita",
+    "value": 238
    },
    {
-    "name": "Loopita",
-    "value": 233
+    "name": "-Kaweed",
+    "value": 235
    },
    {
     "name": "Pantheon_",
@@ -669,11 +669,11 @@
    },
    {
     "name": "p@chk@",
-    "value": 159
+    "value": 164
    },
    {
     "name": "j0hnnyzi",
-    "value": 146
+    "value": 151
    },
    {
     "name": "VA2S",
@@ -685,7 +685,7 @@
    },
    {
     "name": "Padre",
-    "value": 132
+    "value": 137
    },
    {
     "name": "-Massimo-",
@@ -756,15 +756,19 @@
     "value": 42
    },
    {
+    "name": "EvoVIII",
+    "value": 41
+   },
+   {
     "name": "CroquantMathis",
     "value": 40
    },
    {
-    "name": "EvoVIII",
-    "value": 40
+    "name": "CoreyTaylor",
+    "value": 37
    },
    {
-    "name": "CoreyTaylor",
+    "name": "Sabrinaah",
     "value": 37
    },
    {
@@ -774,10 +778,6 @@
    {
     "name": "Mr.Dino",
     "value": 34
-   },
-   {
-    "name": "Sabrinaah",
-    "value": 31
    },
    {
     "name": ".Libellule",
