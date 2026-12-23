@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T21:02:42+00:00",
+ "updated": "2026-12-23T21:08:12+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -57,7 +57,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 132
+    "value": 133
    },
    {
     "name": "Kouukii",
@@ -246,15 +246,15 @@
     "value": 14
    },
    {
+    "name": "L.Chevalier30",
+    "value": 14
+   },
+   {
     "name": "thomas09249",
     "value": 14
    },
    {
     "name": "Heezia",
-    "value": 13
-   },
-   {
-    "name": "L.Chevalier30",
     "value": 13
    },
    {
@@ -419,11 +419,11 @@
    },
    {
     "name": "dadou07",
-    "value": 5940
+    "value": 5945
    },
    {
     "name": "Pantheon_",
-    "value": 4867
+    "value": 4868
    },
    {
     "name": "habbo-160-3",
@@ -459,11 +459,11 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 2560
+    "value": 2563
    },
    {
     "name": "Hectorr",
-    "value": 2480
+    "value": 2485
    },
    {
     "name": "Proxymore",
@@ -475,11 +475,11 @@
    },
    {
     "name": "Heezia",
-    "value": 2042
+    "value": 2047
    },
    {
     "name": "Mr.Dino",
-    "value": 1930
+    "value": 1934
    },
    {
     "name": "thomas09249",
@@ -613,11 +613,11 @@
   "week": [
    {
     "name": "Heezia",
-    "value": 2020
+    "value": 2025
    },
    {
     "name": "dadou07",
-    "value": 1755
+    "value": 1760
    },
    {
     "name": "Juni_",
@@ -653,7 +653,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 338
+    "value": 341
    },
    {
     "name": "-Kaweed",
@@ -665,7 +665,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 222
+    "value": 223
    },
    {
     "name": "p@chk@",
@@ -709,7 +709,7 @@
    },
    {
     "name": "Mr.Dino",
-    "value": 74
+    "value": 78
    },
    {
     "name": "Sabrinaah",
@@ -717,6 +717,10 @@
    },
    {
     "name": "EvoVIII",
+    "value": 59
+   },
+   {
+    "name": "Hectorr",
     "value": 59
    },
    {
@@ -730,10 +734,6 @@
    {
     "name": "habbo-160-3",
     "value": 56
-   },
-   {
-    "name": "Hectorr",
-    "value": 54
    },
    {
     "name": "Shizuku",
