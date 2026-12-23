@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T07:54:20+00:00",
+ "updated": "2026-12-23T07:59:20+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -53,7 +53,7 @@
    },
    {
     "name": "apo4020",
-    "value": 134
+    "value": 136
    },
    {
     "name": "Kouukii",
@@ -234,15 +234,15 @@
     "value": 13
    },
    {
+    "name": "apo4020",
+    "value": 12
+   },
+   {
     "name": "-Kaweed",
     "value": 11
    },
    {
     "name": "andrew16a",
-    "value": 10
-   },
-   {
-    "name": "apo4020",
     "value": 10
    },
    {
@@ -439,7 +439,7 @@
    },
    {
     "name": "apo4020",
-    "value": 3757
+    "value": 3760
    },
    {
     "name": ".:Maye05:.",
@@ -641,7 +641,7 @@
    },
    {
     "name": "apo4020",
-    "value": 332
+    "value": 335
    },
    {
     "name": "-Kaweed",
@@ -732,6 +732,10 @@
     "value": 42
    },
    {
+    "name": "L-Hood",
+    "value": 42
+   },
+   {
     "name": "CroquantMathis",
     "value": 40
    },
@@ -745,10 +749,6 @@
    },
    {
     "name": "CoreyTaylor",
-    "value": 37
-   },
-   {
-    "name": "L-Hood",
     "value": 37
    },
    {
