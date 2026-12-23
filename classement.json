@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T10:12:57+00:00",
+ "updated": "2026-12-23T10:28:23+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -13,7 +13,7 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 223
+    "value": 224
    },
    {
     "name": "andrew16a",
@@ -77,7 +77,7 @@
    },
    {
     "name": "Zebigboss13140",
-    "value": 105
+    "value": 108
    },
    {
     "name": "Lovepanda",
@@ -88,16 +88,16 @@
     "value": 96
    },
    {
+    "name": "Juni_",
+    "value": 93
+   },
+   {
     "name": "halos34",
     "value": 92
    },
    {
     "name": "Padre",
     "value": 92
-   },
-   {
-    "name": "Juni_",
-    "value": 90
    },
    {
     "name": "Mr.Dino",
@@ -214,16 +214,16 @@
     "value": 24
    },
    {
+    "name": "Juni_",
+    "value": 21
+   },
+   {
     "name": "BiBiCHarBo",
     "value": 20
    },
    {
     "name": "Richesse",
     "value": 20
-   },
-   {
-    "name": "Juni_",
-    "value": 18
    },
    {
     "name": "apo4020",
@@ -238,11 +238,15 @@
     "value": 13
    },
    {
-    "name": "-Kaweed",
-    "value": 11
+    "name": "habbo-160-3",
+    "value": 12
    },
    {
-    "name": "habbo-160-3",
+    "name": "Zebigboss13140",
+    "value": 12
+   },
+   {
+    "name": "-Kaweed",
     "value": 11
    },
    {
@@ -263,10 +267,6 @@
    },
    {
     "name": "kouage32",
-    "value": 9
-   },
-   {
-    "name": "Zebigboss13140",
     "value": 9
    },
    {
@@ -419,11 +419,11 @@
    },
    {
     "name": "dadou07",
-    "value": 5495
+    "value": 5510
    },
    {
     "name": "habbo-160-3",
-    "value": 4843
+    "value": 4856
    },
    {
     "name": "Pantheon_",
@@ -431,7 +431,7 @@
    },
    {
     "name": "Juni_",
-    "value": 4619
+    "value": 4623
    },
    {
     "name": "BiBiCHarBo",
@@ -439,7 +439,7 @@
    },
    {
     "name": "apo4020",
-    "value": 3847
+    "value": 3849
    },
    {
     "name": ".:Maye05:.",
@@ -617,11 +617,11 @@
    },
    {
     "name": "dadou07",
-    "value": 1310
+    "value": 1325
    },
    {
     "name": "Juni_",
-    "value": 1102
+    "value": 1106
    },
    {
     "name": "ptdrasmou",
@@ -637,7 +637,7 @@
    },
    {
     "name": "apo4020",
-    "value": 422
+    "value": 424
    },
    {
     "name": "andrew16a",
@@ -704,6 +704,10 @@
     "value": 56
    },
    {
+    "name": "habbo-160-3",
+    "value": 56
+   },
+   {
     "name": "Shizuku",
     "value": 54
    },
@@ -730,10 +734,6 @@
    {
     "name": "ydob",
     "value": 46
-   },
-   {
-    "name": "habbo-160-3",
-    "value": 43
    },
    {
     "name": "Dissolution",
