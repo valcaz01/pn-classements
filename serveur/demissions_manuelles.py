@@ -18,6 +18,8 @@ def discover(forum, path):
     doc = forum.page(path)
     if not PAGE.fullmatch(topic_path(doc)):
         raise ValueError("Évolution des gradés inaccessible")
+    # Partager la lecture avec le suivi de Supervision, sans second sondage du forum.
+    forum.rangs_pages = (getattr(forum, "rangs_pages", []) + [doc])[-2:]
     for link in doc.select("#main-content a.topictitle[href]"):
         topic = urlsplit(link["href"]).path
         match = TOPIC.fullmatch(topic)

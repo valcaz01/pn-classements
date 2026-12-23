@@ -13,6 +13,7 @@ from boutique_flash import forum_is, prepare_receipt, publish_flash, signed_rece
 from boutique_pe import ORDER_ID, PARIS, PROMOTIONS, TOPIC, add_point, week
 import primes_podium
 import demissions_manuelles
+import suivi_rangs
 
 MIRROR = "profile_field_2_5"
 FOUNDER_REGISTER = "profile_field_2_6"
@@ -522,6 +523,10 @@ class MembersForum(Forum):
             demissions_manuelles.cycle(self)
         except Exception as error:
             logging.getLogger("pn.demissions").warning("Lecture des flashs à reprendre (%s)",type(error).__name__)
+        try:
+            suivi_rangs.cycle(self)
+        except Exception as error:
+            logging.getLogger("pn.rangs").warning("Suivi à reprendre (%s)",type(error).__name__)
         if failures:
             raise OrderRetry("Des opérations restent à vérifier")
         if not getattr(self,"ready_checked",False):
@@ -540,6 +545,12 @@ class MembersForum(Forum):
             if corrected:
                 display["reconciledPurchasePromotions"]=display.get("reconciledPurchasePromotions",0)+corrected
             display["retoursCivilsManuels"] = 1 if hasattr(self,"depart_page") else 0
+            try:
+                suivi_rangs.register(self)
+                suivi_rangs.reply_form(self)
+                display["suiviRangs"] = "908-ok" if hasattr(self, "depart_page") and self.tech_profile == "/u97" else "à vérifier"
+            except Exception:
+                display["suiviRangs"] = "accès à vérifier"
             display.update(total=total,rows=[{k:r[k] for k in ("id","topic","time","kind","item","amount","state") if k in r} for r in rows],
                            service="boutique-membres-v2",peFlashForum=8,peFlashFormat="grade-total",peFlashAuthor="validator-native-post",peFlashProgress=5,pePurchasePromotion=1,founderReadback="verified-native-register",weeklyRecruitmentRewards=1,podiumRegisterAccess=podium_access,checkedAt=int(time.time()*1000))
             own=json.dumps(display,ensure_ascii=False,separators=(",",":"))
