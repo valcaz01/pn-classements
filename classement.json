@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T12:42:13+00:00",
+ "updated": "2026-12-23T12:47:41+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -419,7 +419,7 @@
    },
    {
     "name": "dadou07",
-    "value": 5631
+    "value": 5636
    },
    {
     "name": "habbo-160-3",
@@ -455,7 +455,7 @@
    },
    {
     "name": "tiff34",
-    "value": 2589
+    "value": 2593
    },
    {
     "name": "Hectorr",
@@ -495,7 +495,7 @@
    },
    {
     "name": "Heezia",
-    "value": 1662
+    "value": 1666
    },
    {
     "name": "marinadrk",
@@ -613,11 +613,11 @@
   "week": [
    {
     "name": "Heezia",
-    "value": 1640
+    "value": 1644
    },
    {
     "name": "dadou07",
-    "value": 1446
+    "value": 1451
    },
    {
     "name": "Juni_",
@@ -752,6 +752,10 @@
     "value": 37
    },
    {
+    "name": "tiff34",
+    "value": 37
+   },
+   {
     "name": "Richesse",
     "value": 36
    },
@@ -762,10 +766,6 @@
    {
     "name": "Mr.Dino",
     "value": 34
-   },
-   {
-    "name": "tiff34",
-    "value": 33
    },
    {
     "name": ".Libellule",
@@ -788,6 +788,10 @@
     "value": 18
    },
    {
+    "name": "Melinaaa-.",
+    "value": 17
+   },
+   {
     "name": "Colonel_Famby",
     "value": 16
    },
@@ -802,10 +806,6 @@
    {
     "name": "Zebigboss13140",
     "value": 14
-   },
-   {
-    "name": "Melinaaa-.",
-    "value": 13
    },
    {
     "name": ".Dylan.",
