@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T13:04:12+00:00",
+ "updated": "2026-12-23T13:09:40+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -16,16 +16,16 @@
     "value": 224
    },
    {
+    "name": "dadou07",
+    "value": 215
+   },
+   {
     "name": "andrew16a",
     "value": 214
    },
    {
-    "name": "dadou07",
-    "value": 213
-   },
-   {
     "name": "Pantheon_",
-    "value": 204
+    "value": 205
    },
    {
     "name": "charlie-XCX123",
@@ -49,7 +49,7 @@
    },
    {
     "name": "apo4020",
-    "value": 144
+    "value": 145
    },
    {
     "name": "Shizuku",
@@ -207,7 +207,7 @@
   "week": [
    {
     "name": "dadou07",
-    "value": 35
+    "value": 37
    },
    {
     "name": ".:Maye05:.",
@@ -218,12 +218,12 @@
     "value": 23
    },
    {
-    "name": "Juni_",
+    "name": "apo4020",
     "value": 21
    },
    {
-    "name": "apo4020",
-    "value": 20
+    "name": "Juni_",
+    "value": 21
    },
    {
     "name": "BiBiCHarBo",
@@ -235,7 +235,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 13
+    "value": 14
    },
    {
     "name": "habbo-160-3",
@@ -419,7 +419,7 @@
    },
    {
     "name": "dadou07",
-    "value": 5653
+    "value": 5657
    },
    {
     "name": "habbo-160-3",
@@ -455,7 +455,7 @@
    },
    {
     "name": "tiff34",
-    "value": 2601
+    "value": 2602
    },
    {
     "name": "Hectorr",
@@ -491,7 +491,7 @@
    },
    {
     "name": "Heezia",
-    "value": 1680
+    "value": 1685
    },
    {
     "name": ".Libellule",
@@ -613,11 +613,11 @@
   "week": [
    {
     "name": "Heezia",
-    "value": 1658
+    "value": 1663
    },
    {
     "name": "dadou07",
-    "value": 1468
+    "value": 1472
    },
    {
     "name": "Juni_",
@@ -732,12 +732,12 @@
     "value": 46
    },
    {
-    "name": "ydob",
+    "name": "tiff34",
     "value": 46
    },
    {
-    "name": "tiff34",
-    "value": 45
+    "name": "ydob",
+    "value": 46
    },
    {
     "name": "Dissolution",
@@ -760,16 +760,16 @@
     "value": 36
    },
    {
+    "name": "Melinaaa-.",
+    "value": 35
+   },
+   {
     "name": "Hectorr",
     "value": 34
    },
    {
     "name": "Mr.Dino",
     "value": 34
-   },
-   {
-    "name": "Melinaaa-.",
-    "value": 30
    },
    {
     "name": ".Libellule",
