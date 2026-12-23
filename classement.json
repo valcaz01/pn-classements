@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T03:59:22+00:00",
+ "updated": "2026-12-23T04:04:52+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -390,6 +390,10 @@
     "value": 1
    },
    {
+    "name": "irysse",
+    "value": 1
+   },
+   {
     "name": "NnMoiJsuisCoach",
     "value": 1
    },
@@ -507,7 +511,7 @@
    },
    {
     "name": "Heezia",
-    "value": 1587
+    "value": 1591
    },
    {
     "name": "halos34",
@@ -523,7 +527,7 @@
    },
    {
     "name": "p@chk@",
-    "value": 1385
+    "value": 1386
    },
    {
     "name": "fym",
@@ -609,7 +613,7 @@
   "week": [
    {
     "name": "Heezia",
-    "value": 1565
+    "value": 1569
    },
    {
     "name": "dadou07",
@@ -669,7 +673,7 @@
    },
    {
     "name": "p@chk@",
-    "value": 131
+    "value": 132
    },
    {
     "name": "Mathematiquemnt",
