@@ -16,6 +16,7 @@ import demissions_manuelles
 import suivi_rangs
 import groupes_admin
 import groupes_identite
+import groupes_suivi
 
 MIRROR = "profile_field_2_5"
 FOUNDER_REGISTER = "profile_field_2_6"
@@ -527,6 +528,7 @@ class MembersForum(Forum):
             logging.getLogger("pn.demissions").warning("Lecture des flashs à reprendre (%s)",type(error).__name__)
         try:
             suivi_rangs.cycle(self)
+            groupes_suivi.cycle(self)
         except Exception as error:
             logging.getLogger("pn.rangs").warning("Suivi à reprendre (%s)",type(error).__name__)
         if failures:
@@ -541,7 +543,7 @@ class MembersForum(Forum):
                 podium_access = "verified"
             except Exception:
                 podium_access = "à vérifier"
-            form,total,rows,mirror=self.banking(self.tech_profile)
+            mirror_form,total,rows,mirror=self.banking(self.tech_profile)
             display=json.loads(mirror or "{}")
             display.pop("pendingStage",None)
             if corrected:
@@ -554,23 +556,23 @@ class MembersForum(Forum):
             except Exception:
                 display["suiviRangs"] = "accès à vérifier"
             # Lecture seule des formulaires d'un rang, d'un accès de pôle et de la Supervision.
-            status = {"source":"panneau"}
+            status = {"source":"panneau-v2"}
             def where(exc):
                 return type(exc).__name__+"-"+"-".join(str(f.lineno) for f in traceback.extract_tb(exc.__traceback__)
                     if "groupes_" in f.filename)
             for gid in (4, 16, 7, 8, 1):
                 try:
-                    people, form, _ = groupes_admin._scan(self, gid)
+                    people, group_form, _ = groupes_admin._scan(self, gid)
                     if gid in groupes_admin.WRITABLE:
-                        groupes_admin._button(form,"add_user_action")
-                        groupes_admin._button(form,"user_delete_action")
+                        groupes_admin._button(group_form,"add_user_action")
+                        groupes_admin._button(group_form,"user_delete_action")
                     status[str(gid)] = "ok" if people else "vide"
                 except Exception as exc:
                     status[str(gid)] = where(exc)
             try:
                 ordinary = list(groupes_identite._roster(self))
                 leads = list(groupes_identite._leadership(self))
-                sample = next(row for row in ordinary if row["grade"] == "Major")
+                sample = next(row for row in ordinary if row["grade"] in ("Major","Lieutenant","Capitaine","Brigadier"))
                 groupes_identite._username(self,sample["profile"],sample["pseudo"])
                 status["effectifs"] = "ok" if leads else "vide"
             except Exception as exc:
@@ -579,7 +581,7 @@ class MembersForum(Forum):
             display.update(total=total,rows=[{k:r[k] for k in ("id","topic","time","kind","item","amount","state") if k in r} for r in rows],
                            service="boutique-membres-v2",peFlashForum=8,peFlashFormat="grade-total",peFlashAuthor="validator-native-post",peFlashProgress=5,pePurchasePromotion=1,founderReadback="verified-native-register",weeklyRecruitmentRewards=1,podiumRegisterAccess=podium_access,checkedAt=int(time.time()*1000))
             own=json.dumps(display,ensure_ascii=False,separators=(",",":"))
-            self.send(form,"submit",{MIRROR:own})
+            self.send(mirror_form,"submit",{MIRROR:own})
             _,again,confirmed,published=self.banking(self.tech_profile)
             if (total,rows,own)!=(again,confirmed,published):
                 raise RuntimeError("Le témoin du service n'a pas été relu")

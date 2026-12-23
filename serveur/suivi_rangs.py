@@ -9,6 +9,7 @@ from urllib.parse import unquote, urlsplit
 from boutique_flash import forum_is, topic_path
 from boutique_forum import author_path, local, unique
 from rangs_flash import parse_flash, rank
+import groupes_suivi
 
 NOTICE = "/t908-gerer-les-groupes-forum-et-habbo"
 PAGE = re.compile(r"/t908(?:p\d+)?-gerer-les-groupes-forum-et-habbo")
@@ -25,6 +26,7 @@ LOG = logging.getLogger("pn.rangs")
 
 
 def schema(db):
+    groupes_suivi.schema(db)
     db.execute("""CREATE TABLE IF NOT EXISTS suivi_rangs(
         tid INTEGER PRIMARY KEY, path TEXT NOT NULL, description TEXT, etat TEXT,
         retry REAL DEFAULT 0, essais INTEGER DEFAULT 0, fiche TEXT)""")
@@ -83,7 +85,8 @@ def card_html(tid, path, change, bot):
                 f'padding:12px 16px;border-top:1px solid #d6e5ef"><strong>{action} du {title}</strong>'
                 f'<span id="{key}-{code}" class="pn-rang-check">À confirmer</span></div>')
     return (
-        f'<div id="{key}" class="pn-rang-card" data-pn-bot="{bot}" style="width:100%;box-sizing:border-box;'
+        f'<div id="{key}" class="pn-rang-card" data-pn-bot="{bot}" data-pn-gestion="{groupes_suivi.management(change)}" '
+        f'data-pn-nom="{safe(change["pseudo"])}" data-pn-cible="{safe(after)}" style="width:100%;box-sizing:border-box;'
         'background:#fff;border:1px solid #bbd4e4;border-radius:12px;overflow:hidden;text-align:left;'
         'color:#113754;font:14px/1.5 Arial,sans-serif">'
         '<div style="display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 16px;'
@@ -93,6 +96,7 @@ def card_html(tid, path, change, bot):
         f'<img src="{portrait}" width="39" alt="" style="image-rendering:pixelated;display:block;margin:0"></div>'
         f'<div style="background:#eff7fc;padding:12px 16px;font-weight:bold">{progression}</div>'
         + row("habbo", "badge Habbo") + row("forum", "groupe forum") +
+        f'<span id="{key}-info" style="display:block;margin:0 16px;font-size:13px;font-weight:bold;color:#184765"></span>'
         '<div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;'
         'background:#f4f8fc;border-top:1px solid #d6e5ef;padding:10px 16px;font-weight:bold">'
         f'<span id="{key}-etat">0/2 · À traiter</span><a href="{path}" style="color:#07567d;text-decoration:underline">'
@@ -131,7 +135,7 @@ def exists(forum, tid, first, exhaustive=True):
             if node.find_parent(class_=re.compile(r"^(quote|quotecontent|signature)$")):
                 continue
             if parent and not node.find_parent(["blockquote", "q"]) and author_path(parent) == forum.tech_profile:
-                return True
+                return int(re.fullmatch(r"p(\d+)",parent["id"])[1])
         if not exhaustive and path != NOTICE:
             break
         for link in doc.select(".pagination a[href]"):
@@ -142,13 +146,16 @@ def exists(forum, tid, first, exhaustive=True):
 
 
 def publish(forum, tid, path, change, exhaustive=True):
-    if exists(forum, tid, register(forum), exhaustive):
-        return
+    existing = exists(forum, tid, register(forum), exhaustive)
+    if existing:
+        return existing
     html = card_html(tid, path, change, forum.tech_profile)
     forum.send(reply_form(forum), "post", {"message":html, "disable_smilies":"on"},
                remove=("disable_html", "attach_sig", "preview", "notify"))
-    if not exists(forum, tid, register(forum), False):
+    pid = exists(forum, tid, register(forum), False)
+    if not pid:
         raise RuntimeError("Publication de la fiche à vérifier")
+    return pid
 
 
 def discover(db, doc):
@@ -169,18 +176,19 @@ def baseline(forum):
     # Les instantanés ne remplacent jamais une transition déjà observée.
     _, source = forum.edit_roster()
     raw = unique(re.findall(r'data-pn-roster="([^"]+)"', source))
-    members = [(m["pseudo"], m["rank"]) for m in json.loads(unquote(raw))["members"]]
+    members = [(m["pseudo"], m["rank"], m.get("profileUrl")) for m in json.loads(unquote(raw))["members"]]
     leads = forum.page("/t482-roles-de-la-direction-et-des-superviseurs")
     for title in leads.select("#main-content .postbody .content .pnd-name"):
         person = title.select_one(".pnd-who a[href]")
         grade = title.select_one("strong")
         if person and grade:
-            members.append((person.get_text(strip=True), grade.get_text(strip=True)))
+            members.append((person.get_text(strip=True), grade.get_text(strip=True), person["href"]))
     if not members:
         raise ValueError("Instantané de départ manquant")
     with forum.store:
-        for name, grade in members:
+        for name, grade, profile in members:
             remember(forum.store, "PN", name, grade)
+            groupes_suivi.keep_profile(forum.store, name, profile)
 
 
 def inspect_topic(forum, tid, path, description):
@@ -246,7 +254,9 @@ def deliver(forum, tid):
     with db:
         db.execute("BEGIN IMMEDIATE")
         path, data, n = db.execute("SELECT path,fiche,essais FROM suivi_rangs WHERE tid=?", (tid,)).fetchone()
-        publish(forum, tid, path, json.loads(data), exhaustive=n>1)
+        change = json.loads(data)
+        pid = publish(forum, tid, path, change, exhaustive=n>1)
+        groupes_suivi.open_case(db, tid, pid, change)
         db.execute("UPDATE suivi_rangs SET etat='publié',fiche=NULL WHERE tid=?", (tid,))
 
 
