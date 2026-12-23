@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T12:47:41+00:00",
+ "updated": "2026-12-23T12:53:12+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -419,7 +419,7 @@
    },
    {
     "name": "dadou07",
-    "value": 5636
+    "value": 5642
    },
    {
     "name": "habbo-160-3",
@@ -455,7 +455,7 @@
    },
    {
     "name": "tiff34",
-    "value": 2593
+    "value": 2599
    },
    {
     "name": "Hectorr",
@@ -490,11 +490,11 @@
     "value": 1718
    },
    {
-    "name": ".Libellule",
-    "value": 1666
+    "name": "Heezia",
+    "value": 1672
    },
    {
-    "name": "Heezia",
+    "name": ".Libellule",
     "value": 1666
    },
    {
@@ -613,11 +613,11 @@
   "week": [
    {
     "name": "Heezia",
-    "value": 1644
+    "value": 1650
    },
    {
     "name": "dadou07",
-    "value": 1451
+    "value": 1457
    },
    {
     "name": "Juni_",
@@ -736,6 +736,10 @@
     "value": 46
    },
    {
+    "name": "tiff34",
+    "value": 43
+   },
+   {
     "name": "Dissolution",
     "value": 42
    },
@@ -749,10 +753,6 @@
    },
    {
     "name": "CoreyTaylor",
-    "value": 37
-   },
-   {
-    "name": "tiff34",
     "value": 37
    },
    {
@@ -776,6 +776,10 @@
     "value": 25
    },
    {
+    "name": "Melinaaa-.",
+    "value": 22
+   },
+   {
     "name": "bhabbod8-4-5-5",
     "value": 20
    },
@@ -786,10 +790,6 @@
    {
     "name": "Niinii_",
     "value": 18
-   },
-   {
-    "name": "Melinaaa-.",
-    "value": 17
    },
    {
     "name": "Colonel_Famby",
