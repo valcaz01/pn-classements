@@ -14,6 +14,7 @@ from boutique_pe import ORDER_ID, PARIS, PROMOTIONS, TOPIC, add_point, week
 import primes_podium
 import demissions_manuelles
 import suivi_rangs
+import groupes_natifs
 
 MIRROR = "profile_field_2_5"
 FOUNDER_REGISTER = "profile_field_2_6"
@@ -551,6 +552,14 @@ class MembersForum(Forum):
                 display["suiviRangs"] = "908-ok" if hasattr(self, "depart_page") and self.tech_profile == "/u97" else "à vérifier"
             except Exception:
                 display["suiviRangs"] = "accès à vérifier"
+            # Lecture seule des formulaires d'un rang, d'un accès de pôle et de la Supervision.
+            status = {}
+            for gid in (4, 16, 7):
+                try:
+                    status[str(gid)] = "ok" if groupes_natifs.probe(self, gid) else "indisponible"
+                except Exception as exc:
+                    status[str(gid)] = type(exc).__name__
+            display["groupesForum"] = status
             display.update(total=total,rows=[{k:r[k] for k in ("id","topic","time","kind","item","amount","state") if k in r} for r in rows],
                            service="boutique-membres-v2",peFlashForum=8,peFlashFormat="grade-total",peFlashAuthor="validator-native-post",peFlashProgress=5,pePurchasePromotion=1,founderReadback="verified-native-register",weeklyRecruitmentRewards=1,podiumRegisterAccess=podium_access,checkedAt=int(time.time()*1000))
             own=json.dumps(display,ensure_ascii=False,separators=(",",":"))
