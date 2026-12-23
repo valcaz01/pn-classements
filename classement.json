@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T09:53:21+00:00",
+ "updated": "2026-12-23T09:58:21+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -149,7 +149,7 @@
    },
    {
     "name": "Gogoettiti",
-    "value": 50
+    "value": 51
    },
    {
     "name": "MagicalArt",
@@ -306,6 +306,10 @@
     "value": 4
    },
    {
+    "name": "Gogoettiti",
+    "value": 4
+   },
+   {
     "name": "LesdixGaga",
     "value": 4
    },
@@ -327,10 +331,6 @@
    },
    {
     "name": ".Libellule",
-    "value": 3
-   },
-   {
-    "name": "Gogoettiti",
     "value": 3
    },
    {
@@ -419,7 +419,7 @@
    },
    {
     "name": "dadou07",
-    "value": 5477
+    "value": 5482
    },
    {
     "name": "habbo-160-3",
@@ -439,7 +439,7 @@
    },
    {
     "name": "apo4020",
-    "value": 3831
+    "value": 3833
    },
    {
     "name": ".:Maye05:.",
@@ -535,7 +535,7 @@
    },
    {
     "name": "ptdrasmou",
-    "value": 1329
+    "value": 1331
    },
    {
     "name": "Thomaaas28",
@@ -617,7 +617,7 @@
    },
    {
     "name": "dadou07",
-    "value": 1292
+    "value": 1297
    },
    {
     "name": "Juni_",
@@ -625,7 +625,7 @@
    },
    {
     "name": "ptdrasmou",
-    "value": 829
+    "value": 831
    },
    {
     "name": ".:Maye05:.",
@@ -637,7 +637,7 @@
    },
    {
     "name": "apo4020",
-    "value": 406
+    "value": 408
    },
    {
     "name": "andrew16a",
@@ -677,7 +677,7 @@
    },
    {
     "name": "Mathematiquemnt",
-    "value": 123
+    "value": 128
    },
    {
     "name": "-Massimo-",
