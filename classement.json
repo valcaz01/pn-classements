@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T07:59:20+00:00",
+ "updated": "2026-12-23T08:04:50+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -439,7 +439,7 @@
    },
    {
     "name": "apo4020",
-    "value": 3760
+    "value": 3765
    },
    {
     "name": ".:Maye05:.",
@@ -641,7 +641,7 @@
    },
    {
     "name": "apo4020",
-    "value": 335
+    "value": 340
    },
    {
     "name": "-Kaweed",
@@ -720,6 +720,10 @@
     "value": 47
    },
    {
+    "name": "L-Hood",
+    "value": 47
+   },
+   {
     "name": "tcharmil",
     "value": 46
    },
@@ -729,10 +733,6 @@
    },
    {
     "name": "Dissolution",
-    "value": 42
-   },
-   {
-    "name": "L-Hood",
     "value": 42
    },
    {
