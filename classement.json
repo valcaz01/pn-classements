@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T17:06:13+00:00",
+ "updated": "2026-12-23T17:11:41+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
    {
     "name": "tiff34",
-    "value": 258
+    "value": 260
    },
    {
     "name": "BiBiCHarBo",
@@ -231,7 +231,7 @@
    },
    {
     "name": "tiff34",
-    "value": 17
+    "value": 19
    },
    {
     "name": "Pantheon_",
@@ -411,11 +411,11 @@
   "total": [
    {
     "name": "Padre",
-    "value": 6223
+    "value": 6227
    },
    {
     "name": "andrew16a",
-    "value": 6219
+    "value": 6224
    },
    {
     "name": "dadou07",
@@ -431,7 +431,7 @@
    },
    {
     "name": "Juni_",
-    "value": 4762
+    "value": 4767
    },
    {
     "name": "BiBiCHarBo",
@@ -463,7 +463,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 2437
+    "value": 2439
    },
    {
     "name": "Proxymore",
@@ -482,12 +482,12 @@
     "value": 1890
    },
    {
-    "name": "Systex",
-    "value": 1843
+    "name": "Heezia",
+    "value": 1844
    },
    {
-    "name": "Heezia",
-    "value": 1840
+    "name": "Systex",
+    "value": 1843
    },
    {
     "name": "Shizuku",
@@ -522,11 +522,11 @@
     "value": 1488
    },
    {
-    "name": "kouage32",
-    "value": 1435
+    "name": "p@chk@",
+    "value": 1438
    },
    {
-    "name": "p@chk@",
+    "name": "kouage32",
     "value": 1435
    },
    {
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Heezia",
-    "value": 1818
+    "value": 1822
    },
    {
     "name": "dadou07",
@@ -621,7 +621,7 @@
    },
    {
     "name": "Juni_",
-    "value": 1245
+    "value": 1250
    },
    {
     "name": "ptdrasmou",
@@ -641,7 +641,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 369
+    "value": 374
    },
    {
     "name": "thomas09249",
@@ -649,15 +649,15 @@
    },
    {
     "name": "Loopita",
-    "value": 263
+    "value": 267
+   },
+   {
+    "name": "-Kaweed",
+    "value": 244
    },
    {
     "name": "BiBiCHarBo",
     "value": 242
-   },
-   {
-    "name": "-Kaweed",
-    "value": 239
    },
    {
     "name": "Pantheon_",
@@ -665,15 +665,15 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 215
+    "value": 217
    },
    {
     "name": "p@chk@",
-    "value": 181
+    "value": 184
    },
    {
     "name": "Padre",
-    "value": 159
+    "value": 163
    },
    {
     "name": "j0hnnyzi",
@@ -705,7 +705,7 @@
    },
    {
     "name": "Sabrinaah",
-    "value": 60
+    "value": 61
    },
    {
     "name": "EvoVIII",
