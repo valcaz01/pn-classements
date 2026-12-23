@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T21:08:12+00:00",
+ "updated": "2026-12-23T21:13:40+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -419,11 +419,11 @@
    },
    {
     "name": "dadou07",
-    "value": 5945
+    "value": 5950
    },
    {
     "name": "Pantheon_",
-    "value": 4868
+    "value": 4873
    },
    {
     "name": "habbo-160-3",
@@ -431,7 +431,7 @@
    },
    {
     "name": "Juni_",
-    "value": 4817
+    "value": 4821
    },
    {
     "name": "BiBiCHarBo",
@@ -459,11 +459,11 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 2563
+    "value": 2566
    },
    {
     "name": "Hectorr",
-    "value": 2485
+    "value": 2491
    },
    {
     "name": "Proxymore",
@@ -475,11 +475,11 @@
    },
    {
     "name": "Heezia",
-    "value": 2047
+    "value": 2052
    },
    {
     "name": "Mr.Dino",
-    "value": 1934
+    "value": 1939
    },
    {
     "name": "thomas09249",
@@ -558,12 +558,12 @@
     "value": 1024
    },
    {
-    "name": "Monsieur-RF",
+    "name": "Lovepanda",
     "value": 1014
    },
    {
-    "name": "Lovepanda",
-    "value": 1010
+    "name": "Monsieur-RF",
+    "value": 1014
    },
    {
     "name": "Astreu",
@@ -613,15 +613,15 @@
   "week": [
    {
     "name": "Heezia",
-    "value": 2025
+    "value": 2030
    },
    {
     "name": "dadou07",
-    "value": 1760
+    "value": 1765
    },
    {
     "name": "Juni_",
-    "value": 1300
+    "value": 1304
    },
    {
     "name": "ptdrasmou",
@@ -653,7 +653,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 341
+    "value": 344
    },
    {
     "name": "-Kaweed",
@@ -665,7 +665,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 223
+    "value": 228
    },
    {
     "name": "p@chk@",
@@ -709,7 +709,11 @@
    },
    {
     "name": "Mr.Dino",
-    "value": 78
+    "value": 83
+   },
+   {
+    "name": "Hectorr",
+    "value": 65
    },
    {
     "name": "Sabrinaah",
@@ -717,10 +721,6 @@
    },
    {
     "name": "EvoVIII",
-    "value": 59
-   },
-   {
-    "name": "Hectorr",
     "value": 59
    },
    {
@@ -792,6 +792,10 @@
     "value": 20
    },
    {
+    "name": "Lovepanda",
+    "value": 20
+   },
+   {
     "name": "mickey012803",
     "value": 18
    },
@@ -805,10 +809,6 @@
    },
    {
     "name": "Colonel_Famby",
-    "value": 16
-   },
-   {
-    "name": "Lovepanda",
     "value": 16
    }
   ]
