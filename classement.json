@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T19:23:42+00:00",
+ "updated": "2026-12-23T19:29:13+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -475,7 +475,7 @@
    },
    {
     "name": "Heezia",
-    "value": 1950
+    "value": 1956
    },
    {
     "name": "thomas09249",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Heezia",
-    "value": 1928
+    "value": 1934
    },
    {
     "name": "dadou07",
@@ -649,7 +649,7 @@
    },
    {
     "name": "Loopita",
-    "value": 322
+    "value": 325
    },
    {
     "name": "-Kaweed",
@@ -800,16 +800,16 @@
     "value": 18
    },
    {
+    "name": ".Dylan.",
+    "value": 16
+   },
+   {
     "name": "Colonel_Famby",
     "value": 16
    },
    {
     "name": "Zebigboss13140",
     "value": 16
-   },
-   {
-    "name": "Icarem",
-    "value": 15
    }
   ]
  }
