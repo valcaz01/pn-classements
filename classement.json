@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T09:09:53+00:00",
+ "updated": "2026-12-23T09:15:20+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -439,7 +439,7 @@
    },
    {
     "name": "apo4020",
-    "value": 3807
+    "value": 3809
    },
    {
     "name": ".:Maye05:.",
@@ -637,7 +637,7 @@
    },
    {
     "name": "apo4020",
-    "value": 382
+    "value": 384
    },
    {
     "name": "andrew16a",
@@ -800,16 +800,16 @@
     "value": 12
    },
    {
+    "name": "@Octavio@",
+    "value": 9
+   },
+   {
     "name": "Xdmymyxd",
     "value": 9
    },
    {
     "name": ":::A:::UNICORN",
     "value": 8
-   },
-   {
-    "name": "Edri",
-    "value": 7
    }
   ]
  }
