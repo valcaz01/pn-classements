@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T12:20:13+00:00",
+ "updated": "2026-12-23T12:25:41+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -419,7 +419,7 @@
    },
    {
     "name": "dadou07",
-    "value": 5612
+    "value": 5617
    },
    {
     "name": "habbo-160-3",
@@ -455,7 +455,7 @@
    },
    {
     "name": "tiff34",
-    "value": 2571
+    "value": 2577
    },
    {
     "name": "Hectorr",
@@ -617,7 +617,7 @@
    },
    {
     "name": "dadou07",
-    "value": 1427
+    "value": 1432
    },
    {
     "name": "Juni_",
@@ -772,6 +772,10 @@
     "value": 25
    },
    {
+    "name": "tiff34",
+    "value": 21
+   },
+   {
     "name": "bhabbod8-4-5-5",
     "value": 20
    },
@@ -793,10 +797,6 @@
    },
    {
     "name": "MagicalArt",
-    "value": 15
-   },
-   {
-    "name": "tiff34",
     "value": 15
    },
    {
