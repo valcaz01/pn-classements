@@ -14,7 +14,8 @@ from boutique_pe import ORDER_ID, PARIS, PROMOTIONS, TOPIC, add_point, week
 import primes_podium
 import demissions_manuelles
 import suivi_rangs
-import groupes_natifs
+import groupes_admin
+import groupes_identite
 
 MIRROR = "profile_field_2_5"
 FOUNDER_REGISTER = "profile_field_2_6"
@@ -553,12 +554,27 @@ class MembersForum(Forum):
             except Exception:
                 display["suiviRangs"] = "accès à vérifier"
             # Lecture seule des formulaires d'un rang, d'un accès de pôle et de la Supervision.
-            status = {}
-            for gid in (4, 16, 7):
+            status = {"source":"panneau"}
+            def where(exc):
+                return type(exc).__name__+"-"+"-".join(str(f.lineno) for f in traceback.extract_tb(exc.__traceback__)
+                    if "groupes_" in f.filename)
+            for gid in (4, 16, 7, 8, 1):
                 try:
-                    status[str(gid)] = "ok" if groupes_natifs.probe(self, gid) else "indisponible"
+                    people, form, _ = groupes_admin._scan(self, gid)
+                    if gid in groupes_admin.WRITABLE:
+                        groupes_admin._button(form,"add_user_action")
+                        groupes_admin._button(form,"user_delete_action")
+                    status[str(gid)] = "ok" if people else "vide"
                 except Exception as exc:
-                    status[str(gid)] = type(exc).__name__
+                    status[str(gid)] = where(exc)
+            try:
+                ordinary = list(groupes_identite._roster(self))
+                leads = list(groupes_identite._leadership(self))
+                sample = next(row for row in ordinary if row["grade"] == "Major")
+                groupes_identite._username(self,sample["profile"],sample["pseudo"])
+                status["effectifs"] = "ok" if leads else "vide"
+            except Exception as exc:
+                status["effectifs"] = where(exc)
             display["groupesForum"] = status
             display.update(total=total,rows=[{k:r[k] for k in ("id","topic","time","kind","item","amount","state") if k in r} for r in rows],
                            service="boutique-membres-v2",peFlashForum=8,peFlashFormat="grade-total",peFlashAuthor="validator-native-post",peFlashProgress=5,pePurchasePromotion=1,founderReadback="verified-native-register",weeklyRecruitmentRewards=1,podiumRegisterAccess=podium_access,checkedAt=int(time.time()*1000))
