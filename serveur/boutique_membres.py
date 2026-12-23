@@ -17,6 +17,7 @@ import suivi_rangs
 import groupes_admin
 import groupes_identite
 import groupes_suivi
+import suggestions
 
 MIRROR = "profile_field_2_5"
 FOUNDER_REGISTER = "profile_field_2_6"
@@ -464,6 +465,11 @@ class MembersForum(Forum):
                 raise ValueError("Identité du bot indisponible")
             self.tech_profile="/u"+f["value"]
             self.init_founder()
+        # Une échéance de sondage passe avant les autres vérifications de ce cycle.
+        try:
+            suggestions.cycle(self)
+        except Exception as error:
+            logging.getLogger("pn.suggestions").warning("Consultations à reprendre (%s)",type(error).__name__)
         topics=self.topics()
         self.fresh_archives={}
         self.has_open_orders=bool(topics)
@@ -578,6 +584,7 @@ class MembersForum(Forum):
             except Exception as exc:
                 status["effectifs"] = where(exc)
             display["groupesForum"] = status
+            display["suggestions"] = getattr(self,"suggestions_status","v1-indisponible")
             display.update(total=total,rows=[{k:r[k] for k in ("id","topic","time","kind","item","amount","state") if k in r} for r in rows],
                            service="boutique-membres-v2",peFlashForum=8,peFlashFormat="grade-total",peFlashAuthor="validator-native-post",peFlashProgress=5,pePurchasePromotion=1,founderReadback="verified-native-register",weeklyRecruitmentRewards=1,podiumRegisterAccess=podium_access,checkedAt=int(time.time()*1000))
             own=json.dumps(display,ensure_ascii=False,separators=(",",":"))

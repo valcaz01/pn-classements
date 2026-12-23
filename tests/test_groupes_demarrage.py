@@ -35,7 +35,8 @@ class Startup(unittest.TestCase):
             return {"/u42":"Personne"}, group_form, None
         for mod, funcs in [(service.suivi_rangs, ("cycle","register","reply_form")),
                            (service.primes_podium, ("process_due","register","reply_form")),
-                           (service.demissions_manuelles, ("cycle",)), (service.groupes_suivi, ("cycle",))]:
+                           (service.demissions_manuelles, ("cycle",)), (service.groupes_suivi, ("cycle",)),
+                           (service.suggestions, ("cycle",))]:
             for func in funcs:
                 self.enterContext(patch.object(mod,func))
         self.enterContext(patch.object(service.groupes_admin,"_scan",side_effect=scan))
