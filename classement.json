@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T11:36:41+00:00",
+ "updated": "2026-12-23T11:42:10+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -21,7 +21,7 @@
    },
    {
     "name": "dadou07",
-    "value": 212
+    "value": 213
    },
    {
     "name": "Pantheon_",
@@ -140,15 +140,15 @@
     "value": 57
    },
    {
+    "name": "MagicalArt",
+    "value": 54
+   },
+   {
     "name": "fym",
     "value": 53
    },
    {
     "name": "gotica",
-    "value": 52
-   },
-   {
-    "name": "MagicalArt",
     "value": 52
    },
    {
@@ -207,7 +207,7 @@
   "week": [
    {
     "name": "dadou07",
-    "value": 34
+    "value": 35
    },
    {
     "name": ".:Maye05:.",
@@ -318,6 +318,10 @@
     "value": 4
    },
    {
+    "name": "MagicalArt",
+    "value": 4
+   },
+   {
     "name": "Piingouin.",
     "value": 4
    },
@@ -359,10 +363,6 @@
    },
    {
     "name": "Kouukii",
-    "value": 2
-   },
-   {
-    "name": "MagicalArt",
     "value": 2
    },
    {
@@ -419,7 +419,7 @@
    },
    {
     "name": "dadou07",
-    "value": 5576
+    "value": 5579
    },
    {
     "name": "habbo-160-3",
@@ -575,7 +575,7 @@
    },
    {
     "name": "MagicalArt",
-    "value": 801
+    "value": 804
    },
    {
     "name": "Zebra-",
@@ -617,7 +617,7 @@
    },
    {
     "name": "dadou07",
-    "value": 1391
+    "value": 1394
    },
    {
     "name": "Juni_",
