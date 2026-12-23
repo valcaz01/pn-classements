@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T00:05:22+00:00",
+ "updated": "2026-12-23T00:10:48+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
    {
     "name": "tiff34",
-    "value": 253
+    "value": 254
    },
    {
     "name": "BiBiCHarBo",
@@ -231,7 +231,11 @@
    },
    {
     "name": "tiff34",
-    "value": 12
+    "value": 13
+   },
+   {
+    "name": "-Kaweed",
+    "value": 11
    },
    {
     "name": "andrew16a",
@@ -244,10 +248,6 @@
    {
     "name": "VA2S",
     "value": 10
-   },
-   {
-    "name": "-Kaweed",
-    "value": 9
    },
    {
     "name": "apo4020",
@@ -411,7 +411,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 6158
+    "value": 6162
    },
    {
     "name": "dadou07",
@@ -519,7 +519,7 @@
    },
    {
     "name": "Heezia",
-    "value": 1399
+    "value": 1404
    },
    {
     "name": "p@chk@",
@@ -609,7 +609,7 @@
   "week": [
    {
     "name": "Heezia",
-    "value": 1377
+    "value": 1382
    },
    {
     "name": "dadou07",
@@ -637,11 +637,11 @@
    },
    {
     "name": "andrew16a",
-    "value": 308
+    "value": 312
    },
    {
     "name": "-Kaweed",
-    "value": 222
+    "value": 226
    },
    {
     "name": "thomas09249",
