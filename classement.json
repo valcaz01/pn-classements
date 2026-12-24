@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T15:13:24+00:00",
+ "updated": "2026-12-24T15:18:59+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -411,11 +411,11 @@
   "total": [
    {
     "name": "andrew16a",
-    "value": 6542
+    "value": 6544
    },
    {
     "name": "dadou07",
-    "value": 6296
+    "value": 6301
    },
    {
     "name": "Padre",
@@ -423,7 +423,7 @@
    },
    {
     "name": "Juni_",
-    "value": 5180
+    "value": 5185
    },
    {
     "name": "habbo-160-3",
@@ -459,7 +459,7 @@
    },
    {
     "name": "Heezia",
-    "value": 2615
+    "value": 2620
    },
    {
     "name": "L.Chevalier30",
@@ -483,7 +483,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 1911
+    "value": 1917
    },
    {
     "name": "Systex",
@@ -571,7 +571,7 @@
    },
    {
     "name": "elena6868",
-    "value": 851
+    "value": 855
    },
    {
     "name": "MagicalArt",
@@ -613,15 +613,15 @@
   "week": [
    {
     "name": "Heezia",
-    "value": 2593
+    "value": 2598
    },
    {
     "name": "dadou07",
-    "value": 2112
+    "value": 2117
    },
    {
     "name": "Juni_",
-    "value": 1663
+    "value": 1668
    },
    {
     "name": "ptdrasmou",
@@ -629,7 +629,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 692
+    "value": 694
    },
    {
     "name": ".:Maye05:.",
@@ -649,7 +649,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 353
+    "value": 359
    },
    {
     "name": "L.Chevalier30",
@@ -701,7 +701,7 @@
    },
    {
     "name": "habbo7645",
-    "value": 123
+    "value": 128
    },
    {
     "name": "-Massimo-",
@@ -710,6 +710,10 @@
    {
     "name": "xX_Reiina_Xx",
     "value": 115
+   },
+   {
+    "name": "elena6868",
+    "value": 103
    },
    {
     "name": "Melinaaa-.",
@@ -722,10 +726,6 @@
    {
     "name": "Hectorr",
     "value": 100
-   },
-   {
-    "name": "elena6868",
-    "value": 99
    },
    {
     "name": "Mr.Dino",
@@ -744,12 +744,12 @@
     "value": 61
    },
    {
-    "name": "EvoVIII",
-    "value": 59
+    "name": "ydob",
+    "value": 60
    },
    {
-    "name": "ydob",
-    "value": 55
+    "name": "EvoVIII",
+    "value": 59
    },
    {
     "name": "L-Hood",
