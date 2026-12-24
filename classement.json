@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T12:55:58+00:00",
+ "updated": "2026-12-24T13:01:30+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -136,16 +136,16 @@
     "value": 62
    },
    {
+    "name": "MagicalArt",
+    "value": 58
+   },
+   {
     "name": "Piingouin.",
     "value": 57
    },
    {
     "name": "gotica",
     "value": 55
-   },
-   {
-    "name": "MagicalArt",
-    "value": 54
    },
    {
     "name": "fym",
@@ -286,6 +286,10 @@
     "value": 8
    },
    {
+    "name": "MagicalArt",
+    "value": 8
+   },
+   {
     "name": "Edri",
     "value": 7
    },
@@ -322,6 +326,10 @@
     "value": 5
    },
    {
+    "name": "ptdrasmou",
+    "value": 5
+   },
+   {
     "name": "Gogoettiti",
     "value": 4
    },
@@ -330,19 +338,11 @@
     "value": 4
    },
    {
-    "name": "MagicalArt",
-    "value": 4
-   },
-   {
     "name": "Piingouin.",
     "value": 4
    },
    {
     "name": "Proxymore",
-    "value": 4
-   },
-   {
-    "name": "ptdrasmou",
     "value": 4
    },
    {
@@ -531,7 +531,7 @@
    },
    {
     "name": "ptdrasmou",
-    "value": 1360
+    "value": 1363
    },
    {
     "name": "fym",
@@ -625,7 +625,7 @@
    },
    {
     "name": "ptdrasmou",
-    "value": 860
+    "value": 863
    },
    {
     "name": ".:Maye05:.",
@@ -681,7 +681,7 @@
    },
    {
     "name": "Fleur-IRIS",
-    "value": 192
+    "value": 194
    },
    {
     "name": "Padre",
