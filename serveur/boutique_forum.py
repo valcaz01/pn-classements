@@ -15,6 +15,19 @@ from bs4 import BeautifulSoup, SoupStrainer
 
 from boutique_pe import BUYER, ORDER_ID, PRICE, TOPIC, settle
 
+
+class SessionExpired(PermissionError):
+    """Le forum demande une nouvelle connexion du compte technique."""
+
+
+class TopicUnavailable(RuntimeError):
+    """Réponse HTTP pour une page de sujet quelconque."""
+
+
+class MissingTopic(RuntimeError):
+    """Le sujet a disparu. Aucune action automatique ne doit le recréer."""
+
+
 ORIGIN = "https://www.pn-rpg.fr"
 BANK = "profile_field_10_3"
 LEDGER = "profile_field_2_4"
@@ -126,6 +139,9 @@ class Forum:
     def page(self, url, data=None):
         url = local(url)
         for _ in range(5):
+            path = urlsplit(url).path
+            if self.bank_url and path == "/login":
+                raise SessionExpired("Session Forumactif expirée")
             res = self.http.request("GET" if data is None else "POST", url, data=data,
                                     timeout=(6, 20), allow_redirects=False)
             if res.is_redirect:
@@ -133,6 +149,8 @@ class Forum:
                 if res.status_code not in (307, 308):
                     data = None
                 continue
+            if res.status_code in (404, 410) and data is None and TOPIC.fullmatch(path):
+                raise TopicUnavailable(path)
             if res.status_code != 200:
                 raise RuntimeError("Réponse Forumactif " + str(res.status_code))
             form_only = data is None and urlsplit(url).path=="/post"
@@ -359,11 +377,25 @@ class Forum:
         if not result or author_path(result.find_parent(class_="post")) != row["reviewedBy"]:
             raise RuntimeError("Publication de la décision à reprendre")
 
+    def order_topic(self,path):
+        try:
+            doc=self.page(path)
+        except TopicUnavailable as error:
+            # Une erreur sur une page annexe ne prouve pas la suppression de la demande.
+            if error.args[0]==path:
+                raise MissingTopic("Sujet indisponible") from error
+            raise
+        if not doc.select_one("#main-content .post") and re.search(
+            r"sujet (?:ou message |ou le message )?(?:que vous recherchez |demandé )?n['’]existe (?:pas|plus)",
+            doc.get_text(" ",strip=True), re.I):
+            raise MissingTopic("Sujet supprimé")
+        return doc
+
     def archive(self,row):
         path,oid,state=row["topic"],row["id"],row["state"]
         number=TOPIC.fullmatch(path)[1]
         def read():
-            doc=self.page(path)
+            doc=self.order_topic(path)
             if not doc.select_one('.sub-header-path a[href^="/f72-"], .sub-header-path a[href^="/f73-"]'):
                 raise ValueError("Sujet hors boutique")
             first = doc.select_one('#main-content .post')
@@ -459,7 +491,10 @@ class Boutique:
                 db.execute("CREATE TABLE IF NOT EXISTS archived (oid TEXT PRIMARY KEY)")
                 self.forum.store=db
                 self.forum.cycle()
-            self.health.write_text("Connecté · boutique membres vérifiée\n",encoding="utf-8")
+            health="Connecté · boutique membres vérifiée"
+            if getattr(self.forum,"has_isolated_orders",False) is True:
+                health+=" · dossier isolé à vérifier"
+            self.health.write_text(health+"\n",encoding="utf-8")
             self.order_retries=0
             self.network_failures=0
             if not self.forum.has_open_orders:
@@ -467,20 +502,23 @@ class Boutique:
         except OrderRetry:
             self.order_retries+=1
             self.health.write_text("Traitement enregistré · reprise au prochain passage\n",encoding="utf-8")
-            if self.order_retries>=3:
-                self.forum=None
-                self.order_retries=0
+            # Un dossier isolé ne doit pas déconnecter le bot ni retarder les autres.
+            self.network_failures=0
         except Exception as error:
             # Les réponses, paramètres de session et données de profil restent privés.
             logging.getLogger("pn.boutique").warning("Boutique suspendue (%s)",type(error).__name__)
-            self.forum=None
+            connecting = self.forum is None
+            if not isinstance(error,(requests.Timeout,requests.ConnectionError)):
+                self.forum=None
             frames = traceback.extract_tb(error.__traceback__)
-            location = next((f for f in reversed(frames) if f.filename.endswith(("boutique_forum.py","boutique_pe.py")) and f.name != "unique"), None)
+            location = next((f for f in reversed(frames) if f.filename.endswith(("boutique_forum.py","boutique_membres.py","boutique_pe.py")) and f.name != "unique"), None)
             stage = f" · {location.name} (ligne {location.lineno})" if location else ""
             detail = " · "+str(error) if isinstance(error,BankResponse) else ""
             self.health.write_text("Connexion ou traitement à vérifier · "+type(error).__name__+stage+detail+"\n",encoding="utf-8")
-            delay=300
-            if isinstance(error,(requests.Timeout,requests.ConnectionError)):
-                self.network_failures=min(self.network_failures+1,6)
-                delay=min(300,10*2**(self.network_failures-1))
+            # Une session expirée peut être renouvelée au prochain passage. En cas
+            # de refus à la connexion, éviter les tentatives en rafale.
+            self.network_failures=min(self.network_failures+1,7)
+            delay=min(120,2**self.network_failures)
+            if connecting and isinstance(error,(PermissionError,ValueError)):
+                delay=300
             self.retry_after=time.monotonic()+delay

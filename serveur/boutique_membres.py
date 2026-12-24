@@ -8,7 +8,7 @@ import traceback
 from datetime import datetime, timedelta
 from urllib.parse import parse_qs, urlsplit
 
-from boutique_forum import BANK, LEDGER, Forum, OrderRetry, author_path, local, requested_decision, unique
+from boutique_forum import BANK, LEDGER, Forum, MissingTopic, OrderRetry, SessionExpired, author_path, local, requested_decision, unique
 from boutique_flash import forum_is, prepare_receipt, publish_flash, signed_receipt, signal_debit, topic_path
 from boutique_pe import ORDER_ID, PARIS, PROMOTIONS, TOPIC, add_point, week
 import primes_podium
@@ -27,6 +27,10 @@ PROFILE = re.compile(r"/u[1-9]\d*")
 FEMININE_PROFILE = {"Brigadier":"Brigadière","Brigadier-chef":"Brigadière-cheffe","Lieutenant":"Lieutenante",
                     "Commandant":"Commandante","Commissaire adjoint":"Commissaire adjointe"}
 MONTHS = ["jan", "fév", "mar", "avr", "mai", "juin", "juil", "aoû", "sep", "oct", "nov", "déc"]
+
+
+class OrderMismatch(ValueError):
+    """Les données de la fiche ont divergé du registre de la boutique."""
 
 
 def posted_at(post, now):
@@ -215,6 +219,8 @@ class MembersForum(Forum):
             links=[a["href"] for a in profile.select('a[href*="part=users_groups"]') if valid(a["href"])]
             self.admin_links[buyer]=unique(list(dict.fromkeys(links)))
         page=self.page(self.admin_links[buyer])
+        if not page.select_one(f'[name="{BANK}"]') and page.select_one('form input[name="password"]'):
+            raise SessionExpired("Le panneau d'administration demande une reconnexion")
         bank=unique(page.select(f'[name="{BANK}"]'))
         form=bank.find_parent("form")
         if not form or not valid(form["action"]):
@@ -241,7 +247,7 @@ class MembersForum(Forum):
             raise ValueError("Registre du fondateur non initialisé")
         return form,data["total"],data["rows"],""
 
-    def save_bank(self,buyer,before,total,rows):
+    def save_bank(self,buyer,before,total,rows,*,deposit_id=None):
         form,previous,stored,_=self.banking(buyer)
         if before!=(previous,stored) or not 0<=total<=99999999:
             raise RuntimeError("Le compte vient de changer")
@@ -256,9 +262,20 @@ class MembersForum(Forum):
             register=compact(dict(buyer=buyer,total=total,rows=rows))
             if len(register)>=29950:
                 raise ValueError("Capacité du registre atteinte")
-            self.send(form,"submit",{FOUNDER_REGISTER:register})
+            changes={FOUNDER_REGISTER:register}
         else:
-            self.send(form,"submit",{BANK:str(total),LEDGER:ledger,MIRROR:projection})
+            changes={BANK:str(total),LEDGER:ledger,MIRROR:projection}
+        if deposit_id:
+            # Ne jamais rejouer un POST après une coupure. Seule la relecture du
+            # journal du même bénéficiaire peut alors confirmer le crédit.
+            with self.store:
+                claimed=self.store.execute(
+                    "UPDATE member_orders SET credit_sent=1 WHERE oid=? AND buyer=? AND item='deposit' "
+                    "AND reviewer IS NOT NULL AND reason IS NULL AND credit_sent=0 AND receipt IS NULL AND finished=0",
+                    (deposit_id,buyer))
+                if claimed.rowcount!=1:
+                    raise RuntimeError("Crédit déjà transmis, vérification nécessaire")
+        self.send(form,"submit",changes)
         _,saved,confirmed,display=self.banking(buyer)
         if saved!=total or rows!=confirmed or (buyer!="/u1" and display!=projection):
             raise RuntimeError("Mise à jour bancaire non confirmée")
@@ -284,6 +301,8 @@ class MembersForum(Forum):
         self.last_post_ids={}
         for url in pages:
             doc=self.page(url)
+            if self.bank_url and not doc.select_one("#logout"):
+                raise SessionExpired("La connexion du compte technique est à vérifier")
             if not doc.select_one("#main-content"):
                 raise ValueError("Forum Boutique indisponible")
             for a in doc.select("#main-content a.topictitle[href]"):
@@ -315,16 +334,20 @@ class MembersForum(Forum):
         self.send(form,"post",{"message":message,"disable_bbcode":"on"},("preview","disable_html"))
 
     def process_topic(self,tid,path,groups):
-        doc=self.page(path)
+        doc=self.order_topic(path)
         row=order_info(doc,path,datetime.now(PARIS))
         if not row:
+            if self.store.execute("SELECT 1 FROM member_orders WHERE tid=? AND finished=0",(tid,)).fetchone():
+                raise OrderMismatch("La demande enregistrée n'est plus lisible")
             return
         oid,buyer=row["id"],row["purchaser"]
         immutable=(tid,buyer,row["item"],row["amount"],row["time"])
         with self.store:
             self.store.execute("INSERT OR IGNORE INTO member_orders(oid,tid,buyer,item,amount,at) VALUES (?,?,?,?,?,?)",(oid,*immutable))
-        record=self.store.execute("SELECT tid,buyer,item,amount,at,reviewer,reason,finished FROM member_orders WHERE oid=?",(oid,)).fetchone()
-        if not record or record[:5]!=immutable or record[7]:
+        record=self.store.execute("SELECT tid,buyer,item,amount,at,reviewer,reason,finished,credit_sent FROM member_orders WHERE oid=?",(oid,)).fetchone()
+        if not record or record[:5]!=immutable:
+            raise OrderMismatch("Référence ou données de demande modifiées")
+        if record[7]:
             return
         posts=doc.select("#main-content .post")[1:]
         # Une réservation déjà vérifiée sans nouvelle décision n’a pas besoin de
@@ -334,10 +357,22 @@ class MembersForum(Forum):
         if not record[5] and self.pending_checks.get(oid,0)>time.monotonic() and not any(
                 p.select_one(f'.pn-decision-{row["item"]}-{row["amount"]}') for p in posts):
             return
-        _,total,rows,_=self.banking(buyer)
-        existing=next((r for r in rows if r.get("id")==oid),None)
+        _,total,rows,mirror=self.banking(buyer)
+        matches=[r for r in rows if r.get("id")==oid]
+        if len(matches)>1:
+            raise OrderMismatch("Plusieurs lignes du journal portent la même référence")
+        existing=matches[0] if matches else None
         if existing and any(existing.get(k)!=row[k] for k in ("topic","purchaser","kind","item","amount","time")):
-            raise ValueError("La demande ne correspond plus au journal")
+            raise OrderMismatch("La demande ne correspond plus au journal")
+        if record[8]:
+            if not existing or existing.get("state")!="done" or existing.get("reviewedBy")!=record[5]:
+                raise RuntimeError("Envoi bancaire incertain, crédit à vérifier sans nouvel envoi")
+            if buyer!="/u1":
+                display=json.loads(mirror or "{}")
+                if display.get("total")!=total or not any(
+                        r.get("id")==oid and r.get("state")=="done" and r.get("amount")==row["amount"]
+                        for r in display.get("rows",[])):
+                    raise RuntimeError("Crédit à vérifier dans la copie de consultation")
         row["version"]=2
         before=(total,list(rows))
         issue=unavailable(total,rows,row) if not existing or existing["state"]=="pending" else ""
@@ -375,7 +410,9 @@ class MembersForum(Forum):
             self.pending_checks.pop(oid,None)
             reviewer,reason=decisions[0]
             with self.store:
-                self.store.execute("UPDATE member_orders SET reviewer=?,reason=? WHERE oid=? AND reviewer IS NULL",(reviewer,reason,oid))
+                claimed=self.store.execute("UPDATE member_orders SET reviewer=?,reason=? WHERE oid=? AND reviewer IS NULL",(reviewer,reason,oid))
+                if claimed.rowcount!=1:
+                    raise OrderMismatch("Une décision concurrente a déjà été enregistrée")
         if not existing or existing["state"]=="pending":
             if not reason and issue:
                 raise ValueError("Solde ou réservation à vérifier")
@@ -385,7 +422,10 @@ class MembersForum(Forum):
             if reason:
                 receipt["reason"]=reason
             updated=[receipt if r["id"]==oid else r for r in rows] if existing else rows+[receipt]
-            self.save_bank(buyer,before,new_total,updated)
+            if row["kind"]=="deposit" and not reason:
+                self.save_bank(buyer,before,new_total,updated,deposit_id=oid)
+            else:
+                self.save_bank(buyer,before,new_total,updated)
         else:
             receipt=existing
         pe_granted = receipt["state"]=="done" and receipt["item"]=="pe"
@@ -439,7 +479,7 @@ class MembersForum(Forum):
         stage = {"reference":str(reference),"error":type(error).__name__,
                  "steps":[f"{f.name}:{f.lineno}" for f in frames[-5:]]}
         logging.getLogger("pn.boutique").warning("Reprise boutique : %s",stage)
-        if not getattr(self,"admin_links",None):
+        if not hasattr(self,"admin_links"):
             return
         try:
             form,_,_,mirror=self.native_banking(self.tech_profile)
@@ -447,12 +487,52 @@ class MembersForum(Forum):
             if display.get("pendingStage")!=stage:
                 display["pendingStage"]=stage
                 self.send(form,"submit",{MIRROR:json.dumps(display,ensure_ascii=False,separators=(",",":"))})
-            self.ready_checked=False
         except Exception:
             logging.getLogger("pn.boutique").warning("État de reprise indisponible")
 
+    def retry_order(self,reference,error):
+        # Une erreur locale n'invalide ni la session ni les autres commandes.
+        if isinstance(error,SessionExpired):
+            raise error
+        key=str(reference)
+        count=self.store.execute("SELECT attempts FROM order_retries WHERE ref=?",(key,)).fetchone()
+        attempt=(count[0] if count else 0)+1
+        # Le premier incident transitoire est relu dès le cycle suivant.
+        # Un sujet supprimé attend une vérification manuelle, même après redémarrage.
+        retry=None if isinstance(error,MissingTopic) else time.time()+(0 if attempt==1 else min(600,2**min(10,attempt)))
+        with self.store:
+            self.store.execute("INSERT OR REPLACE INTO order_retries(ref,attempts,retry) VALUES(?,?,?)",
+                               (key,attempt,retry))
+        if attempt==1 or retry is None:
+            self.report_stage(error,reference)
+        if getattr(self,"admin_links",None):
+            self.admin_links.clear()
+
+    def clear_retry(self,reference):
+        with self.store:
+            self.store.execute("DELETE FROM order_retries WHERE ref=?",(str(reference),))
+        # Ne retirer l'alerte qu'après vérification de la dernière reprise.
+        if not hasattr(self,"admin_links") or self.store.execute("SELECT 1 FROM order_retries LIMIT 1").fetchone():
+            return
+        try:
+            form,_,_,mirror=self.native_banking(self.tech_profile)
+            display=json.loads(mirror or "{}")
+            if display.pop("pendingStage",None) is not None:
+                self.send(form,"submit",{MIRROR:json.dumps(display,ensure_ascii=False,separators=(",",":"))})
+        except Exception:
+            logging.getLogger("pn.boutique").warning("Alerte de reprise à actualiser")
+
     def cycle(self):
         self.store.execute("CREATE TABLE IF NOT EXISTS member_orders(oid TEXT PRIMARY KEY,tid INTEGER UNIQUE,buyer TEXT,item TEXT,amount INTEGER,at INTEGER,reviewer TEXT,reason TEXT,receipt TEXT,finished INTEGER DEFAULT 0)")
+        if "credit_sent" not in {col[1] for col in self.store.execute("PRAGMA table_info(member_orders)")}:
+            with self.store:
+                self.store.execute("BEGIN IMMEDIATE")
+                self.store.execute("ALTER TABLE member_orders ADD COLUMN credit_sent INTEGER NOT NULL DEFAULT 0")
+                # Une validation déjà commencée avant la migration a pu atteindre
+                # Forumactif. On relit son journal sans renvoyer le crédit.
+                self.store.execute("UPDATE member_orders SET credit_sent=1 WHERE item='deposit' AND "
+                                   "reviewer IS NOT NULL AND reason IS NULL AND receipt IS NULL AND finished=0")
+        self.store.execute("CREATE TABLE IF NOT EXISTS order_retries(ref TEXT PRIMARY KEY,attempts INTEGER NOT NULL,retry REAL)")
         self.store.execute("CREATE TABLE IF NOT EXISTS pe_flashes(oid TEXT PRIMARY KEY,purchase TEXT NOT NULL,pseudo TEXT NOT NULL,published TEXT,grade TEXT,points NUMERIC)")
         columns={col[1] for col in self.store.execute("PRAGMA table_info(pe_flashes)")}
         for col,kind in (("grade","TEXT"),("points","NUMERIC"),("source_post","TEXT"),("previous_grade","TEXT")):
@@ -471,6 +551,8 @@ class MembersForum(Forum):
         except Exception as error:
             logging.getLogger("pn.suggestions").warning("Consultations à reprendre (%s)",type(error).__name__)
         topics=self.topics()
+        retries=dict(self.store.execute("SELECT ref,retry FROM order_retries"))
+        waiting={ref for ref,due in retries.items() if due is None or due>time.time()}
         self.fresh_archives={}
         self.has_open_orders=bool(topics)
         if not hasattr(self,"checked_posts"):
@@ -480,27 +562,39 @@ class MembersForum(Forum):
         failures=0
         for tid,receipt in finished:
             topics.pop(tid,None)
+            if str(tid) in waiting:
+                continue
             try: self.finish_order(json.loads(receipt))
             except Exception as error:
                 failures+=1
-                self.report_stage(error,tid)
+                self.retry_order(tid,error)
                 logging.getLogger("pn.boutique").warning("Archivage à reprendre, sujet %s (%s)",tid,type(error).__name__)
+            else:
+                if str(tid) in retries:
+                    self.clear_retry(tid)
         groups={}
         for tid,path in sorted(topics.items()):
+            if str(tid) in waiting:
+                continue
             version=getattr(self,"last_post_ids",{}).get(tid)
             last_version,refresh_at=self.checked_posts.get(tid,(None,0))
             if version and version==last_version and time.monotonic()<refresh_at:
                 continue
             try:
                 self.process_topic(tid,path,groups)
-                self.checked_posts[tid]=(version,time.monotonic()+45)
+                self.checked_posts[tid]=(version,time.monotonic()+4)
             except Exception as error:
                 failures+=1
-                self.report_stage(error,tid)
+                self.retry_order(tid,error)
                 logging.getLogger("pn.boutique").warning("Sujet %s suspendu (%s)",tid,type(error).__name__)
+            else:
+                if str(tid) in retries:
+                    self.clear_retry(tid)
         pending = (" FROM pe_flashes f JOIN member_orders o ON o.oid=f.oid"
                    " WHERE f.published IS NULL AND o.finished=1 AND o.receipt IS NOT NULL")
         for (oid,) in self.store.execute("SELECT f.oid"+pending).fetchall():
+            if oid in waiting:
+                continue
             try:
                 # Deux instances éventuelles doivent relire l'état après avoir pris le verrou.
                 with self.store:
@@ -522,8 +616,11 @@ class MembersForum(Forum):
                         self.store.execute("UPDATE pe_flashes SET published=? WHERE oid=?", (published,oid))
             except Exception as error:
                 failures+=1
-                self.report_stage(error,oid)
+                self.retry_order(oid,error)
                 logging.getLogger("pn.boutique").warning("Flash du PE à reprendre pour %s (%s)",oid,type(error).__name__)
+            else:
+                if oid in retries:
+                    self.clear_retry(oid)
         try:
             primes_podium.process_due(self)
         except Exception as error:
@@ -539,6 +636,7 @@ class MembersForum(Forum):
             logging.getLogger("pn.rangs").warning("Suivi à reprendre (%s)",type(error).__name__)
         if failures:
             raise OrderRetry("Des opérations restent à vérifier")
+        self.has_isolated_orders=bool(retries and self.store.execute("SELECT 1 FROM order_retries LIMIT 1").fetchone())
         if not getattr(self,"ready_checked",False):
             # Sondage en situation réelle : seule la copie de consultation du compte technique est touchée.
             corrected = self.reconcile_corrected_flashes()
@@ -551,7 +649,9 @@ class MembersForum(Forum):
                 podium_access = "à vérifier"
             mirror_form,total,rows,mirror=self.banking(self.tech_profile)
             display=json.loads(mirror or "{}")
-            display.pop("pendingStage",None)
+            if not self.has_isolated_orders:
+                display.pop("pendingStage",None)
+            display["depositWatch"]=2
             if corrected:
                 display["reconciledPurchasePromotions"]=display.get("reconciledPurchasePromotions",0)+corrected
             display["retoursCivilsManuels"] = 1 if hasattr(self,"depart_page") else 0

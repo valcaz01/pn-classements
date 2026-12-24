@@ -7,14 +7,14 @@ from pathlib import Path
 from html import escape
 from urllib.parse import urlsplit, parse_qs
 from datetime import date, datetime
-from unittest.mock import Mock
+from unittest.mock import Mock, patch
 from tempfile import TemporaryDirectory
 from bs4 import BeautifulSoup
 
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"serveur"))
-from boutique_membres import FOUNDER_REGISTER, MembersForum, PARIS, order_info, point_for, unavailable
+from boutique_membres import FOUNDER_REGISTER, MIRROR, MembersForum, PARIS, order_info, point_for, unavailable
 from boutique_flash import FORUM as FLASH_FORUM, MOTIF
-from boutique_forum import Boutique, OrderRetry
+from boutique_forum import BANK, LEDGER, Boutique, MissingTopic, OrderRetry, SessionExpired
 
 OID="45ee25ec-8016-44f9-8a4c-9e80d82a7ea3"
 PATH="/t888-achat"
@@ -79,7 +79,7 @@ class Fixture(MembersForum):
         fid=73 if self.is_archive else 72
         return soup(f'<link rel="canonical" href="{PATH}"><div class="sub-header-path"><a href="/f{fid}-boutique">Boutique</a></div><main id="main-content">'+post("/u21",card,22)+replies+'</main><a href="/modcp?mode=split&amp;t=888"></a>')
     def banking(self,buyer): return (None,*copy.deepcopy(self.accounts[buyer]),"")
-    def save_bank(self,buyer,before,total,rows):
+    def save_bank(self,buyer,before,total,rows,*,deposit_id=None):
         assert self.accounts[buyer]==before
         self.accounts[buyer]=total,copy.deepcopy(rows)
     def check_member(self,credit): credit(copy.deepcopy(self.roster))
@@ -207,6 +207,147 @@ class MemberTests(unittest.TestCase):
             worker.cycle()
             self.assertEqual(worker.forum.cycle.call_count,2)
             self.assertEqual(worker.order_retries,0)
+
+    def test_isolated_failures_keep_session_and_expiry_reconnects(self):
+        with TemporaryDirectory() as directory, patch("boutique_forum.time.monotonic",return_value=100):
+            worker=Boutique(Path(directory))
+            worker.secret.touch()
+            client=worker.forum=Mock()
+            client.cycle.side_effect=OrderRetry()
+            for _ in range(4):
+                worker.cycle()
+                self.assertIs(worker.forum,client)
+                self.assertEqual(worker.retry_after,0)
+            client.cycle.side_effect=SessionExpired()
+            with self.assertLogs("pn.boutique",level="WARNING"): worker.cycle()
+            self.assertIsNone(worker.forum)
+            self.assertEqual(worker.retry_after,102)
+
+    def test_listing_uses_full_html_and_rejects_anonymous_view(self):
+        f=MembersForum()
+        f.bank_url="/admin/"
+        response=Mock(is_redirect=False,status_code=200)
+        f.http.request=Mock(return_value=response)
+        response.content=b'<a id="logout"></a><main id="main-content"><a href="/t888-achat" class="topictitle">Test</a></main>'
+        self.assertEqual(f.topics(),{888:PATH})
+        response.content=b'<main id="main-content"></main>'
+        with self.assertRaises(SessionExpired): f.topics()
+        response.is_redirect=True
+        response.headers={"Location":"/login"}
+        with self.assertRaises(SessionExpired): f.page(PATH)
+
+    def test_expired_admin_login_is_not_an_order_error(self):
+        f=self.fixture("deposit",25)
+        f.admin_links={"/u21":"/admin/"}
+        f.page=Mock(return_value=BeautifulSoup('<form><input name="password"></form>',"html.parser"))
+        with self.assertRaises(SessionExpired): f.native_banking("/u21")
+
+    def test_missing_page_html_and_http_error_stop_retries(self):
+        f=MembersForum()
+        response=Mock(is_redirect=False,status_code=200)
+        f.http.request=Mock(return_value=response)
+        response.content=b"<main>Le sujet ou message que vous recherchez n'existe pas</main>"
+        for status in (200,404,410):
+            response.status_code=status
+            with self.assertRaises(MissingTopic): f.order_topic(PATH)
+
+    def test_secondary_topic_error_is_not_a_deleted_order(self):
+        forum=MembersForum()
+        forum.http.request=Mock(return_value=Mock(is_redirect=False,status_code=404))
+        with self.assertRaises(RuntimeError) as failure:
+            forum.page("/t13-effectifs")
+        self.assertNotIsInstance(failure.exception,MissingTopic)
+
+    def test_unconfirmed_legacy_deposit_migrates_without_new_credit(self):
+        f=self.fixture("deposit",25)
+        f.responses.append(("/u6",None))
+        at=order_info(f.page(PATH),PATH,datetime.now(PARIS))["time"]
+        with f.store:
+            f.store.execute("CREATE TABLE member_orders(oid TEXT PRIMARY KEY,tid INTEGER UNIQUE,buyer TEXT,item TEXT,amount INTEGER,at INTEGER,reviewer TEXT,reason TEXT,receipt TEXT,finished INTEGER DEFAULT 0)")
+            f.store.execute("INSERT INTO member_orders(oid,tid,buyer,item,amount,at,reviewer) VALUES(?,888,'/u21','deposit',25,?,'/u6')",(OID,at))
+        f.save_bank=Mock()
+        with self.assertLogs("pn.boutique",level="WARNING"), self.assertRaises(OrderRetry): f.cycle()
+        f.save_bank.assert_not_called()
+        self.assertEqual(f.store.execute("SELECT credit_sent FROM member_orders").fetchone(),(1,))
+
+    def test_cached_last_post_does_not_hide_deposit_decision(self):
+        f=self.fixture("deposit",25)
+        f.last_post_ids={888:"3001"}
+        with patch("boutique_membres.time.monotonic",return_value=100) as clock:
+            f.cycle()
+            f.responses.append(("/u6",None))
+            clock.return_value=104.1
+            f.cycle()
+        self.assertEqual(f.accounts["/u21"][0],75)
+        self.assertEqual(len(f.archived),1)
+
+    def test_deposit_timeout_never_resends_uncertain_credit(self):
+        for committed in (False,True):
+            with self.subTest(committed=committed):
+                f=self.fixture("deposit",25)
+                f.cycle()
+                f.responses.append(("/u6",None))
+                f.save_bank=MembersForum.save_bank.__get__(f)
+                mirror=""
+                def persist(form,submit,changes):
+                    nonlocal mirror
+                    if committed:
+                        f.accounts["/u21"]=(int(changes[BANK]),json.loads(changes[LEDGER]))
+                        mirror=changes[MIRROR]
+                    raise TimeoutError("Confirmation perdue")
+                f.send=Mock(side_effect=persist)
+                f.banking=lambda buyer:(None,*copy.deepcopy(f.accounts[buyer]),mirror)
+                with self.assertLogs("pn.boutique",level="WARNING"), self.assertRaises(OrderRetry): f.cycle()
+                if committed:
+                    f.cycle()
+                    self.assertFalse(f.store.execute("SELECT * FROM order_retries").fetchall())
+                else:
+                    with self.assertLogs("pn.boutique",level="WARNING"), self.assertRaises(OrderRetry): f.cycle()
+                f.cycle()
+                self.assertEqual(f.send.call_count,1)
+                self.assertEqual(f.accounts["/u21"][0],75 if committed else 50)
+                self.assertEqual(len(f.archived),int(committed))
+
+    def test_deleted_topic_is_held_without_blocking_next_deposit(self):
+        f=self.fixture("deposit",25)
+        f.responses.append(("/u6",None))
+        f.archive=Mock(side_effect=MissingTopic("Sujet supprimé"))
+        with self.assertLogs("pn.boutique",level="WARNING"), self.assertRaises(OrderRetry): f.cycle()
+        self.assertEqual(f.accounts["/u21"][0],75)
+        f.topics=lambda: {889:"/t889-achat"}
+        read=f.page
+        def second(path):
+            self.assertEqual(path,"/t889-achat")
+            return BeautifulSoup(str(read(PATH)).replace(OID,"33467291-8016-44f9-8a4c-9e80d82a7ea3")
+                                 .replace("/u21","/u22").replace(PATH,path),"html.parser")
+        f.page=second
+        f.archive.side_effect=None
+        f.cycle(); f.cycle()
+        self.assertEqual(f.archive.call_count,2)
+        self.assertEqual((f.accounts["/u21"][0],f.accounts["/u22"][0]),(75,175))
+        self.assertEqual(f.store.execute("SELECT * FROM order_retries").fetchall(),[("888",1,None)])
+
+    def test_recovery_stage_survives_backoff_and_clears_only_after_recovery(self):
+        f=self.fixture("deposit",25)
+        f.admin_links={"/u21":"profile"}
+        marker={"depositWatch":2}
+        f.native_banking=lambda buyer:(None,0,[],json.dumps(marker))
+        def publish(form,submit,changes):
+            self.assertEqual(set(changes),{MIRROR})
+            state=json.loads(changes[MIRROR])
+            marker.clear()
+            marker.update(state)
+        f.send=publish
+        f.process_topic=Mock(side_effect=[TimeoutError(),TimeoutError(),None])
+        with patch("boutique_membres.time.time",return_value=100) as clock:
+            for _ in range(2):
+                with self.assertLogs("pn.boutique",level="WARNING"), self.assertRaises(OrderRetry): f.cycle()
+            f.cycle()
+            self.assertEqual(f.process_topic.call_count,2)
+            self.assertEqual(marker["pendingStage"]["reference"],"888")
+            clock.return_value=105
+            f.cycle()
+            self.assertEqual(marker,{"depositWatch":2})
 
     def test_founder_native_register_is_not_credited_twice(self):
         svc=MembersForum()
@@ -353,7 +494,9 @@ class MemberTests(unittest.TestCase):
         del pilot["item"]
         self.assertFalse(unavailable(50,[pilot],dict(row,purchaser="/u1",time=sun)))
     def test_amount_edit_and_invalid_amount(self):
-        f=self.fixture("deposit",50);f.cycle();f.amount=100;f.responses.append(("/u6",None));f.cycle()
+        f=self.fixture("deposit",50);f.cycle();f.amount=100;f.responses.append(("/u6",None))
+        with self.assertLogs("pn.boutique",level="WARNING") as logs, self.assertRaises(OrderRetry): f.cycle()
+        self.assertIn("OrderMismatch"," ".join(logs.output))
         self.assertEqual(f.accounts["/u21"][0],50)
         for item,amount in (("deposit",24),("deposit",1001),("vip",1),("pe",24)):
             f=self.fixture(item,amount);f.responses.append(("/u6",None));f.cycle()
