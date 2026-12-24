@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T16:46:56+00:00",
+ "updated": "2026-12-24T16:52:27+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -53,7 +53,7 @@
    },
    {
     "name": "Shizuku",
-    "value": 143
+    "value": 144
    },
    {
     "name": "L.Chevalier30",
@@ -270,12 +270,12 @@
     "value": 13
    },
    {
-    "name": "VA2S",
+    "name": "Shizuku",
     "value": 12
    },
    {
-    "name": "Shizuku",
-    "value": 11
+    "name": "VA2S",
+    "value": 12
    },
    {
     "name": "kouage32",
@@ -459,7 +459,7 @@
    },
    {
     "name": "Heezia",
-    "value": 2694
+    "value": 2697
    },
    {
     "name": "L.Chevalier30",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Heezia",
-    "value": 2672
+    "value": 2675
    },
    {
     "name": "dadou07",
