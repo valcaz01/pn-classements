@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T12:00:59+00:00",
+ "updated": "2026-12-24T12:06:25+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -141,7 +141,7 @@
    },
    {
     "name": "gotica",
-    "value": 54
+    "value": 55
    },
    {
     "name": "MagicalArt",
@@ -310,15 +310,15 @@
     "value": 6
    },
    {
+    "name": "gotica",
+    "value": 5
+   },
+   {
     "name": "p@chk@",
     "value": 5
    },
    {
     "name": "Gogoettiti",
-    "value": 4
-   },
-   {
-    "name": "gotica",
     "value": 4
    },
    {
@@ -415,7 +415,7 @@
    },
    {
     "name": "dadou07",
-    "value": 6243
+    "value": 6249
    },
    {
     "name": "Padre",
@@ -617,7 +617,7 @@
    },
    {
     "name": "dadou07",
-    "value": 2059
+    "value": 2065
    },
    {
     "name": "Juni_",
