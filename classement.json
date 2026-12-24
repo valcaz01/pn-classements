@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T22:22:57+00:00",
+ "updated": "2026-12-24T22:28:27+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -136,16 +136,16 @@
     "value": 62
    },
    {
+    "name": "gotica",
+    "value": 58
+   },
+   {
     "name": "MagicalArt",
     "value": 58
    },
    {
     "name": "Piingouin.",
     "value": 57
-   },
-   {
-    "name": "gotica",
-    "value": 56
    },
    {
     "name": "fym",
@@ -286,6 +286,10 @@
     "value": 8
    },
    {
+    "name": "gotica",
+    "value": 8
+   },
+   {
     "name": "MagicalArt",
     "value": 8
    },
@@ -308,10 +312,6 @@
    {
     "name": "tcharmil",
     "value": 7
-   },
-   {
-    "name": "gotica",
-    "value": 6
    },
    {
     "name": "Lunick",
@@ -672,12 +672,12 @@
     "value": 254
    },
    {
-    "name": "BiBiCHarBo",
-    "value": 242
+    "name": "Fleur-IRIS",
+    "value": 246
    },
    {
-    "name": "Fleur-IRIS",
-    "value": 241
+    "name": "BiBiCHarBo",
+    "value": 242
    },
    {
     "name": "j0hnnyzi",
