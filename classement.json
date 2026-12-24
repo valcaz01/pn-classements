@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T10:38:25+00:00",
+ "updated": "2026-12-24T10:43:53+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -13,7 +13,7 @@
    },
    {
     "name": "dadou07",
-    "value": 230
+    "value": 231
    },
    {
     "name": "habbo-160-3",
@@ -207,7 +207,7 @@
   "week": [
    {
     "name": "dadou07",
-    "value": 52
+    "value": 53
    },
    {
     "name": ".:Maye05:.",
@@ -366,6 +366,10 @@
     "value": 3
    },
    {
+    "name": "Fleur-IRIS",
+    "value": 2
+   },
+   {
     "name": "gotica",
     "value": 2
    },
@@ -399,10 +403,6 @@
    },
    {
     "name": "fixy94",
-    "value": 1
-   },
-   {
-    "name": "Galactose",
     "value": 1
    }
   ]
