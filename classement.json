@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T11:55:26+00:00",
+ "updated": "2026-12-24T12:00:59+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -13,7 +13,7 @@
    },
    {
     "name": "dadou07",
-    "value": 232
+    "value": 233
    },
    {
     "name": "habbo-160-3",
@@ -140,16 +140,16 @@
     "value": 57
    },
    {
+    "name": "gotica",
+    "value": 54
+   },
+   {
     "name": "MagicalArt",
     "value": 54
    },
    {
     "name": "fym",
     "value": 53
-   },
-   {
-    "name": "gotica",
-    "value": 52
    },
    {
     "name": "Gogoettiti",
@@ -207,7 +207,7 @@
   "week": [
    {
     "name": "dadou07",
-    "value": 54
+    "value": 55
    },
    {
     "name": ".:Maye05:.",
@@ -318,6 +318,10 @@
     "value": 4
    },
    {
+    "name": "gotica",
+    "value": 4
+   },
+   {
     "name": "LesdixGaga",
     "value": 4
    },
@@ -370,10 +374,6 @@
     "value": 3
    },
    {
-    "name": "gotica",
-    "value": 2
-   },
-   {
     "name": "Hectorr",
     "value": 2
    },
@@ -414,12 +414,12 @@
     "value": 6469
    },
    {
-    "name": "Padre",
+    "name": "dadou07",
     "value": 6243
    },
    {
-    "name": "dadou07",
-    "value": 6239
+    "name": "Padre",
+    "value": 6243
    },
    {
     "name": "Juni_",
@@ -617,7 +617,7 @@
    },
    {
     "name": "dadou07",
-    "value": 2055
+    "value": 2059
    },
    {
     "name": "Juni_",
