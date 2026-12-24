@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T21:38:27+00:00",
+ "updated": "2026-12-24T21:44:01+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -152,12 +152,12 @@
     "value": 53
    },
    {
-    "name": "Gogoettiti",
-    "value": 51
+    "name": "fixy94",
+    "value": 52
    },
    {
-    "name": "fixy94",
-    "value": 49
+    "name": "Gogoettiti",
+    "value": 51
    },
    {
     "name": "Monsieur-RF",
@@ -330,6 +330,10 @@
     "value": 5
    },
    {
+    "name": "fixy94",
+    "value": 4
+   },
+   {
     "name": "Gogoettiti",
     "value": 4
    },
@@ -399,10 +403,6 @@
    },
    {
     "name": "-Massimo-",
-    "value": 1
-   },
-   {
-    "name": "Astreu",
     "value": 1
    }
   ]
@@ -677,7 +677,7 @@
    },
    {
     "name": "Fleur-IRIS",
-    "value": 214
+    "value": 219
    },
    {
     "name": "j0hnnyzi",
