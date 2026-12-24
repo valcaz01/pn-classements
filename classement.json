@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T05:39:11+00:00",
+ "updated": "2026-12-24T05:44:40+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -234,15 +234,15 @@
     "value": 23
    },
    {
+    "name": "Heezia",
+    "value": 18
+   },
+   {
     "name": "Pantheon_",
     "value": 18
    },
    {
     "name": "andrew16a",
-    "value": 17
-   },
-   {
-    "name": "Heezia",
     "value": 17
    },
    {
@@ -427,7 +427,7 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 5039
+    "value": 5040
    },
    {
     "name": "Pantheon_",
@@ -467,7 +467,7 @@
    },
    {
     "name": "Heezia",
-    "value": 2475
+    "value": 2477
    },
    {
     "name": "Proxymore",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Heezia",
-    "value": 2453
+    "value": 2455
    },
    {
     "name": "dadou07",
@@ -673,7 +673,7 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 239
+    "value": 240
    },
    {
     "name": "j0hnnyzi",
