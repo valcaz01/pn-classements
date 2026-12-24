@@ -6,6 +6,7 @@ import re
 import time
 import traceback
 from datetime import datetime, timedelta
+from typing import NamedTuple
 from urllib.parse import parse_qs, urlsplit
 
 from boutique_forum import BANK, LEDGER, Forum, MissingTopic, OrderRetry, SessionExpired, author_path, local, requested_decision, unique
@@ -27,6 +28,12 @@ PROFILE = re.compile(r"/u[1-9]\d*")
 FEMININE_PROFILE = {"Brigadier":"Brigadière","Brigadier-chef":"Brigadière-cheffe","Lieutenant":"Lieutenante",
                     "Commandant":"Commandante","Commissaire adjoint":"Commissaire adjointe"}
 MONTHS = ["jan", "fév", "mar", "avr", "mai", "juin", "juil", "aoû", "sep", "oct", "nov", "déc"]
+
+
+class TopicWatch(NamedTuple):
+    version: tuple
+    pending: tuple | None
+    review_at: float
 
 
 class OrderMismatch(ValueError):
@@ -299,6 +306,7 @@ class MembersForum(Forum):
         pages=["/f72-boutique"]
         topics={}
         self.last_post_ids={}
+        self.reply_counts={}
         for url in pages:
             doc=self.page(url)
             if self.bank_url and not doc.select_one("#logout"):
@@ -314,10 +322,19 @@ class MembersForum(Forum):
                     topics[tid]=path
                     listing=a.find_parent("dl")
                     if listing:
-                        for link in listing.select('a[href^="/t"][href*="#"]'):
-                            target=urlsplit(local(link["href"]))
-                            if target.fragment.isdecimal() and re.match(rf"^/t{tid}(?:p\d+)?-",target.path):
+                        # Le lien « dernier message » peut être ?view=newest sans #id.
+                        # Compter les réponses, y compris zéro, jamais les vues.
+                        count=listing.select_one("dd.posts")
+                        if count:
+                            value=re.match(r"\d+",count.get_text(" ",strip=True))
+                            if value:
+                                self.reply_counts[tid]=int(value[0])
+                        last=listing.select_one("dd.lastpost")
+                        for link in (last or listing).select('a[href*="#"]'):
+                            target=urlsplit(link["href"])
+                            if target.fragment.isdecimal() and re.fullmatch(rf"/t{tid}(?:p\d+)?-[\w-]+",target.path):
                                 self.last_post_ids[tid]=target.fragment
+                                break
             for a in doc.select("#main-content .pagination a[href]"):
                 path=urlsplit(local(a["href"])).path
                 if re.fullmatch(r"/f72p\d+-[\w-]+",path) and path not in pages:
@@ -332,6 +349,30 @@ class MembersForum(Forum):
             raise ValueError("Réponse native inattendue")
         message=f'<div id="pn-review-cancel-{row["id"]}"><strong>Demande refusée</strong><div class="pn-review-reason">{escape(reason)}</div></div><span class="pn-decision-{row["item"]}-{row["amount"]}" hidden></span>'
         self.send(form,"post",{"message":message,"disable_bbcode":"on"},("preview","disable_html"))
+
+    def purchase_issue(self,row,total,rows):
+        issue=unavailable(total,rows,row)
+        if not issue and row["item"]=="pe":
+            try: self.check_member(point_for(row["purchaser"]))
+            except Ineligible as error: issue=str(error)
+        return issue
+
+    def pending_changed(self,pending,groups):
+        # Conserver le contrôle périodique des réservations et des droits sans
+        # charger le sujet. Toute décision sera revérifiée sur le sujet d'origine.
+        row,actors=pending
+        if actors:
+            if not groups:
+                groups.update(self.group_users())
+            if any(allowed(row["item"],actor,groups) for actor in actors):
+                return True
+        if row["kind"]=="deposit":
+            return False
+        _,total,rows,_=self.banking(row["purchaser"])
+        matches=[r for r in rows if r.get("id")==row["id"]]
+        if len(matches)!=1 or matches[0].get("state")!="pending":
+            return True
+        return bool(self.purchase_issue(row,total,rows))
 
     def process_topic(self,tid,path,groups):
         doc=self.order_topic(path)
@@ -350,13 +391,15 @@ class MembersForum(Forum):
         if record[7]:
             return
         posts=doc.select("#main-content .post")[1:]
-        # Une réservation déjà vérifiée sans nouvelle décision n’a pas besoin de
-        # relire la banque et les effectifs à chaque passage.
-        if not hasattr(self,"pending_checks"):
-            self.pending_checks={}
-        if not record[5] and self.pending_checks.get(oid,0)>time.monotonic() and not any(
-                p.select_one(f'.pn-decision-{row["item"]}-{row["amount"]}') for p in posts):
-            return
+        if len(posts)<getattr(self,"reply_counts",{}).get(tid,0):
+            # La liste peut annoncer la nouvelle réponse avant que le sujet ne la serve.
+            raise OrderMismatch("Réponse annoncée mais pas encore visible")
+        # Le premier des deux messages PE est une signature, pas une décision.
+        cached=getattr(self,"checked_posts",{}).get(tid)
+        if (cached and cached.pending and cached.pending[0]["id"]==oid and not record[5]
+                and cached.review_at>time.monotonic() and not any(
+                    p.select_one(f'.pn-decision-{row["item"]}-{row["amount"]}') for p in posts)):
+            return row,()
         _,total,rows,mirror=self.banking(buyer)
         matches=[r for r in rows if r.get("id")==oid]
         if len(matches)>1:
@@ -375,10 +418,7 @@ class MembersForum(Forum):
                     raise RuntimeError("Crédit à vérifier dans la copie de consultation")
         row["version"]=2
         before=(total,list(rows))
-        issue=unavailable(total,rows,row) if not existing or existing["state"]=="pending" else ""
-        if (not existing or existing["state"]=="pending") and not issue and row["item"]=="pe":
-            try: self.check_member(point_for(buyer))
-            except Ineligible as error: issue=str(error)
+        issue=self.purchase_issue(row,total,rows) if not existing or existing["state"]=="pending" else ""
         if not existing and not issue:
             self.save_bank(buyer,before,total,rows+[row])
             rows=rows+[row]
@@ -387,6 +427,7 @@ class MembersForum(Forum):
         reviewer,reason=record[5:7]
         if not reviewer:
             decisions=[]
+            actors=set()
             for post in posts:
                 content=post.select_one(".postbody .content")
                 if not content or not content.select_one(f'.pn-decision-{row["item"]}-{row["amount"]}'):
@@ -395,8 +436,10 @@ class MembersForum(Forum):
                 actor=author_path(post)
                 if decision and decision[0]=="done" and row["item"]=="pe" and signed_receipt(posts,oid,actor,post) is None:
                     continue
-                if decision and not groups:
-                    groups.update(self.group_users())
+                if decision:
+                    actors.add(actor)
+                    if not groups:
+                        groups.update(self.group_users())
                 if decision and (allowed(row["item"],actor,groups) or actor==self.tech_profile and decision[0]=="cancel" and decision[1]==issue):
                     decisions.append((actor,decision[1]))
             if issue:
@@ -405,9 +448,7 @@ class MembersForum(Forum):
                     self.auto_refuse(doc,row,issue)
                     return
             if not decisions:
-                self.pending_checks[oid]=time.monotonic()+60
-                return
-            self.pending_checks.pop(oid,None)
+                return row,tuple(actors)
             reviewer,reason=decisions[0]
             with self.store:
                 claimed=self.store.execute("UPDATE member_orders SET reviewer=?,reason=? WHERE oid=? AND reviewer IS NULL",(reviewer,reason,oid))
@@ -573,16 +614,34 @@ class MembersForum(Forum):
                 if str(tid) in retries:
                     self.clear_retry(tid)
         groups={}
+        # Priorité aux nouvelles réponses, avant les contrôles de fond.
+        changed,unchanged=[],[]
         for tid,path in sorted(topics.items()):
             if str(tid) in waiting:
                 continue
-            version=getattr(self,"last_post_ids",{}).get(tid)
-            last_version,refresh_at=self.checked_posts.get(tid,(None,0))
-            if version and version==last_version and time.monotonic()<refresh_at:
-                continue
+            prior=self.store.execute("SELECT finished,reviewer FROM member_orders WHERE tid=?",(tid,)).fetchone()
+            if prior and prior[0]:
+                continue  # Le déplacement peut ne pas être encore visible sur la liste.
+            last=getattr(self,"last_post_ids",{}).get(tid)
+            count=getattr(self,"reply_counts",{}).get(tid)
+            version=(path,last,count)
+            cached=self.checked_posts.get(tid)
+            if cached and cached.version==version and str(tid) not in retries and not (prior and prior[1]):
+                if time.monotonic()<cached.review_at:
+                    continue
+                # Sans aucun indicateur exploitable, une vérification de secours
+                # par minute évite de laisser une demande invisible indéfiniment.
+                if last is not None or count is not None:
+                    unchanged.append((tid,path,version,cached))
+                    continue
+            changed.append((tid,path,version,None))
+        for tid,path,version,cached in changed+unchanged:
             try:
-                self.process_topic(tid,path,groups)
-                self.checked_posts[tid]=(version,time.monotonic()+4)
+                if cached and (not cached.pending or not self.pending_changed(cached.pending,groups)):
+                    self.checked_posts[tid]=cached._replace(review_at=time.monotonic()+60)
+                    continue
+                pending=self.process_topic(tid,path,groups)
+                self.checked_posts[tid]=TopicWatch(version,pending,time.monotonic()+60)
             except Exception as error:
                 failures+=1
                 self.retry_order(tid,error)
@@ -651,7 +710,7 @@ class MembersForum(Forum):
             display=json.loads(mirror or "{}")
             if not self.has_isolated_orders:
                 display.pop("pendingStage",None)
-            display["depositWatch"]=2
+            display["depositWatch"]=3
             if corrected:
                 display["reconciledPurchasePromotions"]=display.get("reconciledPurchasePromotions",0)+corrected
             display["retoursCivilsManuels"] = 1 if hasattr(self,"depart_page") else 0

@@ -41,7 +41,9 @@ class Fixture(MembersForum):
         self.card=""
         self.flashes=[]
         self.lose_flash_response=False
-    def topics(self): return {888:PATH}
+    def topics(self):
+        self.reply_counts={888:len(self.responses)+int(bool(self.responses) and self.item=="pe" and self.seed_enabled)}
+        return {888:PATH}
     def group_users(self): return GROUPS
     def page(self,path):
         def post(actor,text,pid):
@@ -276,10 +278,65 @@ class MemberTests(unittest.TestCase):
         with patch("boutique_membres.time.monotonic",return_value=100) as clock:
             f.cycle()
             f.responses.append(("/u6",None))
-            clock.return_value=104.1
+            clock.return_value=100.1  # Le compteur suffit, même sans mise à jour du lien.
             f.cycle()
         self.assertEqual(f.accounts["/u21"][0],75)
         self.assertEqual(len(f.archived),1)
+
+    def test_native_list_does_not_reload_unchanged_pending_or_closed_topics(self):
+        for suffix in ("?view=newest", "#3001"):
+            with self.subTest(suffix=suffix), patch("boutique_membres.time.monotonic",return_value=100) as clock:
+                f=self.fixture("deposit",25)
+                f.topics=MembersForum.topics.__get__(f)
+                f.order_topic=Mock(wraps=f.order_topic)
+                native=f.page
+                def page(url):
+                    if url!="/f72-boutique":
+                        return native(url)
+                    return BeautifulSoup(f'<main id="main-content"><dl><dd><a class="topictitle" href="{PATH}">Test</a></dd>'
+                        f'<dd class="posts">{len(f.responses)}<dfn>Réponses</dfn></dd>'
+                        f'<dd class="views">{int(clock.return_value)}<dfn>Vues</dfn></dd>'
+                        f'<dd class="lastpost"><a href="{PATH}{suffix}">Dernier message</a></dd></dl></main>',"html.parser")
+                f.page=page
+                for now in (100,102,105,161,3700):
+                    clock.return_value=now
+                    f.cycle()
+                self.assertEqual(f.order_topic.call_count,1)
+                f.responses.append(("/u6",None))
+                f.cycle()
+                self.assertEqual(f.accounts["/u21"][0],75)
+                f.checked_posts={}
+                clock.return_value+=180
+                f.cycle()
+                self.assertEqual(f.order_topic.call_count,2)
+
+    def test_recheck_eligibility_without_reopening_purchase(self):
+        f=self.fixture("pe",25)
+        f.order_topic=Mock(wraps=f.order_topic)
+        with patch("boutique_membres.time.monotonic",return_value=100) as clock:
+            f.cycle()
+            clock.return_value+=61
+            f.cycle()
+            self.assertEqual(f.order_topic.call_count,1)
+            f.roster["members"].clear()
+            clock.return_value+=61
+            f.cycle()
+            self.assertEqual(len(f.responses),1)
+            f.cycle()
+            self.assertEqual(len(f.archived),1)
+            self.assertEqual(f.archived[0]["state"],"cancel")
+            self.assertEqual(f.accounts["/u21"][0],50)
+
+    def test_reply_visible_on_listing_before_topic_is_read_again(self):
+        f=self.fixture("deposit",25)
+        f.cycle()
+        f.reply_counts={888:1}
+        f.topics=lambda: {888:PATH}
+        with self.assertLogs("pn.boutique",level="WARNING"), self.assertRaises(OrderRetry): f.cycle()
+        self.assertEqual(f.accounts["/u21"][0],50)
+        f.responses.append(("/u6",None))
+        f.cycle()
+        self.assertEqual(f.accounts["/u21"][0],75)
 
     def test_deposit_timeout_never_resends_uncertain_credit(self):
         for committed in (False,True):
@@ -413,6 +470,7 @@ class MemberTests(unittest.TestCase):
         self.assertEqual(f.accounts["/u21"][0],50)
         self.assertEqual(f.markers,set())
         f.seed_owner="/u7"
+        f.last_post_ids={888:"89"}  # nouvelle signature du bon auteur
         f.cycle();f.cycle()
         receipt=f.page(PATH).find(id="pn-result-"+OID).find_parent(class_="post")
         self.assertEqual(receipt.select_one(".postprofile-name a")["href"],"/u7")
