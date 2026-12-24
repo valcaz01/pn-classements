@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T22:17:25+00:00",
+ "updated": "2026-12-24T22:22:57+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -145,7 +145,7 @@
    },
    {
     "name": "gotica",
-    "value": 55
+    "value": 56
    },
    {
     "name": "fym",
@@ -192,12 +192,12 @@
     "value": 37
    },
    {
-    "name": "xX_Reiina_Xx",
+    "name": ".:Krustiz:.",
     "value": 35
    },
    {
-    "name": ".:Krustiz:.",
-    "value": 34
+    "name": "xX_Reiina_Xx",
+    "value": 35
    },
    {
     "name": "Edri",
@@ -310,16 +310,16 @@
     "value": 7
    },
    {
+    "name": "gotica",
+    "value": 6
+   },
+   {
     "name": "Lunick",
     "value": 6
    },
    {
     "name": "xX_Reiina_Xx",
     "value": 6
-   },
-   {
-    "name": "gotica",
-    "value": 5
    },
    {
     "name": "p@chk@",
@@ -677,7 +677,7 @@
    },
    {
     "name": "Fleur-IRIS",
-    "value": 238
+    "value": 241
    },
    {
     "name": "j0hnnyzi",
