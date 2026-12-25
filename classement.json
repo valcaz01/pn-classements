@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T14:25:57+00:00",
+ "updated": "2026-12-25T14:31:26+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -443,7 +443,7 @@
    },
    {
     "name": "Heezia",
-    "value": 3172
+    "value": 3177
    },
    {
     "name": ".:Maye05:.",
@@ -471,7 +471,7 @@
    },
    {
     "name": "Proxymore",
-    "value": 2336
+    "value": 2342
    },
    {
     "name": "Zebigboss13140",
@@ -479,7 +479,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 2004
+    "value": 2009
    },
    {
     "name": "Mr.Dino",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Heezia",
-    "value": 3150
+    "value": 3155
    },
    {
     "name": "dadou07",
@@ -649,7 +649,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 446
+    "value": 451
    },
    {
     "name": "L.Chevalier30",
@@ -788,6 +788,10 @@
     "value": 27
    },
    {
+    "name": "Proxymore",
+    "value": 26
+   },
+   {
     "name": "OthmaneDz",
     "value": 25
    },
@@ -805,10 +809,6 @@
    },
    {
     "name": "bhabbod8-4-5-5",
-    "value": 20
-   },
-   {
-    "name": "ninjapiquant",
     "value": 20
    }
   ]
