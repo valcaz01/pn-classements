@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-25T17:43:57+00:00",
+ "updated": "2026-12-25T17:49:24+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
    {
     "name": "tiff34",
-    "value": 275
+    "value": 277
    },
    {
     "name": "BiBiCHarBo",
@@ -169,7 +169,7 @@
    },
    {
     "name": "juju141nam",
-    "value": 44
+    "value": 46
    },
    {
     "name": "ydob",
@@ -219,7 +219,7 @@
    },
    {
     "name": "tiff34",
-    "value": 34
+    "value": 36
    },
    {
     "name": "Richesse",
@@ -306,6 +306,10 @@
     "value": 7
    },
    {
+    "name": "juju141nam",
+    "value": 7
+   },
+   {
     "name": "Lovepanda",
     "value": 7
    },
@@ -332,10 +336,6 @@
    {
     "name": "xX_Reiina_Xx",
     "value": 6
-   },
-   {
-    "name": "juju141nam",
-    "value": 5
    },
    {
     "name": "p@chk@",
@@ -423,11 +423,11 @@
    },
    {
     "name": "Juni_",
-    "value": 5245
+    "value": 5250
    },
    {
     "name": "habbo-160-3",
-    "value": 5072
+    "value": 5078
    },
    {
     "name": "Pantheon_",
@@ -443,7 +443,7 @@
    },
    {
     "name": "Heezia",
-    "value": 3345
+    "value": 3350
    },
    {
     "name": ".:Maye05:.",
@@ -471,7 +471,7 @@
    },
    {
     "name": "Proxymore",
-    "value": 2435
+    "value": 2440
    },
    {
     "name": "Zebigboss13140",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Heezia",
-    "value": 3323
+    "value": 3328
    },
    {
     "name": "dadou07",
@@ -621,7 +621,7 @@
    },
    {
     "name": "Juni_",
-    "value": 1728
+    "value": 1733
    },
    {
     "name": "ptdrasmou",
@@ -668,12 +668,12 @@
     "value": 304
    },
    {
-    "name": "p@chk@",
-    "value": 276
+    "name": "habbo-160-3",
+    "value": 278
    },
    {
-    "name": "habbo-160-3",
-    "value": 272
+    "name": "p@chk@",
+    "value": 276
    },
    {
     "name": "Pantheon_",
@@ -705,14 +705,14 @@
    },
    {
     "name": "Melinaaa-.",
-    "value": 123
-   },
-   {
-    "name": "-Massimo-",
-    "value": 119
+    "value": 128
    },
    {
     "name": "Proxymore",
+    "value": 124
+   },
+   {
+    "name": "-Massimo-",
     "value": 119
    },
    {
