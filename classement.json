@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T17:10:58+00:00",
+ "updated": "2026-12-25T17:16:25+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -93,7 +93,7 @@
    },
    {
     "name": "Padre",
-    "value": 94
+    "value": 95
    },
    {
     "name": ".:Maye05:.",
@@ -105,7 +105,7 @@
    },
    {
     "name": "Mr.Dino",
-    "value": 83
+    "value": 88
    },
    {
     "name": "Systex",
@@ -168,12 +168,12 @@
     "value": 47
    },
    {
-    "name": "ydob",
+    "name": "juju141nam",
     "value": 44
    },
    {
-    "name": "juju141nam",
-    "value": 42
+    "name": "ydob",
+    "value": 44
    },
    {
     "name": "Lewddon",
@@ -227,7 +227,7 @@
    },
    {
     "name": "Heezia",
-    "value": 30
+    "value": 31
    },
    {
     "name": "BiBiCHarBo",
@@ -278,6 +278,10 @@
     "value": 13
    },
    {
+    "name": "Mr.Dino",
+    "value": 12
+   },
+   {
     "name": "gotica",
     "value": 11
    },
@@ -306,10 +310,6 @@
     "value": 7
    },
    {
-    "name": "Mr.Dino",
-    "value": 7
-   },
-   {
     "name": "tcharmil",
     "value": 7
    },
@@ -334,7 +334,15 @@
     "value": 6
    },
    {
+    "name": "juju141nam",
+    "value": 5
+   },
+   {
     "name": "p@chk@",
+    "value": 5
+   },
+   {
+    "name": "Padre",
     "value": 5
    },
    {
@@ -351,10 +359,6 @@
    },
    {
     "name": "Loopita",
-    "value": 4
-   },
-   {
-    "name": "Padre",
     "value": 4
    },
    {
@@ -386,10 +390,6 @@
     "value": 3
    },
    {
-    "name": "juju141nam",
-    "value": 3
-   },
-   {
     "name": "Kouukii",
     "value": 3
    },
@@ -415,7 +415,7 @@
    },
    {
     "name": "Padre",
-    "value": 6381
+    "value": 6384
    },
    {
     "name": "dadou07",
@@ -443,7 +443,7 @@
    },
    {
     "name": "Heezia",
-    "value": 3316
+    "value": 3320
    },
    {
     "name": ".:Maye05:.",
@@ -555,7 +555,7 @@
    },
    {
     "name": "juju141nam",
-    "value": 1034
+    "value": 1037
    },
    {
     "name": "Lovepanda",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Heezia",
-    "value": 3294
+    "value": 3298
    },
    {
     "name": "dadou07",
@@ -661,7 +661,7 @@
    },
    {
     "name": "Padre",
-    "value": 317
+    "value": 320
    },
    {
     "name": "Fleur-IRIS",
