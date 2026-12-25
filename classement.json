@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T09:28:56+00:00",
+ "updated": "2026-12-25T09:34:27+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -21,7 +21,7 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 225
+    "value": 226
    },
    {
     "name": "Pantheon_",
@@ -57,7 +57,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 136
+    "value": 139
    },
    {
     "name": "Kouukii",
@@ -242,6 +242,10 @@
     "value": 23
    },
    {
+    "name": "L.Chevalier30",
+    "value": 20
+   },
+   {
     "name": "thomas09249",
     "value": 20
    },
@@ -252,10 +256,6 @@
    {
     "name": "Pantheon_",
     "value": 18
-   },
-   {
-    "name": "L.Chevalier30",
-    "value": 17
    },
    {
     "name": "ydob",
@@ -271,7 +271,7 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 13
+    "value": 14
    },
    {
     "name": "Shizuku",
