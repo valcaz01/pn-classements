@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T15:15:24+00:00",
+ "updated": "2026-12-25T15:20:59+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -419,7 +419,7 @@
    },
    {
     "name": "Padre",
-    "value": 6286
+    "value": 6290
    },
    {
     "name": "Juni_",
@@ -443,7 +443,7 @@
    },
    {
     "name": "Heezia",
-    "value": 3211
+    "value": 3217
    },
    {
     "name": ".:Maye05:.",
@@ -471,7 +471,7 @@
    },
    {
     "name": "Proxymore",
-    "value": 2363
+    "value": 2368
    },
    {
     "name": "Zebigboss13140",
@@ -479,7 +479,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 2048
+    "value": 2053
    },
    {
     "name": "Mr.Dino",
@@ -595,7 +595,7 @@
    },
    {
     "name": "Loopita",
-    "value": 612
+    "value": 618
    },
    {
     "name": "Gogoettiti",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Heezia",
-    "value": 3189
+    "value": 3195
    },
    {
     "name": "dadou07",
@@ -645,11 +645,11 @@
    },
    {
     "name": "Loopita",
-    "value": 496
+    "value": 502
    },
    {
     "name": "thomas09249",
-    "value": 490
+    "value": 495
    },
    {
     "name": "L.Chevalier30",
@@ -681,7 +681,7 @@
    },
    {
     "name": "Padre",
-    "value": 222
+    "value": 226
    },
    {
     "name": "j0hnnyzi",
@@ -756,6 +756,10 @@
     "value": 53
    },
    {
+    "name": "Proxymore",
+    "value": 52
+   },
+   {
     "name": "zepek93140",
     "value": 52
    },
@@ -765,10 +769,6 @@
    },
    {
     "name": "Astreu",
-    "value": 47
-   },
-   {
-    "name": "Proxymore",
     "value": 47
    },
    {
