@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T01:04:25+00:00",
+ "updated": "2026-12-26T01:09:58+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -358,6 +358,10 @@
     "value": 4
    },
    {
+    "name": "Fleur-IRIS",
+    "value": 4
+   },
+   {
     "name": "Hectorr",
     "value": 4
    },
@@ -375,10 +379,6 @@
    },
    {
     "name": ".Libellule",
-    "value": 3
-   },
-   {
-    "name": "Fleur-IRIS",
     "value": 3
    },
    {
@@ -681,7 +681,7 @@
    },
    {
     "name": "Melinaaa-.",
-    "value": 250
+    "value": 255
    },
    {
     "name": "BiBiCHarBo",
