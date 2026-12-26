@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T10:36:54+00:00",
+ "updated": "2026-12-26T10:42:24+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -13,7 +13,7 @@
    },
    {
     "name": "dadou07",
-    "value": 251
+    "value": 252
    },
    {
     "name": "habbo-160-3",
@@ -44,16 +44,16 @@
     "value": 153
    },
    {
+    "name": ".Libellule",
+    "value": 150
+   },
+   {
     "name": "apo4020",
     "value": 147
    },
    {
     "name": "Shizuku",
     "value": 147
-   },
-   {
-    "name": ".Libellule",
-    "value": 146
    },
    {
     "name": "L.Chevalier30",
@@ -207,7 +207,7 @@
   "week": [
    {
     "name": "dadou07",
-    "value": 73
+    "value": 74
    },
    {
     "name": "Juni_",
@@ -306,6 +306,10 @@
     "value": 8
    },
    {
+    "name": ".Libellule",
+    "value": 7
+   },
+   {
     "name": "Edri",
     "value": 7
    },
@@ -378,10 +382,6 @@
     "value": 3
    },
    {
-    "name": ".Libellule",
-    "value": 3
-   },
-   {
     "name": "habbo7645",
     "value": 3
    },
@@ -415,7 +415,7 @@
    },
    {
     "name": "dadou07",
-    "value": 6520
+    "value": 6524
    },
    {
     "name": "Padre",
@@ -617,7 +617,7 @@
    },
    {
     "name": "dadou07",
-    "value": 2336
+    "value": 2340
    },
    {
     "name": "Juni_",
@@ -756,12 +756,12 @@
     "value": 61
    },
    {
-    "name": "EvoVIII",
+    "name": ":::A:::UNICORN",
     "value": 59
    },
    {
-    "name": ":::A:::UNICORN",
-    "value": 54
+    "name": "EvoVIII",
+    "value": 59
    },
    {
     "name": "L-Hood",
