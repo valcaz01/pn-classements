@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T01:09:58+00:00",
+ "updated": "2026-12-26T01:15:29+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -342,6 +342,10 @@
     "value": 6
    },
    {
+    "name": "Fleur-IRIS",
+    "value": 5
+   },
+   {
     "name": "p@chk@",
     "value": 5
    },
@@ -355,10 +359,6 @@
    },
    {
     "name": "fixy94",
-    "value": 4
-   },
-   {
-    "name": "Fleur-IRIS",
     "value": 4
    },
    {
@@ -665,7 +665,7 @@
    },
    {
     "name": "Fleur-IRIS",
-    "value": 329
+    "value": 334
    },
    {
     "name": "habbo-160-3",
@@ -681,7 +681,7 @@
    },
    {
     "name": "Melinaaa-.",
-    "value": 255
+    "value": 261
    },
    {
     "name": "BiBiCHarBo",
