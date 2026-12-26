@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T20:50:59+00:00",
+ "updated": "2026-12-26T20:56:59+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -80,12 +80,12 @@
     "value": 117
    },
    {
-    "name": "Zebigboss13140",
+    "name": "Astreu",
     "value": 115
    },
    {
-    "name": "Astreu",
-    "value": 114
+    "name": "Zebigboss13140",
+    "value": 115
    },
    {
     "name": "Lovepanda",
@@ -105,7 +105,7 @@
    },
    {
     "name": "Mr.Dino",
-    "value": 88
+    "value": 91
    },
    {
     "name": "Hectorr",
@@ -274,6 +274,10 @@
     "value": 16
    },
    {
+    "name": "Mr.Dino",
+    "value": 15
+   },
+   {
     "name": "Shizuku",
     "value": 15
    },
@@ -283,10 +287,6 @@
    },
    {
     "name": "gotica",
-    "value": 12
-   },
-   {
-    "name": "Mr.Dino",
     "value": 12
    },
    {
@@ -402,7 +402,7 @@
     "value": 3
    },
    {
-    "name": "j0hnnyzi",
+    "name": "Astreu",
     "value": 2
    }
   ]
