@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T04:17:27+00:00",
+ "updated": "2026-12-26T04:22:55+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -132,12 +132,12 @@
     "value": 62
    },
    {
-    "name": "habbo22t",
+    "name": "gotica",
     "value": 62
    },
    {
-    "name": "gotica",
-    "value": 61
+    "name": "habbo22t",
+    "value": 62
    },
    {
     "name": "MagicalArt",
@@ -278,12 +278,12 @@
     "value": 15
    },
    {
-    "name": "Mr.Dino",
+    "name": "gotica",
     "value": 12
    },
    {
-    "name": "gotica",
-    "value": 11
+    "name": "Mr.Dino",
+    "value": 12
    },
    {
     "name": "kouage32",
@@ -443,7 +443,7 @@
    },
    {
     "name": "Heezia",
-    "value": 3596
+    "value": 3600
    },
    {
     "name": ".:Maye05:.",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Heezia",
-    "value": 3574
+    "value": 3578
    },
    {
     "name": "dadou07",
