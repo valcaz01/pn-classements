@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T10:03:55+00:00",
+ "updated": "2026-12-26T10:09:24+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -415,7 +415,7 @@
    },
    {
     "name": "dadou07",
-    "value": 6494
+    "value": 6499
    },
    {
     "name": "Padre",
@@ -617,7 +617,7 @@
    },
    {
     "name": "dadou07",
-    "value": 2310
+    "value": 2315
    },
    {
     "name": "Juni_",
@@ -800,16 +800,16 @@
     "value": 27
    },
    {
+    "name": ":::A:::UNICORN",
+    "value": 26
+   },
+   {
     "name": "juju141nam",
     "value": 26
    },
    {
     "name": "OthmaneDz",
     "value": 25
-   },
-   {
-    "name": "Lovepanda",
-    "value": 23
    }
   ]
  }
