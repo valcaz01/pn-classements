@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T13:16:26+00:00",
+ "updated": "2026-12-26T13:21:56+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -419,11 +419,11 @@
    },
    {
     "name": "Padre",
-    "value": 6508
+    "value": 6511
    },
    {
     "name": "Juni_",
-    "value": 5480
+    "value": 5486
    },
    {
     "name": "habbo-160-3",
@@ -447,7 +447,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 2998
+    "value": 3001
    },
    {
     "name": "Richesse",
@@ -495,7 +495,7 @@
    },
    {
     "name": ".Libellule",
-    "value": 1677
+    "value": 1682
    },
    {
     "name": "VA2S",
@@ -621,7 +621,7 @@
    },
    {
     "name": "Juni_",
-    "value": 1965
+    "value": 1971
    },
    {
     "name": "ptdrasmou",
@@ -633,7 +633,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 703
+    "value": 706
    },
    {
     "name": "thomas09249",
@@ -653,7 +653,7 @@
    },
    {
     "name": "Padre",
-    "value": 444
+    "value": 447
    },
    {
     "name": "-Kaweed",
@@ -737,7 +737,7 @@
    },
    {
     "name": ":::A:::UNICORN",
-    "value": 89
+    "value": 95
    },
    {
     "name": "Mr.Dino",
@@ -784,6 +784,10 @@
     "value": 47
    },
    {
+    "name": ".Libellule",
+    "value": 43
+   },
+   {
     "name": "Edri",
     "value": 43
    },
@@ -794,10 +798,6 @@
    {
     "name": "CroquantMathis",
     "value": 40
-   },
-   {
-    "name": ".Libellule",
-    "value": 38
    },
    {
     "name": "CoreyTaylor",
