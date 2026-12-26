@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T15:11:55+00:00",
+ "updated": "2026-12-26T15:17:25+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -76,15 +76,15 @@
     "value": 116
    },
    {
+    "name": "thomas09249",
+    "value": 115
+   },
+   {
     "name": "Zebigboss13140",
     "value": 115
    },
    {
     "name": "Astreu",
-    "value": 114
-   },
-   {
-    "name": "thomas09249",
     "value": 114
    },
    {
@@ -234,11 +234,11 @@
     "value": 33
    },
    {
-    "name": "andrew16a",
-    "value": 28
+    "name": "thomas09249",
+    "value": 29
    },
    {
-    "name": "thomas09249",
+    "name": "andrew16a",
     "value": 28
    },
    {
@@ -382,6 +382,10 @@
     "value": 3
    },
    {
+    "name": ":::A:::UNICORN",
+    "value": 3
+   },
+   {
     "name": "habbo7645",
     "value": 3
    },
@@ -398,10 +402,6 @@
     "value": 3
    },
    {
-    "name": ":::A:::UNICORN",
-    "value": 2
-   },
-   {
     "name": "j0hnnyzi",
     "value": 2
    }
@@ -411,7 +411,7 @@
   "total": [
    {
     "name": "andrew16a",
-    "value": 6655
+    "value": 6661
    },
    {
     "name": "dadou07",
@@ -447,7 +447,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 3058
+    "value": 3063
    },
    {
     "name": "Richesse",
@@ -479,7 +479,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 2158
+    "value": 2160
    },
    {
     "name": "Mr.Dino",
@@ -567,7 +567,7 @@
    },
    {
     "name": "elena6868",
-    "value": 913
+    "value": 919
    },
    {
     "name": "Astreu",
@@ -629,15 +629,15 @@
    },
    {
     "name": "andrew16a",
-    "value": 805
+    "value": 811
    },
    {
     "name": ".:Maye05:.",
-    "value": 763
+    "value": 768
    },
    {
     "name": "thomas09249",
-    "value": 600
+    "value": 602
    },
    {
     "name": "kouage32",
@@ -700,12 +700,12 @@
     "value": 194
    },
    {
-    "name": "Proxymore",
-    "value": 162
+    "name": "elena6868",
+    "value": 167
    },
    {
-    "name": "elena6868",
-    "value": 161
+    "name": "Proxymore",
+    "value": 162
    },
    {
     "name": "Mathematiquemnt",
@@ -717,7 +717,7 @@
    },
    {
     "name": ":::A:::UNICORN",
-    "value": 123
+    "value": 128
    },
    {
     "name": "-Massimo-",
