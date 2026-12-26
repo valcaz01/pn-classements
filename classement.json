@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T15:44:56+00:00",
+ "updated": "2026-12-26T15:50:28+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -29,7 +29,7 @@
    },
    {
     "name": "Richesse",
-    "value": 176
+    "value": 178
    },
    {
     "name": "charlie-XCX123",
@@ -77,7 +77,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 115
+    "value": 116
    },
    {
     "name": "Zebigboss13140",
@@ -192,11 +192,11 @@
     "value": 40
    },
    {
-    "name": ".:Krustiz:.",
-    "value": 35
+    "name": "Heezia",
+    "value": 38
    },
    {
-    "name": "Heezia",
+    "name": ".:Krustiz:.",
     "value": 35
    },
    {
@@ -214,6 +214,10 @@
     "value": 46
    },
    {
+    "name": "Richesse",
+    "value": 41
+   },
+   {
     "name": "tiff34",
     "value": 41
    },
@@ -222,23 +226,19 @@
     "value": 40
    },
    {
-    "name": "Richesse",
-    "value": 39
-   },
-   {
     "name": "Heezia",
-    "value": 35
+    "value": 38
    },
    {
     "name": "BiBiCHarBo",
     "value": 33
    },
    {
-    "name": "andrew16a",
-    "value": 29
+    "name": "thomas09249",
+    "value": 30
    },
    {
-    "name": "thomas09249",
+    "name": "andrew16a",
     "value": 29
    },
    {
@@ -411,11 +411,11 @@
   "total": [
    {
     "name": "andrew16a",
-    "value": 6687
+    "value": 6692
    },
    {
     "name": "dadou07",
-    "value": 6639
+    "value": 6641
    },
    {
     "name": "Padre",
@@ -423,7 +423,7 @@
    },
    {
     "name": "Juni_",
-    "value": 5541
+    "value": 5546
    },
    {
     "name": "habbo-160-3",
@@ -443,7 +443,7 @@
    },
    {
     "name": "Heezia",
-    "value": 3685
+    "value": 3687
    },
    {
     "name": ".:Maye05:.",
@@ -479,7 +479,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 2174
+    "value": 2179
    },
    {
     "name": "Mr.Dino",
@@ -613,15 +613,15 @@
   "week": [
    {
     "name": "Heezia",
-    "value": 3663
+    "value": 3665
    },
    {
     "name": "dadou07",
-    "value": 2455
+    "value": 2457
    },
    {
     "name": "Juni_",
-    "value": 2026
+    "value": 2031
    },
    {
     "name": "ptdrasmou",
@@ -629,7 +629,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 837
+    "value": 842
    },
    {
     "name": ".:Maye05:.",
@@ -637,7 +637,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 616
+    "value": 621
    },
    {
     "name": "kouage32",
@@ -657,7 +657,7 @@
    },
    {
     "name": "-Kaweed",
-    "value": 382
+    "value": 387
    },
    {
     "name": "L.Chevalier30",
