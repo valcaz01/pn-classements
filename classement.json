@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T11:04:23+00:00",
+ "updated": "2026-12-26T11:09:57+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -13,7 +13,7 @@
    },
    {
     "name": "dadou07",
-    "value": 252
+    "value": 253
    },
    {
     "name": "habbo-160-3",
@@ -25,7 +25,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 209
+    "value": 213
    },
    {
     "name": "Richesse",
@@ -207,7 +207,7 @@
   "week": [
    {
     "name": "dadou07",
-    "value": 74
+    "value": 75
    },
    {
     "name": "Juni_",
@@ -254,6 +254,10 @@
     "value": 22
    },
    {
+    "name": "Pantheon_",
+    "value": 22
+   },
+   {
     "name": "-Kaweed",
     "value": 21
    },
@@ -264,10 +268,6 @@
    {
     "name": "Zebigboss13140",
     "value": 19
-   },
-   {
-    "name": "Pantheon_",
-    "value": 18
    },
    {
     "name": "Shizuku",
@@ -415,7 +415,7 @@
    },
    {
     "name": "dadou07",
-    "value": 6540
+    "value": 6545
    },
    {
     "name": "Padre",
@@ -617,7 +617,7 @@
    },
    {
     "name": "dadou07",
-    "value": 2356
+    "value": 2361
    },
    {
     "name": "Juni_",
