@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T13:38:27+00:00",
+ "updated": "2026-12-26T13:43:54+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -60,12 +60,12 @@
     "value": 141
    },
    {
-    "name": "Kouukii",
-    "value": 129
+    "name": "Proxymore",
+    "value": 130
    },
    {
-    "name": "Proxymore",
-    "value": 128
+    "name": "Kouukii",
+    "value": 129
    },
    {
     "name": "LorenzoVisconti",
@@ -242,6 +242,10 @@
     "value": 24
    },
    {
+    "name": "-Kaweed",
+    "value": 23
+   },
+   {
     "name": "apo4020",
     "value": 23
    },
@@ -256,10 +260,6 @@
    {
     "name": "Pantheon_",
     "value": 22
-   },
-   {
-    "name": "-Kaweed",
-    "value": 21
    },
    {
     "name": "ydob",
@@ -290,6 +290,10 @@
     "value": 10
    },
    {
+    "name": "Proxymore",
+    "value": 10
+   },
+   {
     "name": "kouage32",
     "value": 9
    },
@@ -299,10 +303,6 @@
    },
    {
     "name": "MagicalArt",
-    "value": 8
-   },
-   {
-    "name": "Proxymore",
     "value": 8
    },
    {
@@ -419,11 +419,11 @@
    },
    {
     "name": "Padre",
-    "value": 6514
+    "value": 6519
    },
    {
     "name": "Juni_",
-    "value": 5500
+    "value": 5504
    },
    {
     "name": "habbo-160-3",
@@ -447,7 +447,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 3018
+    "value": 3023
    },
    {
     "name": "Richesse",
@@ -621,7 +621,7 @@
    },
    {
     "name": "Juni_",
-    "value": 1985
+    "value": 1989
    },
    {
     "name": "ptdrasmou",
@@ -633,7 +633,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 723
+    "value": 728
    },
    {
     "name": "thomas09249",
@@ -653,7 +653,7 @@
    },
    {
     "name": "Padre",
-    "value": 450
+    "value": 455
    },
    {
     "name": "-Kaweed",
@@ -669,7 +669,7 @@
    },
    {
     "name": "Melinaaa-.",
-    "value": 303
+    "value": 305
    },
    {
     "name": "habbo-160-3",
