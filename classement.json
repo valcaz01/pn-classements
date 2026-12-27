@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T14:51:27+00:00",
+ "updated": "2026-12-27T14:56:59+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -411,11 +411,11 @@
   "total": [
    {
     "name": "dadou07",
-    "value": 6939
+    "value": 6945
    },
    {
     "name": "andrew16a",
-    "value": 6887
+    "value": 6892
    },
    {
     "name": "Padre",
@@ -423,7 +423,7 @@
    },
    {
     "name": "Juni_",
-    "value": 5828
+    "value": 5833
    },
    {
     "name": "habbo-160-3",
@@ -431,7 +431,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 4960
+    "value": 4965
    },
    {
     "name": "BiBiCHarBo",
@@ -447,7 +447,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 3266
+    "value": 3271
    },
    {
     "name": "Richesse",
@@ -479,7 +479,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 2255
+    "value": 2256
    },
    {
     "name": "Mr.Dino",
@@ -495,7 +495,7 @@
    },
    {
     "name": ".Libellule",
-    "value": 1725
+    "value": 1730
    },
    {
     "name": "Icarem",
@@ -617,19 +617,19 @@
    },
    {
     "name": "dadou07",
-    "value": 2755
+    "value": 2761
    },
    {
     "name": "Juni_",
-    "value": 2313
+    "value": 2318
    },
    {
     "name": "andrew16a",
-    "value": 1037
+    "value": 1042
    },
    {
     "name": ".:Maye05:.",
-    "value": 971
+    "value": 976
    },
    {
     "name": "ptdrasmou",
@@ -637,7 +637,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 697
+    "value": 698
    },
    {
     "name": "kouage32",
@@ -669,11 +669,11 @@
    },
    {
     "name": "Melinaaa-.",
-    "value": 357
+    "value": 361
    },
    {
     "name": "Pantheon_",
-    "value": 315
+    "value": 320
    },
    {
     "name": "BiBiCHarBo",
@@ -756,6 +756,10 @@
     "value": 100
    },
    {
+    "name": ".Libellule",
+    "value": 91
+   },
+   {
     "name": "Znoudaa",
     "value": 91
    },
@@ -766,10 +770,6 @@
    {
     "name": "Mr.Dino",
     "value": 89
-   },
-   {
-    "name": ".Libellule",
-    "value": 86
    },
    {
     "name": "Sabrinaah",
