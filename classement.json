@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T01:00:29+00:00",
+ "updated": "2026-12-27T01:05:57+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -443,7 +443,7 @@
    },
    {
     "name": "Heezia",
-    "value": 3785
+    "value": 3790
    },
    {
     "name": ".:Maye05:.",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Heezia",
-    "value": 3763
+    "value": 3768
    },
    {
     "name": "dadou07",
@@ -772,6 +772,10 @@
     "value": 53
    },
    {
+    "name": "tcharmil",
+    "value": 52
+   },
+   {
     "name": "zepek93140",
     "value": 52
    },
@@ -781,10 +785,6 @@
    },
    {
     "name": "Kouukii",
-    "value": 49
-   },
-   {
-    "name": "tcharmil",
     "value": 49
    },
    {
