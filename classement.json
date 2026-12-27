@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T01:11:27+00:00",
+ "updated": "2026-12-27T01:16:58+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -302,6 +302,10 @@
     "value": 10
    },
    {
+    "name": "tcharmil",
+    "value": 10
+   },
+   {
     "name": ".Libellule",
     "value": 9
    },
@@ -311,10 +315,6 @@
    },
    {
     "name": "kouage32",
-    "value": 9
-   },
-   {
-    "name": "tcharmil",
     "value": 9
    },
    {
@@ -769,7 +769,7 @@
    },
    {
     "name": "tcharmil",
-    "value": 55
+    "value": 57
    },
    {
     "name": "L-Hood",
