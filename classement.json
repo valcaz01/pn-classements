@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T05:10:29+00:00",
+ "updated": "2026-12-27T05:15:59+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -65,7 +65,7 @@
    },
    {
     "name": "Kouukii",
-    "value": 134
+    "value": 136
    },
    {
     "name": "LorenzoVisconti",
@@ -306,6 +306,10 @@
     "value": 10
    },
    {
+    "name": "Kouukii",
+    "value": 10
+   },
+   {
     "name": ".Libellule",
     "value": 9
    },
@@ -316,10 +320,6 @@
    {
     "name": "kouage32",
     "value": 9
-   },
-   {
-    "name": "Kouukii",
-    "value": 8
    },
    {
     "name": "LesdixGaga",
