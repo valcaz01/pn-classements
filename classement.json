@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T07:50:29+00:00",
+ "updated": "2026-12-27T07:55:57+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -8,20 +8,20 @@
     "value": 289
    },
    {
+    "name": "dadou07",
+    "value": 264
+   },
+   {
     "name": "BiBiCHarBo",
     "value": 262
    },
    {
-    "name": "dadou07",
-    "value": 262
+    "name": "habbo-160-3",
+    "value": 237
    },
    {
     "name": "andrew16a",
     "value": 236
-   },
-   {
-    "name": "habbo-160-3",
-    "value": 234
    },
    {
     "name": "Pantheon_",
@@ -207,7 +207,7 @@
   "week": [
    {
     "name": "dadou07",
-    "value": 84
+    "value": 86
    },
    {
     "name": "Juni_",
@@ -246,6 +246,10 @@
     "value": 27
    },
    {
+    "name": "habbo-160-3",
+    "value": 25
+   },
+   {
     "name": "Pantheon_",
     "value": 24
    },
@@ -256,10 +260,6 @@
    {
     "name": "apo4020",
     "value": 23
-   },
-   {
-    "name": "habbo-160-3",
-    "value": 22
    },
    {
     "name": "ydob",
@@ -362,6 +362,10 @@
     "value": 6
    },
    {
+    "name": ":::A:::UNICORN",
+    "value": 5
+   },
+   {
     "name": "Padre",
     "value": 5
    },
@@ -383,10 +387,6 @@
    },
    {
     "name": ".Dylan.",
-    "value": 3
-   },
-   {
-    "name": ":::A:::UNICORN",
     "value": 3
    },
    {
