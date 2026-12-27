@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T23:05:58+00:00",
+ "updated": "2026-12-27T23:11:27+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -258,11 +258,11 @@
    },
    {
     "name": "tiff34",
-    "value": 2860
+    "value": 2865
    },
    {
     "name": "L.Chevalier30",
-    "value": 2786
+    "value": 2791
    },
    {
     "name": "Hectorr",
@@ -378,7 +378,7 @@
    },
    {
     "name": "Loopita",
-    "value": 771
+    "value": 774
    },
    {
     "name": "Zebra-",
@@ -412,27 +412,31 @@
   "week": [
    {
     "name": "Melinaaa-.",
-    "value": 6
+    "value": 11
    },
    {
     "name": "L.Chevalier30",
-    "value": 5
+    "value": 10
+   },
+   {
+    "name": "tiff34",
+    "value": 9
    },
    {
     "name": "Loopita",
-    "value": 5
+    "value": 8
    },
    {
     "name": "Marly",
     "value": 5
    },
    {
-    "name": "tiff34",
-    "value": 4
-   },
-   {
     "name": "Juni_",
     "value": 3
+   },
+   {
+    "name": "Rickyky",
+    "value": 2
    }
   ]
  }
