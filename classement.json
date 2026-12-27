@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T09:52:26+00:00",
+ "updated": "2026-12-27T09:58:00+00:00",
  "week_start": "2026-12-21",
  "xp": {
   "total": [
@@ -435,7 +435,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 4615
+    "value": 4621
    },
    {
     "name": "apo4020",
@@ -475,7 +475,7 @@
    },
    {
     "name": "Zebigboss13140",
-    "value": 2242
+    "value": 2247
    },
    {
     "name": "thomas09249",
@@ -685,7 +685,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 257
+    "value": 263
    },
    {
     "name": "tiff34",
@@ -796,16 +796,16 @@
     "value": 47
    },
    {
+    "name": "Zebigboss13140",
+    "value": 43
+   },
+   {
     "name": "Dissolution",
     "value": 42
    },
    {
     "name": "CroquantMathis",
     "value": 40
-   },
-   {
-    "name": "Zebigboss13140",
-    "value": 38
    },
    {
     "name": "CoreyTaylor",
