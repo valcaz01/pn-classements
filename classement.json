@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27T23:00:27+00:00",
- "week_start": "2026-12-21",
+ "updated": "2026-12-27T23:05:58+00:00",
+ "week_start": "2026-12-28",
  "xp": {
   "total": [
    {
@@ -204,208 +204,7 @@
     "value": 35
    }
   ],
-  "week": [
-   {
-    "name": "dadou07",
-    "value": 96
-   },
-   {
-    "name": "Juni_",
-    "value": 57
-   },
-   {
-    "name": "tiff34",
-    "value": 55
-   },
-   {
-    "name": "Richesse",
-    "value": 49
-   },
-   {
-    "name": ".:Maye05:.",
-    "value": 46
-   },
-   {
-    "name": "Heezia",
-    "value": 42
-   },
-   {
-    "name": "thomas09249",
-    "value": 37
-   },
-   {
-    "name": "BiBiCHarBo",
-    "value": 36
-   },
-   {
-    "name": "andrew16a",
-    "value": 35
-   },
-   {
-    "name": "L.Chevalier30",
-    "value": 35
-   },
-   {
-    "name": "Pantheon_",
-    "value": 33
-   },
-   {
-    "name": "habbo-160-3",
-    "value": 25
-   },
-   {
-    "name": "ydob",
-    "value": 25
-   },
-   {
-    "name": "Zebigboss13140",
-    "value": 25
-   },
-   {
-    "name": "-Kaweed",
-    "value": 23
-   },
-   {
-    "name": "apo4020",
-    "value": 23
-   },
-   {
-    "name": "Proxymore",
-    "value": 20
-   },
-   {
-    "name": "Mr.Dino",
-    "value": 16
-   },
-   {
-    "name": "Shizuku",
-    "value": 15
-   },
-   {
-    "name": "VA2S",
-    "value": 15
-   },
-   {
-    "name": ".Libellule",
-    "value": 13
-   },
-   {
-    "name": "Edri",
-    "value": 13
-   },
-   {
-    "name": "charlie-XCX123",
-    "value": 12
-   },
-   {
-    "name": "elena6868",
-    "value": 12
-   },
-   {
-    "name": "gotica",
-    "value": 12
-   },
-   {
-    "name": "tcharmil",
-    "value": 12
-   },
-   {
-    "name": "Kouukii",
-    "value": 10
-   },
-   {
-    "name": "Loopita",
-    "value": 10
-   },
-   {
-    "name": "Lovepanda",
-    "value": 10
-   },
-   {
-    "name": "Hectorr",
-    "value": 9
-   },
-   {
-    "name": "kouage32",
-    "value": 9
-   },
-   {
-    "name": "LesdixGaga",
-    "value": 9
-   },
-   {
-    "name": "fixy94",
-    "value": 8
-   },
-   {
-    "name": "MagicalArt",
-    "value": 8
-   },
-   {
-    "name": "Piingouin.",
-    "value": 8
-   },
-   {
-    "name": "Fleur-IRIS",
-    "value": 7
-   },
-   {
-    "name": "juju141nam",
-    "value": 7
-   },
-   {
-    "name": "p@chk@",
-    "value": 7
-   },
-   {
-    "name": "Gogoettiti",
-    "value": 6
-   },
-   {
-    "name": "Lunick",
-    "value": 6
-   },
-   {
-    "name": "xX_Reiina_Xx",
-    "value": 6
-   },
-   {
-    "name": ":::A:::UNICORN",
-    "value": 5
-   },
-   {
-    "name": "Padre",
-    "value": 5
-   },
-   {
-    "name": "ptdrasmou",
-    "value": 5
-   },
-   {
-    "name": "Astreu",
-    "value": 4
-   },
-   {
-    "name": "zepek93140",
-    "value": 4
-   },
-   {
-    "name": ".Dylan.",
-    "value": 3
-   },
-   {
-    "name": "eyas",
-    "value": 3
-   },
-   {
-    "name": "habbo7645",
-    "value": 3
-   },
-   {
-    "name": "horacepoutine",
-    "value": 3
-   }
-  ]
+  "week": []
  },
  "pr": {
   "total": [
@@ -423,7 +222,7 @@
    },
    {
     "name": "Juni_",
-    "value": 5962
+    "value": 5965
    },
    {
     "name": "habbo-160-3",
@@ -459,11 +258,11 @@
    },
    {
     "name": "tiff34",
-    "value": 2856
+    "value": 2860
    },
    {
     "name": "L.Chevalier30",
-    "value": 2781
+    "value": 2786
    },
    {
     "name": "Hectorr",
@@ -579,7 +378,7 @@
    },
    {
     "name": "Loopita",
-    "value": 766
+    "value": 771
    },
    {
     "name": "Zebra-",
@@ -612,204 +411,28 @@
   ],
   "week": [
    {
-    "name": "Heezia",
-    "value": 3826
-   },
-   {
-    "name": "dadou07",
-    "value": 2846
-   },
-   {
-    "name": "Juni_",
-    "value": 2447
-   },
-   {
-    "name": "andrew16a",
-    "value": 1214
-   },
-   {
-    "name": ".:Maye05:.",
-    "value": 1026
-   },
-   {
-    "name": "ptdrasmou",
-    "value": 878
-   },
-   {
-    "name": "thomas09249",
-    "value": 804
-   },
-   {
-    "name": "Loopita",
-    "value": 650
-   },
-   {
-    "name": "kouage32",
-    "value": 639
-   },
-   {
-    "name": "apo4020",
-    "value": 575
+    "name": "Melinaaa-.",
+    "value": 6
    },
    {
     "name": "L.Chevalier30",
-    "value": 559
+    "value": 5
    },
    {
-    "name": "Padre",
-    "value": 501
+    "name": "Loopita",
+    "value": 5
    },
    {
-    "name": "Fleur-IRIS",
-    "value": 448
-   },
-   {
-    "name": "-Kaweed",
-    "value": 394
-   },
-   {
-    "name": "Melinaaa-.",
-    "value": 377
-   },
-   {
-    "name": "Pantheon_",
-    "value": 349
-   },
-   {
-    "name": "BiBiCHarBo",
-    "value": 302
-   },
-   {
-    "name": "p@chk@",
-    "value": 302
+    "name": "Marly",
+    "value": 5
    },
    {
     "name": "tiff34",
-    "value": 300
+    "value": 4
    },
    {
-    "name": "habbo-160-3",
-    "value": 296
-   },
-   {
-    "name": "elena6868",
-    "value": 219
-   },
-   {
-    "name": "UriAile1100",
-    "value": 216
-   },
-   {
-    "name": "j0hnnyzi",
-    "value": 208
-   },
-   {
-    "name": "Proxymore",
-    "value": 207
-   },
-   {
-    "name": ":::A:::UNICORN",
-    "value": 201
-   },
-   {
-    "name": "VA2S",
-    "value": 201
-   },
-   {
-    "name": "ydob",
-    "value": 166
-   },
-   {
-    "name": "Hectorr",
-    "value": 160
-   },
-   {
-    "name": "Richesse",
-    "value": 148
-   },
-   {
-    "name": "Mathematiquemnt",
-    "value": 143
-   },
-   {
-    "name": "tcharmil",
-    "value": 137
-   },
-   {
-    "name": "-Massimo-",
-    "value": 135
-   },
-   {
-    "name": "habbo7645",
-    "value": 135
-   },
-   {
-    "name": "xX_Reiina_Xx",
-    "value": 115
-   },
-   {
-    "name": ".Libellule",
-    "value": 111
-   },
-   {
-    "name": "Shizuku",
-    "value": 106
-   },
-   {
-    "name": "-:AQUA:-",
-    "value": 100
-   },
-   {
-    "name": "Znoudaa",
-    "value": 91
-   },
-   {
-    "name": "Zebigboss13140",
-    "value": 90
-   },
-   {
-    "name": "Mr.Dino",
-    "value": 89
-   },
-   {
-    "name": "Soumgm14",
-    "value": 77
-   },
-   {
-    "name": "eyas",
-    "value": 64
-   },
-   {
-    "name": "Sabrinaah",
-    "value": 61
-   },
-   {
-    "name": "EvoVIII",
-    "value": 59
-   },
-   {
-    "name": "L-Hood",
-    "value": 53
-   },
-   {
-    "name": "zepek93140",
-    "value": 52
-   },
-   {
-    "name": "Edri",
-    "value": 50
-   },
-   {
-    "name": "Kouukii",
-    "value": 49
-   },
-   {
-    "name": "Icarem",
-    "value": 48
-   },
-   {
-    "name": "Astreu",
-    "value": 47
+    "name": "Juni_",
+    "value": 3
    }
   ]
  }
