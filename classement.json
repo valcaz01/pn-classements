@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T17:41:23+00:00",
+ "updated": "2026-12-28T17:46:53+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -85,7 +85,7 @@
    },
    {
     "name": "Astreu",
-    "value": 117
+    "value": 118
    },
    {
     "name": "Lovepanda",
@@ -318,6 +318,10 @@
     "value": 1
    },
    {
+    "name": "Astreu",
+    "value": 1
+   },
+   {
     "name": "charlie-XCX123",
     "value": 1
    },
@@ -479,7 +483,7 @@
    },
    {
     "name": "Lovepanda",
-    "value": 1036
+    "value": 1039
    },
    {
     "name": "Monsieur-RF",
@@ -588,16 +592,16 @@
     "value": 36
    },
    {
+    "name": "EvoVIII",
+    "value": 34
+   },
+   {
     "name": "-Massimo-",
     "value": 33
    },
    {
     "name": "L-Hood",
     "value": 32
-   },
-   {
-    "name": "EvoVIII",
-    "value": 29
    },
    {
     "name": "Soumgm14",
@@ -640,6 +644,10 @@
     "value": 9
    },
    {
+    "name": "eyas",
+    "value": 8
+   },
+   {
     "name": "Marly",
     "value": 8
    },
@@ -652,20 +660,16 @@
     "value": 7
    },
    {
+    "name": "Lovepanda",
+    "value": 7
+   },
+   {
     "name": "ptdrasmou",
     "value": 7
    },
    {
     "name": "p@chk@",
     "value": 5
-   },
-   {
-    "name": "Lovepanda",
-    "value": 4
-   },
-   {
-    "name": "eyas",
-    "value": 3
    },
    {
     "name": "Icarem",
