@@ -156,8 +156,10 @@ def publish_flash(forum, row, pid, name, rank, points, archive_page=None, previo
     formatted = format(total,",.1f").removesuffix(".0").replace(","," ").replace(".",",")
     title = f"{name} passe {rank} ({formatted})"
     promoted = bool(previous_rank and previous_rank != rank)
+    description = "Changement de grade !" if promoted else MOTIF
+    color = "#006600" if promoted else ""
     change = ('<div style="margin:0 0 10px;padding:8px 12px;border-left:4px solid #1c9c62;border-radius:7px;'
-              'background:#e8f8ef;color:#17613d;font-weight:900">Changement de grade !</div>') if promoted else ""
+              f'background:#e8f8ef;color:#17613d;font-weight:900">{description}</div>') if promoted else ""
     message = fill(CARD, dict(oid=oid,title=escape(title),reason=MOTIF,purchase=purchase,
                               profile=buyer,name=escape(name),points=formatted,change=change,
                               result=escape(f"{previous_rank} → {rank}" if promoted else rank),
@@ -203,16 +205,23 @@ def publish_flash(forum, row, pid, name, rank, points, archive_page=None, previo
     if not forum_is(doc,8) or doc.select_one("#main-content .post") != post or not verified(post):
         raise RuntimeError("Le message signé n’est pas encore le premier message du flash")
     form=edit_form(forum,post,pid)
-    def metadata(form):
-        return tuple(unique(form.select(f'input[name={k}]')).get("value","") for k in ("subject","description"))
+    def metadata_matches(form):
+        labels = tuple(unique(form.select(f'input[name={k}]')).get("value","") for k in ("subject","description"))
+        if labels != (title, description):
+            return False
+        palette = form.select_one("select[name=topic_color]")
+        if not promoted or palette is None:
+            return True
+        selected = palette.select_one("option[selected]") or palette.select_one("option")
+        return selected is not None and selected.get("value", "") == color
     final_id = "pn-flash-publie-"+oid
-    if metadata(form)!=(title,MOTIF) or not post.find(id=final_id):
+    if not metadata_matches(form) or not post.find(id=final_id):
         marked = message + f'<span id="{final_id}" hidden style="display:none"></span>'
-        forum.send(form,"post",{"subject":title,"description":MOTIF,"message":marked,"topic_color":"","disable_bbcode":"on"},
+        forum.send(form,"post",{"subject":title,"description":description,"message":marked,"topic_color":color,"disable_bbcode":"on"},
                    ("preview","disable_html","attach_sig"))
         doc,post=read(topic_path(doc))
-        if not forum_is(doc,8) or not verified(post) or not post.find(id=final_id) or metadata(edit_form(forum,post,pid))!=(title,MOTIF):
-            raise RuntimeError("Description du flash non confirmée")
+        if not forum_is(doc,8) or not verified(post) or not post.find(id=final_id) or not metadata_matches(edit_form(forum,post,pid)):
+            raise RuntimeError("Présentation du flash non confirmée")
     path=topic_path(doc)
     if not TOPIC.fullmatch(path):
         raise ValueError("Lien permanent du flash absent")

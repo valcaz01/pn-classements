@@ -59,7 +59,9 @@ class Fixture(MembersForum):
             assert q["p"] in (["42"],["89"])
             data=self.flashes[0] if self.flashes else {"subject":"Re: Achat","description":""}
             raw=self.private_copy or f'<div id="pn-recu-signe-{OID}"></div>'
-            return soup('<form name="post" action="/post"><input name="p" value="'+q["p"][0]+'"><input name="mode" value="editpost"><textarea name="message">'+escape(raw)+'</textarea><input name="subject" value="'+escape(data["subject"])+'"><input name="description" value="'+escape(data["description"])+'"></form>')
+            green = ' selected="selected"' if data.get("topic_color")=="#006600" else ''
+            return soup('<form name="post" action="/post"><input name="p" value="'+q["p"][0]+'"><input name="mode" value="editpost"><textarea name="message">'+escape(raw)+'</textarea><input name="subject" value="'+escape(data["subject"])+'"><input name="description" value="'+escape(data["description"])+'">'
+                        f'<select name="topic_color"><option value="">Aucune</option><option value="#006600"{green}>Vert</option></select></form>')
         if url.path=="/modcp":
             return soup('<form method="post" action="/modcp"><input name="t" value="888"><input name="f" value="73"><input name="mode" value="split"><select name="new_forum_id"><option value="f8">Évolution</option></select><input name="post_id_list[]" type="checkbox" value="42"><input name="split_type_all" type="submit"></form>')
         if path=="/t900-flash":
@@ -149,6 +151,9 @@ class MemberTests(unittest.TestCase):
         self.assertEqual((f.accounts["/u21"][0],len(f.markers),len(f.flashes)),(25,1,1))
         post=f.flashes[0]
         self.assertEqual((post["subject"],post["author"]),("Essai passe Brigadier-chef (0)","/u7"))
+        self.assertEqual((post["description"],post["topic_color"]),("Changement de grade !","#006600"))
+        self.assertIn(MOTIF,post["message"])
+        self.assertIn(f'href="{PATH}"',post["message"])
         self.assertIn("Changement de grade !",post["message"])
         self.assertIn("Brigadier → Brigadier-chef",post["message"])
         self.assertIn(">+1 PE<",post["message"])
@@ -160,6 +165,35 @@ class MemberTests(unittest.TestCase):
         self.assertEqual(f.reconcile_corrected_flashes(),0)
         self.assertEqual(f.store.execute("SELECT previous_grade,grade,points FROM pe_flashes").fetchone(),("Brigadier","Brigadier-chef",0))
         self.assertEqual((f.accounts["/u21"][0],len(f.flashes)),(25,1))
+
+    def test_promotion_to_major_retries_only_the_missing_flash_color(self):
+        f=self.fixture("pe",25)
+        member=f.roster["members"][0]
+        member.update(rank="Brigadier-chef",pc=10,pole="Formation")
+        f.responses.append(("/u7",None))
+        f.sync_promotion_profile=Mock()
+        send=f.send
+        def drop_color(form,submit,changes,remove=()):
+            if "topic_color" in changes:
+                changes=dict(changes,topic_color="")
+            return send(form,submit,changes,remove)
+        with patch.object(f,"send",side_effect=drop_color), self.assertLogs("pn.boutique",level="WARNING"), self.assertRaises(OrderRetry):
+            f.cycle()
+        post=f.flashes[0]
+        self.assertEqual((post["subject"],post["description"],post["topic_color"]),("Essai passe Major (0)","Changement de grade !",""))
+        self.assertIsNone(f.store.execute("SELECT published FROM pe_flashes").fetchone()[0])
+        body=post["message"]
+        self.assertIn("Brigadier-chef → Major",body)
+        self.assertIn(MOTIF,body)
+        self.assertIn(f'href="{PATH}"',body)
+        f.topics=lambda: {}
+        with patch.object(f,"send",wraps=send) as retry:
+            f.cycle();f.cycle()
+            retry.assert_called_once()
+        self.assertEqual((post["topic_color"],post["message"],post["author"]),("#006600",body,"/u7"))
+        self.assertEqual(f.store.execute("SELECT published FROM pe_flashes").fetchone(),("/t900-flash",))
+        self.assertEqual((member["rank"],member["pc"]),("Major",0))
+        self.assertEqual((f.accounts["/u21"][0],len(f.markers),len(f.flashes)),(25,1,1))
 
     def test_promotion_updates_only_matching_profile_fields(self):
         for special,female in ((False,False),(True,False),(False,True)):
