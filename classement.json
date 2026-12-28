@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T08:09:58+00:00",
+ "updated": "2026-12-28T08:15:25+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -259,7 +259,7 @@
    },
    {
     "name": "apo4020",
-    "value": 4023
+    "value": 4028
    },
    {
     "name": "Heezia",
@@ -452,12 +452,12 @@
     "value": 40
    },
    {
-    "name": "tiff34",
+    "name": "apo4020",
     "value": 28
    },
    {
-    "name": "apo4020",
-    "value": 23
+    "name": "tiff34",
+    "value": 28
    },
    {
     "name": "charlie-XCX123",
