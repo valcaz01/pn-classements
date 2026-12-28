@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T23:34:26+00:00",
+ "updated": "2026-12-28T23:39:57+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -359,7 +359,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 7161
+    "value": 7167
    },
    {
     "name": "Padre",
@@ -367,7 +367,7 @@
    },
    {
     "name": "Juni_",
-    "value": 6196
+    "value": 6202
    },
    {
     "name": "Pantheon_",
@@ -391,11 +391,11 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 3425
+    "value": 3431
    },
    {
     "name": "-Massimo-",
-    "value": 3041
+    "value": 3043
    },
    {
     "name": "Richesse",
@@ -459,7 +459,7 @@
    },
    {
     "name": "p@chk@",
-    "value": 1568
+    "value": 1574
    },
    {
     "name": "kouage32",
@@ -569,11 +569,11 @@
    },
    {
     "name": "Juni_",
-    "value": 234
+    "value": 240
    },
    {
     "name": "-Massimo-",
-    "value": 155
+    "value": 157
    },
    {
     "name": "Fleur-IRIS",
@@ -589,11 +589,11 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 104
+    "value": 110
    },
    {
     "name": "andrew16a",
-    "value": 97
+    "value": 103
    },
    {
     "name": "Lovepanda",
@@ -668,6 +668,10 @@
     "value": 20
    },
    {
+    "name": "p@chk@",
+    "value": 18
+   },
+   {
     "name": "baptiste_duvert",
     "value": 16
    },
@@ -681,10 +685,6 @@
    },
    {
     "name": "kouage32",
-    "value": 12
-   },
-   {
-    "name": "p@chk@",
     "value": 12
    },
    {
