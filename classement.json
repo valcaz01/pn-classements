@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T16:53:57+00:00",
+ "updated": "2026-12-28T16:59:58+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
    {
     "name": "tiff34",
-    "value": 302
+    "value": 303
    },
    {
     "name": "dadou07",
@@ -65,7 +65,7 @@
    },
    {
     "name": "Kouukii",
-    "value": 136
+    "value": 138
    },
    {
     "name": "Juni_",
@@ -218,15 +218,15 @@
     "value": 9
    },
    {
+    "name": "tiff34",
+    "value": 7
+   },
+   {
     "name": "apo4020",
     "value": 6
    },
    {
     "name": "Lovepanda",
-    "value": 6
-   },
-   {
-    "name": "tiff34",
     "value": 6
    },
    {
@@ -286,8 +286,16 @@
     "value": 2
    },
    {
+    "name": "Kouukii",
+    "value": 2
+   },
+   {
     "name": "Loopita",
     "value": 2
+   },
+   {
+    "name": "-Massimo-",
+    "value": 1
    },
    {
     "name": ".:Krustiz:.",
@@ -351,7 +359,7 @@
    },
    {
     "name": "-Massimo-",
-    "value": 2886
+    "value": 2891
    },
    {
     "name": "L.Chevalier30",
@@ -411,7 +419,7 @@
    },
    {
     "name": "kouage32",
-    "value": 1507
+    "value": 1511
    },
    {
     "name": "halos34",
@@ -471,7 +479,7 @@
    },
    {
     "name": "Loopita",
-    "value": 788
+    "value": 792
    },
    {
     "name": "Zebra-",
@@ -537,7 +545,7 @@
    },
    {
     "name": "Ted_",
-    "value": 55
+    "value": 56
    },
    {
     "name": "juju141nam",
@@ -560,12 +568,12 @@
     "value": 32
    },
    {
-    "name": "Soumgm14",
+    "name": "Loopita",
     "value": 26
    },
    {
-    "name": "Loopita",
-    "value": 22
+    "name": "Soumgm14",
+    "value": 26
    },
    {
     "name": "BiBiCHarBo",
@@ -612,15 +620,19 @@
     "value": 7
    },
    {
+    "name": "kouage32",
+    "value": 6
+   },
+   {
+    "name": "-Massimo-",
+    "value": 5
+   },
+   {
     "name": "p@chk@",
     "value": 5
    },
    {
     "name": "Icarem",
-    "value": 2
-   },
-   {
-    "name": "kouage32",
     "value": 2
    },
    {
