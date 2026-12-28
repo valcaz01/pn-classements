@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T22:20:55+00:00",
+ "updated": "2026-12-28T22:26:25+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -367,7 +367,7 @@
    },
    {
     "name": "Juni_",
-    "value": 6135
+    "value": 6140
    },
    {
     "name": "habbo-160-3",
@@ -375,7 +375,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 5074
+    "value": 5080
    },
    {
     "name": "BiBiCHarBo",
@@ -391,7 +391,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 3390
+    "value": 3391
    },
    {
     "name": "-Massimo-",
@@ -435,7 +435,7 @@
    },
    {
     "name": ".Libellule",
-    "value": 1800
+    "value": 1805
    },
    {
     "name": "Shizuku",
@@ -499,7 +499,7 @@
    },
    {
     "name": "Lovepanda",
-    "value": 1123
+    "value": 1124
    },
    {
     "name": "juju141nam",
@@ -531,7 +531,7 @@
    },
    {
     "name": "charlie-XCX123",
-    "value": 751
+    "value": 757
    },
    {
     "name": "flo578",
@@ -569,7 +569,7 @@
    },
    {
     "name": "Juni_",
-    "value": 173
+    "value": 178
    },
    {
     "name": "-Massimo-",
@@ -585,15 +585,15 @@
    },
    {
     "name": "Lovepanda",
-    "value": 91
+    "value": 92
+   },
+   {
+    "name": "Pantheon_",
+    "value": 86
    },
    {
     "name": "Richesse",
     "value": 81
-   },
-   {
-    "name": "Pantheon_",
-    "value": 80
    },
    {
     "name": "ydob",
@@ -601,7 +601,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 69
+    "value": 70
    },
    {
     "name": "Ted_",
@@ -620,6 +620,10 @@
     "value": 59
    },
    {
+    "name": ".Libellule",
+    "value": 55
+   },
+   {
     "name": "EvoVIII",
     "value": 55
    },
@@ -630,10 +634,6 @@
    {
     "name": "juju141nam",
     "value": 51
-   },
-   {
-    "name": ".Libellule",
-    "value": 50
    },
    {
     "name": "andrew16a",
@@ -652,12 +652,12 @@
     "value": 36
    },
    {
-    "name": "L-Hood",
-    "value": 32
+    "name": "charlie-XCX123",
+    "value": 33
    },
    {
-    "name": "charlie-XCX123",
-    "value": 27
+    "name": "L-Hood",
+    "value": 32
    },
    {
     "name": "BiBiCHarBo",
