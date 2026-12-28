@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T16:48:25+00:00",
+ "updated": "2026-12-28T16:53:57+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
    {
     "name": "tiff34",
-    "value": 301
+    "value": 302
    },
    {
     "name": "dadou07",
@@ -16,11 +16,11 @@
     "value": 270
    },
    {
-    "name": "andrew16a",
-    "value": 239
+    "name": "habbo-160-3",
+    "value": 241
    },
    {
-    "name": "habbo-160-3",
+    "name": "andrew16a",
     "value": 239
    },
    {
@@ -89,7 +89,7 @@
    },
    {
     "name": "Lovepanda",
-    "value": 113
+    "value": 114
    },
    {
     "name": ".:Maye05:.",
@@ -222,11 +222,15 @@
     "value": 6
    },
    {
-    "name": "BiBiCHarBo",
-    "value": 5
+    "name": "Lovepanda",
+    "value": 6
    },
    {
-    "name": "Lovepanda",
+    "name": "tiff34",
+    "value": 6
+   },
+   {
+    "name": "BiBiCHarBo",
     "value": 5
    },
    {
@@ -234,12 +238,12 @@
     "value": 5
    },
    {
-    "name": "tiff34",
+    "name": "ydob",
     "value": 5
    },
    {
-    "name": "ydob",
-    "value": 5
+    "name": "habbo-160-3",
+    "value": 4
    },
    {
     "name": "L-Hood",
@@ -274,10 +278,6 @@
     "value": 2
    },
    {
-    "name": "habbo-160-3",
-    "value": 2
-   },
-   {
     "name": "juju141nam",
     "value": 2
    },
@@ -286,15 +286,15 @@
     "value": 2
    },
    {
+    "name": "Loopita",
+    "value": 2
+   },
+   {
     "name": ".:Krustiz:.",
     "value": 1
    },
    {
     "name": "charlie-XCX123",
-    "value": 1
-   },
-   {
-    "name": "Loopita",
     "value": 1
    }
   ]
@@ -339,7 +339,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 3336
+    "value": 3338
    },
    {
     "name": "Richesse",
@@ -411,7 +411,7 @@
    },
    {
     "name": "kouage32",
-    "value": 1505
+    "value": 1507
    },
    {
     "name": "halos34",
@@ -471,7 +471,7 @@
    },
    {
     "name": "Loopita",
-    "value": 787
+    "value": 788
    },
    {
     "name": "Zebra-",
@@ -537,7 +537,7 @@
    },
    {
     "name": "Ted_",
-    "value": 53
+    "value": 55
    },
    {
     "name": "juju141nam",
@@ -564,11 +564,11 @@
     "value": 26
    },
    {
-    "name": "BiBiCHarBo",
-    "value": 21
+    "name": "Loopita",
+    "value": 22
    },
    {
-    "name": "Loopita",
+    "name": "BiBiCHarBo",
     "value": 21
    },
    {
@@ -577,7 +577,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 15
+    "value": 17
    },
    {
     "name": "charlie-XCX123",
@@ -617,6 +617,10 @@
    },
    {
     "name": "Icarem",
+    "value": 2
+   },
+   {
+    "name": "kouage32",
     "value": 2
    },
    {
