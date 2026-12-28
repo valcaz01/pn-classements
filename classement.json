@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T16:36:56+00:00",
+ "updated": "2026-12-28T16:42:26+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -339,7 +339,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 3327
+    "value": 3332
    },
    {
     "name": "Richesse",
@@ -347,7 +347,7 @@
    },
    {
     "name": "tiff34",
-    "value": 2893
+    "value": 2894
    },
    {
     "name": "-Massimo-",
@@ -367,7 +367,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 2421
+    "value": 2426
    },
    {
     "name": "Zebigboss13140",
@@ -471,7 +471,7 @@
    },
    {
     "name": "Loopita",
-    "value": 783
+    "value": 786
    },
    {
     "name": "Zebra-",
@@ -491,7 +491,7 @@
    },
    {
     "name": "Melinaaa-.",
-    "value": 594
+    "value": 599
    },
    {
     "name": "Gogoettiti",
@@ -499,7 +499,7 @@
    },
    {
     "name": "Fleur-IRIS",
-    "value": 531
+    "value": 534
    }
   ],
   "week": [
@@ -513,7 +513,7 @@
    },
    {
     "name": "Melinaaa-.",
-    "value": 217
+    "value": 222
    },
    {
     "name": "L.Chevalier30",
@@ -521,27 +521,27 @@
    },
    {
     "name": "Fleur-IRIS",
-    "value": 83
+    "value": 86
    },
    {
     "name": "ydob",
     "value": 77
    },
    {
+    "name": "thomas09249",
+    "value": 64
+   },
+   {
     "name": "Richesse",
     "value": 62
    },
    {
-    "name": "thomas09249",
-    "value": 59
+    "name": "Ted_",
+    "value": 53
    },
    {
     "name": "juju141nam",
     "value": 51
-   },
-   {
-    "name": "Ted_",
-    "value": 49
    },
    {
     "name": "Juni_",
@@ -553,7 +553,7 @@
    },
    {
     "name": "tiff34",
-    "value": 37
+    "value": 38
    },
    {
     "name": "L-Hood",
@@ -573,7 +573,7 @@
    },
    {
     "name": "Loopita",
-    "value": 17
+    "value": 20
    },
    {
     "name": "charlie-XCX123",
@@ -586,6 +586,10 @@
    {
     "name": "Givanchy.",
     "value": 12
+   },
+   {
+    "name": ".:Maye05:.",
+    "value": 11
    },
    {
     "name": "UriAile1100",
@@ -606,10 +610,6 @@
    {
     "name": "ptdrasmou",
     "value": 7
-   },
-   {
-    "name": ".:Maye05:.",
-    "value": 6
    },
    {
     "name": "p@chk@",
