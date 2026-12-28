@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T18:50:54+00:00",
+ "updated": "2026-12-28T18:56:24+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -343,7 +343,7 @@
   "total": [
    {
     "name": "dadou07",
-    "value": 7340
+    "value": 7342
    },
    {
     "name": "andrew16a",
@@ -379,15 +379,15 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 3366
+    "value": 3367
    },
    {
     "name": "Richesse",
-    "value": 3028
+    "value": 3030
    },
    {
     "name": "-Massimo-",
-    "value": 2960
+    "value": 2965
    },
    {
     "name": "tiff34",
@@ -395,7 +395,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 2888
+    "value": 2891
    },
    {
     "name": "Hectorr",
@@ -549,7 +549,7 @@
    },
    {
     "name": "dadou07",
-    "value": 310
+    "value": 312
    },
    {
     "name": "Melinaaa-.",
@@ -557,7 +557,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 107
+    "value": 110
    },
    {
     "name": "Fleur-IRIS",
@@ -565,15 +565,15 @@
    },
    {
     "name": "Richesse",
+    "value": 81
+   },
+   {
+    "name": "-Massimo-",
     "value": 79
    },
    {
     "name": "ydob",
     "value": 77
-   },
-   {
-    "name": "-Massimo-",
-    "value": 74
    },
    {
     "name": "Ted_",
@@ -593,7 +593,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 45
+    "value": 46
    },
    {
     "name": "Juni_",
@@ -680,12 +680,12 @@
     "value": 5
    },
    {
-    "name": "Icarem",
-    "value": 2
+    "name": "phabboq-677",
+    "value": 4
    },
    {
-    "name": "phabboq-677",
-    "value": 1
+    "name": "Icarem",
+    "value": 2
    }
   ]
  }
