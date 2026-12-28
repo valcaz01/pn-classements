@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T08:37:27+00:00",
+ "updated": "2026-12-28T08:42:58+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -9,11 +9,11 @@
    },
    {
     "name": "dadou07",
-    "value": 276
+    "value": 277
    },
    {
     "name": "BiBiCHarBo",
-    "value": 267
+    "value": 269
    },
    {
     "name": "andrew16a",
@@ -206,20 +206,20 @@
   ],
   "week": [
    {
+    "name": "BiBiCHarBo",
+    "value": 4
+   },
+   {
     "name": "apo4020",
+    "value": 3
+   },
+   {
+    "name": "dadou07",
     "value": 3
    },
    {
     "name": "ydob",
     "value": 3
-   },
-   {
-    "name": "BiBiCHarBo",
-    "value": 2
-   },
-   {
-    "name": "dadou07",
-    "value": 2
    },
    {
     "name": "charlie-XCX123",
@@ -235,7 +235,7 @@
   "total": [
    {
     "name": "dadou07",
-    "value": 7108
+    "value": 7112
    },
    {
     "name": "andrew16a",
@@ -259,11 +259,11 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 4660
+    "value": 4664
    },
    {
     "name": "apo4020",
-    "value": 4047
+    "value": 4049
    },
    {
     "name": "Heezia",
@@ -441,7 +441,7 @@
    },
    {
     "name": "dadou07",
-    "value": 78
+    "value": 82
    },
    {
     "name": "ydob",
@@ -449,7 +449,7 @@
    },
    {
     "name": "apo4020",
-    "value": 47
+    "value": 49
    },
    {
     "name": "L.Chevalier30",
@@ -486,6 +486,10 @@
    {
     "name": "p@chk@",
     "value": 5
+   },
+   {
+    "name": "BiBiCHarBo",
+    "value": 4
    }
   ]
  }
