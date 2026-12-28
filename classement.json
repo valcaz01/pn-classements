@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T22:38:24+00:00",
+ "updated": "2026-12-28T22:44:25+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -359,7 +359,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 7108
+    "value": 7113
    },
    {
     "name": "Padre",
@@ -367,15 +367,15 @@
    },
    {
     "name": "Juni_",
-    "value": 6152
+    "value": 6158
+   },
+   {
+    "name": "Pantheon_",
+    "value": 5097
    },
    {
     "name": "habbo-160-3",
     "value": 5096
-   },
-   {
-    "name": "Pantheon_",
-    "value": 5092
    },
    {
     "name": "BiBiCHarBo",
@@ -391,7 +391,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 3403
+    "value": 3409
    },
    {
     "name": "-Massimo-",
@@ -527,7 +527,7 @@
    },
    {
     "name": "charlie-XCX123",
-    "value": 768
+    "value": 774
    },
    {
     "name": "Zebra-",
@@ -569,7 +569,7 @@
    },
    {
     "name": "Juni_",
-    "value": 190
+    "value": 196
    },
    {
     "name": "-Massimo-",
@@ -585,7 +585,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 98
+    "value": 103
    },
    {
     "name": "Lovepanda",
@@ -593,7 +593,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 82
+    "value": 88
    },
    {
     "name": "Richesse",
@@ -636,12 +636,12 @@
     "value": 51
    },
    {
-    "name": "andrew16a",
-    "value": 44
+    "name": "charlie-XCX123",
+    "value": 50
    },
    {
-    "name": "charlie-XCX123",
-    "value": 44
+    "name": "andrew16a",
+    "value": 49
    },
    {
     "name": "Padre",
