@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T00:28:28+00:00",
+ "updated": "2026-12-28T00:33:58+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -390,7 +390,7 @@
    },
    {
     "name": "charlie-XCX123",
-    "value": 724
+    "value": 726
    },
    {
     "name": "Mi,hermano",
@@ -412,7 +412,7 @@
   "week": [
    {
     "name": "Melinaaa-.",
-    "value": 79
+    "value": 85
    },
    {
     "name": "L.Chevalier30",
@@ -439,8 +439,16 @@
     "value": 5
    },
    {
+    "name": "Givanchy.",
+    "value": 4
+   },
+   {
     "name": "Juni_",
     "value": 3
+   },
+   {
+    "name": "charlie-XCX123",
+    "value": 2
    }
   ]
  }
