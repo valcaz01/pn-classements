@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T16:25:24+00:00",
+ "updated": "2026-12-28T16:30:58+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -288,6 +288,10 @@
    {
     "name": "charlie-XCX123",
     "value": 1
+   },
+   {
+    "name": "Loopita",
+    "value": 1
    }
   ]
  },
@@ -359,7 +363,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 2410
+    "value": 2416
    },
    {
     "name": "Zebigboss13140",
@@ -463,7 +467,7 @@
    },
    {
     "name": "Loopita",
-    "value": 774
+    "value": 777
    },
    {
     "name": "Zebra-",
@@ -483,7 +487,7 @@
    },
    {
     "name": "Melinaaa-.",
-    "value": 582
+    "value": 588
    },
    {
     "name": "Gogoettiti",
@@ -491,7 +495,7 @@
    },
    {
     "name": "Fleur-IRIS",
-    "value": 520
+    "value": 525
    }
   ],
   "week": [
@@ -505,31 +509,35 @@
    },
    {
     "name": "Melinaaa-.",
-    "value": 205
+    "value": 211
    },
    {
     "name": "L.Chevalier30",
     "value": 89
    },
    {
-    "name": "ydob",
+    "name": "Fleur-IRIS",
     "value": 77
    },
    {
-    "name": "Fleur-IRIS",
-    "value": 72
+    "name": "ydob",
+    "value": 77
    },
    {
     "name": "Richesse",
     "value": 62
    },
    {
+    "name": "thomas09249",
+    "value": 54
+   },
+   {
     "name": "juju141nam",
     "value": 51
    },
    {
-    "name": "thomas09249",
-    "value": 48
+    "name": "Ted_",
+    "value": 43
    },
    {
     "name": "Juni_",
@@ -537,10 +545,6 @@
    },
    {
     "name": "flulaluxx",
-    "value": 38
-   },
-   {
-    "name": "Ted_",
     "value": 38
    },
    {
@@ -552,12 +556,16 @@
     "value": 32
    },
    {
+    "name": "Soumgm14",
+    "value": 23
+   },
+   {
     "name": "BiBiCHarBo",
     "value": 21
    },
    {
-    "name": "Soumgm14",
-    "value": 17
+    "name": "-Kaweed",
+    "value": 14
    },
    {
     "name": "charlie-XCX123",
@@ -572,16 +580,12 @@
     "value": 12
    },
    {
-    "name": "-Kaweed",
-    "value": 9
+    "name": "Loopita",
+    "value": 11
    },
    {
     "name": "UriAile1100",
     "value": 9
-   },
-   {
-    "name": "Loopita",
-    "value": 8
    },
    {
     "name": "Marly",
