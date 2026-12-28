@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T21:12:54+00:00",
+ "updated": "2026-12-28T21:18:54+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -33,7 +33,7 @@
    },
    {
     "name": "charlie-XCX123",
-    "value": 183
+    "value": 184
    },
    {
     "name": "L.Chevalier30",
@@ -230,6 +230,10 @@
     "value": 7
    },
    {
+    "name": "charlie-XCX123",
+    "value": 6
+   },
+   {
     "name": "L.Chevalier30",
     "value": 6
    },
@@ -239,10 +243,6 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 5
-   },
-   {
-    "name": "charlie-XCX123",
     "value": 5
    },
    {
@@ -355,11 +355,11 @@
    },
    {
     "name": "Padre",
-    "value": 6581
+    "value": 6585
    },
    {
     "name": "Juni_",
-    "value": 6071
+    "value": 6077
    },
    {
     "name": "habbo-160-3",
@@ -367,7 +367,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 5015
+    "value": 5018
    },
    {
     "name": "BiBiCHarBo",
@@ -399,7 +399,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 2895
+    "value": 2896
    },
    {
     "name": "Hectorr",
@@ -495,7 +495,7 @@
    },
    {
     "name": "Lovepanda",
-    "value": 1070
+    "value": 1075
    },
    {
     "name": "Monsieur-RF",
@@ -568,12 +568,12 @@
     "value": 118
    },
    {
-    "name": "L.Chevalier30",
-    "value": 114
+    "name": "Juni_",
+    "value": 115
    },
    {
-    "name": "Juni_",
-    "value": 109
+    "name": "L.Chevalier30",
+    "value": 115
    },
    {
     "name": "Richesse",
@@ -620,11 +620,11 @@
     "value": 44
    },
    {
-    "name": "-Kaweed",
-    "value": 38
+    "name": "Lovepanda",
+    "value": 43
    },
    {
-    "name": "Lovepanda",
+    "name": "-Kaweed",
     "value": 38
    },
    {
@@ -636,11 +636,11 @@
     "value": 32
    },
    {
-    "name": "BiBiCHarBo",
-    "value": 21
+    "name": "Pantheon_",
+    "value": 24
    },
    {
-    "name": "Pantheon_",
+    "name": "BiBiCHarBo",
     "value": 21
    },
    {
@@ -649,7 +649,7 @@
    },
    {
     "name": "Padre",
-    "value": 16
+    "value": 20
    },
    {
     "name": "charlie-XCX123",
@@ -680,6 +680,10 @@
     "value": 10
    },
    {
+    "name": "YliesQuartz",
+    "value": 9
+   },
+   {
     "name": "Marly",
     "value": 8
    },
@@ -697,10 +701,6 @@
    },
    {
     "name": "p@chk@",
-    "value": 5
-   },
-   {
-    "name": "YliesQuartz",
     "value": 5
    },
    {
