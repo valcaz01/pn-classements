@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T02:31:00+00:00",
+ "updated": "2026-12-28T02:36:29+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -33,7 +33,7 @@
    },
    {
     "name": "charlie-XCX123",
-    "value": 178
+    "value": 179
    },
    {
     "name": "Icarem",
@@ -161,7 +161,7 @@
    },
    {
     "name": "ydob",
-    "value": 52
+    "value": 53
    },
    {
     "name": "LesdixGaga",
@@ -207,7 +207,11 @@
   "week": [
    {
     "name": "ydob",
-    "value": 2
+    "value": 3
+   },
+   {
+    "name": "charlie-XCX123",
+    "value": 1
    }
   ]
  },
@@ -227,7 +231,7 @@
    },
    {
     "name": "Juni_",
-    "value": 5985
+    "value": 5990
    },
    {
     "name": "habbo-160-3",
@@ -263,7 +267,7 @@
    },
    {
     "name": "tiff34",
-    "value": 2880
+    "value": 2884
    },
    {
     "name": "L.Chevalier30",
@@ -395,7 +399,7 @@
    },
    {
     "name": "charlie-XCX123",
-    "value": 736
+    "value": 738
    },
    {
     "name": "Mi,hermano",
@@ -421,23 +425,23 @@
    },
    {
     "name": "ydob",
-    "value": 53
+    "value": 56
    },
    {
     "name": "L.Chevalier30",
     "value": 42
    },
    {
-    "name": "tiff34",
-    "value": 24
+    "name": "Juni_",
+    "value": 28
    },
    {
-    "name": "Juni_",
-    "value": 23
+    "name": "tiff34",
+    "value": 28
    },
    {
     "name": "charlie-XCX123",
-    "value": 12
+    "value": 14
    },
    {
     "name": "Givanchy.",
