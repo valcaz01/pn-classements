@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T09:22:01+00:00",
+ "updated": "2026-12-28T09:27:30+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -247,7 +247,7 @@
   "total": [
    {
     "name": "dadou07",
-    "value": 7146
+    "value": 7151
    },
    {
     "name": "andrew16a",
@@ -275,7 +275,7 @@
    },
    {
     "name": "apo4020",
-    "value": 4085
+    "value": 4091
    },
    {
     "name": "Heezia",
@@ -287,7 +287,7 @@
    },
    {
     "name": "Richesse",
-    "value": 2957
+    "value": 2962
    },
    {
     "name": "-Massimo-",
@@ -391,7 +391,7 @@
    },
    {
     "name": "juju141nam",
-    "value": 1073
+    "value": 1078
    },
    {
     "name": "Lovepanda",
@@ -453,11 +453,11 @@
    },
    {
     "name": "dadou07",
-    "value": 116
+    "value": 121
    },
    {
     "name": "apo4020",
-    "value": 85
+    "value": 91
    },
    {
     "name": "ydob",
@@ -472,12 +472,12 @@
     "value": 40
    },
    {
-    "name": "tiff34",
-    "value": 28
+    "name": "juju141nam",
+    "value": 29
    },
    {
-    "name": "juju141nam",
-    "value": 24
+    "name": "tiff34",
+    "value": 28
    },
    {
     "name": "BiBiCHarBo",
@@ -486,6 +486,10 @@
    {
     "name": "charlie-XCX123",
     "value": 14
+   },
+   {
+    "name": "Richesse",
+    "value": 13
    },
    {
     "name": "Givanchy.",
@@ -497,10 +501,6 @@
    },
    {
     "name": "Marly",
-    "value": 8
-   },
-   {
-    "name": "Richesse",
     "value": 8
    },
    {
