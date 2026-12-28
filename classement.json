@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T14:46:26+00:00",
+ "updated": "2026-12-28T14:52:26+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -327,7 +327,7 @@
    },
    {
     "name": "Richesse",
-    "value": 3002
+    "value": 3003
    },
    {
     "name": "tiff34",
@@ -509,7 +509,7 @@
    },
    {
     "name": "Richesse",
-    "value": 53
+    "value": 54
    },
    {
     "name": "juju141nam",
@@ -529,7 +529,7 @@
    },
    {
     "name": "Fleur-IRIS",
-    "value": 30
+    "value": 31
    },
    {
     "name": "BiBiCHarBo",
@@ -577,6 +577,10 @@
    },
    {
     "name": ".:Maye05:.",
+    "value": 4
+   },
+   {
+    "name": "UriAile1100",
     "value": 4
    },
    {
