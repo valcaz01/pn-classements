@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T18:03:56+00:00",
+ "updated": "2026-12-28T18:09:57+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -25,7 +25,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 226
+    "value": 228
    },
    {
     "name": "Richesse",
@@ -33,7 +33,7 @@
    },
    {
     "name": "charlie-XCX123",
-    "value": 180
+    "value": 183
    },
    {
     "name": "L.Chevalier30",
@@ -93,7 +93,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 110
+    "value": 111
    },
    {
     "name": "Padre",
@@ -215,7 +215,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 9
+    "value": 10
    },
    {
     "name": "tiff34",
@@ -238,6 +238,10 @@
     "value": 5
    },
    {
+    "name": "charlie-XCX123",
+    "value": 5
+   },
+   {
     "name": "Ted_",
     "value": 5
    },
@@ -255,6 +259,10 @@
    },
    {
     "name": "L-Hood",
+    "value": 4
+   },
+   {
+    "name": "Pantheon_",
     "value": 4
    },
    {
@@ -294,10 +302,6 @@
     "value": 2
    },
    {
-    "name": "charlie-XCX123",
-    "value": 2
-   },
-   {
     "name": "eyas",
     "value": 2
    },
@@ -315,10 +319,6 @@
    },
    {
     "name": "Loopita",
-    "value": 2
-   },
-   {
-    "name": "Pantheon_",
     "value": 2
    },
    {
@@ -343,7 +343,7 @@
   "total": [
    {
     "name": "dadou07",
-    "value": 7306
+    "value": 7308
    },
    {
     "name": "andrew16a",
@@ -355,7 +355,7 @@
    },
    {
     "name": "Juni_",
-    "value": 6002
+    "value": 6003
    },
    {
     "name": "habbo-160-3",
@@ -387,7 +387,7 @@
    },
    {
     "name": "-Massimo-",
-    "value": 2919
+    "value": 2924
    },
    {
     "name": "tiff34",
@@ -549,7 +549,7 @@
    },
    {
     "name": "dadou07",
-    "value": 276
+    "value": 278
    },
    {
     "name": "Melinaaa-.",
@@ -580,20 +580,24 @@
     "value": 62
    },
    {
+    "name": "EvoVIII",
+    "value": 55
+   },
+   {
     "name": "juju141nam",
     "value": 51
    },
    {
-    "name": "EvoVIII",
-    "value": 50
-   },
-   {
     "name": "Juni_",
-    "value": 40
+    "value": 41
    },
    {
     "name": "tiff34",
     "value": 40
+   },
+   {
+    "name": "-Massimo-",
+    "value": 38
    },
    {
     "name": "flulaluxx",
@@ -602,10 +606,6 @@
    {
     "name": "Loopita",
     "value": 36
-   },
-   {
-    "name": "-Massimo-",
-    "value": 33
    },
    {
     "name": "L-Hood",
@@ -682,6 +682,10 @@
    {
     "name": "Icarem",
     "value": 2
+   },
+   {
+    "name": "phabboq-677",
+    "value": 1
    }
   ]
  }
