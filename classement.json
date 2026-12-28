@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T17:57:55+00:00",
+ "updated": "2026-12-28T18:03:56+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -25,7 +25,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 225
+    "value": 226
    },
    {
     "name": "Richesse",
@@ -33,7 +33,7 @@
    },
    {
     "name": "charlie-XCX123",
-    "value": 179
+    "value": 180
    },
    {
     "name": "L.Chevalier30",
@@ -294,6 +294,10 @@
     "value": 2
    },
    {
+    "name": "charlie-XCX123",
+    "value": 2
+   },
+   {
     "name": "eyas",
     "value": 2
    },
@@ -314,6 +318,10 @@
     "value": 2
    },
    {
+    "name": "Pantheon_",
+    "value": 2
+   },
+   {
     "name": "Proxymore",
     "value": 2
    },
@@ -322,15 +330,11 @@
     "value": 1
    },
    {
-    "name": "charlie-XCX123",
-    "value": 1
-   },
-   {
     "name": "EvoVIII",
     "value": 1
    },
    {
-    "name": "Pantheon_",
+    "name": "phabboq-677",
     "value": 1
    }
   ]
@@ -487,7 +491,7 @@
    },
    {
     "name": "Lovepanda",
-    "value": 1047
+    "value": 1049
    },
    {
     "name": "Monsieur-RF",
@@ -581,7 +585,7 @@
    },
    {
     "name": "EvoVIII",
-    "value": 45
+    "value": 50
    },
    {
     "name": "Juni_",
@@ -629,7 +633,7 @@
    },
    {
     "name": "Lovepanda",
-    "value": 15
+    "value": 17
    },
    {
     "name": "charlie-XCX123",
