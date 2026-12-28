@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T09:11:01+00:00",
+ "updated": "2026-12-28T09:16:27+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -9,7 +9,7 @@
    },
    {
     "name": "dadou07",
-    "value": 278
+    "value": 280
    },
    {
     "name": "BiBiCHarBo",
@@ -168,12 +168,12 @@
     "value": 51
    },
    {
-    "name": "Monsieur-RF",
+    "name": "juju141nam",
     "value": 47
    },
    {
-    "name": "juju141nam",
-    "value": 46
+    "name": "Monsieur-RF",
+    "value": 47
    },
    {
     "name": "elena6868",
@@ -206,12 +206,12 @@
   ],
   "week": [
    {
-    "name": "BiBiCHarBo",
-    "value": 5
+    "name": "dadou07",
+    "value": 6
    },
    {
-    "name": "dadou07",
-    "value": 4
+    "name": "BiBiCHarBo",
+    "value": 5
    },
    {
     "name": "Richesse",
@@ -234,6 +234,10 @@
     "value": 1
    },
    {
+    "name": "juju141nam",
+    "value": 1
+   },
+   {
     "name": "tiff34",
     "value": 1
    }
@@ -243,7 +247,7 @@
   "total": [
    {
     "name": "dadou07",
-    "value": 7138
+    "value": 7140
    },
    {
     "name": "andrew16a",
@@ -271,7 +275,7 @@
    },
    {
     "name": "apo4020",
-    "value": 4076
+    "value": 4081
    },
    {
     "name": "Heezia",
@@ -283,7 +287,7 @@
    },
    {
     "name": "Richesse",
-    "value": 2949
+    "value": 2954
    },
    {
     "name": "-Massimo-",
@@ -387,7 +391,7 @@
    },
    {
     "name": "juju141nam",
-    "value": 1066
+    "value": 1069
    },
    {
     "name": "Lovepanda",
@@ -449,11 +453,11 @@
    },
    {
     "name": "dadou07",
-    "value": 108
+    "value": 110
    },
    {
     "name": "apo4020",
-    "value": 76
+    "value": 81
    },
    {
     "name": "ydob",
@@ -477,7 +481,7 @@
    },
    {
     "name": "juju141nam",
-    "value": 17
+    "value": 20
    },
    {
     "name": "charlie-XCX123",
@@ -505,6 +509,10 @@
    },
    {
     "name": "p@chk@",
+    "value": 5
+   },
+   {
+    "name": "Richesse",
     "value": 5
    }
   ]
