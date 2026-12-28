@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T23:01:26+00:00",
+ "updated": "2026-12-28T23:06:56+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -359,15 +359,15 @@
    },
    {
     "name": "andrew16a",
-    "value": 7129
+    "value": 7134
    },
    {
     "name": "Padre",
-    "value": 6613
+    "value": 6616
    },
    {
     "name": "Juni_",
-    "value": 6172
+    "value": 6178
    },
    {
     "name": "Pantheon_",
@@ -403,7 +403,7 @@
    },
    {
     "name": "tiff34",
-    "value": 2916
+    "value": 2921
    },
    {
     "name": "L.Chevalier30",
@@ -527,7 +527,7 @@
    },
    {
     "name": "charlie-XCX123",
-    "value": 789
+    "value": 794
    },
    {
     "name": "Zebra-",
@@ -569,7 +569,7 @@
    },
    {
     "name": "Juni_",
-    "value": 210
+    "value": 216
    },
    {
     "name": "-Massimo-",
@@ -608,28 +608,28 @@
     "value": 72
    },
    {
-    "name": "Ted_",
-    "value": 68
-   },
-   {
     "name": "andrew16a",
-    "value": 65
+    "value": 70
    },
    {
     "name": "charlie-XCX123",
-    "value": 65
+    "value": 70
+   },
+   {
+    "name": "Ted_",
+    "value": 68
    },
    {
     "name": "Soumgm14",
     "value": 65
    },
    {
-    "name": ".Libellule",
-    "value": 63
+    "name": "tiff34",
+    "value": 65
    },
    {
-    "name": "tiff34",
-    "value": 60
+    "name": ".Libellule",
+    "value": 63
    },
    {
     "name": "EvoVIII",
@@ -645,7 +645,7 @@
    },
    {
     "name": "Padre",
-    "value": 48
+    "value": 51
    },
    {
     "name": "-Kaweed",
@@ -668,6 +668,10 @@
     "value": 20
    },
    {
+    "name": "baptiste_duvert",
+    "value": 15
+   },
+   {
     "name": "YT-MrPA",
     "value": 13
    },
@@ -678,10 +682,6 @@
    {
     "name": "kouage32",
     "value": 12
-   },
-   {
-    "name": "baptiste_duvert",
-    "value": 11
    },
    {
     "name": "phabboq-677",
