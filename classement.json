@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T21:07:25+00:00",
+ "updated": "2026-12-28T21:12:54+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -347,7 +347,7 @@
   "total": [
    {
     "name": "dadou07",
-    "value": 7343
+    "value": 7344
    },
    {
     "name": "andrew16a",
@@ -355,11 +355,11 @@
    },
    {
     "name": "Padre",
-    "value": 6576
+    "value": 6581
    },
    {
     "name": "Juni_",
-    "value": 6065
+    "value": 6071
    },
    {
     "name": "habbo-160-3",
@@ -367,7 +367,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 5009
+    "value": 5015
    },
    {
     "name": "BiBiCHarBo",
@@ -399,7 +399,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 2891
+    "value": 2895
    },
    {
     "name": "Hectorr",
@@ -495,7 +495,7 @@
    },
    {
     "name": "Lovepanda",
-    "value": 1068
+    "value": 1070
    },
    {
     "name": "Monsieur-RF",
@@ -553,7 +553,7 @@
    },
    {
     "name": "dadou07",
-    "value": 313
+    "value": 314
    },
    {
     "name": "Melinaaa-.",
@@ -569,11 +569,11 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 110
+    "value": 114
    },
    {
     "name": "Juni_",
-    "value": 103
+    "value": 109
    },
    {
     "name": "Richesse",
@@ -624,11 +624,11 @@
     "value": 38
    },
    {
-    "name": "Loopita",
-    "value": 36
+    "name": "Lovepanda",
+    "value": 38
    },
    {
-    "name": "Lovepanda",
+    "name": "Loopita",
     "value": 36
    },
    {
@@ -640,12 +640,16 @@
     "value": 21
    },
    {
+    "name": "Pantheon_",
+    "value": 21
+   },
+   {
     "name": "eyas",
     "value": 20
    },
    {
-    "name": "Pantheon_",
-    "value": 15
+    "name": "Padre",
+    "value": 16
    },
    {
     "name": "charlie-XCX123",
@@ -665,10 +669,6 @@
    },
    {
     "name": ".Libellule",
-    "value": 11
-   },
-   {
-    "name": "Padre",
     "value": 11
    },
    {
@@ -697,6 +697,10 @@
    },
    {
     "name": "p@chk@",
+    "value": 5
+   },
+   {
+    "name": "YliesQuartz",
     "value": 5
    },
    {
