@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T11:55:28+00:00",
+ "updated": "2026-12-28T12:01:02+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -311,7 +311,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 2848
+    "value": 2853
    },
    {
     "name": "Hectorr",
@@ -379,7 +379,7 @@
    },
    {
     "name": "ptdrasmou",
-    "value": 1378
+    "value": 1381
    },
    {
     "name": "fym",
@@ -477,7 +477,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 67
+    "value": 72
    },
    {
     "name": "Richesse",
@@ -530,6 +530,10 @@
    {
     "name": ".:Maye05:.",
     "value": 4
+   },
+   {
+    "name": "ptdrasmou",
+    "value": 3
    }
   ]
  }
