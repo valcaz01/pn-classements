@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T19:13:56+00:00",
+ "updated": "2026-12-28T19:19:54+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -49,7 +49,7 @@
    },
    {
     "name": "apo4020",
-    "value": 153
+    "value": 155
    },
    {
     "name": "pevanq640",
@@ -218,12 +218,12 @@
     "value": 11
    },
    {
-    "name": "tiff34",
-    "value": 7
+    "name": "apo4020",
+    "value": 8
    },
    {
-    "name": "apo4020",
-    "value": 6
+    "name": "tiff34",
+    "value": 7
    },
    {
     "name": "L.Chevalier30",
@@ -355,7 +355,7 @@
    },
    {
     "name": "Juni_",
-    "value": 6013
+    "value": 6018
    },
    {
     "name": "habbo-160-3",
@@ -371,7 +371,7 @@
    },
    {
     "name": "apo4020",
-    "value": 4370
+    "value": 4374
    },
    {
     "name": "Heezia",
@@ -379,7 +379,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 3381
+    "value": 3387
    },
    {
     "name": "Richesse",
@@ -531,7 +531,7 @@
    },
    {
     "name": "Melinaaa-.",
-    "value": 619
+    "value": 623
    },
    {
     "name": "Gogoettiti",
@@ -545,7 +545,7 @@
   "week": [
    {
     "name": "apo4020",
-    "value": 370
+    "value": 374
    },
    {
     "name": "dadou07",
@@ -553,7 +553,7 @@
    },
    {
     "name": "Melinaaa-.",
-    "value": 242
+    "value": 246
    },
    {
     "name": "L.Chevalier30",
@@ -580,12 +580,16 @@
     "value": 68
    },
    {
+    "name": ".:Maye05:.",
+    "value": 66
+   },
+   {
     "name": "thomas09249",
     "value": 66
    },
    {
-    "name": ".:Maye05:.",
-    "value": 60
+    "name": "Juni_",
+    "value": 56
    },
    {
     "name": "EvoVIII",
@@ -593,10 +597,6 @@
    },
    {
     "name": "juju141nam",
-    "value": 51
-   },
-   {
-    "name": "Juni_",
     "value": 51
    },
    {
@@ -652,6 +652,10 @@
     "value": 12
    },
    {
+    "name": "phabboq-677",
+    "value": 10
+   },
+   {
     "name": "UriAile1100",
     "value": 10
    },
@@ -674,10 +678,6 @@
    {
     "name": "ptdrasmou",
     "value": 7
-   },
-   {
-    "name": "phabboq-677",
-    "value": 6
    },
    {
     "name": "p@chk@",
