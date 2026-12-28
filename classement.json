@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T12:01:02+00:00",
+ "updated": "2026-12-28T12:06:30+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -311,7 +311,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 2853
+    "value": 2859
    },
    {
     "name": "Hectorr",
@@ -379,7 +379,7 @@
    },
    {
     "name": "ptdrasmou",
-    "value": 1381
+    "value": 1385
    },
    {
     "name": "fym",
@@ -472,12 +472,12 @@
     "value": 128
    },
    {
-    "name": "ydob",
-    "value": 77
+    "name": "L.Chevalier30",
+    "value": 78
    },
    {
-    "name": "L.Chevalier30",
-    "value": 72
+    "name": "ydob",
+    "value": 77
    },
    {
     "name": "Richesse",
@@ -520,6 +520,10 @@
     "value": 8
    },
    {
+    "name": "ptdrasmou",
+    "value": 7
+   },
+   {
     "name": "L-Hood",
     "value": 5
    },
@@ -530,10 +534,6 @@
    {
     "name": ".:Maye05:.",
     "value": 4
-   },
-   {
-    "name": "ptdrasmou",
-    "value": 3
    }
   ]
  }
