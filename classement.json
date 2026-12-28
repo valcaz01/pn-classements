@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T17:46:53+00:00",
+ "updated": "2026-12-28T17:52:24+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -9,7 +9,7 @@
    },
    {
     "name": "dadou07",
-    "value": 284
+    "value": 286
    },
    {
     "name": "BiBiCHarBo",
@@ -29,7 +29,7 @@
    },
    {
     "name": "Richesse",
-    "value": 197
+    "value": 198
    },
    {
     "name": "charlie-XCX123",
@@ -85,7 +85,7 @@
    },
    {
     "name": "Astreu",
-    "value": 118
+    "value": 119
    },
    {
     "name": "Lovepanda",
@@ -206,12 +206,12 @@
   ],
   "week": [
    {
-    "name": "Richesse",
-    "value": 11
+    "name": "dadou07",
+    "value": 12
    },
    {
-    "name": "dadou07",
-    "value": 10
+    "name": "Richesse",
+    "value": 12
    },
    {
     "name": ".:Maye05:.",
@@ -286,6 +286,10 @@
     "value": 2
    },
    {
+    "name": "Astreu",
+    "value": 2
+   },
+   {
     "name": "baptiste_duvert",
     "value": 2
    },
@@ -318,10 +322,6 @@
     "value": 1
    },
    {
-    "name": "Astreu",
-    "value": 1
-   },
-   {
     "name": "charlie-XCX123",
     "value": 1
    },
@@ -335,7 +335,7 @@
   "total": [
    {
     "name": "dadou07",
-    "value": 7302
+    "value": 7304
    },
    {
     "name": "andrew16a",
@@ -483,7 +483,7 @@
    },
    {
     "name": "Lovepanda",
-    "value": 1039
+    "value": 1042
    },
    {
     "name": "Monsieur-RF",
@@ -541,7 +541,7 @@
    },
    {
     "name": "dadou07",
-    "value": 272
+    "value": 274
    },
    {
     "name": "Melinaaa-.",
@@ -576,6 +576,10 @@
     "value": 51
    },
    {
+    "name": "EvoVIII",
+    "value": 40
+   },
+   {
     "name": "Juni_",
     "value": 40
    },
@@ -590,10 +594,6 @@
    {
     "name": "Loopita",
     "value": 36
-   },
-   {
-    "name": "EvoVIII",
-    "value": 34
    },
    {
     "name": "-Massimo-",
@@ -624,6 +624,10 @@
     "value": 14
    },
    {
+    "name": "eyas",
+    "value": 14
+   },
+   {
     "name": "YT-MrPA",
     "value": 13
    },
@@ -636,16 +640,16 @@
     "value": 12
    },
    {
+    "name": "Lovepanda",
+    "value": 10
+   },
+   {
     "name": "andrew16a",
     "value": 9
    },
    {
     "name": "UriAile1100",
     "value": 9
-   },
-   {
-    "name": "eyas",
-    "value": 8
    },
    {
     "name": "Marly",
@@ -657,10 +661,6 @@
    },
    {
     "name": ":::A:::UNICORN",
-    "value": 7
-   },
-   {
-    "name": "Lovepanda",
     "value": 7
    },
    {
