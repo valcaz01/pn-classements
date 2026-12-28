@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T23:06:56+00:00",
+ "updated": "2026-12-28T23:12:26+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -140,12 +140,12 @@
     "value": 62
    },
    {
-    "name": "Piingouin.",
+    "name": "fixy94",
     "value": 61
    },
    {
-    "name": "fixy94",
-    "value": 59
+    "name": "Piingouin.",
+    "value": 61
    },
    {
     "name": "MagicalArt",
@@ -250,6 +250,10 @@
     "value": 5
    },
    {
+    "name": "fixy94",
+    "value": 5
+   },
+   {
     "name": "Ted_",
     "value": 5
    },
@@ -287,10 +291,6 @@
    },
    {
     "name": "baptiste_duvert",
-    "value": 3
-   },
-   {
-    "name": "fixy94",
     "value": 3
    },
    {
@@ -359,15 +359,15 @@
    },
    {
     "name": "andrew16a",
-    "value": 7134
+    "value": 7140
    },
    {
     "name": "Padre",
-    "value": 6616
+    "value": 6619
    },
    {
     "name": "Juni_",
-    "value": 6178
+    "value": 6183
    },
    {
     "name": "Pantheon_",
@@ -403,7 +403,7 @@
    },
    {
     "name": "tiff34",
-    "value": 2921
+    "value": 2927
    },
    {
     "name": "L.Chevalier30",
@@ -569,7 +569,7 @@
    },
    {
     "name": "Juni_",
-    "value": 216
+    "value": 221
    },
    {
     "name": "-Massimo-",
@@ -604,12 +604,16 @@
     "value": 77
    },
    {
+    "name": "andrew16a",
+    "value": 76
+   },
+   {
     "name": "thomas09249",
     "value": 72
    },
    {
-    "name": "andrew16a",
-    "value": 70
+    "name": "tiff34",
+    "value": 71
    },
    {
     "name": "charlie-XCX123",
@@ -624,10 +628,6 @@
     "value": 65
    },
    {
-    "name": "tiff34",
-    "value": 65
-   },
-   {
     "name": ".Libellule",
     "value": 63
    },
@@ -636,15 +636,15 @@
     "value": 55
    },
    {
+    "name": "Padre",
+    "value": 54
+   },
+   {
     "name": "flulaluxx",
     "value": 51
    },
    {
     "name": "juju141nam",
-    "value": 51
-   },
-   {
-    "name": "Padre",
     "value": 51
    },
    {
@@ -669,7 +669,7 @@
    },
    {
     "name": "baptiste_duvert",
-    "value": 15
+    "value": 16
    },
    {
     "name": "YT-MrPA",
