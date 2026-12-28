@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T22:32:25+00:00",
+ "updated": "2026-12-28T22:38:24+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -85,7 +85,7 @@
    },
    {
     "name": "Astreu",
-    "value": 121
+    "value": 122
    },
    {
     "name": "Lovepanda",
@@ -242,6 +242,10 @@
     "value": 5
    },
    {
+    "name": "Astreu",
+    "value": 5
+   },
+   {
     "name": "BiBiCHarBo",
     "value": 5
    },
@@ -252,10 +256,6 @@
    {
     "name": "ydob",
     "value": 5
-   },
-   {
-    "name": "Astreu",
-    "value": 4
    },
    {
     "name": "habbo-160-3",
@@ -367,7 +367,7 @@
    },
    {
     "name": "Juni_",
-    "value": 6146
+    "value": 6152
    },
    {
     "name": "habbo-160-3",
@@ -375,7 +375,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 5086
+    "value": 5092
    },
    {
     "name": "BiBiCHarBo",
@@ -391,7 +391,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 3397
+    "value": 3403
    },
    {
     "name": "-Massimo-",
@@ -435,7 +435,7 @@
    },
    {
     "name": ".Libellule",
-    "value": 1811
+    "value": 1813
    },
    {
     "name": "Shizuku",
@@ -526,12 +526,12 @@
     "value": 802
    },
    {
-    "name": "Zebra-",
-    "value": 765
+    "name": "charlie-XCX123",
+    "value": 768
    },
    {
-    "name": "charlie-XCX123",
-    "value": 762
+    "name": "Zebra-",
+    "value": 765
    },
    {
     "name": "flo578",
@@ -569,7 +569,7 @@
    },
    {
     "name": "Juni_",
-    "value": 184
+    "value": 190
    },
    {
     "name": "-Massimo-",
@@ -584,12 +584,16 @@
     "value": 115
    },
    {
+    "name": "Pantheon_",
+    "value": 98
+   },
+   {
     "name": "Lovepanda",
     "value": 92
    },
    {
-    "name": "Pantheon_",
-    "value": 92
+    "name": ".:Maye05:.",
+    "value": 82
    },
    {
     "name": "Richesse",
@@ -598,10 +602,6 @@
    {
     "name": "ydob",
     "value": 77
-   },
-   {
-    "name": ".:Maye05:.",
-    "value": 76
    },
    {
     "name": "Ted_",
@@ -617,7 +617,7 @@
    },
    {
     "name": ".Libellule",
-    "value": 61
+    "value": 63
    },
    {
     "name": "tiff34",
@@ -640,15 +640,15 @@
     "value": 44
    },
    {
+    "name": "charlie-XCX123",
+    "value": 44
+   },
+   {
     "name": "Padre",
     "value": 44
    },
    {
     "name": "-Kaweed",
-    "value": 38
-   },
-   {
-    "name": "charlie-XCX123",
     "value": 38
    },
    {
