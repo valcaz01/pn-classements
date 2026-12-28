@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T00:39:28+00:00",
+ "updated": "2026-12-28T00:44:59+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -436,10 +436,14 @@
    },
    {
     "name": "Givanchy.",
-    "value": 5
+    "value": 7
    },
    {
     "name": "p@chk@",
+    "value": 5
+   },
+   {
+    "name": "ydob",
     "value": 5
    },
    {
