@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T15:09:55+00:00",
+ "updated": "2026-12-28T15:15:22+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -89,11 +89,11 @@
    },
    {
     "name": "Lovepanda",
-    "value": 109
+    "value": 111
    },
    {
     "name": ".:Maye05:.",
-    "value": 106
+    "value": 108
    },
    {
     "name": "Padre",
@@ -210,16 +210,16 @@
     "value": 10
    },
    {
+    "name": ".:Maye05:.",
+    "value": 7
+   },
+   {
     "name": "apo4020",
     "value": 6
    },
    {
     "name": "Richesse",
     "value": 6
-   },
-   {
-    "name": ".:Maye05:.",
-    "value": 5
    },
    {
     "name": "BiBiCHarBo",
@@ -250,6 +250,10 @@
     "value": 3
    },
    {
+    "name": "Lovepanda",
+    "value": 3
+   },
+   {
     "name": "tiff34",
     "value": 3
    },
@@ -275,10 +279,6 @@
    },
    {
     "name": "charlie-XCX123",
-    "value": 1
-   },
-   {
-    "name": "Lovepanda",
     "value": 1
    }
   ]
@@ -315,7 +315,7 @@
    },
    {
     "name": "apo4020",
-    "value": 4321
+    "value": 4326
    },
    {
     "name": "Heezia",
@@ -482,14 +482,14 @@
     "value": 515
    },
    {
-    "name": "leMr.IVAR",
-    "value": 513
+    "name": "Melinaaa-.",
+    "value": 514
    }
   ],
   "week": [
    {
     "name": "apo4020",
-    "value": 321
+    "value": 326
    },
    {
     "name": "dadou07",
@@ -497,7 +497,7 @@
    },
    {
     "name": "Melinaaa-.",
-    "value": 134
+    "value": 137
    },
    {
     "name": "L.Chevalier30",
@@ -532,12 +532,12 @@
     "value": 32
    },
    {
-    "name": "BiBiCHarBo",
-    "value": 21
+    "name": "L-Hood",
+    "value": 25
    },
    {
-    "name": "L-Hood",
-    "value": 20
+    "name": "BiBiCHarBo",
+    "value": 21
    },
    {
     "name": "charlie-XCX123",
