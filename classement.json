@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T00:44:59+00:00",
+ "updated": "2026-12-28T00:50:28+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -262,7 +262,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 2806
+    "value": 2809
    },
    {
     "name": "Hectorr",
@@ -416,11 +416,15 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 25
+    "value": 28
    },
    {
     "name": "tiff34",
     "value": 11
+   },
+   {
+    "name": "ydob",
+    "value": 10
    },
    {
     "name": "Loopita",
@@ -440,10 +444,6 @@
    },
    {
     "name": "p@chk@",
-    "value": 5
-   },
-   {
-    "name": "ydob",
     "value": 5
    },
    {
