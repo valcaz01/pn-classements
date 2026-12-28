@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T21:35:56+00:00",
+ "updated": "2026-12-28T21:41:27+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -359,11 +359,11 @@
    },
    {
     "name": "Padre",
-    "value": 6597
+    "value": 6603
    },
    {
     "name": "Juni_",
-    "value": 6092
+    "value": 6098
    },
    {
     "name": "habbo-160-3",
@@ -371,7 +371,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 5030
+    "value": 5035
    },
    {
     "name": "BiBiCHarBo",
@@ -395,7 +395,7 @@
    },
    {
     "name": "-Massimo-",
-    "value": 3004
+    "value": 3005
    },
    {
     "name": "tiff34",
@@ -431,7 +431,7 @@
    },
    {
     "name": ".Libellule",
-    "value": 1775
+    "value": 1779
    },
    {
     "name": "Shizuku",
@@ -499,7 +499,7 @@
    },
    {
     "name": "Lovepanda",
-    "value": 1086
+    "value": 1090
    },
    {
     "name": "Monsieur-RF",
@@ -569,11 +569,11 @@
    },
    {
     "name": "Juni_",
-    "value": 130
+    "value": 136
    },
    {
     "name": "-Massimo-",
-    "value": 118
+    "value": 119
    },
    {
     "name": "L.Chevalier30",
@@ -608,12 +608,12 @@
     "value": 59
    },
    {
-    "name": "EvoVIII",
-    "value": 55
+    "name": "Lovepanda",
+    "value": 58
    },
    {
-    "name": "Lovepanda",
-    "value": 54
+    "name": "EvoVIII",
+    "value": 55
    },
    {
     "name": "flulaluxx",
@@ -628,7 +628,15 @@
     "value": 44
    },
    {
+    "name": "Pantheon_",
+    "value": 41
+   },
+   {
     "name": "-Kaweed",
+    "value": 38
+   },
+   {
+    "name": "Padre",
     "value": 38
    },
    {
@@ -636,20 +644,12 @@
     "value": 36
    },
    {
-    "name": "Pantheon_",
-    "value": 36
-   },
-   {
     "name": "L-Hood",
     "value": 32
    },
    {
-    "name": "Padre",
-    "value": 32
-   },
-   {
     "name": ".Libellule",
-    "value": 25
+    "value": 29
    },
    {
     "name": "BiBiCHarBo",
@@ -706,6 +706,10 @@
    {
     "name": "p@chk@",
     "value": 5
+   },
+   {
+    "name": "Edri",
+    "value": 2
    },
    {
     "name": "Icarem",
