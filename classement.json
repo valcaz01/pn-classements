@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T21:58:25+00:00",
+ "updated": "2026-12-28T22:04:27+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -363,7 +363,7 @@
    },
    {
     "name": "Juni_",
-    "value": 6114
+    "value": 6120
    },
    {
     "name": "habbo-160-3",
@@ -371,7 +371,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 5052
+    "value": 5058
    },
    {
     "name": "BiBiCHarBo",
@@ -395,7 +395,7 @@
    },
    {
     "name": "-Massimo-",
-    "value": 3022
+    "value": 3028
    },
    {
     "name": "tiff34",
@@ -431,7 +431,7 @@
    },
    {
     "name": ".Libellule",
-    "value": 1782
+    "value": 1785
    },
    {
     "name": "Shizuku",
@@ -495,7 +495,7 @@
    },
    {
     "name": "Lovepanda",
-    "value": 1103
+    "value": 1109
    },
    {
     "name": "juju141nam",
@@ -565,15 +565,15 @@
    },
    {
     "name": "Juni_",
-    "value": 152
+    "value": 158
+   },
+   {
+    "name": "-Massimo-",
+    "value": 142
    },
    {
     "name": "Fleur-IRIS",
     "value": 142
-   },
-   {
-    "name": "-Massimo-",
-    "value": 136
    },
    {
     "name": "L.Chevalier30",
@@ -584,12 +584,12 @@
     "value": 81
    },
    {
-    "name": "ydob",
+    "name": "Lovepanda",
     "value": 77
    },
    {
-    "name": "Lovepanda",
-    "value": 71
+    "name": "ydob",
+    "value": 77
    },
    {
     "name": ".:Maye05:.",
@@ -608,12 +608,12 @@
     "value": 65
    },
    {
-    "name": "tiff34",
-    "value": 59
+    "name": "Pantheon_",
+    "value": 64
    },
    {
-    "name": "Pantheon_",
-    "value": 58
+    "name": "tiff34",
+    "value": 59
    },
    {
     "name": "EvoVIII",
@@ -645,7 +645,7 @@
    },
    {
     "name": ".Libellule",
-    "value": 32
+    "value": 35
    },
    {
     "name": "L-Hood",
