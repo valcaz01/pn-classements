@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T21:46:55+00:00",
+ "updated": "2026-12-28T21:52:26+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -359,11 +359,11 @@
    },
    {
     "name": "Padre",
-    "value": 6606
+    "value": 6609
    },
    {
     "name": "Juni_",
-    "value": 6103
+    "value": 6108
    },
    {
     "name": "habbo-160-3",
@@ -371,7 +371,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 5040
+    "value": 5046
    },
    {
     "name": "BiBiCHarBo",
@@ -395,7 +395,7 @@
    },
    {
     "name": "-Massimo-",
-    "value": 3010
+    "value": 3016
    },
    {
     "name": "tiff34",
@@ -431,7 +431,7 @@
    },
    {
     "name": ".Libellule",
-    "value": 1779
+    "value": 1781
    },
    {
     "name": "Shizuku",
@@ -499,7 +499,7 @@
    },
    {
     "name": "Lovepanda",
-    "value": 1096
+    "value": 1099
    },
    {
     "name": "Monsieur-RF",
@@ -564,16 +564,16 @@
     "value": 246
    },
    {
+    "name": "Juni_",
+    "value": 146
+   },
+   {
     "name": "Fleur-IRIS",
     "value": 142
    },
    {
-    "name": "Juni_",
-    "value": 141
-   },
-   {
     "name": "-Massimo-",
-    "value": 124
+    "value": 130
    },
    {
     "name": "L.Chevalier30",
@@ -596,16 +596,16 @@
     "value": 68
    },
    {
+    "name": "Lovepanda",
+    "value": 67
+   },
+   {
     "name": "thomas09249",
     "value": 66
    },
    {
     "name": "Soumgm14",
     "value": 65
-   },
-   {
-    "name": "Lovepanda",
-    "value": 64
    },
    {
     "name": "tiff34",
@@ -616,6 +616,10 @@
     "value": 55
    },
    {
+    "name": "Pantheon_",
+    "value": 52
+   },
+   {
     "name": "flulaluxx",
     "value": 51
    },
@@ -624,16 +628,12 @@
     "value": 51
    },
    {
-    "name": "Pantheon_",
-    "value": 46
-   },
-   {
     "name": "andrew16a",
     "value": 44
    },
    {
     "name": "Padre",
-    "value": 41
+    "value": 44
    },
    {
     "name": "-Kaweed",
@@ -649,7 +649,7 @@
    },
    {
     "name": ".Libellule",
-    "value": 29
+    "value": 31
    },
    {
     "name": "BiBiCHarBo",
