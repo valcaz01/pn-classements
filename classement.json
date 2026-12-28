@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T18:39:53+00:00",
+ "updated": "2026-12-28T18:45:25+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -343,7 +343,7 @@
   "total": [
    {
     "name": "dadou07",
-    "value": 7330
+    "value": 7335
    },
    {
     "name": "andrew16a",
@@ -379,15 +379,15 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 3356
+    "value": 3361
    },
    {
     "name": "Richesse",
-    "value": 3019
+    "value": 3025
    },
    {
     "name": "-Massimo-",
-    "value": 2951
+    "value": 2954
    },
    {
     "name": "tiff34",
@@ -395,7 +395,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 2881
+    "value": 2887
    },
    {
     "name": "Hectorr",
@@ -549,7 +549,7 @@
    },
    {
     "name": "dadou07",
-    "value": 300
+    "value": 305
    },
    {
     "name": "Melinaaa-.",
@@ -557,7 +557,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 100
+    "value": 106
    },
    {
     "name": "Fleur-IRIS",
@@ -569,7 +569,11 @@
    },
    {
     "name": "Richesse",
-    "value": 70
+    "value": 76
+   },
+   {
+    "name": "-Massimo-",
+    "value": 68
    },
    {
     "name": "Ted_",
@@ -578,10 +582,6 @@
    {
     "name": "thomas09249",
     "value": 66
-   },
-   {
-    "name": "-Massimo-",
-    "value": 65
    },
    {
     "name": "EvoVIII",
@@ -596,6 +596,10 @@
     "value": 41
    },
    {
+    "name": ".:Maye05:.",
+    "value": 40
+   },
+   {
     "name": "tiff34",
     "value": 40
    },
@@ -606,10 +610,6 @@
    {
     "name": "Loopita",
     "value": 36
-   },
-   {
-    "name": ".:Maye05:.",
-    "value": 35
    },
    {
     "name": "L-Hood",
