@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T05:38:26+00:00",
+ "updated": "2026-12-28T05:43:58+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -9,7 +9,7 @@
    },
    {
     "name": "dadou07",
-    "value": 274
+    "value": 275
    },
    {
     "name": "BiBiCHarBo",
@@ -214,6 +214,10 @@
     "value": 1
    },
    {
+    "name": "dadou07",
+    "value": 1
+   },
+   {
     "name": "tiff34",
     "value": 1
    }
@@ -227,7 +231,7 @@
    },
    {
     "name": "dadou07",
-    "value": 7030
+    "value": 7033
    },
    {
     "name": "Padre",
@@ -466,6 +470,10 @@
    {
     "name": "p@chk@",
     "value": 5
+   },
+   {
+    "name": "dadou07",
+    "value": 3
    }
   ]
  }
