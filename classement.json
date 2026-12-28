@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T13:48:25+00:00",
+ "updated": "2026-12-28T13:54:27+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -9,7 +9,7 @@
    },
    {
     "name": "dadou07",
-    "value": 283
+    "value": 284
    },
    {
     "name": "BiBiCHarBo",
@@ -149,7 +149,7 @@
    },
    {
     "name": "fixy94",
-    "value": 56
+    "value": 57
    },
    {
     "name": "ydob",
@@ -207,7 +207,7 @@
   "week": [
    {
     "name": "dadou07",
-    "value": 9
+    "value": 10
    },
    {
     "name": "apo4020",
@@ -246,6 +246,10 @@
     "value": 3
    },
    {
+    "name": "Fleur-IRIS",
+    "value": 2
+   },
+   {
     "name": "flulaluxx",
     "value": 2
    },
@@ -264,6 +268,10 @@
    {
     "name": "charlie-XCX123",
     "value": 1
+   },
+   {
+    "name": "fixy94",
+    "value": 1
    }
   ]
  },
@@ -271,7 +279,7 @@
   "total": [
    {
     "name": "dadou07",
-    "value": 7300
+    "value": 7302
    },
    {
     "name": "andrew16a",
@@ -299,7 +307,7 @@
    },
    {
     "name": "apo4020",
-    "value": 4250
+    "value": 4256
    },
    {
     "name": "Heezia",
@@ -473,11 +481,11 @@
   "week": [
    {
     "name": "dadou07",
-    "value": 270
+    "value": 272
    },
    {
     "name": "apo4020",
-    "value": 250
+    "value": 256
    },
    {
     "name": "Melinaaa-.",
@@ -540,6 +548,10 @@
     "value": 7
    },
    {
+    "name": "YT-MrPA",
+    "value": 6
+   },
+   {
     "name": "Fleur-IRIS",
     "value": 5
    },
@@ -549,10 +561,6 @@
    },
    {
     "name": "p@chk@",
-    "value": 5
-   },
-   {
-    "name": "YT-MrPA",
     "value": 5
    },
    {
