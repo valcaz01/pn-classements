@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T01:12:30+00:00",
+ "updated": "2026-12-28T01:17:59+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -160,12 +160,12 @@
     "value": 53
    },
    {
-    "name": "LesdixGaga",
-    "value": 51
+    "name": "ydob",
+    "value": 52
    },
    {
-    "name": "ydob",
-    "value": 50
+    "name": "LesdixGaga",
+    "value": 51
    },
    {
     "name": "Monsieur-RF",
@@ -204,7 +204,12 @@
     "value": 35
    }
   ],
-  "week": []
+  "week": [
+   {
+    "name": "ydob",
+    "value": 2
+   }
+  ]
  },
  "pr": {
   "total": [
@@ -412,7 +417,7 @@
   "week": [
    {
     "name": "Melinaaa-.",
-    "value": 106
+    "value": 112
    },
    {
     "name": "L.Chevalier30",
@@ -420,7 +425,7 @@
    },
    {
     "name": "ydob",
-    "value": 31
+    "value": 35
    },
    {
     "name": "Givanchy.",
