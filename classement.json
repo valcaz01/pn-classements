@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T06:20:56+00:00",
+ "updated": "2026-12-29T06:26:25+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -65,7 +65,7 @@
    },
    {
     "name": "Kouukii",
-    "value": 139
+    "value": 140
    },
    {
     "name": "Juni_",
@@ -274,6 +274,10 @@
     "value": 4
    },
    {
+    "name": "Kouukii",
+    "value": 4
+   },
+   {
     "name": "L-Hood",
     "value": 4
    },
@@ -303,10 +307,6 @@
    },
    {
     "name": "kouage32",
-    "value": 3
-   },
-   {
-    "name": "Kouukii",
     "value": 3
    },
    {
