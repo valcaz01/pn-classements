@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T23:35:57+00:00",
+ "updated": "2026-12-29T23:41:56+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
    {
     "name": "tiff34",
-    "value": 316
+    "value": 318
    },
    {
     "name": "dadou07",
@@ -37,7 +37,7 @@
    },
    {
     "name": "apo4020",
-    "value": 167
+    "value": 168
    },
    {
     "name": "L.Chevalier30",
@@ -210,12 +210,16 @@
     "value": 24
    },
    {
-    "name": "Richesse",
-    "value": 21
+    "name": "tiff34",
+    "value": 22
    },
    {
     "name": "apo4020",
-    "value": 20
+    "value": 21
+   },
+   {
+    "name": "Richesse",
+    "value": 21
    },
    {
     "name": "dadou07",
@@ -223,10 +227,6 @@
    },
    {
     "name": "Juni_",
-    "value": 20
-   },
-   {
-    "name": "tiff34",
     "value": 20
    },
    {
@@ -423,7 +423,7 @@
    },
    {
     "name": "Juni_",
-    "value": 6682
+    "value": 6688
    },
    {
     "name": "Pantheon_",
@@ -599,7 +599,7 @@
    },
    {
     "name": "Fleur-IRIS",
-    "value": 719
+    "value": 724
    },
    {
     "name": "Mi,hermano",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Juni_",
-    "value": 720
+    "value": 726
    },
    {
     "name": "apo4020",
@@ -629,7 +629,7 @@
    },
    {
     "name": "Fleur-IRIS",
-    "value": 271
+    "value": 276
    },
    {
     "name": "kouage32",
@@ -708,11 +708,11 @@
     "value": 68
    },
    {
-    "name": ".Libellule",
-    "value": 63
+    "name": "flulaluxx",
+    "value": 66
    },
    {
-    "name": "flulaluxx",
+    "name": ".Libellule",
     "value": 63
    },
    {
