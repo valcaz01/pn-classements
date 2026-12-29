@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T18:46:27+00:00",
+ "updated": "2026-12-29T18:51:54+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -169,11 +169,15 @@
    },
    {
     "name": "juju141nam",
-    "value": 48
+    "value": 49
    },
    {
     "name": "Monsieur-RF",
     "value": 47
+   },
+   {
+    "name": "Edri",
+    "value": 42
    },
    {
     "name": "elena6868",
@@ -189,10 +193,6 @@
    },
    {
     "name": "---Jayden---",
-    "value": 41
-   },
-   {
-    "name": "Edri",
     "value": 41
    },
    {
@@ -282,8 +282,16 @@
     "value": 5
    },
    {
+    "name": "Melinaaa-.",
+    "value": 5
+   },
+   {
     "name": "Ted_",
     "value": 5
+   },
+   {
+    "name": "Edri",
+    "value": 4
    },
    {
     "name": "habbo-160-3",
@@ -306,15 +314,11 @@
     "value": 4
    },
    {
-    "name": "Melinaaa-.",
-    "value": 4
-   },
-   {
     "name": ".Libellule",
     "value": 3
    },
    {
-    "name": "Edri",
+    "name": "juju141nam",
     "value": 3
    },
    {
@@ -339,10 +343,6 @@
    },
    {
     "name": "flulaluxx",
-    "value": 2
-   },
-   {
-    "name": "juju141nam",
     "value": 2
    },
    {
@@ -543,7 +543,7 @@
    },
    {
     "name": "juju141nam",
-    "value": 1101
+    "value": 1103
    },
    {
     "name": "Monsieur-RF",
@@ -579,7 +579,7 @@
    },
    {
     "name": "Melinaaa-.",
-    "value": 723
+    "value": 727
    },
    {
     "name": "Fleur-IRIS",
@@ -609,7 +609,7 @@
    },
    {
     "name": "Melinaaa-.",
-    "value": 346
+    "value": 350
    },
    {
     "name": "Fleur-IRIS",
@@ -688,16 +688,16 @@
     "value": 56
    },
    {
+    "name": "juju141nam",
+    "value": 54
+   },
+   {
     "name": "Padre",
     "value": 54
    },
    {
     "name": "BiBiCHarBo",
     "value": 53
-   },
-   {
-    "name": "juju141nam",
-    "value": 52
    },
    {
     "name": "flulaluxx",
