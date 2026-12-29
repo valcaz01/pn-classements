@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T16:58:23+00:00",
+ "updated": "2026-12-29T17:03:56+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -407,7 +407,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 4710
+    "value": 4713
    },
    {
     "name": "apo4020",
@@ -443,7 +443,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 2555
+    "value": 2559
    },
    {
     "name": "Proxymore",
@@ -551,7 +551,7 @@
    },
    {
     "name": "Loopita",
-    "value": 802
+    "value": 803
    },
    {
     "name": "charlie-XCX123",
@@ -613,7 +613,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 193
+    "value": 197
    },
    {
     "name": "kouage32",
@@ -664,6 +664,10 @@
     "value": 63
    },
    {
+    "name": "baptiste_duvert",
+    "value": 58
+   },
+   {
     "name": "EvoVIII",
     "value": 56
    },
@@ -672,7 +676,7 @@
     "value": 54
    },
    {
-    "name": "baptiste_duvert",
+    "name": "BiBiCHarBo",
     "value": 53
    },
    {
@@ -684,16 +688,12 @@
     "value": 51
    },
    {
-    "name": "BiBiCHarBo",
-    "value": 50
-   },
-   {
     "name": "-Kaweed",
     "value": 38
    },
    {
     "name": "Loopita",
-    "value": 36
+    "value": 37
    },
    {
     "name": "Liberty.City",
