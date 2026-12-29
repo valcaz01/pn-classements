@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T21:06:25+00:00",
+ "updated": "2026-12-29T21:12:26+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -411,7 +411,7 @@
    },
    {
     "name": "Juni_",
-    "value": 6646
+    "value": 6652
    },
    {
     "name": "Padre",
@@ -439,7 +439,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 3473
+    "value": 3475
    },
    {
     "name": "-Massimo-",
@@ -455,11 +455,11 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 2921
+    "value": 2927
    },
    {
     "name": "Hectorr",
-    "value": 2614
+    "value": 2618
    },
    {
     "name": "thomas09249",
@@ -491,7 +491,7 @@
    },
    {
     "name": "kouage32",
-    "value": 1718
+    "value": 1721
    },
    {
     "name": "Icarem",
@@ -604,12 +604,12 @@
   ],
   "week": [
    {
-    "name": "apo4020",
-    "value": 689
+    "name": "Juni_",
+    "value": 690
    },
    {
-    "name": "Juni_",
-    "value": 684
+    "name": "apo4020",
+    "value": 689
    },
    {
     "name": "dadou07",
@@ -633,7 +633,7 @@
    },
    {
     "name": "kouage32",
-    "value": 213
+    "value": 216
    },
    {
     "name": "thomas09249",
@@ -641,11 +641,11 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 152
+    "value": 154
    },
    {
     "name": "L.Chevalier30",
-    "value": 140
+    "value": 146
    },
    {
     "name": "Pantheon_",
@@ -728,6 +728,10 @@
     "value": 33
    },
    {
+    "name": "Hectorr",
+    "value": 32
+   },
+   {
     "name": "Icarem",
     "value": 32
    },
@@ -736,15 +740,11 @@
     "value": 32
    },
    {
-    "name": "Hectorr",
-    "value": 28
+    "name": "O-Deimos",
+    "value": 30
    },
    {
     "name": "Marly",
-    "value": 28
-   },
-   {
-    "name": "O-Deimos",
     "value": 28
    },
    {
