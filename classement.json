@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T20:42:26+00:00",
+ "updated": "2026-12-29T20:48:26+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -411,7 +411,7 @@
    },
    {
     "name": "Juni_",
-    "value": 6624
+    "value": 6629
    },
    {
     "name": "Padre",
@@ -459,7 +459,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 2590
+    "value": 2596
    },
    {
     "name": "thomas09249",
@@ -491,7 +491,7 @@
    },
    {
     "name": "kouage32",
-    "value": 1711
+    "value": 1717
    },
    {
     "name": "Icarem",
@@ -609,7 +609,7 @@
    },
    {
     "name": "Juni_",
-    "value": 662
+    "value": 667
    },
    {
     "name": "dadou07",
@@ -633,7 +633,7 @@
    },
    {
     "name": "kouage32",
-    "value": 206
+    "value": 212
    },
    {
     "name": "thomas09249",
@@ -740,16 +740,16 @@
     "value": 28
    },
    {
+    "name": "O-Deimos",
+    "value": 28
+   },
+   {
     "name": ":::A:::UNICORN",
     "value": 25
    },
    {
-    "name": "O-Deimos",
-    "value": 23
-   },
-   {
     "name": "YliesQuartz",
-    "value": 23
+    "value": 25
    },
    {
     "name": "eyas",
@@ -784,6 +784,10 @@
     "value": 12
    },
    {
+    "name": "Hectorr",
+    "value": 10
+   },
+   {
     "name": "phabboq-677",
     "value": 10
    },
@@ -798,10 +802,6 @@
    {
     "name": "ptdrasmou",
     "value": 7
-   },
-   {
-    "name": "-:AQUA:-",
-    "value": 4
    }
   ]
  }
