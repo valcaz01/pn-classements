@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T15:48:54+00:00",
+ "updated": "2026-12-29T15:54:55+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -318,6 +318,10 @@
     "value": 2
    },
    {
+    "name": "EvoVIII",
+    "value": 2
+   },
+   {
     "name": "eyas",
     "value": 2
    },
@@ -362,10 +366,6 @@
     "value": 1
    },
    {
-    "name": "EvoVIII",
-    "value": 1
-   },
-   {
     "name": "Icarem",
     "value": 1
    },
@@ -391,7 +391,7 @@
    },
    {
     "name": "Juni_",
-    "value": 6555
+    "value": 6561
    },
    {
     "name": "Pantheon_",
@@ -407,7 +407,7 @@
    },
    {
     "name": "apo4020",
-    "value": 4676
+    "value": 4682
    },
    {
     "name": "Heezia",
@@ -443,7 +443,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 2492
+    "value": 2498
    },
    {
     "name": "Zebigboss13140",
@@ -581,11 +581,11 @@
   "week": [
    {
     "name": "apo4020",
-    "value": 676
+    "value": 682
    },
    {
     "name": "Juni_",
-    "value": 593
+    "value": 599
    },
    {
     "name": "dadou07",
@@ -621,7 +621,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 130
+    "value": 136
    },
    {
     "name": "Richesse",
@@ -732,11 +732,11 @@
     "value": 12
    },
    {
-    "name": "phabboq-677",
-    "value": 10
+    "name": "UriAile1100",
+    "value": 11
    },
    {
-    "name": "UriAile1100",
+    "name": "phabboq-677",
     "value": 10
    },
    {
