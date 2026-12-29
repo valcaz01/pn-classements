@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T22:47:58+00:00",
+ "updated": "2026-12-29T22:53:57+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -37,7 +37,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 166
+    "value": 167
    },
    {
     "name": "apo4020",
@@ -45,7 +45,7 @@
    },
    {
     "name": "Icarem",
-    "value": 160
+    "value": 161
    },
    {
     "name": ".Libellule",
@@ -73,7 +73,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 135
+    "value": 137
    },
    {
     "name": "Zebigboss13140",
@@ -234,12 +234,12 @@
     "value": 14
    },
    {
-    "name": "L.Chevalier30",
-    "value": 12
+    "name": "thomas09249",
+    "value": 14
    },
    {
-    "name": "thomas09249",
-    "value": 12
+    "name": "L.Chevalier30",
+    "value": 13
    },
    {
     "name": "ydob",
@@ -350,6 +350,10 @@
     "value": 2
    },
    {
+    "name": "Icarem",
+    "value": 2
+   },
+   {
     "name": "LesdixGaga",
     "value": 2
    },
@@ -398,10 +402,6 @@
     "value": 1
    },
    {
-    "name": "Icarem",
-    "value": 1
-   },
-   {
     "name": "phabboq-677",
     "value": 1
    }
@@ -419,7 +419,7 @@
    },
    {
     "name": "Padre",
-    "value": 6677
+    "value": 6679
    },
    {
     "name": "Juni_",
@@ -471,11 +471,11 @@
    },
    {
     "name": "thomas09249",
-    "value": 2559
+    "value": 2562
    },
    {
     "name": "Proxymore",
-    "value": 2547
+    "value": 2549
    },
    {
     "name": "Zebigboss13140",
@@ -645,7 +645,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 197
+    "value": 200
    },
    {
     "name": "L.Chevalier30",
@@ -673,7 +673,7 @@
    },
    {
     "name": "Padre",
-    "value": 112
+    "value": 114
    },
    {
     "name": "ydob",
@@ -756,16 +756,16 @@
     "value": 28
    },
    {
+    "name": "Proxymore",
+    "value": 26
+   },
+   {
     "name": ":::A:::UNICORN",
     "value": 25
    },
    {
     "name": "YliesQuartz",
     "value": 25
-   },
-   {
-    "name": "Proxymore",
-    "value": 24
    },
    {
     "name": "raa",
