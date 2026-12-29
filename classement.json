@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T21:24:28+00:00",
+ "updated": "2026-12-29T21:30:26+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -415,7 +415,7 @@
    },
    {
     "name": "Padre",
-    "value": 6630
+    "value": 6635
    },
    {
     "name": "Pantheon_",
@@ -450,16 +450,16 @@
     "value": 3076
    },
    {
+    "name": "L.Chevalier30",
+    "value": 2939
+   },
+   {
     "name": "tiff34",
     "value": 2934
    },
    {
-    "name": "L.Chevalier30",
-    "value": 2933
-   },
-   {
     "name": "Hectorr",
-    "value": 2628
+    "value": 2634
    },
    {
     "name": "thomas09249",
@@ -491,7 +491,7 @@
    },
    {
     "name": "kouage32",
-    "value": 1732
+    "value": 1738
    },
    {
     "name": "Icarem",
@@ -547,7 +547,7 @@
    },
    {
     "name": "Lovepanda",
-    "value": 1158
+    "value": 1162
    },
    {
     "name": "juju141nam",
@@ -624,12 +624,12 @@
     "value": 271
    },
    {
-    "name": "-Massimo-",
-    "value": 228
+    "name": "kouage32",
+    "value": 233
    },
    {
-    "name": "kouage32",
-    "value": 227
+    "name": "-Massimo-",
+    "value": 228
    },
    {
     "name": "andrew16a",
@@ -640,24 +640,24 @@
     "value": 197
    },
    {
-    "name": ".:Maye05:.",
-    "value": 154
+    "name": "L.Chevalier30",
+    "value": 158
    },
    {
-    "name": "L.Chevalier30",
-    "value": 152
+    "name": ".:Maye05:.",
+    "value": 154
    },
    {
     "name": "Pantheon_",
     "value": 138
    },
    {
-    "name": "Richesse",
-    "value": 127
+    "name": "Lovepanda",
+    "value": 130
    },
    {
-    "name": "Lovepanda",
-    "value": 126
+    "name": "Richesse",
+    "value": 127
    },
    {
     "name": "baptiste_duvert",
@@ -688,12 +688,12 @@
     "value": 70
    },
    {
-    "name": "Ted_",
-    "value": 68
+    "name": "Padre",
+    "value": 70
    },
    {
-    "name": "Padre",
-    "value": 65
+    "name": "Ted_",
+    "value": 68
    },
    {
     "name": ".Libellule",
@@ -721,11 +721,11 @@
    },
    {
     "name": "Hectorr",
-    "value": 42
+    "value": 48
    },
    {
     "name": "O-Deimos",
-    "value": 41
+    "value": 42
    },
    {
     "name": "Liberty.City",
