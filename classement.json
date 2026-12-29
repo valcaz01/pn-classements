@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T14:06:55+00:00",
+ "updated": "2026-12-29T14:12:24+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -73,7 +73,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 128
+    "value": 130
    },
    {
     "name": "Zebigboss13140",
@@ -254,6 +254,10 @@
     "value": 7
    },
    {
+    "name": "thomas09249",
+    "value": 7
+   },
+   {
     "name": "Zebigboss13140",
     "value": 7
    },
@@ -271,10 +275,6 @@
    },
    {
     "name": "Ted_",
-    "value": 5
-   },
-   {
-    "name": "thomas09249",
     "value": 5
    },
    {
@@ -459,7 +459,7 @@
    },
    {
     "name": "Icarem",
-    "value": 1668
+    "value": 1669
    },
    {
     "name": "VA2S",
@@ -559,7 +559,7 @@
    },
    {
     "name": "Fleur-IRIS",
-    "value": 679
+    "value": 683
    },
    {
     "name": "Melinaaa-.",
@@ -589,7 +589,7 @@
    },
    {
     "name": "Fleur-IRIS",
-    "value": 231
+    "value": 235
    },
    {
     "name": "-Massimo-",
@@ -668,12 +668,12 @@
     "value": 51
    },
    {
-    "name": "-Kaweed",
-    "value": 38
+    "name": "baptiste_duvert",
+    "value": 42
    },
    {
-    "name": "baptiste_duvert",
-    "value": 36
+    "name": "-Kaweed",
+    "value": 38
    },
    {
     "name": "Loopita",
@@ -748,15 +748,15 @@
     "value": 4
    },
    {
+    "name": "Icarem",
+    "value": 3
+   },
+   {
     "name": "Proxymore",
     "value": 3
    },
    {
     "name": "Edri",
-    "value": 2
-   },
-   {
-    "name": "Icarem",
     "value": 2
    },
    {
