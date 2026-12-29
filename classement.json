@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T18:29:23+00:00",
+ "updated": "2026-12-29T18:34:55+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -84,12 +84,12 @@
     "value": 127
    },
    {
-    "name": "Astreu",
-    "value": 122
+    "name": ".:Maye05:.",
+    "value": 123
    },
    {
-    "name": ".:Maye05:.",
-    "value": 121
+    "name": "Astreu",
+    "value": 122
    },
    {
     "name": "Lovepanda",
@@ -206,12 +206,12 @@
   ],
   "week": [
    {
-    "name": "Richesse",
-    "value": 21
+    "name": ".:Maye05:.",
+    "value": 22
    },
    {
-    "name": ".:Maye05:.",
-    "value": 20
+    "name": "Richesse",
+    "value": 21
    },
    {
     "name": "dadou07",
@@ -310,6 +310,10 @@
     "value": 3
    },
    {
+    "name": "Melinaaa-.",
+    "value": 3
+   },
+   {
     "name": "YT-MrPA",
     "value": 3
    },
@@ -343,10 +347,6 @@
    },
    {
     "name": "manofskin",
-    "value": 2
-   },
-   {
-    "name": "Melinaaa-.",
     "value": 2
    },
    {
@@ -554,12 +554,12 @@
     "value": 898
    },
    {
-    "name": "MagicalArt",
+    "name": "Loopita",
     "value": 816
    },
    {
-    "name": "Loopita",
-    "value": 812
+    "name": "MagicalArt",
+    "value": 816
    },
    {
     "name": "charlie-XCX123",
@@ -579,7 +579,7 @@
    },
    {
     "name": "Melinaaa-.",
-    "value": 712
+    "value": 715
    },
    {
     "name": "Mi,hermano",
@@ -605,7 +605,7 @@
    },
    {
     "name": "Melinaaa-.",
-    "value": 335
+    "value": 338
    },
    {
     "name": "Fleur-IRIS",
@@ -680,6 +680,10 @@
     "value": 56
    },
    {
+    "name": "UriAile1100",
+    "value": 56
+   },
+   {
     "name": "Padre",
     "value": 54
    },
@@ -696,12 +700,8 @@
     "value": 51
    },
    {
-    "name": "UriAile1100",
-    "value": 50
-   },
-   {
     "name": "Loopita",
-    "value": 46
+    "value": 50
    },
    {
     "name": "-Kaweed",
@@ -778,6 +778,10 @@
    {
     "name": "-:AQUA:-",
     "value": 4
+   },
+   {
+    "name": "O-Deimos",
+    "value": 3
    },
    {
     "name": "Proxymore",
