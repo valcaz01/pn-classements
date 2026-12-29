@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T17:31:56+00:00",
+ "updated": "2026-12-29T17:38:03+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -93,7 +93,7 @@
    },
    {
     "name": "Lovepanda",
-    "value": 115
+    "value": 117
    },
    {
     "name": "Padre",
@@ -246,11 +246,11 @@
     "value": 9
    },
    {
-    "name": "charlie-XCX123",
-    "value": 7
+    "name": "Lovepanda",
+    "value": 9
    },
    {
-    "name": "Lovepanda",
+    "name": "charlie-XCX123",
     "value": 7
    },
    {
@@ -475,7 +475,7 @@
    },
    {
     "name": "VA2S",
-    "value": 1665
+    "value": 1667
    },
    {
     "name": "kouage32",
@@ -527,7 +527,7 @@
    },
    {
     "name": "Lovepanda",
-    "value": 1145
+    "value": 1148
    },
    {
     "name": "juju141nam",
@@ -575,7 +575,7 @@
    },
    {
     "name": "Melinaaa-.",
-    "value": 664
+    "value": 670
    },
    {
     "name": "Gogoettiti",
@@ -597,7 +597,7 @@
    },
    {
     "name": "Melinaaa-.",
-    "value": 287
+    "value": 293
    },
    {
     "name": "Fleur-IRIS",
@@ -637,7 +637,7 @@
    },
    {
     "name": "Lovepanda",
-    "value": 113
+    "value": 116
    },
    {
     "name": "ydob",
@@ -645,7 +645,7 @@
    },
    {
     "name": "baptiste_duvert",
-    "value": 81
+    "value": 87
    },
    {
     "name": "Soumgm14",
@@ -764,15 +764,15 @@
     "value": 7
    },
    {
+    "name": "VA2S",
+    "value": 5
+   },
+   {
     "name": "-:AQUA:-",
     "value": 4
    },
    {
     "name": "Proxymore",
-    "value": 3
-   },
-   {
-    "name": "VA2S",
     "value": 3
    },
    {
