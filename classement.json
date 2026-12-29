@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T10:28:24+00:00",
+ "updated": "2026-12-29T10:33:55+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -684,16 +684,16 @@
     "value": 28
    },
    {
+    "name": ":::A:::UNICORN",
+    "value": 24
+   },
+   {
     "name": "BiBiCHarBo",
     "value": 21
    },
    {
     "name": "eyas",
     "value": 20
-   },
-   {
-    "name": ":::A:::UNICORN",
-    "value": 19
    },
    {
     "name": "baptiste_duvert",
