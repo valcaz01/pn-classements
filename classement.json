@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T02:43:55+00:00",
+ "updated": "2026-12-29T02:49:55+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -371,7 +371,7 @@
    },
    {
     "name": "Juni_",
-    "value": 6367
+    "value": 6373
    },
    {
     "name": "Pantheon_",
@@ -459,7 +459,7 @@
    },
    {
     "name": "kouage32",
-    "value": 1620
+    "value": 1626
    },
    {
     "name": "girly12",
@@ -561,7 +561,7 @@
   "week": [
    {
     "name": "Juni_",
-    "value": 405
+    "value": 411
    },
    {
     "name": "apo4020",
@@ -592,16 +592,16 @@
     "value": 125
    },
    {
+    "name": "kouage32",
+    "value": 121
+   },
+   {
     "name": "Pantheon_",
     "value": 120
    },
    {
     "name": ".:Maye05:.",
     "value": 117
-   },
-   {
-    "name": "kouage32",
-    "value": 115
    },
    {
     "name": "L.Chevalier30",
