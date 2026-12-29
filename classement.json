@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T19:03:27+00:00",
+ "updated": "2026-12-29T19:09:26+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -459,7 +459,7 @@
    },
    {
     "name": "Proxymore",
-    "value": 2526
+    "value": 2527
    },
    {
     "name": "Zebigboss13140",
@@ -483,7 +483,7 @@
    },
    {
     "name": "Icarem",
-    "value": 1679
+    "value": 1684
    },
    {
     "name": "VA2S",
@@ -543,7 +543,7 @@
    },
    {
     "name": "juju141nam",
-    "value": 1109
+    "value": 1115
    },
    {
     "name": "Monsieur-RF",
@@ -559,7 +559,7 @@
    },
    {
     "name": "Loopita",
-    "value": 822
+    "value": 828
    },
    {
     "name": "MagicalArt",
@@ -579,7 +579,7 @@
    },
    {
     "name": "Melinaaa-.",
-    "value": 738
+    "value": 741
    },
    {
     "name": "Fleur-IRIS",
@@ -609,7 +609,7 @@
    },
    {
     "name": "Melinaaa-.",
-    "value": 361
+    "value": 364
    },
    {
     "name": "Fleur-IRIS",
@@ -676,19 +676,19 @@
     "value": 68
    },
    {
+    "name": "juju141nam",
+    "value": 66
+   },
+   {
     "name": ".Libellule",
     "value": 63
    },
    {
-    "name": "juju141nam",
-    "value": 60
+    "name": "Loopita",
+    "value": 62
    },
    {
     "name": "EvoVIII",
-    "value": 56
-   },
-   {
-    "name": "Loopita",
     "value": 56
    },
    {
@@ -736,15 +736,15 @@
     "value": 20
    },
    {
+    "name": "Icarem",
+    "value": 18
+   },
+   {
     "name": "lyo",
     "value": 16
    },
    {
     "name": "Edri",
-    "value": 13
-   },
-   {
-    "name": "Icarem",
     "value": 13
    },
    {
@@ -789,7 +789,7 @@
    },
    {
     "name": "Proxymore",
-    "value": 3
+    "value": 4
    },
    {
     "name": ".Dylan.",
