@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T19:15:27+00:00",
+ "updated": "2026-12-29T19:20:55+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
    {
     "name": "tiff34",
-    "value": 313
+    "value": 314
    },
    {
     "name": "dadou07",
@@ -61,7 +61,7 @@
    },
    {
     "name": "Juni_",
-    "value": 143
+    "value": 145
    },
    {
     "name": "Proxymore",
@@ -218,16 +218,16 @@
     "value": 20
    },
    {
-    "name": "apo4020",
-    "value": 17
+    "name": "Juni_",
+    "value": 18
    },
    {
     "name": "tiff34",
-    "value": 17
+    "value": 18
    },
    {
-    "name": "Juni_",
-    "value": 16
+    "name": "apo4020",
+    "value": 17
    },
    {
     "name": "BiBiCHarBo",
@@ -459,7 +459,7 @@
    },
    {
     "name": "Proxymore",
-    "value": 2533
+    "value": 2538
    },
    {
     "name": "Zebigboss13140",
@@ -483,7 +483,7 @@
    },
    {
     "name": "Icarem",
-    "value": 1685
+    "value": 1687
    },
    {
     "name": "VA2S",
@@ -543,7 +543,7 @@
    },
    {
     "name": "juju141nam",
-    "value": 1121
+    "value": 1127
    },
    {
     "name": "Monsieur-RF",
@@ -559,7 +559,7 @@
    },
    {
     "name": "Loopita",
-    "value": 831
+    "value": 836
    },
    {
     "name": "MagicalArt",
@@ -664,24 +664,24 @@
     "value": 79
    },
    {
-    "name": "tiff34",
+    "name": "juju141nam",
     "value": 78
    },
    {
-    "name": "juju141nam",
-    "value": 72
+    "name": "tiff34",
+    "value": 78
    },
    {
     "name": "charlie-XCX123",
     "value": 70
    },
    {
-    "name": "Ted_",
-    "value": 68
+    "name": "Loopita",
+    "value": 70
    },
    {
-    "name": "Loopita",
-    "value": 65
+    "name": "Ted_",
+    "value": 68
    },
    {
     "name": ".Libellule",
@@ -732,16 +732,20 @@
     "value": 25
    },
    {
+    "name": "Icarem",
+    "value": 21
+   },
+   {
     "name": "eyas",
     "value": 20
    },
    {
-    "name": "Icarem",
-    "value": 19
-   },
-   {
     "name": "lyo",
     "value": 16
+   },
+   {
+    "name": "Proxymore",
+    "value": 15
    },
    {
     "name": "Edri",
@@ -757,10 +761,6 @@
    },
    {
     "name": "phabboq-677",
-    "value": 10
-   },
-   {
-    "name": "Proxymore",
     "value": 10
    },
    {
