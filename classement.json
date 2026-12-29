@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T17:38:03+00:00",
+ "updated": "2026-12-29T17:43:57+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -125,7 +125,7 @@
    },
    {
     "name": "VA2S",
-    "value": 68
+    "value": 69
    },
    {
     "name": "fixy94",
@@ -376,6 +376,10 @@
    {
     "name": "phabboq-677",
     "value": 1
+   },
+   {
+    "name": "VA2S",
+    "value": 1
    }
   ]
  },
@@ -575,7 +579,7 @@
    },
    {
     "name": "Melinaaa-.",
-    "value": 670
+    "value": 676
    },
    {
     "name": "Gogoettiti",
@@ -597,7 +601,7 @@
    },
    {
     "name": "Melinaaa-.",
-    "value": 293
+    "value": 299
    },
    {
     "name": "Fleur-IRIS",
