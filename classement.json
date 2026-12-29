@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T19:43:55+00:00",
+ "updated": "2026-12-29T19:49:56+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -25,7 +25,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 231
+    "value": 233
    },
    {
     "name": "Richesse",
@@ -250,15 +250,15 @@
     "value": 9
    },
    {
+    "name": "Pantheon_",
+    "value": 9
+   },
+   {
     "name": "fixy94",
     "value": 8
    },
    {
     "name": "charlie-XCX123",
-    "value": 7
-   },
-   {
-    "name": "Pantheon_",
     "value": 7
    },
    {
@@ -411,7 +411,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 5116
+    "value": 5119
    },
    {
     "name": "habbo-160-3",
@@ -435,7 +435,7 @@
    },
    {
     "name": "-Massimo-",
-    "value": 3113
+    "value": 3114
    },
    {
     "name": "Richesse",
@@ -483,15 +483,15 @@
    },
    {
     "name": "Icarem",
-    "value": 1695
+    "value": 1698
+   },
+   {
+    "name": "kouage32",
+    "value": 1684
    },
    {
     "name": "VA2S",
     "value": 1682
-   },
-   {
-    "name": "kouage32",
-    "value": 1679
    },
    {
     "name": "marinadrk",
@@ -617,7 +617,7 @@
    },
    {
     "name": "-Massimo-",
-    "value": 227
+    "value": 228
    },
    {
     "name": "andrew16a",
@@ -629,7 +629,7 @@
    },
    {
     "name": "kouage32",
-    "value": 174
+    "value": 179
    },
    {
     "name": ".:Maye05:.",
@@ -649,11 +649,11 @@
    },
    {
     "name": "Pantheon_",
-    "value": 122
+    "value": 125
    },
    {
     "name": "baptiste_duvert",
-    "value": 113
+    "value": 116
    },
    {
     "name": "ydob",
@@ -709,7 +709,7 @@
    },
    {
     "name": "-Kaweed",
-    "value": 39
+    "value": 45
    },
    {
     "name": "Liberty.City",
@@ -720,12 +720,12 @@
     "value": 33
    },
    {
-    "name": "L-Hood",
+    "name": "Icarem",
     "value": 32
    },
    {
-    "name": "Icarem",
-    "value": 29
+    "name": "L-Hood",
+    "value": 32
    },
    {
     "name": "Marly",
