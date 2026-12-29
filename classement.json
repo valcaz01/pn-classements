@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T20:12:58+00:00",
+ "updated": "2026-12-29T20:18:28+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -294,6 +294,10 @@
     "value": 5
    },
    {
+    "name": "-Kaweed",
+    "value": 4
+   },
+   {
     "name": "Edri",
     "value": 4
    },
@@ -328,10 +332,6 @@
    {
     "name": "YT-MrPA",
     "value": 3
-   },
-   {
-    "name": "-Kaweed",
-    "value": 2
    },
    {
     "name": "-Massimo-",
@@ -415,7 +415,7 @@
    },
    {
     "name": "Juni_",
-    "value": 6607
+    "value": 6611
    },
    {
     "name": "Pantheon_",
@@ -491,7 +491,7 @@
    },
    {
     "name": "kouage32",
-    "value": 1701
+    "value": 1706
    },
    {
     "name": "Icarem",
@@ -609,7 +609,7 @@
    },
    {
     "name": "Juni_",
-    "value": 645
+    "value": 649
    },
    {
     "name": "dadou07",
@@ -632,12 +632,12 @@
     "value": 218
    },
    {
-    "name": "thomas09249",
-    "value": 197
+    "name": "kouage32",
+    "value": 201
    },
    {
-    "name": "kouage32",
-    "value": 196
+    "name": "thomas09249",
+    "value": 197
    },
    {
     "name": ".:Maye05:.",
@@ -768,16 +768,16 @@
     "value": 13
    },
    {
+    "name": "raa",
+    "value": 13
+   },
+   {
     "name": "YT-MrPA",
     "value": 13
    },
    {
     "name": "Givanchy.",
     "value": 12
-   },
-   {
-    "name": "raa",
-    "value": 11
    },
    {
     "name": "phabboq-677",
