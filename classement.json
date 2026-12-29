@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T18:34:55+00:00",
+ "updated": "2026-12-29T18:40:26+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -128,6 +128,10 @@
     "value": 69
    },
    {
+    "name": "Piingouin.",
+    "value": 64
+   },
+   {
     "name": "fixy94",
     "value": 62
    },
@@ -142,10 +146,6 @@
    {
     "name": "habbo22t",
     "value": 62
-   },
-   {
-    "name": "Piingouin.",
-    "value": 61
    },
    {
     "name": "ydob",
@@ -193,7 +193,7 @@
    },
    {
     "name": "Edri",
-    "value": 40
+    "value": 41
    },
    {
     "name": "Zebra-",
@@ -306,11 +306,19 @@
     "value": 4
    },
    {
+    "name": "Melinaaa-.",
+    "value": 4
+   },
+   {
     "name": ".Libellule",
     "value": 3
    },
    {
-    "name": "Melinaaa-.",
+    "name": "Edri",
+    "value": 3
+   },
+   {
+    "name": "Piingouin.",
     "value": 3
    },
    {
@@ -319,10 +327,6 @@
    },
    {
     "name": "-Massimo-",
-    "value": 2
-   },
-   {
-    "name": "Edri",
     "value": 2
    },
    {
@@ -555,7 +559,7 @@
    },
    {
     "name": "Loopita",
-    "value": 816
+    "value": 817
    },
    {
     "name": "MagicalArt",
@@ -579,7 +583,7 @@
    },
    {
     "name": "Melinaaa-.",
-    "value": 715
+    "value": 717
    },
    {
     "name": "Mi,hermano",
@@ -605,7 +609,7 @@
    },
    {
     "name": "Melinaaa-.",
-    "value": 338
+    "value": 340
    },
    {
     "name": "Fleur-IRIS",
@@ -701,7 +705,7 @@
    },
    {
     "name": "Loopita",
-    "value": 50
+    "value": 51
    },
    {
     "name": "-Kaweed",
