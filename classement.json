@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T21:12:26+00:00",
+ "updated": "2026-12-29T21:18:26+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -411,11 +411,11 @@
    },
    {
     "name": "Juni_",
-    "value": 6652
+    "value": 6656
    },
    {
     "name": "Padre",
-    "value": 6619
+    "value": 6624
    },
    {
     "name": "Pantheon_",
@@ -455,11 +455,11 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 2927
+    "value": 2931
    },
    {
     "name": "Hectorr",
-    "value": 2618
+    "value": 2622
    },
    {
     "name": "thomas09249",
@@ -491,7 +491,7 @@
    },
    {
     "name": "kouage32",
-    "value": 1721
+    "value": 1727
    },
    {
     "name": "Icarem",
@@ -605,7 +605,7 @@
   "week": [
    {
     "name": "Juni_",
-    "value": 690
+    "value": 694
    },
    {
     "name": "apo4020",
@@ -628,12 +628,12 @@
     "value": 228
    },
    {
-    "name": "andrew16a",
-    "value": 218
+    "name": "kouage32",
+    "value": 222
    },
    {
-    "name": "kouage32",
-    "value": 216
+    "name": "andrew16a",
+    "value": 218
    },
    {
     "name": "thomas09249",
@@ -645,7 +645,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 146
+    "value": 150
    },
    {
     "name": "Pantheon_",
@@ -696,16 +696,16 @@
     "value": 63
    },
    {
+    "name": "Padre",
+    "value": 59
+   },
+   {
     "name": "EvoVIII",
     "value": 56
    },
    {
     "name": "UriAile1100",
     "value": 56
-   },
-   {
-    "name": "Padre",
-    "value": 54
    },
    {
     "name": "BiBiCHarBo",
@@ -720,6 +720,14 @@
     "value": 49
    },
    {
+    "name": "Hectorr",
+    "value": 36
+   },
+   {
+    "name": "O-Deimos",
+    "value": 36
+   },
+   {
     "name": "Liberty.City",
     "value": 33
    },
@@ -728,20 +736,12 @@
     "value": 33
    },
    {
-    "name": "Hectorr",
-    "value": 32
-   },
-   {
     "name": "Icarem",
     "value": 32
    },
    {
     "name": "L-Hood",
     "value": 32
-   },
-   {
-    "name": "O-Deimos",
-    "value": 30
    },
    {
     "name": "Marly",
