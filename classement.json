@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T09:16:55+00:00",
+ "updated": "2026-12-29T09:22:26+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -37,7 +37,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 160
+    "value": 162
    },
    {
     "name": ".Libellule",
@@ -230,6 +230,10 @@
     "value": 8
    },
    {
+    "name": "L.Chevalier30",
+    "value": 8
+   },
+   {
     "name": "ydob",
     "value": 8
    },
@@ -251,10 +255,6 @@
    },
    {
     "name": "fixy94",
-    "value": 6
-   },
-   {
-    "name": "L.Chevalier30",
     "value": 6
    },
    {
@@ -363,7 +363,7 @@
   "total": [
    {
     "name": "dadou07",
-    "value": 7393
+    "value": 7399
    },
    {
     "name": "andrew16a",
@@ -391,7 +391,7 @@
    },
    {
     "name": "apo4020",
-    "value": 4455
+    "value": 4458
    },
    {
     "name": "Heezia",
@@ -415,7 +415,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 2896
+    "value": 2898
    },
    {
     "name": "Hectorr",
@@ -569,11 +569,11 @@
    },
    {
     "name": "apo4020",
-    "value": 455
+    "value": 458
    },
    {
     "name": "dadou07",
-    "value": 363
+    "value": 369
    },
    {
     "name": "Melinaaa-.",
@@ -609,7 +609,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 115
+    "value": 117
    },
    {
     "name": "ydob",
