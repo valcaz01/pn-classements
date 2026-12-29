@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T13:49:54+00:00",
+ "updated": "2026-12-29T13:55:24+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -25,7 +25,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 228
+    "value": 229
    },
    {
     "name": "Richesse",
@@ -266,6 +266,10 @@
     "value": 5
    },
    {
+    "name": "Pantheon_",
+    "value": 5
+   },
+   {
     "name": "Ted_",
     "value": 5
    },
@@ -287,10 +291,6 @@
    },
    {
     "name": "LorenzoVisconti",
-    "value": 4
-   },
-   {
-    "name": "Pantheon_",
     "value": 4
    },
    {
@@ -399,7 +399,7 @@
    },
    {
     "name": "apo4020",
-    "value": 4605
+    "value": 4610
    },
    {
     "name": "Heezia",
@@ -559,7 +559,7 @@
    },
    {
     "name": "Fleur-IRIS",
-    "value": 662
+    "value": 667
    },
    {
     "name": "Melinaaa-.",
@@ -573,7 +573,7 @@
   "week": [
    {
     "name": "apo4020",
-    "value": 605
+    "value": 610
    },
    {
     "name": "Juni_",
@@ -588,16 +588,16 @@
     "value": 279
    },
    {
+    "name": "Fleur-IRIS",
+    "value": 219
+   },
+   {
     "name": "-Massimo-",
     "value": 218
    },
    {
     "name": "andrew16a",
     "value": 218
-   },
-   {
-    "name": "Fleur-IRIS",
-    "value": 214
    },
    {
     "name": ".:Maye05:.",
@@ -701,7 +701,7 @@
    },
    {
     "name": "baptiste_duvert",
-    "value": 22
+    "value": 25
    },
    {
     "name": "eyas",
