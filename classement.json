@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T23:11:58+00:00",
+ "updated": "2026-12-29T23:17:55+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -419,11 +419,11 @@
    },
    {
     "name": "Padre",
-    "value": 6679
+    "value": 6684
    },
    {
     "name": "Juni_",
-    "value": 6664
+    "value": 6669
    },
    {
     "name": "Pantheon_",
@@ -503,7 +503,7 @@
    },
    {
     "name": "Icarem",
-    "value": 1703
+    "value": 1707
    },
    {
     "name": "VA2S",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Juni_",
-    "value": 702
+    "value": 707
    },
    {
     "name": "apo4020",
@@ -668,12 +668,12 @@
     "value": 127
    },
    {
-    "name": "baptiste_duvert",
-    "value": 116
+    "name": "Padre",
+    "value": 119
    },
    {
-    "name": "Padre",
-    "value": 114
+    "name": "baptiste_duvert",
+    "value": 116
    },
    {
     "name": "ydob",
@@ -716,15 +716,15 @@
     "value": 56
    },
    {
+    "name": "flulaluxx",
+    "value": 56
+   },
+   {
     "name": "Hectorr",
     "value": 56
    },
    {
     "name": "BiBiCHarBo",
-    "value": 53
-   },
-   {
-    "name": "flulaluxx",
     "value": 53
    },
    {
@@ -737,7 +737,7 @@
    },
    {
     "name": "Icarem",
-    "value": 37
+    "value": 41
    },
    {
     "name": "Liberty.City",
@@ -784,11 +784,11 @@
     "value": 16
    },
    {
-    "name": "Edri",
-    "value": 13
+    "name": "YT-MrPA",
+    "value": 15
    },
    {
-    "name": "YT-MrPA",
+    "name": "Edri",
     "value": 13
    },
    {
