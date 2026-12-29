@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T22:53:57+00:00",
+ "updated": "2026-12-29T22:59:58+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -45,7 +45,7 @@
    },
    {
     "name": "Icarem",
-    "value": 161
+    "value": 164
    },
    {
     "name": ".Libellule",
@@ -282,6 +282,10 @@
     "value": 5
    },
    {
+    "name": "Icarem",
+    "value": 5
+   },
+   {
     "name": "juju141nam",
     "value": 5
    },
@@ -347,10 +351,6 @@
    },
    {
     "name": "flulaluxx",
-    "value": 2
-   },
-   {
-    "name": "Icarem",
     "value": 2
    },
    {
@@ -471,7 +471,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 2562
+    "value": 2564
    },
    {
     "name": "Proxymore",
@@ -645,7 +645,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 200
+    "value": 202
    },
    {
     "name": "L.Chevalier30",
