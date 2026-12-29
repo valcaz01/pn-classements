@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T21:30:26+00:00",
+ "updated": "2026-12-29T21:36:28+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -415,7 +415,7 @@
    },
    {
     "name": "Padre",
-    "value": 6635
+    "value": 6641
    },
    {
     "name": "Pantheon_",
@@ -451,7 +451,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 2939
+    "value": 2943
    },
    {
     "name": "tiff34",
@@ -459,7 +459,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 2634
+    "value": 2640
    },
    {
     "name": "thomas09249",
@@ -491,7 +491,7 @@
    },
    {
     "name": "kouage32",
-    "value": 1738
+    "value": 1744
    },
    {
     "name": "Icarem",
@@ -547,7 +547,7 @@
    },
    {
     "name": "Lovepanda",
-    "value": 1162
+    "value": 1168
    },
    {
     "name": "juju141nam",
@@ -625,7 +625,7 @@
    },
    {
     "name": "kouage32",
-    "value": 233
+    "value": 239
    },
    {
     "name": "-Massimo-",
@@ -641,7 +641,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 158
+    "value": 162
    },
    {
     "name": ".:Maye05:.",
@@ -653,7 +653,7 @@
    },
    {
     "name": "Lovepanda",
-    "value": 130
+    "value": 136
    },
    {
     "name": "Richesse",
@@ -684,11 +684,11 @@
     "value": 78
    },
    {
-    "name": "charlie-XCX123",
-    "value": 70
+    "name": "Padre",
+    "value": 76
    },
    {
-    "name": "Padre",
+    "name": "charlie-XCX123",
     "value": 70
    },
    {
@@ -708,6 +708,10 @@
     "value": 56
    },
    {
+    "name": "Hectorr",
+    "value": 54
+   },
+   {
     "name": "BiBiCHarBo",
     "value": 53
    },
@@ -718,10 +722,6 @@
    {
     "name": "-Kaweed",
     "value": 49
-   },
-   {
-    "name": "Hectorr",
-    "value": 48
    },
    {
     "name": "O-Deimos",
