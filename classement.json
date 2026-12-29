@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T22:12:29+00:00",
+ "updated": "2026-12-29T22:18:28+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -423,7 +423,7 @@
    },
    {
     "name": "Padre",
-    "value": 6647
+    "value": 6651
    },
    {
     "name": "Pantheon_",
@@ -685,7 +685,7 @@
    },
    {
     "name": "Padre",
-    "value": 82
+    "value": 86
    },
    {
     "name": "Soumgm14",
@@ -708,15 +708,15 @@
     "value": 63
    },
    {
+    "name": "UriAile1100",
+    "value": 59
+   },
+   {
     "name": "EvoVIII",
     "value": 56
    },
    {
     "name": "Hectorr",
-    "value": 56
-   },
-   {
-    "name": "UriAile1100",
     "value": 56
    },
    {
