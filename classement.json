@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T19:32:28+00:00",
+ "updated": "2026-12-29T19:38:26+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -128,12 +128,12 @@
     "value": 70
    },
    {
-    "name": "Piingouin.",
+    "name": "fixy94",
     "value": 64
    },
    {
-    "name": "fixy94",
-    "value": 63
+    "name": "Piingouin.",
+    "value": 64
    },
    {
     "name": "girly12",
@@ -250,11 +250,11 @@
     "value": 9
    },
    {
-    "name": "charlie-XCX123",
-    "value": 7
+    "name": "fixy94",
+    "value": 8
    },
    {
-    "name": "fixy94",
+    "name": "charlie-XCX123",
     "value": 7
    },
    {
@@ -435,7 +435,7 @@
    },
    {
     "name": "-Massimo-",
-    "value": 3104
+    "value": 3110
    },
    {
     "name": "Richesse",
@@ -483,15 +483,15 @@
    },
    {
     "name": "Icarem",
-    "value": 1687
+    "value": 1690
    },
    {
     "name": "VA2S",
-    "value": 1673
+    "value": 1679
    },
    {
     "name": "kouage32",
-    "value": 1668
+    "value": 1674
    },
    {
     "name": "marinadrk",
@@ -617,7 +617,7 @@
    },
    {
     "name": "-Massimo-",
-    "value": 218
+    "value": 224
    },
    {
     "name": "andrew16a",
@@ -629,7 +629,7 @@
    },
    {
     "name": "kouage32",
-    "value": 163
+    "value": 169
    },
    {
     "name": ".:Maye05:.",
@@ -652,12 +652,12 @@
     "value": 120
    },
    {
-    "name": "ydob",
-    "value": 107
+    "name": "baptiste_duvert",
+    "value": 108
    },
    {
-    "name": "baptiste_duvert",
-    "value": 102
+    "name": "ydob",
+    "value": 107
    },
    {
     "name": "juju141nam",
@@ -733,7 +733,7 @@
    },
    {
     "name": "Icarem",
-    "value": 21
+    "value": 24
    },
    {
     "name": "eyas",
@@ -742,6 +742,10 @@
    {
     "name": "Proxymore",
     "value": 20
+   },
+   {
+    "name": "VA2S",
+    "value": 17
    },
    {
     "name": "lyo",
@@ -758,10 +762,6 @@
    {
     "name": "Givanchy.",
     "value": 12
-   },
-   {
-    "name": "VA2S",
-    "value": 11
    },
    {
     "name": "phabboq-677",
