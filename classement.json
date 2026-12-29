@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T15:54:55+00:00",
+ "updated": "2026-12-29T16:00:56+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -379,7 +379,7 @@
   "total": [
    {
     "name": "dadou07",
-    "value": 7418
+    "value": 7421
    },
    {
     "name": "andrew16a",
@@ -391,7 +391,7 @@
    },
    {
     "name": "Juni_",
-    "value": 6561
+    "value": 6567
    },
    {
     "name": "Pantheon_",
@@ -403,11 +403,11 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 4688
+    "value": 4691
    },
    {
     "name": "apo4020",
-    "value": 4682
+    "value": 4687
    },
    {
     "name": "Heezia",
@@ -443,7 +443,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 2498
+    "value": 2504
    },
    {
     "name": "Zebigboss13140",
@@ -581,15 +581,15 @@
   "week": [
    {
     "name": "apo4020",
-    "value": 682
+    "value": 687
    },
    {
     "name": "Juni_",
-    "value": 599
+    "value": 605
    },
    {
     "name": "dadou07",
-    "value": 388
+    "value": 391
    },
    {
     "name": "Melinaaa-.",
@@ -616,12 +616,12 @@
     "value": 145
    },
    {
-    "name": "L.Chevalier30",
-    "value": 139
+    "name": "thomas09249",
+    "value": 142
    },
    {
-    "name": "thomas09249",
-    "value": 136
+    "name": "L.Chevalier30",
+    "value": 139
    },
    {
     "name": "Richesse",
@@ -701,7 +701,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 28
+    "value": 31
    },
    {
     "name": "Marly",
@@ -714,6 +714,10 @@
    {
     "name": "eyas",
     "value": 20
+   },
+   {
+    "name": "UriAile1100",
+    "value": 17
    },
    {
     "name": "lyo",
@@ -730,10 +734,6 @@
    {
     "name": "Givanchy.",
     "value": 12
-   },
-   {
-    "name": "UriAile1100",
-    "value": 11
    },
    {
     "name": "phabboq-677",
