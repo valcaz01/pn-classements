@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T20:06:57+00:00",
+ "updated": "2026-12-29T20:12:58+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -61,7 +61,7 @@
    },
    {
     "name": "Juni_",
-    "value": 145
+    "value": 146
    },
    {
     "name": "Proxymore",
@@ -219,7 +219,7 @@
    },
    {
     "name": "Juni_",
-    "value": 18
+    "value": 19
    },
    {
     "name": "tiff34",
@@ -330,6 +330,10 @@
     "value": 3
    },
    {
+    "name": "-Kaweed",
+    "value": 2
+   },
+   {
     "name": "-Massimo-",
     "value": 2
    },
@@ -374,6 +378,10 @@
     "value": 1
    },
    {
+    "name": ".Dylan.",
+    "value": 1
+   },
+   {
     "name": "baptiste_duvert",
     "value": 1
    },
@@ -407,7 +415,7 @@
    },
    {
     "name": "Juni_",
-    "value": 6604
+    "value": 6607
    },
    {
     "name": "Pantheon_",
@@ -482,11 +490,11 @@
     "value": 1770
    },
    {
-    "name": "Icarem",
-    "value": 1698
+    "name": "kouage32",
+    "value": 1701
    },
    {
-    "name": "kouage32",
+    "name": "Icarem",
     "value": 1698
    },
    {
@@ -601,7 +609,7 @@
    },
    {
     "name": "Juni_",
-    "value": 642
+    "value": 645
    },
    {
     "name": "dadou07",
@@ -629,7 +637,7 @@
    },
    {
     "name": "kouage32",
-    "value": 193
+    "value": 196
    },
    {
     "name": ".:Maye05:.",
@@ -736,6 +744,10 @@
     "value": 25
    },
    {
+    "name": "O-Deimos",
+    "value": 22
+   },
+   {
     "name": "eyas",
     "value": 20
    },
@@ -746,10 +758,6 @@
    {
     "name": "VA2S",
     "value": 20
-   },
-   {
-    "name": "O-Deimos",
-    "value": 19
    },
    {
     "name": "lyo",
@@ -766,6 +774,10 @@
    {
     "name": "Givanchy.",
     "value": 12
+   },
+   {
+    "name": "raa",
+    "value": 11
    },
    {
     "name": "phabboq-677",
@@ -785,10 +797,6 @@
    },
    {
     "name": "ptdrasmou",
-    "value": 7
-   },
-   {
-    "name": "raa",
     "value": 7
    },
    {
