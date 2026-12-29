@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T03:30:58+00:00",
+ "updated": "2026-12-29T03:36:56+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -76,12 +76,12 @@
     "value": 128
    },
    {
-    "name": "Zebigboss13140",
+    "name": "LorenzoVisconti",
     "value": 125
    },
    {
-    "name": "LorenzoVisconti",
-    "value": 123
+    "name": "Zebigboss13140",
+    "value": 125
    },
    {
     "name": "Astreu",
@@ -330,6 +330,10 @@
     "value": 2
    },
    {
+    "name": "LorenzoVisconti",
+    "value": 2
+   },
+   {
     "name": "manofskin",
     "value": 2
    },
@@ -371,7 +375,7 @@
    },
    {
     "name": "Juni_",
-    "value": 6412
+    "value": 6417
    },
    {
     "name": "Pantheon_",
@@ -561,7 +565,7 @@
   "week": [
    {
     "name": "Juni_",
-    "value": 450
+    "value": 455
    },
    {
     "name": "apo4020",
