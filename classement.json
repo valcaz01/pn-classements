@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T18:23:54+00:00",
+ "updated": "2026-12-29T18:29:23+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -298,6 +298,10 @@
     "value": 4
    },
    {
+    "name": "Loopita",
+    "value": 4
+   },
+   {
     "name": "LorenzoVisconti",
     "value": 4
    },
@@ -335,10 +339,6 @@
    },
    {
     "name": "LesdixGaga",
-    "value": 2
-   },
-   {
-    "name": "Loopita",
     "value": 2
    },
    {
@@ -403,7 +403,7 @@
    },
    {
     "name": "Juni_",
-    "value": 6599
+    "value": 6604
    },
    {
     "name": "Pantheon_",
@@ -578,12 +578,12 @@
     "value": 719
    },
    {
-    "name": "Mi,hermano",
-    "value": 711
+    "name": "Melinaaa-.",
+    "value": 712
    },
    {
-    "name": "Melinaaa-.",
-    "value": 709
+    "name": "Mi,hermano",
+    "value": 711
    },
    {
     "name": "Gogoettiti",
@@ -597,7 +597,7 @@
    },
    {
     "name": "Juni_",
-    "value": 637
+    "value": 642
    },
    {
     "name": "dadou07",
@@ -605,7 +605,7 @@
    },
    {
     "name": "Melinaaa-.",
-    "value": 332
+    "value": 335
    },
    {
     "name": "Fleur-IRIS",
@@ -696,12 +696,12 @@
     "value": 51
    },
    {
-    "name": "Loopita",
-    "value": 46
+    "name": "UriAile1100",
+    "value": 50
    },
    {
-    "name": "UriAile1100",
-    "value": 45
+    "name": "Loopita",
+    "value": 46
    },
    {
     "name": "-Kaweed",
