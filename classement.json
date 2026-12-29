@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T18:06:56+00:00",
+ "updated": "2026-12-29T18:12:53+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -555,7 +555,7 @@
    },
    {
     "name": "Loopita",
-    "value": 803
+    "value": 809
    },
    {
     "name": "charlie-XCX123",
@@ -579,7 +579,7 @@
    },
    {
     "name": "Melinaaa-.",
-    "value": 698
+    "value": 704
    },
    {
     "name": "Gogoettiti",
@@ -601,7 +601,7 @@
    },
    {
     "name": "Melinaaa-.",
-    "value": 321
+    "value": 327
    },
    {
     "name": "Fleur-IRIS",
@@ -692,12 +692,16 @@
     "value": 51
    },
    {
+    "name": "Loopita",
+    "value": 43
+   },
+   {
     "name": "-Kaweed",
     "value": 38
    },
    {
-    "name": "Loopita",
-    "value": 37
+    "name": "UriAile1100",
+    "value": 36
    },
    {
     "name": "Liberty.City",
@@ -710,10 +714,6 @@
    {
     "name": "L-Hood",
     "value": 32
-   },
-   {
-    "name": "UriAile1100",
-    "value": 30
    },
    {
     "name": "Marly",
