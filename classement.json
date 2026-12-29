@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T17:25:55+00:00",
+ "updated": "2026-12-29T17:31:56+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -475,7 +475,7 @@
    },
    {
     "name": "VA2S",
-    "value": 1662
+    "value": 1665
    },
    {
     "name": "kouage32",
@@ -527,7 +527,7 @@
    },
    {
     "name": "Lovepanda",
-    "value": 1139
+    "value": 1145
    },
    {
     "name": "juju141nam",
@@ -575,7 +575,7 @@
    },
    {
     "name": "Melinaaa-.",
-    "value": 659
+    "value": 664
    },
    {
     "name": "Gogoettiti",
@@ -597,7 +597,7 @@
    },
    {
     "name": "Melinaaa-.",
-    "value": 282
+    "value": 287
    },
    {
     "name": "Fleur-IRIS",
@@ -637,11 +637,15 @@
    },
    {
     "name": "Lovepanda",
-    "value": 107
+    "value": 113
    },
    {
     "name": "ydob",
     "value": 107
+   },
+   {
+    "name": "baptiste_duvert",
+    "value": 81
    },
    {
     "name": "Soumgm14",
@@ -650,10 +654,6 @@
    {
     "name": "tiff34",
     "value": 78
-   },
-   {
-    "name": "baptiste_duvert",
-    "value": 77
    },
    {
     "name": "charlie-XCX123",
@@ -769,6 +769,10 @@
    },
    {
     "name": "Proxymore",
+    "value": 3
+   },
+   {
+    "name": "VA2S",
     "value": 3
    },
    {
