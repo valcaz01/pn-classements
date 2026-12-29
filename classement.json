@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T13:55:24+00:00",
+ "updated": "2026-12-29T14:00:56+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -25,7 +25,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 229
+    "value": 231
    },
    {
     "name": "Richesse",
@@ -250,6 +250,10 @@
     "value": 7
    },
    {
+    "name": "Pantheon_",
+    "value": 7
+   },
+   {
     "name": "Zebigboss13140",
     "value": 7
    },
@@ -263,10 +267,6 @@
    },
    {
     "name": "Astreu",
-    "value": 5
-   },
-   {
-    "name": "Pantheon_",
     "value": 5
    },
    {
@@ -399,7 +399,7 @@
    },
    {
     "name": "apo4020",
-    "value": 4610
+    "value": 4615
    },
    {
     "name": "Heezia",
@@ -559,7 +559,7 @@
    },
    {
     "name": "Fleur-IRIS",
-    "value": 667
+    "value": 673
    },
    {
     "name": "Melinaaa-.",
@@ -573,7 +573,7 @@
   "week": [
    {
     "name": "apo4020",
-    "value": 610
+    "value": 615
    },
    {
     "name": "Juni_",
@@ -589,7 +589,7 @@
    },
    {
     "name": "Fleur-IRIS",
-    "value": 219
+    "value": 225
    },
    {
     "name": "-Massimo-",
@@ -688,6 +688,10 @@
     "value": 32
    },
    {
+    "name": "baptiste_duvert",
+    "value": 30
+   },
+   {
     "name": "BiBiCHarBo",
     "value": 28
    },
@@ -697,10 +701,6 @@
    },
    {
     "name": ":::A:::UNICORN",
-    "value": 25
-   },
-   {
-    "name": "baptiste_duvert",
     "value": 25
    },
    {
