@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T18:51:54+00:00",
+ "updated": "2026-12-29T18:57:25+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -169,7 +169,7 @@
    },
    {
     "name": "juju141nam",
-    "value": 49
+    "value": 51
    },
    {
     "name": "Monsieur-RF",
@@ -278,6 +278,10 @@
     "value": 5
    },
    {
+    "name": "juju141nam",
+    "value": 5
+   },
+   {
     "name": "kouage32",
     "value": 5
    },
@@ -315,10 +319,6 @@
    },
    {
     "name": ".Libellule",
-    "value": 3
-   },
-   {
-    "name": "juju141nam",
     "value": 3
    },
    {
@@ -543,7 +543,7 @@
    },
    {
     "name": "juju141nam",
-    "value": 1103
+    "value": 1105
    },
    {
     "name": "Monsieur-RF",
@@ -579,7 +579,7 @@
    },
    {
     "name": "Melinaaa-.",
-    "value": 727
+    "value": 732
    },
    {
     "name": "Fleur-IRIS",
@@ -609,7 +609,7 @@
    },
    {
     "name": "Melinaaa-.",
-    "value": 350
+    "value": 355
    },
    {
     "name": "Fleur-IRIS",
@@ -684,12 +684,12 @@
     "value": 56
    },
    {
-    "name": "UriAile1100",
+    "name": "juju141nam",
     "value": 56
    },
    {
-    "name": "juju141nam",
-    "value": 54
+    "name": "UriAile1100",
+    "value": 56
    },
    {
     "name": "Padre",
