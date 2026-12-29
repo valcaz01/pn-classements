@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T21:54:25+00:00",
+ "updated": "2026-12-29T22:00:27+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -97,7 +97,7 @@
    },
    {
     "name": "Padre",
-    "value": 95
+    "value": 97
    },
    {
     "name": "halos34",
@@ -355,6 +355,14 @@
    },
    {
     "name": "manofskin",
+    "value": 2
+   },
+   {
+    "name": "NOCARDIO",
+    "value": 2
+   },
+   {
+    "name": "Padre",
     "value": 2
    },
    {
@@ -756,6 +764,10 @@
     "value": 25
    },
    {
+    "name": "raa",
+    "value": 23
+   },
+   {
     "name": "eyas",
     "value": 20
    },
@@ -766,10 +778,6 @@
    {
     "name": "VA2S",
     "value": 20
-   },
-   {
-    "name": "raa",
-    "value": 19
    },
    {
     "name": "lyo",
