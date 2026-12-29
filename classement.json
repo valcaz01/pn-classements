@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T14:28:55+00:00",
+ "updated": "2026-12-29T14:34:54+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -197,7 +197,7 @@
    },
    {
     "name": "Edri",
-    "value": 38
+    "value": 39
    },
    {
     "name": ".:Krustiz:.",
@@ -354,6 +354,10 @@
     "value": 1
    },
    {
+    "name": "Edri",
+    "value": 1
+   },
+   {
     "name": "EvoVIII",
     "value": 1
    },
@@ -435,7 +439,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 2434
+    "value": 2436
    },
    {
     "name": "Zebigboss13140",
@@ -559,7 +563,7 @@
    },
    {
     "name": "Fleur-IRIS",
-    "value": 683
+    "value": 687
    },
    {
     "name": "Melinaaa-.",
@@ -589,7 +593,7 @@
    },
    {
     "name": "Fleur-IRIS",
-    "value": 235
+    "value": 239
    },
    {
     "name": "-Massimo-",
@@ -633,7 +637,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 72
+    "value": 74
    },
    {
     "name": "charlie-XCX123",
@@ -752,12 +756,12 @@
     "value": 4
    },
    {
-    "name": "Proxymore",
-    "value": 3
+    "name": "Edri",
+    "value": 4
    },
    {
-    "name": "Edri",
-    "value": 2
+    "name": "Proxymore",
+    "value": 3
    },
    {
     "name": ".Dylan.",
