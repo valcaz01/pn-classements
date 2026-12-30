@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T09:45:29+00:00",
+ "updated": "2026-12-30T09:51:25+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -17,7 +17,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 245
+    "value": 248
    },
    {
     "name": "habbo-160-3",
@@ -254,6 +254,10 @@
     "value": 11
    },
    {
+    "name": "andrew16a",
+    "value": 9
+   },
+   {
     "name": "kouage32",
     "value": 9
    },
@@ -272,10 +276,6 @@
    {
     "name": "Fleur-IRIS",
     "value": 8
-   },
-   {
-    "name": "andrew16a",
-    "value": 6
    },
    {
     "name": "Icarem",
@@ -415,7 +415,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 7282
+    "value": 7286
    },
    {
     "name": "Juni_",
@@ -641,7 +641,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 218
+    "value": 222
    },
    {
     "name": "thomas09249",
@@ -673,7 +673,7 @@
    },
    {
     "name": "baptiste_duvert",
-    "value": 116
+    "value": 117
    },
    {
     "name": "ydob",
