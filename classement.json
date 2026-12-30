@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T07:46:26+00:00",
+ "updated": "2026-12-30T07:52:26+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -394,15 +394,15 @@
     "value": 1
    },
    {
+    "name": ":::A:::UNICORN",
+    "value": 1
+   },
+   {
     "name": "baptiste_duvert",
     "value": 1
    },
    {
     "name": "Bimbim74",
-    "value": 1
-   },
-   {
-    "name": "phabboq-677",
     "value": 1
    }
   ]
@@ -495,7 +495,7 @@
    },
    {
     "name": "kouage32",
-    "value": 1782
+    "value": 1788
    },
    {
     "name": "Shizuku",
@@ -633,7 +633,7 @@
    },
    {
     "name": "kouage32",
-    "value": 277
+    "value": 283
    },
    {
     "name": "-Massimo-",
@@ -760,16 +760,16 @@
     "value": 32
    },
    {
+    "name": ":::A:::UNICORN",
+    "value": 28
+   },
+   {
     "name": "Marly",
     "value": 28
    },
    {
     "name": "Proxymore",
     "value": 26
-   },
-   {
-    "name": ":::A:::UNICORN",
-    "value": 25
    },
    {
     "name": "YliesQuartz",
@@ -792,6 +792,10 @@
     "value": 16
    },
    {
+    "name": "Fays.4",
+    "value": 14
+   },
+   {
     "name": "Edri",
     "value": 13
    },
@@ -802,10 +806,6 @@
    {
     "name": "Mephistos",
     "value": 11
-   },
-   {
-    "name": "Fays.4",
-    "value": 10
    },
    {
     "name": "phabboq-677",
