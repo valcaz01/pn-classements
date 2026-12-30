@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T18:18:26+00:00",
+ "updated": "2026-12-30T18:24:26+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -495,7 +495,7 @@
    },
    {
     "name": ".Libellule",
-    "value": 1815
+    "value": 1816
    },
    {
     "name": "Shizuku",
@@ -657,7 +657,7 @@
    },
    {
     "name": "NOCARDIO",
-    "value": 188
+    "value": 194
    },
    {
     "name": "BiBiCHarBo",
@@ -669,7 +669,7 @@
    },
    {
     "name": "baptiste_duvert",
-    "value": 152
+    "value": 153
    },
    {
     "name": "Lovepanda",
@@ -680,12 +680,12 @@
     "value": 130
    },
    {
-    "name": "Padre",
-    "value": 126
+    "name": "UriAile1100",
+    "value": 129
    },
    {
-    "name": "UriAile1100",
-    "value": 123
+    "name": "Padre",
+    "value": 126
    },
    {
     "name": "ydob",
@@ -728,12 +728,12 @@
     "value": 68
    },
    {
-    "name": "flulaluxx",
+    "name": ".Libellule",
     "value": 66
    },
    {
-    "name": ".Libellule",
-    "value": 65
+    "name": "flulaluxx",
+    "value": 66
    },
    {
     "name": "EvoVIII",
