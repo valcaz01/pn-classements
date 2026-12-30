@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T20:17:57+00:00",
+ "updated": "2026-12-30T20:23:54+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -439,7 +439,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 4876
+    "value": 4881
    },
    {
     "name": "Heezia",
@@ -575,7 +575,7 @@
    },
    {
     "name": "Loopita",
-    "value": 907
+    "value": 913
    },
    {
     "name": "Fleur-IRIS",
@@ -656,12 +656,12 @@
     "value": 244
    },
    {
-    "name": "Pantheon_",
+    "name": "BiBiCHarBo",
     "value": 221
    },
    {
-    "name": "BiBiCHarBo",
-    "value": 216
+    "name": "Pantheon_",
+    "value": 221
    },
    {
     "name": "NOCARDIO",
@@ -680,12 +680,12 @@
     "value": 148
    },
    {
-    "name": ".Libellule",
-    "value": 143
+    "name": "Loopita",
+    "value": 147
    },
    {
-    "name": "Loopita",
-    "value": 141
+    "name": ".Libellule",
+    "value": 143
    },
    {
     "name": "Richesse",
