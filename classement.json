@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T16:01:28+00:00",
+ "updated": "2026-12-30T16:07:28+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -411,7 +411,7 @@
   "total": [
    {
     "name": "andrew16a",
-    "value": 7513
+    "value": 7519
    },
    {
     "name": "dadou07",
@@ -419,7 +419,7 @@
    },
    {
     "name": "Juni_",
-    "value": 6860
+    "value": 6866
    },
    {
     "name": "Padre",
@@ -435,7 +435,7 @@
    },
    {
     "name": "apo4020",
-    "value": 4898
+    "value": 4899
    },
    {
     "name": "BiBiCHarBo",
@@ -471,7 +471,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 2610
+    "value": 2614
    },
    {
     "name": "Proxymore",
@@ -612,16 +612,16 @@
   ],
   "week": [
    {
-    "name": "apo4020",
-    "value": 898
+    "name": "Juni_",
+    "value": 904
    },
    {
-    "name": "Juni_",
-    "value": 898
+    "name": "apo4020",
+    "value": 899
    },
    {
     "name": "andrew16a",
-    "value": 451
+    "value": 457
    },
    {
     "name": "Fleur-IRIS",
@@ -645,7 +645,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 248
+    "value": 252
    },
    {
     "name": "L.Chevalier30",
@@ -708,12 +708,12 @@
     "value": 81
    },
    {
-    "name": "Soumgm14",
-    "value": 79
+    "name": "NOCARDIO",
+    "value": 80
    },
    {
-    "name": "NOCARDIO",
-    "value": 76
+    "name": "Soumgm14",
+    "value": 79
    },
    {
     "name": "Ted_",
