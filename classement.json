@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T07:34:56+00:00",
+ "updated": "2026-12-30T07:40:55+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -45,7 +45,7 @@
    },
    {
     "name": "Icarem",
-    "value": 164
+    "value": 165
    },
    {
     "name": ".Libellule",
@@ -197,7 +197,7 @@
    },
    {
     "name": "kouage32",
-    "value": 40
+    "value": 41
    },
    {
     "name": "Zebra-",
@@ -254,6 +254,10 @@
     "value": 11
    },
    {
+    "name": "kouage32",
+    "value": 9
+   },
+   {
     "name": "Lovepanda",
     "value": 9
    },
@@ -270,19 +274,15 @@
     "value": 8
    },
    {
-    "name": "kouage32",
-    "value": 8
-   },
-   {
     "name": "andrew16a",
     "value": 6
    },
    {
-    "name": "Astreu",
-    "value": 5
+    "name": "Icarem",
+    "value": 6
    },
    {
-    "name": "Icarem",
+    "name": "Astreu",
     "value": 5
    },
    {
@@ -495,7 +495,7 @@
    },
    {
     "name": "kouage32",
-    "value": 1774
+    "value": 1778
    },
    {
     "name": "Shizuku",
@@ -503,7 +503,7 @@
    },
    {
     "name": "Icarem",
-    "value": 1707
+    "value": 1711
    },
    {
     "name": "VA2S",
@@ -632,11 +632,11 @@
     "value": 364
    },
    {
-    "name": "-Massimo-",
-    "value": 269
+    "name": "kouage32",
+    "value": 273
    },
    {
-    "name": "kouage32",
+    "name": "-Massimo-",
     "value": 269
    },
    {
@@ -732,12 +732,12 @@
     "value": 49
    },
    {
-    "name": "O-Deimos",
-    "value": 42
+    "name": "Icarem",
+    "value": 45
    },
    {
-    "name": "Icarem",
-    "value": 41
+    "name": "O-Deimos",
+    "value": 42
    },
    {
     "name": "Astreu",
