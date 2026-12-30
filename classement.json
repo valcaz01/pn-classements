@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:22:16+00:00",
+ "updated": "2026-12-30T22:28:20+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -25,7 +25,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 238
+    "value": 239
    },
    {
     "name": "Richesse",
@@ -156,11 +156,11 @@
     "value": 58
    },
    {
-    "name": "fym",
-    "value": 53
+    "name": "LesdixGaga",
+    "value": 54
    },
    {
-    "name": "LesdixGaga",
+    "name": "fym",
     "value": 53
    },
    {
@@ -247,7 +247,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 14
+    "value": 15
    },
    {
     "name": "andrew16a",
@@ -354,6 +354,10 @@
     "value": 3
    },
    {
+    "name": "LesdixGaga",
+    "value": 3
+   },
+   {
     "name": "Mr.Dino",
     "value": 3
    },
@@ -390,10 +394,6 @@
     "value": 2
    },
    {
-    "name": "LesdixGaga",
-    "value": 2
-   },
-   {
     "name": "manofskin",
     "value": 2
    },
@@ -419,11 +419,11 @@
    },
    {
     "name": "Juni_",
-    "value": 6970
+    "value": 6976
    },
    {
     "name": "Padre",
-    "value": 6709
+    "value": 6712
    },
    {
     "name": "Pantheon_",
@@ -447,7 +447,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 3590
+    "value": 3596
    },
    {
     "name": "-Massimo-",
@@ -487,7 +487,7 @@
    },
    {
     "name": ".Libellule",
-    "value": 1893
+    "value": 1896
    },
    {
     "name": "kouage32",
@@ -579,7 +579,7 @@
    },
    {
     "name": "Fleur-IRIS",
-    "value": 865
+    "value": 871
    },
    {
     "name": "MagicalArt",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Juni_",
-    "value": 1008
+    "value": 1014
    },
    {
     "name": "apo4020",
@@ -625,7 +625,7 @@
    },
    {
     "name": "Fleur-IRIS",
-    "value": 417
+    "value": 423
    },
    {
     "name": "dadou07",
@@ -644,11 +644,11 @@
     "value": 283
    },
    {
-    "name": "-Massimo-",
-    "value": 269
+    "name": ".:Maye05:.",
+    "value": 275
    },
    {
-    "name": ".:Maye05:.",
+    "name": "-Massimo-",
     "value": 269
    },
    {
@@ -685,11 +685,11 @@
    },
    {
     "name": "Padre",
-    "value": 144
+    "value": 147
    },
    {
     "name": ".Libellule",
-    "value": 143
+    "value": 146
    },
    {
     "name": "Richesse",
