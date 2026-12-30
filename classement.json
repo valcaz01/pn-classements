@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T19:35:57+00:00",
+ "updated": "2026-12-30T19:41:57+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -21,11 +21,11 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 242
+    "value": 243
    },
    {
     "name": "Pantheon_",
-    "value": 236
+    "value": 238
    },
    {
     "name": "Richesse",
@@ -77,7 +77,7 @@
    },
    {
     "name": "Zebigboss13140",
-    "value": 136
+    "value": 137
    },
    {
     "name": ".:Maye05:.",
@@ -243,7 +243,11 @@
    },
    {
     "name": "Zebigboss13140",
-    "value": 15
+    "value": 16
+   },
+   {
+    "name": "Pantheon_",
+    "value": 14
    },
    {
     "name": "andrew16a",
@@ -252,10 +256,6 @@
    {
     "name": "ydob",
     "value": 13
-   },
-   {
-    "name": "Pantheon_",
-    "value": 12
    },
    {
     "name": "charlie-XCX123",
@@ -286,6 +286,10 @@
     "value": 7
    },
    {
+    "name": "habbo-160-3",
+    "value": 6
+   },
+   {
     "name": "Hectorr",
     "value": 6
    },
@@ -303,10 +307,6 @@
    },
    {
     "name": "Astreu",
-    "value": 5
-   },
-   {
-    "name": "habbo-160-3",
     "value": 5
    },
    {
@@ -431,15 +431,15 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 5114
+    "value": 5116
    },
    {
     "name": "apo4020",
-    "value": 4938
+    "value": 4943
    },
    {
     "name": "BiBiCHarBo",
-    "value": 4842
+    "value": 4846
    },
    {
     "name": "Heezia",
@@ -487,11 +487,11 @@
    },
    {
     "name": ".Libellule",
-    "value": 1871
+    "value": 1875
    },
    {
     "name": "kouage32",
-    "value": 1854
+    "value": 1860
    },
    {
     "name": "Systex",
@@ -543,7 +543,7 @@
    },
    {
     "name": "xX_Reiina_Xx",
-    "value": 1265
+    "value": 1271
    },
    {
     "name": "Lovepanda",
@@ -575,7 +575,7 @@
    },
    {
     "name": "Loopita",
-    "value": 866
+    "value": 872
    },
    {
     "name": "Fleur-IRIS",
@@ -617,7 +617,7 @@
    },
    {
     "name": "apo4020",
-    "value": 938
+    "value": 943
    },
    {
     "name": "andrew16a",
@@ -637,7 +637,7 @@
    },
    {
     "name": "kouage32",
-    "value": 349
+    "value": 355
    },
    {
     "name": "thomas09249",
@@ -665,11 +665,11 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 182
+    "value": 186
    },
    {
     "name": "baptiste_duvert",
-    "value": 167
+    "value": 171
    },
    {
     "name": "Lovepanda",
@@ -689,7 +689,7 @@
    },
    {
     "name": ".Libellule",
-    "value": 121
+    "value": 125
    },
    {
     "name": "-Kaweed",
@@ -700,16 +700,16 @@
     "value": 113
    },
    {
+    "name": "Loopita",
+    "value": 106
+   },
+   {
     "name": "Hectorr",
     "value": 103
    },
    {
     "name": "tiff34",
     "value": 101
-   },
-   {
-    "name": "Loopita",
-    "value": 100
    },
    {
     "name": "juju141nam",
@@ -740,6 +740,10 @@
     "value": 56
    },
    {
+    "name": "xX_Reiina_Xx",
+    "value": 45
+   },
+   {
     "name": "O-Deimos",
     "value": 42
    },
@@ -750,10 +754,6 @@
    {
     "name": "VA2S",
     "value": 40
-   },
-   {
-    "name": "xX_Reiina_Xx",
-    "value": 39
    },
    {
     "name": "Liberty.City",
@@ -801,7 +801,7 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 18
+    "value": 20
    },
    {
     "name": "Fays.4",
