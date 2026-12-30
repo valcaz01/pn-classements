@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T20:23:54+00:00",
+ "updated": "2026-12-30T20:29:57+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -13,7 +13,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 286
+    "value": 287
    },
    {
     "name": "andrew16a",
@@ -41,7 +41,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 170
+    "value": 172
    },
    {
     "name": "Icarem",
@@ -231,15 +231,15 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 21
+    "value": 22
+   },
+   {
+    "name": "L.Chevalier30",
+    "value": 18
    },
    {
     "name": "thomas09249",
     "value": 17
-   },
-   {
-    "name": "L.Chevalier30",
-    "value": 16
    },
    {
     "name": "Zebigboss13140",
@@ -439,7 +439,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 4881
+    "value": 4886
    },
    {
     "name": "Heezia",
@@ -459,7 +459,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 3025
+    "value": 3027
    },
    {
     "name": "tiff34",
@@ -653,11 +653,11 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 244
+    "value": 246
    },
    {
     "name": "BiBiCHarBo",
-    "value": 221
+    "value": 226
    },
    {
     "name": "Pantheon_",
@@ -804,12 +804,12 @@
     "value": 20
    },
    {
-    "name": "Fays.4",
-    "value": 17
+    "name": "Mephistos",
+    "value": 20
    },
    {
-    "name": "lyo",
-    "value": 16
+    "name": "Fays.4",
+    "value": 17
    }
   ]
  }
