@@ -10,7 +10,7 @@ from typing import NamedTuple
 from urllib.parse import parse_qs, urlsplit
 
 from boutique_forum import BANK, LEDGER, Forum, MissingTopic, OrderRetry, SessionExpired, author_path, local, requested_decision, unique
-from boutique_flash import forum_is, prepare_receipt, publish_flash, signed_receipt, signal_debit, topic_path
+from boutique_flash import edit_form, forum_is, prepare_receipt, publish_flash, signed_receipt, signal_debit, topic_path
 from boutique_pe import ORDER_ID, PARIS, PROMOTIONS, TOPIC, add_point, week
 import primes_podium
 import demissions_manuelles
@@ -25,6 +25,7 @@ FOUNDER_REGISTER = "profile_field_2_6"
 GROUPS = {"direction": "/g8-direction", "supervision": "/g7-supervision"}
 PRICES = {"pe": 25, "vip": 50}
 PROFILE = re.compile(r"/u[1-9]\d*")
+REVIEW_MARK = re.compile(r"pn-staff-(?:roster|order|clear)-[0-9]+")
 FEMININE_PROFILE = {"Brigadier":"Brigadière","Brigadier-chef":"Brigadière-cheffe","Lieutenant":"Lieutenante",
                     "Commandant":"Commandante","Commissaire adjoint":"Commissaire adjointe"}
 MONTHS = ["jan", "fév", "mar", "avr", "mai", "juin", "juil", "aoû", "sep", "oct", "nov", "déc"]
@@ -341,26 +342,45 @@ class MembersForum(Forum):
                     pages.append(path)
         return topics
 
-    def auto_refuse(self,doc,row,reason):
-        from html import escape
-        links=[a["href"] for a in doc.select('a[href*="mode=reply"]') if parse_qs(urlsplit(a["href"]).query).get("t")==[TOPIC.fullmatch(row["topic"])[1]]]
-        form=unique(self.page(links[0]).select("form[name=post]"))
-        if local(form["action"]).split("?")[0]!="https://www.pn-rpg.fr/post" or form.select_one('[name=t]').get("value")!=TOPIC.fullmatch(row["topic"])[1]:
-            raise ValueError("Réponse native inattendue")
-        message=f'<div id="pn-review-cancel-{row["id"]}"><strong>Demande refusée</strong><div class="pn-review-reason">{escape(reason)}</div></div><span class="pn-decision-{row["item"]}-{row["amount"]}" hidden></span>'
-        self.send(form,"post",{"message":message,"disable_bbcode":"on"},("preview","disable_html"))
+    def mark_review(self,doc,row,code,cutoff):
+        """Indicateur d'interface sur la carte initiale, sans réponse, motif ni solde."""
+        oid=row["id"]
+        target=[f"pn-staff-{code or 'clear'}-{cutoff}"] if code or cutoff else []
+        def markers(page):
+            first=page.select_one("#main-content .post")
+            card=unique(first.select(f'.postbody .content .pn-depot-carte[id="pn-depot-{oid}"]'))
+            return [c for c in card["class"] if REVIEW_MARK.fullmatch(c)]
+        if markers(doc)==target:
+            return
+        first=doc.select_one("#main-content .post")
+        pid=re.fullmatch(r"p([1-9]\d*)",first.get("id",""))
+        if not pid or author_path(first)!=row["purchaser"] or not forum_is(doc,72):
+            raise OrderMismatch("Impossible d'identifier la carte d'achat")
+        form=edit_form(self,first,pid[1])
+        raw=unique(form.select("textarea[name=message]")).get_text()
+        tag=unique(list(re.finditer(r'<div\b(?=[^>]*\bid="pn-depot-'+re.escape(oid)+r'")[^>]*?\bclass="([^"]*)"',raw)))
+        classes=[c for c in tag[1].split() if not REVIEW_MARK.fullmatch(c)]
+        if ("pn-depot-carte" not in classes or f'pn-v2-{row["item"]}-{row["amount"]}' not in classes
+                or "pn-depot-done" in raw or "pn-depot-cancel" in raw):
+            raise OrderMismatch("Carte déjà traitée ou modifiée")
+        message=raw[:tag.start(1)]+" ".join(classes+target)+raw[tag.end(1):]
+        if raw!=message:
+            self.send(form,"post",{"message":message},("preview","disable_html"))
+        if markers(self.page(row["topic"]))!=target:
+            raise OrderMismatch("Indicateur de vérification à relire")
 
     def purchase_issue(self,row,total,rows):
-        issue=unavailable(total,rows,row)
-        if not issue and row["item"]=="pe":
+        if unavailable(total,rows,row):
+            return "order"
+        if row["item"]=="pe":
             try: self.check_member(point_for(row["purchaser"]))
-            except Ineligible as error: issue=str(error)
-        return issue
+            except Ineligible: return "roster"
+        return ""
 
     def pending_changed(self,pending,groups):
         # Conserver le contrôle périodique des réservations et des droits sans
         # charger le sujet. Toute décision sera revérifiée sur le sujet d'origine.
-        row,actors=pending
+        row,actors,previous_issue=pending
         if actors:
             if not groups:
                 groups.update(self.group_users())
@@ -370,9 +390,10 @@ class MembersForum(Forum):
             return False
         _,total,rows,_=self.banking(row["purchaser"])
         matches=[r for r in rows if r.get("id")==row["id"]]
-        if len(matches)!=1 or matches[0].get("state")!="pending":
+        if len(matches)>1 or (matches and matches[0].get("state")!="pending"):
             return True
-        return bool(self.purchase_issue(row,total,rows))
+        issue=self.purchase_issue(row,total,rows)
+        return issue!=previous_issue or (not matches and issue!="order")
 
     def process_topic(self,tid,path,groups):
         doc=self.order_topic(path)
@@ -399,7 +420,7 @@ class MembersForum(Forum):
         if (cached and cached.pending and cached.pending[0]["id"]==oid and not record[5]
                 and cached.review_at>time.monotonic() and not any(
                     p.select_one(f'.pn-decision-{row["item"]}-{row["amount"]}') for p in posts)):
-            return row,()
+            return cached.pending
         _,total,rows,mirror=self.banking(buyer)
         matches=[r for r in rows if r.get("id")==oid]
         if len(matches)>1:
@@ -419,12 +440,18 @@ class MembersForum(Forum):
         row["version"]=2
         before=(total,list(rows))
         issue=self.purchase_issue(row,total,rows) if not existing or existing["state"]=="pending" else ""
-        if not existing and not issue:
+        # L'absence de fiche n'empêche ni la demande, ni la réservation de fonds
+        # disponibles. Un achat en double ou sans provision ne réserve rien de plus.
+        if not existing and issue!="order":
             self.save_bank(buyer,before,total,rows+[row])
             rows=rows+[row]
             existing=row
             before=(total,list(rows))
         reviewer,reason=record[5:7]
+        # Le registre local fait foi. Les marqueurs HTML servent uniquement
+        # à informer le gestionnaire et ne peuvent pas autoriser un débit.
+        previous,cutoff=self.store.execute(
+            "SELECT issue,cutoff FROM review_hold WHERE oid=?",(oid,)).fetchone() or ("",0)
         if not reviewer:
             decisions=[]
             actors=set()
@@ -434,21 +461,32 @@ class MembersForum(Forum):
                     continue
                 decision=requested_decision(content,oid)
                 actor=author_path(post)
-                if decision and decision[0]=="done" and row["item"]=="pe" and signed_receipt(posts,oid,actor,post) is None:
+                if not decision or actor==self.tech_profile:
                     continue
-                if decision:
+                if not groups:
+                    groups.update(self.group_users())
+                if not allowed(row["item"],actor,groups):
                     actors.add(actor)
-                    if not groups:
-                        groups.update(self.group_users())
-                if decision and (allowed(row["item"],actor,groups) or actor==self.tech_profile and decision[0]=="cancel" and decision[1]==issue):
-                    decisions.append((actor,decision[1]))
-            if issue:
-                decisions=[d for d in decisions if d[1] is not None]
-                if not decisions:
-                    self.auto_refuse(doc,row,issue)
-                    return
+                    continue
+                if decision[0]=="done":
+                    pid=re.fullmatch(r"p([1-9]\d*)",post.get("id",""))
+                    if not pid or int(pid[1])<=cutoff:
+                        continue
+                    if issue or previous:
+                        # Ne jamais rejouer un ancien clic après régularisation.
+                        cutoff=int(pid[1])
+                        continue
+                    if row["item"]=="pe" and signed_receipt(posts,oid,actor,post) is None:
+                        continue
+                decisions.append((actor,decision[1]))
             if not decisions:
-                return row,tuple(actors)
+                if row["kind"]=="purchase":
+                    if issue or previous or cutoff:
+                        with self.store:
+                            self.store.execute("INSERT OR REPLACE INTO review_hold(oid,issue,cutoff) VALUES(?,?,?)",
+                                               (oid,issue,cutoff))
+                    self.mark_review(doc,row,issue,cutoff)
+                return row,tuple(actors),issue
             reviewer,reason=decisions[0]
             with self.store:
                 claimed=self.store.execute("UPDATE member_orders SET reviewer=?,reason=? WHERE oid=? AND reviewer IS NULL",(reviewer,reason,oid))
@@ -469,6 +507,8 @@ class MembersForum(Forum):
                 self.save_bank(buyer,before,new_total,updated)
         else:
             receipt=existing
+        if cutoff and receipt["state"]=="done":
+            receipt=dict(receipt,reviewAfter=cutoff)
         pe_granted = receipt["state"]=="done" and receipt["item"]=="pe"
         if pe_granted:
             try:
@@ -564,6 +604,7 @@ class MembersForum(Forum):
             logging.getLogger("pn.boutique").warning("Alerte de reprise à actualiser")
 
     def cycle(self):
+        self.store.execute("CREATE TABLE IF NOT EXISTS review_hold(oid TEXT PRIMARY KEY,issue TEXT,cutoff INTEGER)")
         self.store.execute("CREATE TABLE IF NOT EXISTS member_orders(oid TEXT PRIMARY KEY,tid INTEGER UNIQUE,buyer TEXT,item TEXT,amount INTEGER,at INTEGER,reviewer TEXT,reason TEXT,receipt TEXT,finished INTEGER DEFAULT 0)")
         if "credit_sent" not in {col[1] for col in self.store.execute("PRAGMA table_info(member_orders)")}:
             with self.store:
@@ -711,6 +752,7 @@ class MembersForum(Forum):
             if not self.has_isolated_orders:
                 display.pop("pendingStage",None)
             display["depositWatch"]=3
+            display["shopHumanReview"]=1
             if corrected:
                 display["reconciledPurchasePromotions"]=display.get("reconciledPurchasePromotions",0)+corrected
             display["retoursCivilsManuels"] = 1 if hasattr(self,"depart_page") else 0

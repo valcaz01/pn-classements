@@ -39,10 +39,19 @@ class Fixture(MembersForum):
         self.seed_owner=None
         self.seed_enabled=True
         self.card=""
+        self.request_edits=[]
+        self.flash_pid=42
         self.flashes=[]
         self.lose_flash_response=False
+    def request_body(self):
+        if self.request_edits:
+            return self.request_edits[-1]
+        return f'<div id="pn-depot-{OID}" class="pn-depot-carte pn-v2-{self.item}-{self.amount}"></div>'
+    def signature_owner(self):
+        if self.item=="pe" and self.seed_enabled:
+            return next((self.seed_owner or actor for actor,reason in self.responses if reason is None),None)
     def topics(self):
-        self.reply_counts={888:len(self.responses)+int(bool(self.responses) and self.item=="pe" and self.seed_enabled)}
+        self.reply_counts={888:len(self.responses)+int(bool(self.signature_owner()))}
         return {888:PATH}
     def group_users(self): return GROUPS
     def page(self,path):
@@ -51,33 +60,35 @@ class Fixture(MembersForum):
         url=urlsplit(path)
         q=parse_qs(url.query)
         def soup(html): return BeautifulSoup(html,"html.parser")
-        if url.path=="/viewtopic" and q["p"]==["42"]:
+        if url.path=="/viewtopic" and q["p"]==[str(self.flash_pid)]:
             return self.page("/t900-flash" if self.flashes else PATH)
         if url.path=="/post" and q.get("mode")==["reply"]:
             return soup('<form name="post" method="post" action="/post"><input name="t" value="888"><input name="mode" value="reply"></form>')
         if url.path=="/post" and q.get("mode")==["editpost"]:
-            assert q["p"] in (["42"],["89"])
+            assert q["p"] in (["22"],[str(self.flash_pid)],["89"])
             data=self.flashes[0] if self.flashes else {"subject":"Re: Achat","description":""}
             raw=self.private_copy or f'<div id="pn-recu-signe-{OID}"></div>'
+            if q["p"]==["22"]:
+                raw=self.request_body()
+                data={"subject":"[Essai] Achat","description":"En attente"}
             green = ' selected="selected"' if data.get("topic_color")=="#006600" else ''
             return soup('<form name="post" action="/post"><input name="p" value="'+q["p"][0]+'"><input name="mode" value="editpost"><textarea name="message">'+escape(raw)+'</textarea><input name="subject" value="'+escape(data["subject"])+'"><input name="description" value="'+escape(data["description"])+'">'
                         f'<select name="topic_color"><option value="">Aucune</option><option value="#006600"{green}>Vert</option></select></form>')
         if url.path=="/modcp":
-            return soup('<form method="post" action="/modcp"><input name="t" value="888"><input name="f" value="73"><input name="mode" value="split"><select name="new_forum_id"><option value="f8">Évolution</option></select><input name="post_id_list[]" type="checkbox" value="42"><input name="split_type_all" type="submit"></form>')
+            return soup(f'<form method="post" action="/modcp"><input name="t" value="888"><input name="f" value="73"><input name="mode" value="split"><select name="new_forum_id"><option value="f8">Évolution</option></select><input name="post_id_list[]" type="checkbox" value="{self.flash_pid}"><input name="split_type_all" type="submit"></form>')
         if path=="/t900-flash":
             f=self.flashes[0]
-            return soup('<link rel="canonical" href="/t900-flash"><div class="sub-header-path"><a href="'+FLASH_FORUM+'">Évolution</a></div><main id="main-content">'+post(f["author"],f["message"],42)+'</main>')
+            return soup('<link rel="canonical" href="/t900-flash"><div class="sub-header-path"><a href="'+FLASH_FORUM+'">Évolution</a></div><main id="main-content">'+post(f["author"],f["message"],self.flash_pid)+'</main>')
         assert path==PATH,path
-        card=f'<div class="pn-depot-carte pn-v2-{self.item}-{self.amount}" id="pn-depot-{OID}"></div>'
+        card=self.request_body()
         replies=""
         for i,(actor,reason) in enumerate(self.responses):
-            if self.flashes and i==0: continue
-            action="cancel" if reason else "done"
+            if self.flashes and 42+i==self.flash_pid: continue
+            action="cancel" if reason is not None else "done"
             detail=f'<span class="pn-review-reason">{reason}</span>' if reason else ""
-            content=self.card if i==0 and self.card else f'<div id="pn-review-{action}-{OID}">{detail}</div><span class="pn-decision-{self.item}-{self.amount}"></span>'
+            content=self.card if 42+i==self.flash_pid and self.card else f'<div id="pn-review-{action}-{OID}">{detail}</div><span class="pn-decision-{self.item}-{self.amount}"></span>'
             replies+=post(actor,content,42+i)
-        if self.item=="pe" and self.responses and self.seed_enabled:
-            owner=self.seed_owner or self.responses[0][0]
+        if owner:=self.signature_owner():
             replies=post(owner,self.private_copy or f'<div id="pn-recu-signe-{OID}"></div>',89)+replies
         if self.is_archive: card=card.replace('></div>',f'><span class="pn-depot-done"></span></div>')
         fid=73 if self.is_archive else 72
@@ -100,21 +111,23 @@ class Fixture(MembersForum):
             self.finish_reply(self.page(PATH),row)
         self.archived.append(row)
         return self.page(PATH)
-    def auto_refuse(self,doc,row,reason): self.responses.append((self.tech_profile,reason))
     def send(self,form,submit,changes,remove=()):
         mode=form.select_one('[name=mode]')["value"]
         if mode=="reply":
             raise AssertionError("Le bot ne doit pas créer de réponse au nom d’Admin")
         elif mode=="editpost":
-            if form.select_one('[name=p]')["value"]=="89":
+            if form.select_one('[name=p]')["value"]=="22":
+                assert submit=="post"
+                self.request_edits.append(changes["message"])
+            elif form.select_one('[name=p]')["value"]=="89":
                 self.private_copy=changes["message"]
             else:
                 self.card=changes["message"]
                 if self.flashes: self.flashes[0].update(changes)
         elif mode=="split":
-            assert submit=="split_type_all" and changes["post_id_list[]"]=="42" and changes["new_forum_id"]=="f8"
+            assert submit=="split_type_all" and changes["post_id_list[]"]==str(self.flash_pid) and changes["new_forum_id"]=="f8"
             assert not self.flashes and self.private_copy and "Ancien solde" not in self.card
-            self.flashes.append(dict(subject=changes["subject"],message=self.card,author=self.responses[0][0],description=""))
+            self.flashes.append(dict(subject=changes["subject"],message=self.card,author=self.responses[self.flash_pid-42][0],description=""))
             if self.lose_flash_response:
                 self.lose_flash_response=False
                 raise TimeoutError("Réponse perdue après division")
@@ -352,14 +365,28 @@ class MemberTests(unittest.TestCase):
             clock.return_value+=61
             f.cycle()
             self.assertEqual(f.order_topic.call_count,1)
-            f.roster["members"].clear()
+            member=f.roster["members"].pop(0)
             clock.return_value+=61
             f.cycle()
-            self.assertEqual(len(f.responses),1)
+            self.assertEqual(f.responses,[])
+            self.assertEqual(f.archived,[])
+            self.assertIn("pn-staff-roster-",f.request_body())
+            checks=f.order_topic.call_count
+            clock.return_value+=61
+            f.cycle()
+            self.assertEqual(f.order_topic.call_count,checks)
+            self.assertEqual(len(f.request_edits),1)
+            f.roster["members"].append(member)
+            clock.return_value+=61
+            f.cycle()
+            self.assertNotIn("pn-staff-roster-",f.request_body())
+            self.assertEqual(f.archived,[])
+            self.assertEqual(f.accounts["/u21"][0],50)
+            f.responses.append(("/u7",None))
             f.cycle()
             self.assertEqual(len(f.archived),1)
-            self.assertEqual(f.archived[0]["state"],"cancel")
-            self.assertEqual(f.accounts["/u21"][0],50)
+            self.assertEqual(f.archived[0]["state"],"done")
+            self.assertEqual(f.accounts["/u21"][0],25)
 
     def test_reply_visible_on_listing_before_topic_is_read_again(self):
         f=self.fixture("deposit",25)
@@ -463,7 +490,7 @@ class MemberTests(unittest.TestCase):
         self.addCleanup(forum.store.close)
         return forum
     def test_role_matrix_and_no_double_entry(self):
-        for actor in ("/u6","/u7","/u21"):
+        for actor in ("/u6","/u7","/u21","/u9"):
             for item,amount in (("deposit",50),("pe",25),("vip",50)):
                 for reason in (None,"Test du motif"):
                     f=self.fixture(item,amount)
@@ -480,6 +507,8 @@ class MemberTests(unittest.TestCase):
                     if allowed:
                         self.assertEqual(f.archived[0]["balanceBefore"],50)
                         self.assertEqual(f.archived[0]["balanceAfter"],expected)
+                        self.assertEqual(f.archived[0]["reviewedBy"],actor)
+                    self.assertEqual(f.request_edits,[])
     def test_idempotent_after_debit(self):
         f=self.fixture("pe",25)
         f.responses.append(("/u7",None));f.fail_point=True
@@ -565,14 +594,161 @@ class MemberTests(unittest.TestCase):
         f.responses.append(("/u6",None))
         f.cycle()
         self.assertEqual(f.flashes[0]["subject"],"Essai passe Major (4)")
-    def test_funds_and_eligibility(self):
-        for balance,has_grade in ((24,True),(50,False)):
-            f=self.fixture("pe",25);f.accounts["/u21"]=(balance,[])
-            if not has_grade: f.roster["members"].clear()
-            f.responses.append(("/u7",None))
-            f.cycle();f.cycle()
-            self.assertEqual(f.accounts["/u21"][0],balance)
-            self.assertEqual(f.archived[0]["state"],"cancel")
+    def test_pe_without_unique_grade_waits_for_a_personal_refusal(self):
+        for actor in ("/u7","/u6"):
+            for duplicate in (False,True):
+                with self.subTest(actor=actor,duplicate=duplicate):
+                    f=self.fixture("pe",25)
+                    if duplicate:
+                        f.roster["members"].append(copy.deepcopy(f.roster["members"][0]))
+                    else:
+                        f.roster["members"].clear()
+                    f.cycle()
+                    f.checked_posts={}
+                    f.cycle()
+                    self.assertIn("pn-staff-roster-",f.request_body())
+                    self.assertEqual(len(f.request_edits),1)
+                    self.assertEqual(f.responses,[])
+                    self.assertEqual(f.archived,[])
+                    self.assertEqual(f.accounts["/u21"][0],50)
+                    self.assertEqual([(r["id"],r["state"],r["amount"]) for r in f.accounts["/u21"][1]],[(OID,"pending",25)])
+                    # Même un ancien message technique, une réponse du client et
+                    # un refus sans motif ne doivent pas décider de la demande.
+                    f.responses.extend([(f.tech_profile,"Aucune fiche unique dans la liste des gradés pour cet acheteur."),
+                                        ("/u21","Je refuse"),(actor,"")])
+                    f.cycle()
+                    self.assertEqual(f.archived,[])
+                    f.responses.append((actor,"Achat réservé aux gradés."))
+                    f.cycle();f.cycle()
+                    self.assertEqual(len(f.archived),1)
+                    receipt=f.archived[0]
+                    self.assertEqual((receipt["state"],receipt["reviewedBy"],receipt["reason"]),
+                                     ("cancel",actor,"Achat réservé aux gradés."))
+                    self.assertEqual((receipt["balanceBefore"],receipt["balanceAfter"]),(50,50))
+                    self.assertEqual(f.accounts["/u21"],(50,[receipt]))
+                    self.assertFalse(f.markers or f.flashes)
+
+    def test_no_second_hold_for_insufficient_funds_or_existing_purchase(self):
+        for item,price in (("pe",25),("vip",50)):
+            for previous in ("pending","done",None):
+                with self.subTest(item=item,previous=previous):
+                    f=self.fixture(item,price)
+                    row=order_info(f.page(PATH),PATH,datetime.now(PARIS))
+                    balance=150 if previous else price-1
+                    prior=[dict(row,id="other",state=previous)] if previous else []
+                    f.accounts["/u21"]=(balance,copy.deepcopy(prior))
+                    with patch("boutique_membres.time.monotonic",return_value=100) as clock:
+                        f.order_topic=Mock(wraps=f.order_topic)
+                        f.cycle()
+                        checks=f.order_topic.call_count
+                        clock.return_value+=61
+                        f.cycle()
+                        self.assertEqual(f.order_topic.call_count,checks)
+                    self.assertEqual(f.responses,[])
+                    self.assertIn("pn-staff-order-",f.request_body())
+                    self.assertEqual(f.accounts["/u21"],(balance,prior))
+                    if item=="vip":
+                        f.responses.append(("/u7","Refus d’un superviseur non habilité"))
+                        f.cycle()
+                    self.assertEqual(f.archived,[])
+                    actor="/u6" if item=="vip" else "/u7"
+                    f.responses.append((actor,"Demande non recevable"))
+                    f.cycle();f.cycle()
+                    self.assertEqual(len(f.archived),1)
+                    receipt=f.archived[0]
+                    self.assertEqual((receipt["state"],receipt["reviewedBy"]),("cancel",actor))
+                    self.assertEqual(f.accounts["/u21"],(balance,prior+[receipt]))
+                    self.assertFalse(f.markers or f.flashes)
+
+    def test_rejected_approval_cannot_be_replayed_when_eligibility_returns(self):
+        for has_grade in (True,False):
+            with self.subTest(has_grade=has_grade):
+                f=self.fixture("pe",25)
+                buyer=f.roster["members"][0]
+                if has_grade:
+                    f.accounts["/u21"]=(24,[])
+                else:
+                    f.roster["members"].remove(buyer)
+                f.responses.append(("/u7",None))
+                f.cycle()
+                self.assertEqual(f.accounts["/u21"][0],24 if has_grade else 50)
+                self.assertEqual(f.archived,[])
+                self.assertEqual(f.responses,[("/u7",None)])
+                if not has_grade:
+                    f.roster["members"].append(buyer)
+                f.accounts["/u21"]=(50,f.accounts["/u21"][1])
+                for _ in range(2):
+                    f.checked_posts={}
+                    f.cycle()
+                    self.assertEqual(f.accounts["/u21"][0],50)
+                    self.assertFalse(f.archived or f.markers or f.flashes)
+                f.responses.append(("/u6","Refus après vérification"))
+                f.cycle()
+                self.assertEqual(f.archived[0]["reviewedBy"],"/u6")
+                self.assertEqual(f.archived[0]["state"],"cancel")
+                self.assertEqual(f.accounts["/u21"][0],50)
+                self.assertEqual(buyer["pc"],3)
+
+    def test_new_pe_approval_uses_only_the_new_decision_for_the_flash(self):
+        f=self.fixture("pe",25)
+        member=f.roster["members"].pop(0)
+        f.responses.append(("/u7",None))  # accord 42 impossible, faute de fiche
+        f.cycle()
+        self.assertIn("pn-staff-roster-42",f.request_body())
+        f.roster["members"].append(member)
+        f.checked_posts={}
+        f.cycle()
+        self.assertIn("pn-staff-clear-42",f.request_body())
+        self.assertFalse(f.archived or f.markers or f.flashes)
+        self.assertEqual(f.accounts["/u21"][0],50)
+        f.flash_pid=43
+        f.responses.append(("/u7",None))  # nouvel accord du même superviseur
+        f.cycle();f.cycle()
+        self.assertEqual(f.accounts["/u21"][0],25)
+        self.assertEqual(member["pc"],4)
+        self.assertEqual(len(f.archived),1)
+        self.assertEqual(len(f.flashes),1)
+        self.assertEqual(f.flashes[0]["author"],"/u7")
+        self.assertIn('href="/viewtopic?p=43"',f.private_copy)
+
+    def test_refusal_already_visible_needs_no_edit_to_the_purchase(self):
+        f=self.fixture("pe",25)
+        f.roster["members"].clear()
+        f.responses.append(("/u7","Pas de fiche dans les effectifs"))
+        f.cycle()
+        self.assertEqual(f.request_edits,[])
+        self.assertEqual(f.archived[0]["reviewedBy"],"/u7")
+        self.assertEqual(f.accounts["/u21"][0],50)
+
+    def test_lost_marker_response_cannot_replay_an_invalid_approval(self):
+        f=self.fixture("vip",50)
+        f.accounts["/u21"]=(25,[])
+        f.responses.append(("/u6",None))
+        send=f.send
+        def lose_after_send(*args):
+            send(*args)
+            raise TimeoutError("Réponse perdue après mise à jour de la carte")
+        with patch.object(f,"send",side_effect=lose_after_send), self.assertLogs("pn.boutique",level="WARNING"), self.assertRaises(OrderRetry):
+            f.cycle()
+        self.assertIn("pn-staff-order-42",f.request_body())
+        f.cycle()
+        self.assertEqual(len(f.request_edits),1)
+        self.assertEqual(f.accounts["/u21"],(25,[]))
+        f.accounts["/u21"]=(50,[])
+        f.checked_posts={}
+        f.cycle()
+        self.assertIn("pn-staff-clear-42",f.request_body())
+        self.assertEqual(f.archived,[])
+        self.assertEqual(f.accounts["/u21"][0],50)
+        f.responses.append(("/u6",None))
+        f.cycle();f.cycle()
+        self.assertEqual(len(f.archived),1)
+        self.assertEqual(f.archived[0]["state"],"done")
+        total,rows=f.accounts["/u21"]
+        self.assertEqual(total,0)
+        self.assertEqual([(r["id"],r["state"],r["reviewedBy"]) for r in rows],[(OID,"done","/u6")])
+        self.assertNotIn("reviewAfter",rows[0])
+
     def test_window_and_held(self):
         f=self.fixture("pe",25)
         row=order_info(f.page(PATH),PATH,datetime.now(PARIS))

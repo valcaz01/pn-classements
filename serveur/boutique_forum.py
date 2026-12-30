@@ -32,6 +32,15 @@ ORIGIN = "https://www.pn-rpg.fr"
 BANK = "profile_field_10_3"
 LEDGER = "profile_field_2_4"
 
+def current_approval(post, row):
+    """Un clic écarté avant régularisation ne peut servir de reçu ou de Flash."""
+    cutoff = row.get("reviewAfter", 0)
+    if not cutoff:
+        return True
+    pid = re.fullmatch(r"p([1-9]\d*)", post.get("id",""))
+    return bool(pid and int(pid[1]) > cutoff)
+
+
 def requested_decision(content, oid):
     if not content or content.select_one("blockquote, .quote, .quotecontent"):
         return None
@@ -359,7 +368,7 @@ class Forum:
             marker = content.find(id="pn-result-"+oid)
             if marker and not marker.find_parent("blockquote"):
                 return
-            if requested_decision(content, oid) == expected:
+            if current_approval(post,row) and requested_decision(content, oid) == expected:
                 matches.append(post)
         post = matches[0] if matches else None
         if post is None:

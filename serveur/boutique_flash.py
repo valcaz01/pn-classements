@@ -6,7 +6,7 @@ import re
 from urllib.parse import parse_qs, urlsplit
 
 from bs4 import BeautifulSoup
-from boutique_forum import author_path, fill, local, requested_decision, result_message, unique
+from boutique_forum import author_path, current_approval, fill, local, requested_decision, result_message, unique
 from boutique_pe import ORDER_ID, TOPIC
 
 FORUM = "/f8-evolution-des-grades"
@@ -32,6 +32,8 @@ def checked_posts(doc, row):
 
 
 def decision_content(post, row):
+    if not current_approval(post,row):
+        return False
     content = post.select_one(".postbody .content")
     if not content or content.select_one("blockquote, .quote, .quotecontent"):
         return False
