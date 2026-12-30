@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T02:50:57+00:00",
+ "updated": "2026-12-30T02:57:01+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -507,7 +507,7 @@
    },
    {
     "name": "VA2S",
-    "value": 1686
+    "value": 1690
    },
    {
     "name": "marinadrk",
@@ -579,7 +579,7 @@
    },
    {
     "name": "Fleur-IRIS",
-    "value": 844
+    "value": 850
    },
    {
     "name": "MagicalArt",
@@ -621,7 +621,7 @@
    },
    {
     "name": "Fleur-IRIS",
-    "value": 396
+    "value": 402
    },
    {
     "name": "dadou07",
@@ -760,6 +760,10 @@
     "value": 28
    },
    {
+    "name": "VA2S",
+    "value": 28
+   },
+   {
     "name": "Proxymore",
     "value": 26
    },
@@ -770,10 +774,6 @@
    {
     "name": "YliesQuartz",
     "value": 25
-   },
-   {
-    "name": "VA2S",
-    "value": 24
    },
    {
     "name": "YT-MrPA",
