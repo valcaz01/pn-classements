@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:40:18+00:00",
+ "updated": "2026-12-30T23:46:19+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -423,7 +423,7 @@
    },
    {
     "name": "Padre",
-    "value": 6712
+    "value": 6718
    },
    {
     "name": "Pantheon_",
@@ -661,7 +661,7 @@
    },
    {
     "name": "NOCARDIO",
-    "value": 226
+    "value": 229
    },
    {
     "name": "Pantheon_",
@@ -669,11 +669,15 @@
    },
    {
     "name": "UriAile1100",
-    "value": 189
+    "value": 194
    },
    {
     "name": "baptiste_duvert",
     "value": 182
+   },
+   {
+    "name": "Padre",
+    "value": 153
    },
    {
     "name": "Lovepanda",
@@ -681,10 +685,6 @@
    },
    {
     "name": "Loopita",
-    "value": 147
-   },
-   {
-    "name": "Padre",
     "value": 147
    },
    {
