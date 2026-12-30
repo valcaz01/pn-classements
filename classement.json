@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T21:29:26+00:00",
+ "updated": "2026-12-30T21:35:28+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -81,7 +81,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 132
+    "value": 134
    },
    {
     "name": "LorenzoVisconti",
@@ -207,7 +207,7 @@
   "week": [
    {
     "name": ".:Maye05:.",
-    "value": 31
+    "value": 33
    },
    {
     "name": "apo4020",
@@ -398,11 +398,11 @@
     "value": 2
    },
    {
-    "name": "NOCARDIO",
+    "name": "Mephistos",
     "value": 2
    },
    {
-    "name": "Padre",
+    "name": "NOCARDIO",
     "value": 2
    }
   ]
@@ -665,7 +665,7 @@
    },
    {
     "name": "NOCARDIO",
-    "value": 214
+    "value": 217
    },
    {
     "name": "baptiste_duvert",
@@ -673,7 +673,7 @@
    },
    {
     "name": "UriAile1100",
-    "value": 161
+    "value": 167
    },
    {
     "name": "Lovepanda",
@@ -784,16 +784,16 @@
     "value": 28
    },
    {
+    "name": "Mephistos",
+    "value": 26
+   },
+   {
     "name": "Proxymore",
     "value": 26
    },
    {
     "name": "YliesQuartz",
     "value": 25
-   },
-   {
-    "name": "Mephistos",
-    "value": 24
    },
    {
     "name": "YT-MrPA",
@@ -808,8 +808,8 @@
     "value": 20
    },
    {
-    "name": "Fays.4",
-    "value": 17
+    "name": "DealerLove",
+    "value": 18
    }
   ]
  }
