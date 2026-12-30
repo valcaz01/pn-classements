@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T11:03:28+00:00",
+ "updated": "2026-12-30T11:09:26+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -109,7 +109,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 79
+    "value": 81
    },
    {
     "name": "Systex",
@@ -334,6 +334,10 @@
     "value": 3
    },
    {
+    "name": "baptiste_duvert",
+    "value": 3
+   },
+   {
     "name": "Piingouin.",
     "value": 3
    },
@@ -355,6 +359,10 @@
    },
    {
     "name": "flulaluxx",
+    "value": 2
+   },
+   {
+    "name": "Hectorr",
     "value": 2
    },
    {
@@ -396,14 +404,6 @@
    {
     "name": ":::A:::UNICORN",
     "value": 1
-   },
-   {
-    "name": "baptiste_duvert",
-    "value": 1
-   },
-   {
-    "name": "Bimbim74",
-    "value": 1
    }
   ]
  },
@@ -415,7 +415,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 7345
+    "value": 7351
    },
    {
     "name": "Juni_",
@@ -439,7 +439,7 @@
    },
    {
     "name": "apo4020",
-    "value": 4719
+    "value": 4724
    },
    {
     "name": "Heezia",
@@ -617,7 +617,7 @@
    },
    {
     "name": "apo4020",
-    "value": 719
+    "value": 724
    },
    {
     "name": "Fleur-IRIS",
@@ -632,12 +632,12 @@
     "value": 364
    },
    {
-    "name": "kouage32",
-    "value": 286
+    "name": "andrew16a",
+    "value": 287
    },
    {
-    "name": "andrew16a",
-    "value": 281
+    "name": "kouage32",
+    "value": 286
    },
    {
     "name": "-Massimo-",
