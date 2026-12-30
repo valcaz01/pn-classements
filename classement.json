@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T03:08:59+00:00",
+ "updated": "2026-12-30T03:14:58+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -57,7 +57,7 @@
    },
    {
     "name": "Juni_",
-    "value": 147
+    "value": 149
    },
    {
     "name": "Shizuku",
@@ -214,6 +214,10 @@
     "value": 23
    },
    {
+    "name": "Juni_",
+    "value": 22
+   },
+   {
     "name": "apo4020",
     "value": 21
    },
@@ -223,10 +227,6 @@
    },
    {
     "name": "dadou07",
-    "value": 20
-   },
-   {
-    "name": "Juni_",
     "value": 20
    },
    {
@@ -419,7 +419,7 @@
    },
    {
     "name": "Juni_",
-    "value": 6711
+    "value": 6713
    },
    {
     "name": "Padre",
@@ -463,7 +463,7 @@
    },
    {
     "name": "tiff34",
-    "value": 2935
+    "value": 2939
    },
    {
     "name": "Hectorr",
@@ -507,7 +507,7 @@
    },
    {
     "name": "VA2S",
-    "value": 1699
+    "value": 1702
    },
    {
     "name": "marinadrk",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Juni_",
-    "value": 749
+    "value": 751
    },
    {
     "name": "apo4020",
@@ -688,15 +688,15 @@
     "value": 86
    },
    {
+    "name": "tiff34",
+    "value": 83
+   },
+   {
     "name": "charlie-XCX123",
     "value": 81
    },
    {
     "name": "Soumgm14",
-    "value": 79
-   },
-   {
-    "name": "tiff34",
     "value": 79
    },
    {
@@ -745,7 +745,7 @@
    },
    {
     "name": "VA2S",
-    "value": 37
+    "value": 40
    },
    {
     "name": "Liberty.City",
