@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T18:30:26+00:00",
+ "updated": "2026-12-30T18:36:27+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -427,7 +427,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 5157
+    "value": 5163
    },
    {
     "name": "habbo-160-3",
@@ -447,7 +447,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 3553
+    "value": 3554
    },
    {
     "name": "-Massimo-",
@@ -495,7 +495,7 @@
    },
    {
     "name": ".Libellule",
-    "value": 1820
+    "value": 1825
    },
    {
     "name": "Shizuku",
@@ -653,23 +653,23 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 232
+    "value": 233
    },
    {
     "name": "NOCARDIO",
-    "value": 200
+    "value": 202
+   },
+   {
+    "name": "Pantheon_",
+    "value": 169
    },
    {
     "name": "BiBiCHarBo",
     "value": 164
    },
    {
-    "name": "Pantheon_",
-    "value": 163
-   },
-   {
     "name": "baptiste_duvert",
-    "value": 156
+    "value": 159
    },
    {
     "name": "Lovepanda",
@@ -677,7 +677,7 @@
    },
    {
     "name": "UriAile1100",
-    "value": 133
+    "value": 138
    },
    {
     "name": "Richesse",
@@ -720,12 +720,12 @@
     "value": 79
    },
    {
-    "name": "Icarem",
+    "name": ".Libellule",
     "value": 75
    },
    {
-    "name": ".Libellule",
-    "value": 70
+    "name": "Icarem",
+    "value": 75
    },
    {
     "name": "Ted_",
