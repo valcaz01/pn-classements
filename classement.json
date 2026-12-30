@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T16:37:26+00:00",
+ "updated": "2026-12-30T16:43:28+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -411,15 +411,15 @@
   "total": [
    {
     "name": "andrew16a",
-    "value": 7544
+    "value": 7550
    },
    {
     "name": "dadou07",
-    "value": 7434
+    "value": 7436
    },
    {
     "name": "Juni_",
-    "value": 6894
+    "value": 6900
    },
    {
     "name": "Padre",
@@ -471,7 +471,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 2637
+    "value": 2643
    },
    {
     "name": "Proxymore",
@@ -490,12 +490,12 @@
     "value": 1843
    },
    {
-    "name": ".Libellule",
-    "value": 1815
+    "name": "kouage32",
+    "value": 1816
    },
    {
-    "name": "kouage32",
-    "value": 1814
+    "name": ".Libellule",
+    "value": 1815
    },
    {
     "name": "Shizuku",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Juni_",
-    "value": 932
+    "value": 938
    },
    {
     "name": "apo4020",
@@ -621,7 +621,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 482
+    "value": 488
    },
    {
     "name": "Fleur-IRIS",
@@ -629,7 +629,7 @@
    },
    {
     "name": "dadou07",
-    "value": 404
+    "value": 406
    },
    {
     "name": "Melinaaa-.",
@@ -637,11 +637,11 @@
    },
    {
     "name": "kouage32",
-    "value": 309
+    "value": 311
    },
    {
     "name": "thomas09249",
-    "value": 275
+    "value": 281
    },
    {
     "name": "-Massimo-",
@@ -684,16 +684,16 @@
     "value": 113
    },
    {
+    "name": "NOCARDIO",
+    "value": 105
+   },
+   {
     "name": "Hectorr",
     "value": 103
    },
    {
     "name": "tiff34",
     "value": 101
-   },
-   {
-    "name": "NOCARDIO",
-    "value": 99
    },
    {
     "name": "UriAile1100",
@@ -720,16 +720,16 @@
     "value": 68
    },
    {
+    "name": "-Kaweed",
+    "value": 67
+   },
+   {
     "name": "flulaluxx",
     "value": 66
    },
    {
     "name": ".Libellule",
     "value": 65
-   },
-   {
-    "name": "-Kaweed",
-    "value": 62
    },
    {
     "name": "Icarem",
