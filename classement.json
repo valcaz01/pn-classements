@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T17:30:58+00:00",
+ "updated": "2026-12-30T17:37:00+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -419,7 +419,7 @@
    },
    {
     "name": "Juni_",
-    "value": 6933
+    "value": 6939
    },
    {
     "name": "Padre",
@@ -447,7 +447,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 3544
+    "value": 3550
    },
    {
     "name": "-Massimo-",
@@ -483,7 +483,7 @@
    },
    {
     "name": "Mr.Dino",
-    "value": 1956
+    "value": 1961
    },
    {
     "name": "Systex",
@@ -491,7 +491,7 @@
    },
    {
     "name": "kouage32",
-    "value": 1830
+    "value": 1834
    },
    {
     "name": ".Libellule",
@@ -503,7 +503,7 @@
    },
    {
     "name": "Icarem",
-    "value": 1730
+    "value": 1734
    },
    {
     "name": "VA2S",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Juni_",
-    "value": 971
+    "value": 977
    },
    {
     "name": "apo4020",
@@ -637,7 +637,7 @@
    },
    {
     "name": "kouage32",
-    "value": 325
+    "value": 329
    },
    {
     "name": "thomas09249",
@@ -653,7 +653,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 223
+    "value": 229
    },
    {
     "name": "BiBiCHarBo",
@@ -664,16 +664,16 @@
     "value": 159
    },
    {
+    "name": "NOCARDIO",
+    "value": 152
+   },
+   {
     "name": "Lovepanda",
     "value": 148
    },
    {
     "name": "baptiste_duvert",
     "value": 147
-   },
-   {
-    "name": "NOCARDIO",
-    "value": 146
    },
    {
     "name": "Richesse",
@@ -720,6 +720,10 @@
     "value": 79
    },
    {
+    "name": "Icarem",
+    "value": 68
+   },
+   {
     "name": "Ted_",
     "value": 68
    },
@@ -730,10 +734,6 @@
    {
     "name": ".Libellule",
     "value": 65
-   },
-   {
-    "name": "Icarem",
-    "value": 64
    },
    {
     "name": "EvoVIII",
