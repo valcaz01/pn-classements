@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T21:05:56+00:00",
+ "updated": "2026-12-30T21:11:58+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -65,7 +65,7 @@
    },
    {
     "name": "Proxymore",
-    "value": 142
+    "value": 144
    },
    {
     "name": "Kouukii",
@@ -338,6 +338,10 @@
     "value": 4
    },
    {
+    "name": "Proxymore",
+    "value": 4
+   },
+   {
     "name": "UriAile1100",
     "value": 4
    },
@@ -363,6 +367,10 @@
    },
    {
     "name": "-Massimo-",
+    "value": 2
+   },
+   {
+    "name": "DealerLove",
     "value": 2
    },
    {
@@ -395,14 +403,6 @@
    },
    {
     "name": "Padre",
-    "value": 2
-   },
-   {
-    "name": "Proxymore",
-    "value": 2
-   },
-   {
-    "name": "YliesQuartz",
     "value": 2
    }
   ]
@@ -579,7 +579,7 @@
    },
    {
     "name": "Fleur-IRIS",
-    "value": 858
+    "value": 864
    },
    {
     "name": "MagicalArt",
@@ -624,12 +624,12 @@
     "value": 516
    },
    {
-    "name": "dadou07",
-    "value": 414
+    "name": "Fleur-IRIS",
+    "value": 416
    },
    {
-    "name": "Fleur-IRIS",
-    "value": 410
+    "name": "dadou07",
+    "value": 414
    },
    {
     "name": "Melinaaa-.",
@@ -672,11 +672,11 @@
     "value": 182
    },
    {
-    "name": "Lovepanda",
-    "value": 148
+    "name": "UriAile1100",
+    "value": 149
    },
    {
-    "name": "UriAile1100",
+    "name": "Lovepanda",
     "value": 148
    },
    {
