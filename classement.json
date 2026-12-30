@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T13:43:58+00:00",
+ "updated": "2026-12-30T13:49:57+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
    {
     "name": "tiff34",
-    "value": 319
+    "value": 321
    },
    {
     "name": "dadou07",
@@ -210,6 +210,10 @@
     "value": 25
    },
    {
+    "name": "tiff34",
+    "value": 25
+   },
+   {
     "name": ".:Maye05:.",
     "value": 24
    },
@@ -219,10 +223,6 @@
    },
    {
     "name": "dadou07",
-    "value": 23
-   },
-   {
-    "name": "tiff34",
     "value": 23
    },
    {
@@ -435,7 +435,7 @@
    },
    {
     "name": "apo4020",
-    "value": 4790
+    "value": 4791
    },
    {
     "name": "BiBiCHarBo",
@@ -617,7 +617,7 @@
    },
    {
     "name": "apo4020",
-    "value": 790
+    "value": 791
    },
    {
     "name": "Fleur-IRIS",
