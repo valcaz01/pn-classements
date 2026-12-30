@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T12:55:57+00:00",
+ "updated": "2026-12-30T13:01:59+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -21,7 +21,7 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 241
+    "value": 242
    },
    {
     "name": "Pantheon_",
@@ -294,6 +294,10 @@
     "value": 5
    },
    {
+    "name": "habbo-160-3",
+    "value": 5
+   },
+   {
     "name": "juju141nam",
     "value": 5
    },
@@ -311,10 +315,6 @@
    },
    {
     "name": "Edri",
-    "value": 4
-   },
-   {
-    "name": "habbo-160-3",
     "value": 4
    },
    {
@@ -435,7 +435,7 @@
    },
    {
     "name": "apo4020",
-    "value": 4758
+    "value": 4760
    },
    {
     "name": "BiBiCHarBo",
@@ -617,7 +617,7 @@
    },
    {
     "name": "apo4020",
-    "value": 758
+    "value": 760
    },
    {
     "name": "Fleur-IRIS",
@@ -664,16 +664,16 @@
     "value": 138
    },
    {
+    "name": "baptiste_duvert",
+    "value": 131
+   },
+   {
     "name": "Richesse",
     "value": 130
    },
    {
     "name": "Padre",
     "value": 126
-   },
-   {
-    "name": "baptiste_duvert",
-    "value": 125
    },
    {
     "name": "ydob",
@@ -689,7 +689,7 @@
    },
    {
     "name": "UriAile1100",
-    "value": 90
+    "value": 91
    },
    {
     "name": "Loopita",
