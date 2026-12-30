@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T18:54:26+00:00",
+ "updated": "2026-12-30T19:00:27+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -427,7 +427,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 5175
+    "value": 5181
    },
    {
     "name": "habbo-160-3",
@@ -486,16 +486,16 @@
     "value": 1961
    },
    {
+    "name": ".Libellule",
+    "value": 1845
+   },
+   {
     "name": "Systex",
     "value": 1843
    },
    {
     "name": "kouage32",
     "value": 1840
-   },
-   {
-    "name": ".Libellule",
-    "value": 1839
    },
    {
     "name": "Shizuku",
@@ -661,7 +661,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 181
+    "value": 187
    },
    {
     "name": "BiBiCHarBo",
@@ -705,7 +705,7 @@
    },
    {
     "name": ".Libellule",
-    "value": 89
+    "value": 95
    },
    {
     "name": "Loopita",
