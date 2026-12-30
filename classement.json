@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T12:20:26+00:00",
+ "updated": "2026-12-30T12:26:27+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -503,7 +503,7 @@
    },
    {
     "name": "Icarem",
-    "value": 1722
+    "value": 1727
    },
    {
     "name": "VA2S",
@@ -724,11 +724,11 @@
     "value": 65
    },
    {
-    "name": "EvoVIII",
-    "value": 56
+    "name": "Icarem",
+    "value": 61
    },
    {
-    "name": "Icarem",
+    "name": "EvoVIII",
     "value": 56
    },
    {
