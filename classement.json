@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T13:19:57+00:00",
+ "updated": "2026-12-30T13:25:56+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -431,11 +431,11 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 5106
+    "value": 5111
    },
    {
     "name": "apo4020",
-    "value": 4769
+    "value": 4774
    },
    {
     "name": "BiBiCHarBo",
@@ -459,7 +459,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 2996
+    "value": 3001
    },
    {
     "name": "tiff34",
@@ -617,7 +617,7 @@
    },
    {
     "name": "apo4020",
-    "value": 769
+    "value": 774
    },
    {
     "name": "Fleur-IRIS",
@@ -645,7 +645,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 215
+    "value": 220
    },
    {
     "name": "thomas09249",
@@ -677,7 +677,7 @@
    },
    {
     "name": "ydob",
-    "value": 107
+    "value": 110
    },
    {
     "name": "Hectorr",
@@ -788,16 +788,20 @@
     "value": 20
    },
    {
-    "name": "Fays.4",
-    "value": 17
+    "name": "NOCARDIO",
+    "value": 19
    },
    {
-    "name": "NOCARDIO",
+    "name": "Fays.4",
     "value": 17
    },
    {
     "name": "lyo",
     "value": 16
+   },
+   {
+    "name": "habbo-160-3",
+    "value": 15
    },
    {
     "name": "Edri",
@@ -806,10 +810,6 @@
    {
     "name": "Givanchy.",
     "value": 12
-   },
-   {
-    "name": "Mephistos",
-    "value": 11
    }
   ]
  }
