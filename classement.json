@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T15:25:27+00:00",
+ "updated": "2026-12-30T15:31:29+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -411,7 +411,7 @@
   "total": [
    {
     "name": "andrew16a",
-    "value": 7477
+    "value": 7483
    },
    {
     "name": "dadou07",
@@ -419,7 +419,7 @@
    },
    {
     "name": "Juni_",
-    "value": 6824
+    "value": 6830
    },
    {
     "name": "Padre",
@@ -435,11 +435,11 @@
    },
    {
     "name": "apo4020",
-    "value": 4865
+    "value": 4871
    },
    {
     "name": "BiBiCHarBo",
-    "value": 4801
+    "value": 4807
    },
    {
     "name": "Heezia",
@@ -447,7 +447,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 3503
+    "value": 3507
    },
    {
     "name": "-Massimo-",
@@ -471,7 +471,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 2575
+    "value": 2581
    },
    {
     "name": "Proxymore",
@@ -543,7 +543,7 @@
    },
    {
     "name": "xX_Reiina_Xx",
-    "value": 1234
+    "value": 1240
    },
    {
     "name": "habbo22t",
@@ -613,15 +613,15 @@
   "week": [
    {
     "name": "apo4020",
-    "value": 865
+    "value": 871
    },
    {
     "name": "Juni_",
-    "value": 862
+    "value": 868
    },
    {
     "name": "andrew16a",
-    "value": 415
+    "value": 421
    },
    {
     "name": "Fleur-IRIS",
@@ -649,23 +649,23 @@
    },
    {
     "name": "thomas09249",
-    "value": 213
+    "value": 219
    },
    {
     "name": ".:Maye05:.",
-    "value": 182
+    "value": 186
    },
    {
     "name": "Pantheon_",
     "value": 159
    },
    {
-    "name": "baptiste_duvert",
-    "value": 146
+    "name": "BiBiCHarBo",
+    "value": 147
    },
    {
-    "name": "BiBiCHarBo",
-    "value": 141
+    "name": "baptiste_duvert",
+    "value": 146
    },
    {
     "name": "Lovepanda",
@@ -712,6 +712,10 @@
     "value": 79
    },
    {
+    "name": "NOCARDIO",
+    "value": 69
+   },
+   {
     "name": "Ted_",
     "value": 68
    },
@@ -721,10 +725,6 @@
    },
    {
     "name": ".Libellule",
-    "value": 65
-   },
-   {
-    "name": "NOCARDIO",
     "value": 65
    },
    {
@@ -808,8 +808,8 @@
     "value": 16
    },
    {
-    "name": "Edri",
-    "value": 13
+    "name": "xX_Reiina_Xx",
+    "value": 14
    }
   ]
  }
