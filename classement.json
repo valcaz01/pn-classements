@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T19:41:57+00:00",
+ "updated": "2026-12-30T19:47:56+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -431,15 +431,15 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 5116
+    "value": 5120
    },
    {
     "name": "apo4020",
-    "value": 4943
+    "value": 4949
    },
    {
     "name": "BiBiCHarBo",
-    "value": 4846
+    "value": 4852
    },
    {
     "name": "Heezia",
@@ -487,11 +487,11 @@
    },
    {
     "name": ".Libellule",
-    "value": 1875
+    "value": 1880
    },
    {
     "name": "kouage32",
-    "value": 1860
+    "value": 1866
    },
    {
     "name": "Systex",
@@ -543,7 +543,7 @@
    },
    {
     "name": "xX_Reiina_Xx",
-    "value": 1271
+    "value": 1276
    },
    {
     "name": "Lovepanda",
@@ -575,7 +575,7 @@
    },
    {
     "name": "Loopita",
-    "value": 872
+    "value": 878
    },
    {
     "name": "Fleur-IRIS",
@@ -617,7 +617,7 @@
    },
    {
     "name": "apo4020",
-    "value": 943
+    "value": 949
    },
    {
     "name": "andrew16a",
@@ -637,7 +637,7 @@
    },
    {
     "name": "kouage32",
-    "value": 355
+    "value": 361
    },
    {
     "name": "thomas09249",
@@ -665,11 +665,11 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 186
+    "value": 192
    },
    {
     "name": "baptiste_duvert",
-    "value": 171
+    "value": 177
    },
    {
     "name": "Lovepanda",
@@ -680,16 +680,16 @@
     "value": 148
    },
    {
+    "name": ".Libellule",
+    "value": 130
+   },
+   {
     "name": "Richesse",
     "value": 130
    },
    {
     "name": "Padre",
     "value": 126
-   },
-   {
-    "name": ".Libellule",
-    "value": 125
    },
    {
     "name": "-Kaweed",
@@ -701,7 +701,7 @@
    },
    {
     "name": "Loopita",
-    "value": 106
+    "value": 112
    },
    {
     "name": "Hectorr",
@@ -741,7 +741,7 @@
    },
    {
     "name": "xX_Reiina_Xx",
-    "value": 45
+    "value": 50
    },
    {
     "name": "O-Deimos",
@@ -788,6 +788,10 @@
     "value": 25
    },
    {
+    "name": "habbo-160-3",
+    "value": 24
+   },
+   {
     "name": "YT-MrPA",
     "value": 24
    },
@@ -797,10 +801,6 @@
    },
    {
     "name": "eyas",
-    "value": 20
-   },
-   {
-    "name": "habbo-160-3",
     "value": 20
    },
    {
