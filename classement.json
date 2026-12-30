@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T17:42:55+00:00",
+ "updated": "2026-12-30T17:48:26+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -128,11 +128,11 @@
     "value": 72
    },
    {
-    "name": "fixy94",
-    "value": 64
+    "name": "Piingouin.",
+    "value": 67
    },
    {
-    "name": "Piingouin.",
+    "name": "fixy94",
     "value": 64
    },
    {
@@ -294,6 +294,10 @@
     "value": 6
    },
    {
+    "name": "Piingouin.",
+    "value": 6
+   },
+   {
     "name": "Astreu",
     "value": 5
    },
@@ -347,10 +351,6 @@
    },
    {
     "name": "Mr.Dino",
-    "value": 3
-   },
-   {
-    "name": "Piingouin.",
     "value": 3
    },
    {
@@ -419,7 +419,7 @@
    },
    {
     "name": "Juni_",
-    "value": 6942
+    "value": 6947
    },
    {
     "name": "Padre",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Juni_",
-    "value": 980
+    "value": 985
    },
    {
     "name": "apo4020",
@@ -660,12 +660,12 @@
     "value": 164
    },
    {
-    "name": "Pantheon_",
-    "value": 159
+    "name": "NOCARDIO",
+    "value": 163
    },
    {
-    "name": "NOCARDIO",
-    "value": 158
+    "name": "Pantheon_",
+    "value": 159
    },
    {
     "name": "Lovepanda",
