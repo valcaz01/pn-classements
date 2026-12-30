@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T12:49:55+00:00",
+ "updated": "2026-12-30T12:55:57+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -435,7 +435,7 @@
    },
    {
     "name": "apo4020",
-    "value": 4752
+    "value": 4758
    },
    {
     "name": "BiBiCHarBo",
@@ -617,7 +617,7 @@
    },
    {
     "name": "apo4020",
-    "value": 752
+    "value": 758
    },
    {
     "name": "Fleur-IRIS",
@@ -673,7 +673,7 @@
    },
    {
     "name": "baptiste_duvert",
-    "value": 119
+    "value": 125
    },
    {
     "name": "ydob",
@@ -688,16 +688,16 @@
     "value": 101
    },
    {
+    "name": "UriAile1100",
+    "value": 90
+   },
+   {
     "name": "Loopita",
     "value": 89
    },
    {
     "name": "juju141nam",
     "value": 86
-   },
-   {
-    "name": "UriAile1100",
-    "value": 85
    },
    {
     "name": "charlie-XCX123",
