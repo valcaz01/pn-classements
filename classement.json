@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:16:20+00:00",
+ "updated": "2026-12-30T22:22:16+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -65,7 +65,7 @@
    },
    {
     "name": "Proxymore",
-    "value": 144
+    "value": 146
    },
    {
     "name": "Kouukii",
@@ -160,12 +160,12 @@
     "value": 53
    },
    {
-    "name": "Gogoettiti",
+    "name": "LesdixGaga",
     "value": 53
    },
    {
-    "name": "LesdixGaga",
-    "value": 53
+    "name": "Gogoettiti",
+    "value": 51
    },
    {
     "name": "juju141nam",
@@ -270,12 +270,12 @@
     "value": 11
    },
    {
-    "name": "kouage32",
+    "name": "Fleur-IRIS",
     "value": 10
    },
    {
-    "name": "Fleur-IRIS",
-    "value": 8
+    "name": "kouage32",
+    "value": 10
    },
    {
     "name": "-Kaweed",
@@ -303,6 +303,10 @@
    },
    {
     "name": "Piingouin.",
+    "value": 6
+   },
+   {
+    "name": "Proxymore",
     "value": 6
    },
    {
@@ -338,10 +342,6 @@
     "value": 4
    },
    {
-    "name": "Proxymore",
-    "value": 4
-   },
-   {
     "name": "UriAile1100",
     "value": 4
    },
@@ -355,10 +355,6 @@
    },
    {
     "name": "Mr.Dino",
-    "value": 3
-   },
-   {
-    "name": "NOCARDIO",
     "value": 3
    },
    {
@@ -404,6 +400,10 @@
    {
     "name": "Mephistos",
     "value": 2
+   },
+   {
+    "name": "Padre",
+    "value": 2
    }
   ]
  },
@@ -419,11 +419,11 @@
    },
    {
     "name": "Juni_",
-    "value": 6965
+    "value": 6970
    },
    {
     "name": "Padre",
-    "value": 6704
+    "value": 6709
    },
    {
     "name": "Pantheon_",
@@ -447,7 +447,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 3584
+    "value": 3590
    },
    {
     "name": "-Massimo-",
@@ -579,7 +579,7 @@
    },
    {
     "name": "Fleur-IRIS",
-    "value": 864
+    "value": 865
    },
    {
     "name": "MagicalArt",
@@ -607,13 +607,13 @@
    },
    {
     "name": "Gogoettiti",
-    "value": 563
+    "value": 561
    }
   ],
   "week": [
    {
     "name": "Juni_",
-    "value": 1003
+    "value": 1008
    },
    {
     "name": "apo4020",
@@ -625,7 +625,7 @@
    },
    {
     "name": "Fleur-IRIS",
-    "value": 416
+    "value": 417
    },
    {
     "name": "dadou07",
@@ -649,7 +649,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 263
+    "value": 269
    },
    {
     "name": "L.Chevalier30",
@@ -661,7 +661,7 @@
    },
    {
     "name": "NOCARDIO",
-    "value": 226
+    "value": 224
    },
    {
     "name": "Pantheon_",
@@ -684,12 +684,12 @@
     "value": 147
    },
    {
-    "name": ".Libellule",
-    "value": 143
+    "name": "Padre",
+    "value": 144
    },
    {
-    "name": "Padre",
-    "value": 139
+    "name": ".Libellule",
+    "value": 143
    },
    {
     "name": "Richesse",
