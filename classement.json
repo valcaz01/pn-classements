@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T19:59:56+00:00",
+ "updated": "2026-12-30T20:05:59+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -431,15 +431,15 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 5132
+    "value": 5137
    },
    {
     "name": "apo4020",
-    "value": 4961
+    "value": 4967
    },
    {
     "name": "BiBiCHarBo",
-    "value": 4862
+    "value": 4866
    },
    {
     "name": "Heezia",
@@ -487,7 +487,7 @@
    },
    {
     "name": ".Libellule",
-    "value": 1892
+    "value": 1893
    },
    {
     "name": "kouage32",
@@ -575,7 +575,7 @@
    },
    {
     "name": "Loopita",
-    "value": 889
+    "value": 895
    },
    {
     "name": "Fleur-IRIS",
@@ -617,7 +617,7 @@
    },
    {
     "name": "apo4020",
-    "value": 961
+    "value": 967
    },
    {
     "name": "andrew16a",
@@ -665,11 +665,11 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 202
+    "value": 206
    },
    {
     "name": "baptiste_duvert",
-    "value": 180
+    "value": 182
    },
    {
     "name": "Lovepanda",
@@ -681,19 +681,19 @@
    },
    {
     "name": ".Libellule",
-    "value": 142
+    "value": 143
    },
    {
     "name": "Richesse",
     "value": 130
    },
    {
-    "name": "Padre",
-    "value": 126
+    "name": "Loopita",
+    "value": 129
    },
    {
-    "name": "Loopita",
-    "value": 123
+    "name": "Padre",
+    "value": 126
    },
    {
     "name": "-Kaweed",
@@ -748,16 +748,16 @@
     "value": 42
    },
    {
+    "name": "habbo-160-3",
+    "value": 41
+   },
+   {
     "name": "Astreu",
     "value": 40
    },
    {
     "name": "VA2S",
     "value": 40
-   },
-   {
-    "name": "habbo-160-3",
-    "value": 36
    },
    {
     "name": "Liberty.City",
