@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T02:44:57+00:00",
+ "updated": "2026-12-30T02:50:57+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -125,7 +125,7 @@
    },
    {
     "name": "VA2S",
-    "value": 70
+    "value": 72
    },
    {
     "name": "fixy94",
@@ -326,6 +326,10 @@
     "value": 4
    },
    {
+    "name": "VA2S",
+    "value": 4
+   },
+   {
     "name": ".Libellule",
     "value": 3
    },
@@ -375,10 +379,6 @@
    },
    {
     "name": "UriAile1100",
-    "value": 2
-   },
-   {
-    "name": "VA2S",
     "value": 2
    },
    {
@@ -507,7 +507,7 @@
    },
    {
     "name": "VA2S",
-    "value": 1682
+    "value": 1686
    },
    {
     "name": "marinadrk",
@@ -579,7 +579,7 @@
    },
    {
     "name": "Fleur-IRIS",
-    "value": 838
+    "value": 844
    },
    {
     "name": "MagicalArt",
@@ -620,12 +620,12 @@
     "value": 689
    },
    {
-    "name": "dadou07",
-    "value": 395
+    "name": "Fleur-IRIS",
+    "value": 396
    },
    {
-    "name": "Fleur-IRIS",
-    "value": 390
+    "name": "dadou07",
+    "value": 395
    },
    {
     "name": "Melinaaa-.",
@@ -772,6 +772,10 @@
     "value": 25
    },
    {
+    "name": "VA2S",
+    "value": 24
+   },
+   {
     "name": "YT-MrPA",
     "value": 24
    },
@@ -781,10 +785,6 @@
    },
    {
     "name": "eyas",
-    "value": 20
-   },
-   {
-    "name": "VA2S",
     "value": 20
    },
    {
