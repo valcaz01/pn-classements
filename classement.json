@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T20:35:57+00:00",
+ "updated": "2026-12-30T20:41:54+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -93,7 +93,7 @@
    },
    {
     "name": "Lovepanda",
-    "value": 117
+    "value": 119
    },
    {
     "name": "Padre",
@@ -266,12 +266,12 @@
     "value": 11
    },
    {
-    "name": "kouage32",
-    "value": 10
+    "name": "Lovepanda",
+    "value": 11
    },
    {
-    "name": "Lovepanda",
-    "value": 9
+    "name": "kouage32",
+    "value": 10
    },
    {
     "name": "Fleur-IRIS",
@@ -439,7 +439,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 4892
+    "value": 4898
    },
    {
     "name": "Heezia",
@@ -455,11 +455,11 @@
    },
    {
     "name": "Richesse",
-    "value": 3079
+    "value": 3080
    },
    {
     "name": "L.Chevalier30",
-    "value": 3033
+    "value": 3036
    },
    {
     "name": "tiff34",
@@ -653,11 +653,11 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 252
+    "value": 255
    },
    {
     "name": "BiBiCHarBo",
-    "value": 232
+    "value": 238
    },
    {
     "name": "Pantheon_",
@@ -689,7 +689,7 @@
    },
    {
     "name": "Richesse",
-    "value": 130
+    "value": 131
    },
    {
     "name": "Padre",
