@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T20:47:55+00:00",
+ "updated": "2026-12-30T20:54:00+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -93,7 +93,7 @@
    },
    {
     "name": "Lovepanda",
-    "value": 119
+    "value": 120
    },
    {
     "name": "Padre",
@@ -258,15 +258,15 @@
     "value": 13
    },
    {
+    "name": "Lovepanda",
+    "value": 12
+   },
+   {
     "name": "charlie-XCX123",
     "value": 11
    },
    {
     "name": "fixy94",
-    "value": 11
-   },
-   {
-    "name": "Lovepanda",
     "value": 11
    },
    {
