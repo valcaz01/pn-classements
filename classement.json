@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:28:20+00:00",
+ "updated": "2026-12-30T22:34:19+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -157,7 +157,7 @@
    },
    {
     "name": "LesdixGaga",
-    "value": 54
+    "value": 55
    },
    {
     "name": "fym",
@@ -338,6 +338,10 @@
     "value": 4
    },
    {
+    "name": "LesdixGaga",
+    "value": 4
+   },
+   {
     "name": "LorenzoVisconti",
     "value": 4
    },
@@ -351,10 +355,6 @@
    },
    {
     "name": "baptiste_duvert",
-    "value": 3
-   },
-   {
-    "name": "LesdixGaga",
     "value": 3
    },
    {
@@ -419,7 +419,7 @@
    },
    {
     "name": "Juni_",
-    "value": 6976
+    "value": 6981
    },
    {
     "name": "Padre",
@@ -447,7 +447,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 3596
+    "value": 3601
    },
    {
     "name": "-Massimo-",
@@ -579,7 +579,7 @@
    },
    {
     "name": "Fleur-IRIS",
-    "value": 871
+    "value": 877
    },
    {
     "name": "MagicalArt",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Juni_",
-    "value": 1014
+    "value": 1019
    },
    {
     "name": "apo4020",
@@ -625,7 +625,7 @@
    },
    {
     "name": "Fleur-IRIS",
-    "value": 423
+    "value": 429
    },
    {
     "name": "dadou07",
@@ -645,7 +645,7 @@
    },
    {
     "name": ".:Maye05:.",
-    "value": 275
+    "value": 280
    },
    {
     "name": "-Massimo-",
