@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T13:13:57+00:00",
+ "updated": "2026-12-30T13:19:57+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -136,6 +136,10 @@
     "value": 64
    },
    {
+    "name": "ydob",
+    "value": 63
+   },
+   {
     "name": "girly12",
     "value": 62
    },
@@ -146,10 +150,6 @@
    {
     "name": "habbo22t",
     "value": 62
-   },
-   {
-    "name": "ydob",
-    "value": 61
    },
    {
     "name": "MagicalArt",
@@ -242,15 +242,15 @@
     "value": 14
    },
    {
+    "name": "ydob",
+    "value": 13
+   },
+   {
     "name": "andrew16a",
     "value": 11
    },
    {
     "name": "charlie-XCX123",
-    "value": 11
-   },
-   {
-    "name": "ydob",
     "value": 11
    },
    {
@@ -431,11 +431,11 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 5102
+    "value": 5106
    },
    {
     "name": "apo4020",
-    "value": 4768
+    "value": 4769
    },
    {
     "name": "BiBiCHarBo",
@@ -459,7 +459,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 2993
+    "value": 2996
    },
    {
     "name": "tiff34",
@@ -617,7 +617,7 @@
    },
    {
     "name": "apo4020",
-    "value": 768
+    "value": 769
    },
    {
     "name": "Fleur-IRIS",
@@ -645,7 +645,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 212
+    "value": 215
    },
    {
     "name": "thomas09249",
@@ -657,7 +657,7 @@
    },
    {
     "name": "baptiste_duvert",
-    "value": 141
+    "value": 146
    },
    {
     "name": "Lovepanda",
@@ -792,6 +792,10 @@
     "value": 17
    },
    {
+    "name": "NOCARDIO",
+    "value": 17
+   },
+   {
     "name": "lyo",
     "value": 16
    },
@@ -805,10 +809,6 @@
    },
    {
     "name": "Mephistos",
-    "value": 11
-   },
-   {
-    "name": "NOCARDIO",
     "value": 11
    }
   ]
