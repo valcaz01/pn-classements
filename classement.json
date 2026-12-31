@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T04:46:18+00:00",
+ "updated": "2026-12-31T04:52:21+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -776,6 +776,10 @@
     "value": 32
    },
    {
+    "name": "CoreyTaylor",
+    "value": 31
+   },
+   {
     "name": "Mephistos",
     "value": 30
    },
@@ -790,10 +794,6 @@
    {
     "name": "Proxymore",
     "value": 26
-   },
-   {
-    "name": "CoreyTaylor",
-    "value": 25
    },
    {
     "name": "YliesQuartz",
