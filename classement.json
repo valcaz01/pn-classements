@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T14:34:50+00:00",
+ "updated": "2026-12-31T14:40:49+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -120,12 +120,12 @@
     "value": 75
    },
    {
-    "name": "flo578",
-    "value": 74
+    "name": "VA2S",
+    "value": 75
    },
    {
-    "name": "VA2S",
-    "value": 72
+    "name": "flo578",
+    "value": 74
    },
    {
     "name": "fixy94",
@@ -298,6 +298,10 @@
     "value": 7
    },
    {
+    "name": "VA2S",
+    "value": 7
+   },
+   {
     "name": "Edri",
     "value": 6
    },
@@ -347,10 +351,6 @@
    },
    {
     "name": "LorenzoVisconti",
-    "value": 4
-   },
-   {
-    "name": "VA2S",
     "value": 4
    },
    {
@@ -415,11 +415,11 @@
    },
    {
     "name": "dadou07",
-    "value": 7534
+    "value": 7536
    },
    {
     "name": "Juni_",
-    "value": 7223
+    "value": 7229
    },
    {
     "name": "Padre",
@@ -431,7 +431,7 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 5155
+    "value": 5161
    },
    {
     "name": "apo4020",
@@ -471,7 +471,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 2661
+    "value": 2667
    },
    {
     "name": "Proxymore",
@@ -507,7 +507,7 @@
    },
    {
     "name": "VA2S",
-    "value": 1702
+    "value": 1703
    },
    {
     "name": "marinadrk",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Juni_",
-    "value": 1261
+    "value": 1267
    },
    {
     "name": "apo4020",
@@ -625,7 +625,7 @@
    },
    {
     "name": "dadou07",
-    "value": 504
+    "value": 506
    },
    {
     "name": "Fleur-IRIS",
@@ -640,12 +640,12 @@
     "value": 361
    },
    {
-    "name": ".:Maye05:.",
-    "value": 304
+    "name": "thomas09249",
+    "value": 305
    },
    {
-    "name": "thomas09249",
-    "value": 299
+    "name": ".:Maye05:.",
+    "value": 304
    },
    {
     "name": "-Massimo-",
@@ -737,7 +737,7 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 59
+    "value": 65
    },
    {
     "name": "EvoVIII",
@@ -756,15 +756,15 @@
     "value": 42
    },
    {
+    "name": "VA2S",
+    "value": 41
+   },
+   {
     "name": ":::A:::UNICORN",
     "value": 40
    },
    {
     "name": "Astreu",
-    "value": 40
-   },
-   {
-    "name": "VA2S",
     "value": 40
    },
    {
