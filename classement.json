@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T16:39:03+00:00",
+ "updated": "2026-12-31T16:45:03+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -17,7 +17,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 255
+    "value": 256
    },
    {
     "name": "habbo-160-3",
@@ -129,7 +129,7 @@
    },
    {
     "name": "fixy94",
-    "value": 67
+    "value": 69
    },
    {
     "name": "Piingouin.",
@@ -250,12 +250,16 @@
     "value": 19
    },
    {
+    "name": "andrew16a",
+    "value": 17
+   },
+   {
     "name": "ydob",
     "value": 17
    },
    {
-    "name": "andrew16a",
-    "value": 16
+    "name": "fixy94",
+    "value": 13
    },
    {
     "name": "Lovepanda",
@@ -263,10 +267,6 @@
    },
    {
     "name": "charlie-XCX123",
-    "value": 11
-   },
-   {
-    "name": "fixy94",
     "value": 11
    },
    {
@@ -415,11 +415,11 @@
    },
    {
     "name": "dadou07",
-    "value": 7547
+    "value": 7551
    },
    {
     "name": "Juni_",
-    "value": 7336
+    "value": 7341
    },
    {
     "name": "Padre",
@@ -451,7 +451,7 @@
    },
    {
     "name": "-Massimo-",
-    "value": 3195
+    "value": 3199
    },
    {
     "name": "Richesse",
@@ -467,7 +467,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 2777
+    "value": 2783
    },
    {
     "name": "Hectorr",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Juni_",
-    "value": 1374
+    "value": 1379
    },
    {
     "name": "apo4020",
@@ -625,7 +625,7 @@
    },
    {
     "name": "dadou07",
-    "value": 517
+    "value": 521
    },
    {
     "name": "Fleur-IRIS",
@@ -633,7 +633,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 415
+    "value": 421
    },
    {
     "name": "kouage32",
@@ -645,7 +645,7 @@
    },
    {
     "name": "-Massimo-",
-    "value": 309
+    "value": 313
    },
    {
     "name": ".:Maye05:.",
