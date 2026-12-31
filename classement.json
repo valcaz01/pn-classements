@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T09:28:50+00:00",
+ "updated": "2026-12-31T09:34:49+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -29,7 +29,7 @@
    },
    {
     "name": "Richesse",
-    "value": 218
+    "value": 220
    },
    {
     "name": "charlie-XCX123",
@@ -214,11 +214,11 @@
     "value": 34
    },
    {
-    "name": "dadou07",
-    "value": 32
+    "name": "Richesse",
+    "value": 34
    },
    {
-    "name": "Richesse",
+    "name": "dadou07",
     "value": 32
    },
    {
