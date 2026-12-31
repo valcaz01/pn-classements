@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T03:22:18+00:00",
+ "updated": "2026-12-31T03:28:18+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -411,15 +411,15 @@
   "total": [
    {
     "name": "andrew16a",
-    "value": 7730
+    "value": 7736
    },
    {
     "name": "dadou07",
-    "value": 7487
+    "value": 7489
    },
    {
     "name": "Juni_",
-    "value": 7130
+    "value": 7136
    },
    {
     "name": "Padre",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Juni_",
-    "value": 1168
+    "value": 1174
    },
    {
     "name": "apo4020",
@@ -621,11 +621,11 @@
    },
    {
     "name": "andrew16a",
-    "value": 668
+    "value": 674
    },
    {
     "name": "dadou07",
-    "value": 457
+    "value": 459
    },
    {
     "name": "Fleur-IRIS",
@@ -692,12 +692,12 @@
     "value": 147
    },
    {
-    "name": ".Libellule",
-    "value": 146
+    "name": "ydob",
+    "value": 147
    },
    {
-    "name": "ydob",
-    "value": 142
+    "name": ".Libellule",
+    "value": 146
    },
    {
     "name": "Richesse",
