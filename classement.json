@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T04:58:19+00:00",
+ "updated": "2026-12-31T05:04:21+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -748,6 +748,10 @@
     "value": 50
    },
    {
+    "name": "CoreyTaylor",
+    "value": 42
+   },
+   {
     "name": "O-Deimos",
     "value": 42
    },
@@ -758,10 +762,6 @@
    {
     "name": "VA2S",
     "value": 40
-   },
-   {
-    "name": "CoreyTaylor",
-    "value": 37
    },
    {
     "name": "Liberty.City",
