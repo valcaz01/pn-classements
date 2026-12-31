@@ -136,6 +136,41 @@ class Tests(unittest.TestCase):
         self.assertEqual((f.color,f.description),(s.ORANGE,s.WAIT))
         self.assertEqual((len(f.edits),len(f.closes)),(2,1))
 
+    def test_after_closing_forum_returns_elapsed_days(self):
+        f=self.f
+        f.length="8"
+        f.description,f.color=DATE,s.BLUE
+        f.ballots=[7,1]
+        s.cycle(f,POSTED)
+        s.cycle(f,POSTED)
+        s.cycle(f,END)
+        f.length="7.5726388888889"
+        s.cycle(f,END+timedelta(seconds=5))
+        s.cycle(f,END+timedelta(hours=1))
+        self.assertEqual((len(f.closes),len(f.edits)),(1,1))
+        self.assertEqual((f.color,f.description),(s.ORANGE,s.WAIT))
+        self.assertEqual(f.ballots,[7,1])
+        self.assertEqual(f.edits[0]["poll_length"],"7.5726388888889")
+
+    def test_restart_after_native_close_does_not_close_again(self):
+        f=self.f
+        f.description,f.color,f.mode=DATE,s.BLUE,"open_vote"
+        f.length="7.5726388888889"
+        s.cycle(f,END)
+        self.assertEqual(f.suggestions_status,"v1-clos")
+        self.assertFalse(f.closes+f.edits)
+        s.cycle(f,END+timedelta(seconds=10))
+        self.assertEqual((len(f.closes),len(f.edits)),(0,1))
+        self.assertEqual((f.color,f.description),(s.ORANGE,s.WAIT))
+
+    def test_ambiguous_duration_is_not_accepted(self):
+        for value in ("8.000000000000001","8.9","7,5","-1","1e0","","NaN","7.0.5","7."):
+            with self.subTest(value=value):
+                self.f.length=value
+                with self.assertRaises(ValueError):
+                    s.process(self.f,906,"/t906-exemple",END)
+                self.assertFalse(self.f.closes+self.f.edits)
+
     def test_native_fallback_8_days_and_second_page(self):
         f=self.f
         f.length="8"

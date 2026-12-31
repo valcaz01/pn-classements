@@ -147,9 +147,12 @@ def read(forum, tid, path, now):
     options = [v.strip() for k,v in pairs if re.fullmatch(r"poll_option_text\[\d+\]",k)]
     if not options:
         options = get("poll_option_text").strip().splitlines()
+    # Après clôture, Forumactif remplace les 8 jours initiaux par le nombre
+    # exact de jours écoulés. Ne pas arrondir ni réécrire cette valeur.
+    length = get("poll_length")
     if (options!=["Pour","Contre"] or get("poll_title").strip()!="Es-tu pour cette suggestion ?"
             or any(k in ("poll_delete","delete") for k,v in pairs)
-            or not get("poll_length").isdigit() or int(get("poll_length"))>8):
+            or not re.fullmatch(r"0*(?:[0-7](?:\.[0-9]+)?|8(?:\.0+)?)",length)):
         raise ValueError("Sondage non conforme")
     color = dict(pairs).get("topic_color","").upper()
     identity = pid[1],author_path(first),subject,message,published
