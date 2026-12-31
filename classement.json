@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:15:02+00:00",
+ "updated": "2026-12-31T21:21:01+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -116,11 +116,11 @@
     "value": 79
    },
    {
-    "name": "Mi,hermano",
-    "value": 75
+    "name": "VA2S",
+    "value": 76
    },
    {
-    "name": "VA2S",
+    "name": "Mi,hermano",
     "value": 75
    },
    {
@@ -290,6 +290,10 @@
     "value": 8
    },
    {
+    "name": "VA2S",
+    "value": 8
+   },
+   {
     "name": "-Kaweed",
     "value": 7
    },
@@ -303,10 +307,6 @@
    },
    {
     "name": "Mr.Dino",
-    "value": 7
-   },
-   {
-    "name": "VA2S",
     "value": 7
    },
    {
@@ -415,11 +415,11 @@
    },
    {
     "name": "dadou07",
-    "value": 7630
+    "value": 7634
    },
    {
     "name": "Juni_",
-    "value": 7491
+    "value": 7497
    },
    {
     "name": "Padre",
@@ -507,7 +507,7 @@
    },
    {
     "name": "VA2S",
-    "value": 1713
+    "value": 1717
    },
    {
     "name": "marinadrk",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Juni_",
-    "value": 1529
+    "value": 1535
    },
    {
     "name": "apo4020",
@@ -625,7 +625,7 @@
    },
    {
     "name": "dadou07",
-    "value": 600
+    "value": 604
    },
    {
     "name": "Fleur-IRIS",
@@ -745,7 +745,7 @@
    },
    {
     "name": "VA2S",
-    "value": 51
+    "value": 55
    },
    {
     "name": "xX_Reiina_Xx",
