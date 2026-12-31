@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T20:57:03+00:00",
+ "updated": "2026-12-31T21:03:05+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -33,7 +33,7 @@
    },
    {
     "name": "charlie-XCX123",
-    "value": 190
+    "value": 193
    },
    {
     "name": "apo4020",
@@ -48,11 +48,11 @@
     "value": 166
    },
    {
-    "name": ".Libellule",
-    "value": 163
+    "name": "Juni_",
+    "value": 164
    },
    {
-    "name": "Juni_",
+    "name": ".Libellule",
     "value": 163
    },
    {
@@ -210,15 +210,15 @@
     "value": 42
    },
    {
+    "name": "Juni_",
+    "value": 37
+   },
+   {
     "name": "apo4020",
     "value": 36
    },
    {
     "name": "dadou07",
-    "value": 36
-   },
-   {
-    "name": "Juni_",
     "value": 36
    },
    {
@@ -258,12 +258,12 @@
     "value": 17
    },
    {
-    "name": "fixy94",
-    "value": 14
+    "name": "charlie-XCX123",
+    "value": 15
    },
    {
-    "name": "charlie-XCX123",
-    "value": 12
+    "name": "fixy94",
+    "value": 14
    },
    {
     "name": "kouage32",
@@ -415,11 +415,11 @@
    },
    {
     "name": "dadou07",
-    "value": 7614
+    "value": 7618
    },
    {
     "name": "Juni_",
-    "value": 7474
+    "value": 7480
    },
    {
     "name": "Padre",
@@ -451,7 +451,7 @@
    },
    {
     "name": "-Massimo-",
-    "value": 3247
+    "value": 3252
    },
    {
     "name": "Richesse",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Juni_",
-    "value": 1512
+    "value": 1518
    },
    {
     "name": "apo4020",
@@ -625,7 +625,7 @@
    },
    {
     "name": "dadou07",
-    "value": 584
+    "value": 588
    },
    {
     "name": "Fleur-IRIS",
@@ -644,12 +644,12 @@
     "value": 371
    },
    {
-    "name": "Melinaaa-.",
-    "value": 364
+    "name": "-Massimo-",
+    "value": 366
    },
    {
-    "name": "-Massimo-",
-    "value": 361
+    "name": "Melinaaa-.",
+    "value": 364
    },
    {
     "name": "L.Chevalier30",
@@ -657,7 +657,7 @@
    },
    {
     "name": "baptiste_duvert",
-    "value": 271
+    "value": 273
    },
    {
     "name": "BiBiCHarBo",
