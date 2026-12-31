@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T13:22:50+00:00",
+ "updated": "2026-12-31T13:28:49+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -177,7 +177,7 @@
    },
    {
     "name": "Edri",
-    "value": 42
+    "value": 44
    },
    {
     "name": "elena6868",
@@ -294,6 +294,10 @@
     "value": 7
    },
    {
+    "name": "Edri",
+    "value": 6
+   },
+   {
     "name": "habbo-160-3",
     "value": 6
    },
@@ -328,10 +332,6 @@
    {
     "name": "UriAile1100",
     "value": 5
-   },
-   {
-    "name": "Edri",
-    "value": 4
    },
    {
     "name": "Kouukii",
@@ -712,11 +712,11 @@
     "value": 103
    },
    {
-    "name": "juju141nam",
-    "value": 86
+    "name": "Soumgm14",
+    "value": 92
    },
    {
-    "name": "Soumgm14",
+    "name": "juju141nam",
     "value": 86
    },
    {
