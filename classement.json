@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T00:10:21+00:00",
+ "updated": "2026-12-31T00:16:17+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -61,7 +61,7 @@
    },
    {
     "name": "Proxymore",
-    "value": 148
+    "value": 149
    },
    {
     "name": "Shizuku",
@@ -279,7 +279,7 @@
    },
    {
     "name": "Proxymore",
-    "value": 8
+    "value": 9
    },
    {
     "name": "-Kaweed",
@@ -326,6 +326,10 @@
     "value": 5
    },
    {
+    "name": "UriAile1100",
+    "value": 5
+   },
+   {
     "name": "Edri",
     "value": 4
    },
@@ -343,10 +347,6 @@
    },
    {
     "name": "LorenzoVisconti",
-    "value": 4
-   },
-   {
-    "name": "UriAile1100",
     "value": 4
    },
    {
@@ -423,7 +423,7 @@
    },
    {
     "name": "Padre",
-    "value": 6732
+    "value": 6737
    },
    {
     "name": "Pantheon_",
@@ -677,7 +677,7 @@
    },
    {
     "name": "Padre",
-    "value": 167
+    "value": 172
    },
    {
     "name": "Lovepanda",
