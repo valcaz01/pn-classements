@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T15:10:51+00:00",
+ "updated": "2026-12-31T15:16:47+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -419,7 +419,7 @@
    },
    {
     "name": "Juni_",
-    "value": 7257
+    "value": 7263
    },
    {
     "name": "Padre",
@@ -467,7 +467,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 2697
+    "value": 2703
    },
    {
     "name": "Hectorr",
@@ -519,7 +519,7 @@
    },
    {
     "name": "p@chk@",
-    "value": 1594
+    "value": 1599
    },
    {
     "name": "halos34",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Juni_",
-    "value": 1295
+    "value": 1301
    },
    {
     "name": "apo4020",
@@ -641,7 +641,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 335
+    "value": 341
    },
    {
     "name": ".:Maye05:.",
@@ -752,6 +752,10 @@
     "value": 50
    },
    {
+    "name": "p@chk@",
+    "value": 43
+   },
+   {
     "name": "CoreyTaylor",
     "value": 42
    },
@@ -766,10 +770,6 @@
    {
     "name": "Astreu",
     "value": 40
-   },
-   {
-    "name": "p@chk@",
-    "value": 38
    },
    {
     "name": "Liberty.City",
