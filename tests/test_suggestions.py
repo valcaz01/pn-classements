@@ -82,6 +82,8 @@ class Fake(Forum):
             assert not {"poll_delete","del_poll_option[0]","del_poll_option[1]","add_poll_option","preview"} & set(payload)
             assert [payload["poll_option_text["+str(i)+"]"] for i in (0,1)]==self.options
             self.edits.append(payload)
+            if hasattr(self,"after_save"):
+                self.message=self.after_save(self.message)
             self.description,self.color=payload["description"],payload["topic_color"]
             return doc(path,"")
         if q["mode"]==["close_vote"]:
@@ -162,6 +164,20 @@ class Tests(unittest.TestCase):
         s.cycle(f,END+timedelta(seconds=10))
         self.assertEqual((len(f.closes),len(f.edits)),(0,1))
         self.assertEqual((f.color,f.description),(s.ORANGE,s.WAIT))
+
+    def test_table_spacing_is_harmless_but_content_is_checked(self):
+        f=self.f
+        f.description,f.color,f.mode=DATE,s.BLUE,"open_vote"
+        f.length="7.5726388888889"
+        f.message='[table   border="0"]'+TEXT+'[/table]'
+        f.after_save=lambda msg: msg.replace('[table ', '[table  ')
+        self.assertEqual(s.process(f,906,"/t906-exemple",END),("terminé",0))
+        self.assertTrue(f.edits[0]["message"].startswith('[table   border='))
+        self.assertTrue(f.message.startswith('[table    border='))
+        f.description,f.color=DATE,s.BLUE
+        f.after_save=lambda msg: msg.replace("Exemple", "Exemple modifié")
+        with self.assertRaises(RuntimeError):
+            s.process(f,906,"/t906-exemple",END)
 
     def test_ambiguous_duration_is_not_accepted(self):
         for value in ("8.000000000000001","8.9","7,5","-1","1e0","","NaN","7.0.5","7."):

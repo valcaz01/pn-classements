@@ -155,7 +155,10 @@ def read(forum, tid, path, now):
             or not re.fullmatch(r"0*(?:[0-7](?:\.[0-9]+)?|8(?:\.0+)?)",length)):
         raise ValueError("Sondage non conforme")
     color = dict(pairs).get("topic_color","").upper()
-    identity = pid[1],author_path(first),subject,message,published
+    # L'éditeur ajoute un espace avant border à chaque sauvegarde du tableau
+    # BBCode. Normaliser seulement la comparaison, jamais le contenu envoyé.
+    comparable = re.sub(r'^\[table +(?=border="0")', '[table ', message)
+    identity = pid[1],author_path(first),subject,comparable,published
     return Poll(identity,deadline(published),close,votes,form,description,color)
 
 
