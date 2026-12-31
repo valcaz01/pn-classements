@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T22:26:32+00:00",
+ "updated": "2026-12-31T22:32:34+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -503,7 +503,7 @@
    },
    {
     "name": "VA2S",
-    "value": 1760
+    "value": 1766
    },
    {
     "name": "Icarem",
@@ -712,16 +712,16 @@
     "value": 114
    },
    {
+    "name": "VA2S",
+    "value": 104
+   },
+   {
     "name": "Hectorr",
     "value": 103
    },
    {
     "name": "Soumgm14",
     "value": 99
-   },
-   {
-    "name": "VA2S",
-    "value": 98
    },
    {
     "name": "charlie-XCX123",
