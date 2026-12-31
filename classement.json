@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T09:22:49+00:00",
+ "updated": "2026-12-31T09:28:50+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -756,16 +756,16 @@
     "value": 42
    },
    {
+    "name": ":::A:::UNICORN",
+    "value": 40
+   },
+   {
     "name": "Astreu",
     "value": 40
    },
    {
     "name": "VA2S",
     "value": 40
-   },
-   {
-    "name": ":::A:::UNICORN",
-    "value": 36
    },
    {
     "name": "Liberty.City",
