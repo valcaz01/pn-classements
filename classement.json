@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-31T15:40:49+00:00",
+ "updated": "2026-12-31T15:46:50+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
    {
     "name": "tiff34",
-    "value": 326
+    "value": 328
    },
    {
     "name": "dadou07",
-    "value": 307
+    "value": 309
    },
    {
     "name": "BiBiCHarBo",
@@ -25,7 +25,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 242
+    "value": 243
    },
    {
     "name": "Richesse",
@@ -214,6 +214,10 @@
     "value": 36
    },
    {
+    "name": "dadou07",
+    "value": 35
+   },
+   {
     "name": "Juni_",
     "value": 34
    },
@@ -222,12 +226,8 @@
     "value": 34
    },
    {
-    "name": "dadou07",
-    "value": 33
-   },
-   {
     "name": "tiff34",
-    "value": 30
+    "value": 32
    },
    {
     "name": "BiBiCHarBo",
@@ -243,7 +243,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 18
+    "value": 19
    },
    {
     "name": "ydob",
@@ -415,11 +415,11 @@
    },
    {
     "name": "dadou07",
-    "value": 7536
+    "value": 7538
    },
    {
     "name": "Juni_",
-    "value": 7285
+    "value": 7291
    },
    {
     "name": "Padre",
@@ -467,7 +467,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 2725
+    "value": 2731
    },
    {
     "name": "Hectorr",
@@ -491,7 +491,7 @@
    },
    {
     "name": "kouage32",
-    "value": 1870
+    "value": 1874
    },
    {
     "name": "Systex",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Juni_",
-    "value": 1323
+    "value": 1329
    },
    {
     "name": "apo4020",
@@ -625,7 +625,7 @@
    },
    {
     "name": "dadou07",
-    "value": 506
+    "value": 508
    },
    {
     "name": "Fleur-IRIS",
@@ -633,15 +633,15 @@
    },
    {
     "name": "kouage32",
-    "value": 365
+    "value": 369
+   },
+   {
+    "name": "thomas09249",
+    "value": 369
    },
    {
     "name": "Melinaaa-.",
     "value": 364
-   },
-   {
-    "name": "thomas09249",
-    "value": 363
    },
    {
     "name": ".:Maye05:.",
