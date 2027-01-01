@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T16:03:03+00:00",
+ "updated": "2027-01-01T16:09:04+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -415,7 +415,7 @@
    },
    {
     "name": "Juni_",
-    "value": 7667
+    "value": 7673
    },
    {
     "name": "dadou07",
@@ -467,11 +467,11 @@
    },
    {
     "name": "thomas09249",
-    "value": 2838
+    "value": 2844
    },
    {
     "name": "Hectorr",
-    "value": 2776
+    "value": 2781
    },
    {
     "name": "Proxymore",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Juni_",
-    "value": 1705
+    "value": 1711
    },
    {
     "name": "apo4020",
@@ -637,7 +637,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 476
+    "value": 482
    },
    {
     "name": "Fleur-IRIS",
@@ -676,12 +676,12 @@
     "value": 198
    },
    {
-    "name": ".Libellule",
-    "value": 191
+    "name": "Hectorr",
+    "value": 195
    },
    {
-    "name": "Hectorr",
-    "value": 190
+    "name": ".Libellule",
+    "value": 191
    },
    {
     "name": "Padre",
