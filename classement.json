@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T21:36:35+00:00",
+ "updated": "2027-01-01T21:42:31+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -427,7 +427,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 5269
+    "value": 5275
    },
    {
     "name": "habbo-160-3",
@@ -491,7 +491,7 @@
    },
    {
     "name": ".Libellule",
-    "value": 1948
+    "value": 1953
    },
    {
     "name": "Systex",
@@ -668,16 +668,16 @@
     "value": 285
    },
    {
+    "name": "Pantheon_",
+    "value": 281
+   },
+   {
     "name": "baptiste_duvert",
     "value": 275
    },
    {
-    "name": "Pantheon_",
-    "value": 275
-   },
-   {
     "name": ".Libellule",
-    "value": 198
+    "value": 203
    },
    {
     "name": "UriAile1100",
@@ -732,12 +732,12 @@
     "value": 114
    },
    {
-    "name": "charlie-XCX123",
-    "value": 82
+    "name": "YliesQuartz",
+    "value": 87
    },
    {
-    "name": "YliesQuartz",
-    "value": 81
+    "name": "charlie-XCX123",
+    "value": 82
    },
    {
     "name": "Icarem",
