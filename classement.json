@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T14:45:04+00:00",
+ "updated": "2027-01-01T14:51:04+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -9,7 +9,7 @@
    },
    {
     "name": "dadou07",
-    "value": 313
+    "value": 316
    },
    {
     "name": "BiBiCHarBo",
@@ -45,7 +45,7 @@
    },
    {
     "name": "Juni_",
-    "value": 170
+    "value": 171
    },
    {
     "name": ".Libellule",
@@ -211,7 +211,11 @@
    },
    {
     "name": "Juni_",
-    "value": 43
+    "value": 44
+   },
+   {
+    "name": "dadou07",
+    "value": 42
    },
    {
     "name": "tiff34",
@@ -220,10 +224,6 @@
    {
     "name": "Richesse",
     "value": 40
-   },
-   {
-    "name": "dadou07",
-    "value": 39
    },
    {
     "name": "apo4020",
@@ -419,7 +419,7 @@
    },
    {
     "name": "Juni_",
-    "value": 7609
+    "value": 7613
    },
    {
     "name": "Padre",
@@ -451,7 +451,7 @@
    },
    {
     "name": "-Massimo-",
-    "value": 3369
+    "value": 3375
    },
    {
     "name": "L.Chevalier30",
@@ -471,7 +471,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 2706
+    "value": 2712
    },
    {
     "name": "Proxymore",
@@ -539,7 +539,7 @@
    },
    {
     "name": "xX_Reiina_Xx",
-    "value": 1332
+    "value": 1338
    },
    {
     "name": "Thomaaas28",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Juni_",
-    "value": 1647
+    "value": 1651
    },
    {
     "name": "apo4020",
@@ -633,7 +633,7 @@
    },
    {
     "name": "-Massimo-",
-    "value": 483
+    "value": 489
    },
    {
     "name": "Fleur-IRIS",
@@ -657,7 +657,7 @@
    },
    {
     "name": "NOCARDIO",
-    "value": 304
+    "value": 307
    },
    {
     "name": "baptiste_duvert",
@@ -709,10 +709,14 @@
    },
    {
     "name": "Hectorr",
-    "value": 120
+    "value": 126
    },
    {
     "name": "-Kaweed",
+    "value": 116
+   },
+   {
+    "name": "Soumgm14",
     "value": 116
    },
    {
@@ -720,12 +724,8 @@
     "value": 114
    },
    {
-    "name": "Soumgm14",
-    "value": 112
-   },
-   {
     "name": "xX_Reiina_Xx",
-    "value": 106
+    "value": 112
    },
    {
     "name": "charlie-XCX123",
