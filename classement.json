@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T15:09:01+00:00",
+ "updated": "2027-01-01T15:15:03+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -64,11 +64,11 @@
     "value": 150
    },
    {
-    "name": "Shizuku",
-    "value": 147
+    "name": "thomas09249",
+    "value": 148
    },
    {
-    "name": "thomas09249",
+    "name": "Shizuku",
     "value": 147
    },
    {
@@ -77,7 +77,7 @@
    },
    {
     "name": "Zebigboss13140",
-    "value": 141
+    "value": 142
    },
    {
     "name": "Kouukii",
@@ -235,7 +235,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 24
+    "value": 25
    },
    {
     "name": "andrew16a",
@@ -251,7 +251,7 @@
    },
    {
     "name": "Zebigboss13140",
-    "value": 20
+    "value": 21
    },
    {
     "name": "kouage32",
@@ -419,7 +419,7 @@
    },
    {
     "name": "Juni_",
-    "value": 7624
+    "value": 7628
    },
    {
     "name": "Padre",
@@ -467,11 +467,11 @@
    },
    {
     "name": "thomas09249",
-    "value": 2795
+    "value": 2798
    },
    {
     "name": "Hectorr",
-    "value": 2729
+    "value": 2735
    },
    {
     "name": "Proxymore",
@@ -479,7 +479,7 @@
    },
    {
     "name": "Zebigboss13140",
-    "value": 2321
+    "value": 2323
    },
    {
     "name": "kouage32",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Juni_",
-    "value": 1662
+    "value": 1666
    },
    {
     "name": "apo4020",
@@ -641,7 +641,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 433
+    "value": 436
    },
    {
     "name": ".:Maye05:.",
@@ -692,6 +692,10 @@
     "value": 150
    },
    {
+    "name": "Hectorr",
+    "value": 149
+   },
+   {
     "name": "Lovepanda",
     "value": 149
    },
@@ -702,10 +706,6 @@
    {
     "name": "Richesse",
     "value": 144
-   },
-   {
-    "name": "Hectorr",
-    "value": 143
    },
    {
     "name": "VA2S",
@@ -761,7 +761,7 @@
    },
    {
     "name": "YliesQuartz",
-    "value": 46
+    "value": 48
    },
    {
     "name": "p@chk@",
@@ -804,11 +804,11 @@
     "value": 30
    },
    {
-    "name": "Marly",
-    "value": 28
+    "name": "Zebigboss13140",
+    "value": 30
    },
    {
-    "name": "ptdrasmou",
+    "name": "Marly",
     "value": 28
    }
   ]
