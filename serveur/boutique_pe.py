@@ -19,6 +19,8 @@ PROMOTIONS = {
 }
 ORDER_ID = re.compile(r"[0-9a-f]{8}-(?:[0-9a-f]{4}-){3}[0-9a-f]{12}")
 TOPIC = re.compile(r"/t([1-9]\d*)(?:-[a-zA-Z0-9-]+)")
+# Les liens de la boutique conservent les underscores du pseudo Forumactif.
+SHOP_TOPIC = re.compile(r"/t([1-9]\d*)-[a-zA-Z0-9_-]+")
 
 
 def week(row):
@@ -27,7 +29,7 @@ def week(row):
 
 def reservation(balance, rows, order_id, topic_path):
     """Les champs privés du compte et le sujet de la commande doivent correspondre."""
-    if not ORDER_ID.fullmatch(order_id) or not TOPIC.fullmatch(topic_path):
+    if not ORDER_ID.fullmatch(order_id) or not SHOP_TOPIC.fullmatch(topic_path):
         raise ValueError("Référence de commande invalide")
     matches = [r for r in rows if r.get("id") == order_id]
     if len(matches) != 1:

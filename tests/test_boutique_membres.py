@@ -330,6 +330,33 @@ class MemberTests(unittest.TestCase):
         self.assertEqual(f.accounts["/u21"][0],75)
         self.assertEqual(len(f.archived),1)
 
+    def test_underscored_buyer_existing_decision_processed_once(self):
+        for item, amount in (("deposit",25),("pe",25),("vip",50)):
+            path=f"/t888-membre_test_-{item}-{amount}-credits-habbo"
+            with self.subTest(item=item), patch(__name__+".PATH",path):
+                f=self.fixture(item,amount)
+                balance=4 if item=="deposit" else 50
+                f.accounts["/u21"]=(balance,[])
+                f.responses.append(("/u6",None))
+                f.topics=MembersForum.topics.__get__(f)
+                native=f.page
+                def page(url):
+                    if url!="/f72-boutique":
+                        return native(url)
+                    return BeautifulSoup(f'<main id="main-content"><dl><dd><a class="topictitle" href="{path}">Test</a></dd>'
+                        f'<dd class="posts">{len(f.responses)+int(bool(f.signature_owner()))}</dd>'
+                        f'<dd class="lastpost"><a href="{path}#42">Dernier message</a></dd></dl></main>',"html.parser")
+                f.page=page
+                self.assertEqual(f.topics(),{888:path})
+                f.cycle()
+                f.checked_posts={}
+                f.cycle()
+                total,rows=f.accounts["/u21"]
+                self.assertEqual(total,balance+(amount if item=="deposit" else -amount))
+                self.assertEqual((len(rows),len(f.archived)),(1,1))
+                self.assertEqual((rows[0]["topic"],rows[0]["reviewedBy"],rows[0]["state"]),(path,"/u6","done"))
+                self.assertEqual(len(f.flashes),int(item=="pe"))
+
     def test_native_list_does_not_reload_unchanged_pending_or_closed_topics(self):
         for suffix in ("?view=newest", "#3001"):
             with self.subTest(suffix=suffix), patch("boutique_membres.time.monotonic",return_value=100) as clock:

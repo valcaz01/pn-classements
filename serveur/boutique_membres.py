@@ -11,7 +11,7 @@ from urllib.parse import parse_qs, urlsplit
 
 from boutique_forum import BANK, LEDGER, Forum, MissingTopic, OrderRetry, SessionExpired, author_path, local, requested_decision, unique
 from boutique_flash import edit_form, forum_is, prepare_receipt, publish_flash, signed_receipt, signal_debit, topic_path
-from boutique_pe import ORDER_ID, PARIS, PROMOTIONS, TOPIC, add_point, week
+from boutique_pe import ORDER_ID, PARIS, PROMOTIONS, SHOP_TOPIC, add_point, week
 import primes_podium
 import demissions_manuelles
 import suivi_rangs
@@ -154,7 +154,7 @@ class MembersForum(Forum):
         confirmed = 0
         for oid,path,name,rank,points,pid,actor in rows:
             step = PROMOTIONS.get(rank)
-            if not step or points != step[0]+1 or not pid or not TOPIC.fullmatch(path):
+            if not step or points != step[0]+1 or not pid or not SHOP_TOPIC.fullmatch(path):
                 continue
             doc = self.page(path)
             post = doc.select_one("#main-content .post")
@@ -166,7 +166,7 @@ class MembersForum(Forum):
                     and card.find(string=f"{rank} → {target}")):
                 continue
             canonical = topic_path(doc)
-            if not TOPIC.fullmatch(canonical) or TOPIC.fullmatch(canonical)[1] != TOPIC.fullmatch(path)[1]:
+            if not SHOP_TOPIC.fullmatch(canonical) or SHOP_TOPIC.fullmatch(canonical)[1] != SHOP_TOPIC.fullmatch(path)[1]:
                 continue
             with self.store:
                 self.store.execute("UPDATE pe_flashes SET grade=?,points=0,previous_grade=?,published=? WHERE oid=? AND grade=? AND points=?",
@@ -318,7 +318,7 @@ class MembersForum(Forum):
                 if a.get_text(" ",strip=True).casefold()=="utiliser la boutique":
                     continue
                 path=urlsplit(local(a["href"])).path
-                if m:=TOPIC.fullmatch(path):
+                if m:=SHOP_TOPIC.fullmatch(path):
                     tid=int(m[1])
                     topics[tid]=path
                     listing=a.find_parent("dl")

@@ -7,7 +7,7 @@ from urllib.parse import parse_qs, urlsplit
 
 from bs4 import BeautifulSoup
 from boutique_forum import author_path, current_approval, fill, local, requested_decision, result_message, unique
-from boutique_pe import ORDER_ID, TOPIC
+from boutique_pe import ORDER_ID, SHOP_TOPIC
 
 FORUM = "/f8-evolution-des-grades"
 MOTIF = "Achat d’un point d’évolution"
@@ -121,7 +121,7 @@ def edit_form(forum, post, pid):
 
 
 def split_one(forum, doc, row, pid, title):
-    tid = TOPIC.fullmatch(row["topic"])[1]
+    tid = SHOP_TOPIC.fullmatch(row["topic"])[1]
     links = []
     for a in doc.select('a[href*="mode=split"]'):
         u = urlsplit(local(a["href"]))
@@ -151,7 +151,7 @@ def split_one(forum, doc, row, pid, title):
 
 def publish_flash(forum, row, pid, name, rank, points, archive_page=None, previous_rank=None):
     oid, buyer, purchase = row["id"],row["purchaser"],row["topic"]
-    if (not TOPIC.fullmatch(purchase) or not ORDER_ID.fullmatch(oid) or not re.fullmatch(r"/u[1-9]\d*", buyer)
+    if (not SHOP_TOPIC.fullmatch(purchase) or not ORDER_ID.fullmatch(oid) or not re.fullmatch(r"/u[1-9]\d*", buyer)
             or not re.fullmatch(r"[1-9]\d*", pid)):
         raise ValueError("Référence du flash invalide")
     total = Decimal(str(points)).quantize(Decimal("0.1"),rounding=ROUND_HALF_UP)
@@ -225,6 +225,6 @@ def publish_flash(forum, row, pid, name, rank, points, archive_page=None, previo
         if not forum_is(doc,8) or not verified(post) or not post.find(id=final_id) or not metadata_matches(edit_form(forum,post,pid)):
             raise RuntimeError("Présentation du flash non confirmée")
     path=topic_path(doc)
-    if not TOPIC.fullmatch(path):
+    if not SHOP_TOPIC.fullmatch(path):
         raise ValueError("Lien permanent du flash absent")
     return path

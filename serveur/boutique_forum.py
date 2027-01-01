@@ -13,7 +13,7 @@ from urllib.parse import parse_qs, quote, unquote, urljoin, urlsplit
 import requests
 from bs4 import BeautifulSoup, SoupStrainer
 
-from boutique_pe import BUYER, ORDER_ID, PRICE, TOPIC, settle
+from boutique_pe import BUYER, ORDER_ID, PRICE, SHOP_TOPIC, settle
 
 
 class SessionExpired(PermissionError):
@@ -158,7 +158,7 @@ class Forum:
                 if res.status_code not in (307, 308):
                     data = None
                 continue
-            if res.status_code in (404, 410) and data is None and TOPIC.fullmatch(path):
+            if res.status_code in (404, 410) and data is None and SHOP_TOPIC.fullmatch(path):
                 raise TopicUnavailable(path)
             if res.status_code != 200:
                 raise RuntimeError("Réponse Forumactif " + str(res.status_code))
@@ -328,7 +328,7 @@ class Forum:
             if (r.get("purchaser"),r.get("kind"),r.get("item"),r["amount"]) != (BUYER,"purchase","pe",PRICE):
                 continue
             oid, path = r.get("id",""), r.get("topic","")
-            if not ORDER_ID.fullmatch(oid) or not TOPIC.fullmatch(path):
+            if not ORDER_ID.fullmatch(oid) or not SHOP_TOPIC.fullmatch(path):
                 continue
             if r.get("processedBy") == "PN-Boutique" and r["state"] in ("done","cancel"):
                 if self.store.execute("SELECT 1 FROM archived WHERE oid=?",(oid,)).fetchone() is None:
@@ -402,7 +402,7 @@ class Forum:
 
     def archive(self,row):
         path,oid,state=row["topic"],row["id"],row["state"]
-        number=TOPIC.fullmatch(path)[1]
+        number=SHOP_TOPIC.fullmatch(path)[1]
         def read():
             doc=self.order_topic(path)
             if not doc.select_one('.sub-header-path a[href^="/f72-"], .sub-header-path a[href^="/f73-"]'):
