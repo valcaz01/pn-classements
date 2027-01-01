@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T09:14:33+00:00",
+ "updated": "2027-01-01T09:20:33+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -454,12 +454,12 @@
     "value": 3314
    },
    {
-    "name": "Richesse",
-    "value": 3080
+    "name": "L.Chevalier30",
+    "value": 3084
    },
    {
-    "name": "L.Chevalier30",
-    "value": 3078
+    "name": "Richesse",
+    "value": 3080
    },
    {
     "name": "tiff34",
@@ -653,7 +653,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 297
+    "value": 303
    },
    {
     "name": "baptiste_duvert",
