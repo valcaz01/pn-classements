@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T12:27:07+00:00",
+ "updated": "2027-01-01T12:33:03+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -109,7 +109,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 88
+    "value": 90
    },
    {
     "name": "VA2S",
@@ -172,16 +172,16 @@
     "value": 51
    },
    {
+    "name": "kouage32",
+    "value": 48
+   },
+   {
     "name": "Monsieur-RF",
     "value": 47
    },
    {
     "name": "Edri",
     "value": 46
-   },
-   {
-    "name": "kouage32",
-    "value": 45
    },
    {
     "name": "elena6868",
@@ -258,6 +258,10 @@
     "value": 17
    },
    {
+    "name": "kouage32",
+    "value": 16
+   },
+   {
     "name": "charlie-XCX123",
     "value": 15
    },
@@ -266,16 +270,16 @@
     "value": 15
    },
    {
-    "name": "kouage32",
-    "value": 13
-   },
-   {
     "name": "Lovepanda",
     "value": 12
    },
    {
     "name": "VA2S",
     "value": 12
+   },
+   {
+    "name": "Hectorr",
+    "value": 11
    },
    {
     "name": "Fleur-IRIS",
@@ -292,10 +296,6 @@
    {
     "name": "Proxymore",
     "value": 10
-   },
-   {
-    "name": "Hectorr",
-    "value": 9
    },
    {
     "name": "LorenzoVisconti",
@@ -471,7 +471,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 2695
+    "value": 2699
    },
    {
     "name": "Proxymore",
@@ -717,7 +717,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 109
+    "value": 113
    },
    {
     "name": "Soumgm14",
