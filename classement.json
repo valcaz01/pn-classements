@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T11:45:01+00:00",
+ "updated": "2027-01-01T11:51:04+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -459,7 +459,7 @@
    },
    {
     "name": "Richesse",
-    "value": 3082
+    "value": 3087
    },
    {
     "name": "tiff34",
@@ -700,12 +700,12 @@
     "value": 146
    },
    {
-    "name": "VA2S",
-    "value": 137
+    "name": "Richesse",
+    "value": 138
    },
    {
-    "name": "Richesse",
-    "value": 133
+    "name": "VA2S",
+    "value": 137
    },
    {
     "name": "-Kaweed",
