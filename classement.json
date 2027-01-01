@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T15:33:02+00:00",
+ "updated": "2027-01-01T15:39:04+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -415,11 +415,11 @@
    },
    {
     "name": "dadou07",
-    "value": 7651
+    "value": 7653
    },
    {
     "name": "Juni_",
-    "value": 7637
+    "value": 7643
    },
    {
     "name": "Padre",
@@ -467,11 +467,11 @@
    },
    {
     "name": "thomas09249",
-    "value": 2812
+    "value": 2816
    },
    {
     "name": "Hectorr",
-    "value": 2752
+    "value": 2756
    },
    {
     "name": "Proxymore",
@@ -575,7 +575,7 @@
    },
    {
     "name": "Loopita",
-    "value": 914
+    "value": 920
    },
    {
     "name": "Fleur-IRIS",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Juni_",
-    "value": 1675
+    "value": 1681
    },
    {
     "name": "apo4020",
@@ -625,7 +625,7 @@
    },
    {
     "name": "dadou07",
-    "value": 621
+    "value": 623
    },
    {
     "name": "kouage32",
@@ -637,7 +637,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 450
+    "value": 454
    },
    {
     "name": "Fleur-IRIS",
@@ -685,11 +685,15 @@
    },
    {
     "name": "Hectorr",
-    "value": 166
+    "value": 170
    },
    {
     "name": "tiff34",
     "value": 164
+   },
+   {
+    "name": "Loopita",
+    "value": 154
    },
    {
     "name": "ydob",
@@ -698,10 +702,6 @@
    {
     "name": "Lovepanda",
     "value": 149
-   },
-   {
-    "name": "Loopita",
-    "value": 148
    },
    {
     "name": "Richesse",
@@ -748,11 +748,11 @@
     "value": 65
    },
    {
-    "name": "EvoVIII",
-    "value": 56
+    "name": "oxhabboxo02",
+    "value": 61
    },
    {
-    "name": "oxhabboxo02",
+    "name": "EvoVIII",
     "value": 56
    },
    {
