@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T00:44:33+00:00",
+ "updated": "2027-01-01T00:50:34+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -21,7 +21,7 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 245
+    "value": 246
    },
    {
     "name": "Pantheon_",
@@ -282,11 +282,11 @@
     "value": 10
    },
    {
-    "name": "Edri",
-    "value": 8
+    "name": "habbo-160-3",
+    "value": 9
    },
    {
-    "name": "habbo-160-3",
+    "name": "Edri",
     "value": 8
    },
    {
