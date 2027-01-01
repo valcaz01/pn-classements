@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T12:51:04+00:00",
+ "updated": "2027-01-01T12:57:03+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -451,7 +451,7 @@
    },
    {
     "name": "-Massimo-",
-    "value": 3330
+    "value": 3335
    },
    {
     "name": "L.Chevalier30",
@@ -483,11 +483,11 @@
    },
    {
     "name": "kouage32",
-    "value": 2019
+    "value": 2023
    },
    {
     "name": "Mr.Dino",
-    "value": 1975
+    "value": 1980
    },
    {
     "name": ".Libellule",
@@ -629,11 +629,11 @@
    },
    {
     "name": "kouage32",
-    "value": 514
+    "value": 518
    },
    {
     "name": "-Massimo-",
-    "value": 444
+    "value": 449
    },
    {
     "name": "Fleur-IRIS",
@@ -784,6 +784,10 @@
     "value": 39
    },
    {
+    "name": "Mr.Dino",
+    "value": 35
+   },
+   {
     "name": "Liberty.City",
     "value": 33
    },
@@ -793,10 +797,6 @@
    },
    {
     "name": "Mephistos",
-    "value": 30
-   },
-   {
-    "name": "Mr.Dino",
     "value": 30
    },
    {
