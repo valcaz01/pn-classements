@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T16:27:04+00:00",
+ "updated": "2027-01-01T16:33:03+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -17,7 +17,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 262
+    "value": 265
    },
    {
     "name": "habbo-160-3",
@@ -60,11 +60,11 @@
     "value": 153
    },
    {
-    "name": "Proxymore",
-    "value": 150
+    "name": "thomas09249",
+    "value": 151
    },
    {
-    "name": "thomas09249",
+    "name": "Proxymore",
     "value": 150
    },
    {
@@ -230,20 +230,20 @@
     "value": 36
    },
    {
+    "name": "thomas09249",
+    "value": 28
+   },
+   {
     "name": "L.Chevalier30",
     "value": 27
    },
    {
-    "name": "thomas09249",
-    "value": 27
+    "name": "andrew16a",
+    "value": 26
    },
    {
     "name": "BiBiCHarBo",
     "value": 25
-   },
-   {
-    "name": "andrew16a",
-    "value": 23
    },
    {
     "name": "Pantheon_",
@@ -411,11 +411,11 @@
   "total": [
    {
     "name": "andrew16a",
-    "value": 8110
+    "value": 8114
    },
    {
     "name": "Juni_",
-    "value": 7686
+    "value": 7692
    },
    {
     "name": "dadou07",
@@ -451,11 +451,11 @@
    },
    {
     "name": "-Massimo-",
-    "value": 3388
+    "value": 3392
    },
    {
     "name": "L.Chevalier30",
-    "value": 3105
+    "value": 3107
    },
    {
     "name": "Richesse",
@@ -467,7 +467,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 2861
+    "value": 2866
    },
    {
     "name": "Hectorr",
@@ -613,15 +613,15 @@
   "week": [
    {
     "name": "Juni_",
-    "value": 1724
+    "value": 1730
+   },
+   {
+    "name": "andrew16a",
+    "value": 1052
    },
    {
     "name": "apo4020",
     "value": 1050
-   },
-   {
-    "name": "andrew16a",
-    "value": 1048
    },
    {
     "name": "dadou07",
@@ -633,11 +633,11 @@
    },
    {
     "name": "-Massimo-",
-    "value": 502
+    "value": 506
    },
    {
     "name": "thomas09249",
-    "value": 499
+    "value": 504
    },
    {
     "name": "Fleur-IRIS",
@@ -653,7 +653,7 @@
    },
    {
     "name": "L.Chevalier30",
-    "value": 324
+    "value": 326
    },
    {
     "name": "NOCARDIO",
