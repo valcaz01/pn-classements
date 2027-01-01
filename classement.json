@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T02:32:33+00:00",
+ "updated": "2027-01-01T02:38:38+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
    {
     "name": "tiff34",
-    "value": 330
+    "value": 331
    },
    {
     "name": "dadou07",
@@ -44,12 +44,12 @@
     "value": 175
    },
    {
-    "name": "Icarem",
-    "value": 166
+    "name": "Juni_",
+    "value": 167
    },
    {
-    "name": "Juni_",
-    "value": 164
+    "name": "Icarem",
+    "value": 166
    },
    {
     "name": ".Libellule",
@@ -117,7 +117,7 @@
    },
    {
     "name": "VA2S",
-    "value": 76
+    "value": 79
    },
    {
     "name": "Mi,hermano",
@@ -211,7 +211,7 @@
    },
    {
     "name": "Juni_",
-    "value": 37
+    "value": 40
    },
    {
     "name": "Richesse",
@@ -227,7 +227,7 @@
    },
    {
     "name": "tiff34",
-    "value": 34
+    "value": 35
    },
    {
     "name": "BiBiCHarBo",
@@ -274,6 +274,10 @@
     "value": 12
    },
    {
+    "name": "VA2S",
+    "value": 11
+   },
+   {
     "name": "Fleur-IRIS",
     "value": 10
    },
@@ -287,10 +291,6 @@
    },
    {
     "name": "Edri",
-    "value": 8
-   },
-   {
-    "name": "VA2S",
     "value": 8
    },
    {
@@ -463,7 +463,7 @@
    },
    {
     "name": "tiff34",
-    "value": 3016
+    "value": 3020
    },
    {
     "name": "thomas09249",
@@ -681,7 +681,7 @@
    },
    {
     "name": "tiff34",
-    "value": 160
+    "value": 164
    },
    {
     "name": "ydob",
