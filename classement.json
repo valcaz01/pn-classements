@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T11:21:05+00:00",
+ "updated": "2027-01-01T11:27:03+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -768,6 +768,10 @@
     "value": 42
    },
    {
+    "name": "YliesQuartz",
+    "value": 41
+   },
+   {
     "name": ":::A:::UNICORN",
     "value": 40
    },
@@ -778,10 +782,6 @@
    {
     "name": "DjMoussToff",
     "value": 39
-   },
-   {
-    "name": "YliesQuartz",
-    "value": 37
    },
    {
     "name": "Liberty.City",
