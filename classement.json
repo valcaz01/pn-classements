@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T15:27:02+00:00",
+ "updated": "2027-01-01T15:33:02+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -65,7 +65,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 149
+    "value": 150
    },
    {
     "name": "Shizuku",
@@ -231,7 +231,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 26
+    "value": 27
    },
    {
     "name": "BiBiCHarBo",
@@ -310,6 +310,10 @@
     "value": 9
    },
    {
+    "name": "Loopita",
+    "value": 8
+   },
+   {
     "name": "-Kaweed",
     "value": 7
    },
@@ -320,10 +324,6 @@
    {
     "name": "Icarem",
     "value": 7
-   },
-   {
-    "name": "Loopita",
-    "value": 6
    },
    {
     "name": "Piingouin.",
@@ -419,7 +419,7 @@
    },
    {
     "name": "Juni_",
-    "value": 7631
+    "value": 7637
    },
    {
     "name": "Padre",
@@ -467,11 +467,11 @@
    },
    {
     "name": "thomas09249",
-    "value": 2807
+    "value": 2812
    },
    {
     "name": "Hectorr",
-    "value": 2747
+    "value": 2752
    },
    {
     "name": "Proxymore",
@@ -575,7 +575,7 @@
    },
    {
     "name": "Loopita",
-    "value": 913
+    "value": 914
    },
    {
     "name": "Fleur-IRIS",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Juni_",
-    "value": 1669
+    "value": 1675
    },
    {
     "name": "apo4020",
@@ -637,7 +637,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 445
+    "value": 450
    },
    {
     "name": "Fleur-IRIS",
@@ -684,12 +684,12 @@
     "value": 176
    },
    {
-    "name": "tiff34",
-    "value": 164
+    "name": "Hectorr",
+    "value": 166
    },
    {
-    "name": "Hectorr",
-    "value": 161
+    "name": "tiff34",
+    "value": 164
    },
    {
     "name": "ydob",
@@ -701,7 +701,7 @@
    },
    {
     "name": "Loopita",
-    "value": 147
+    "value": 148
    },
    {
     "name": "Richesse",
@@ -752,12 +752,12 @@
     "value": 56
    },
    {
-    "name": "Popup",
+    "name": "oxhabboxo02",
     "value": 56
    },
    {
-    "name": "oxhabboxo02",
-    "value": 52
+    "name": "Popup",
+    "value": 56
    },
    {
     "name": "YliesQuartz",
