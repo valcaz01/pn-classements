@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T15:21:06+00:00",
+ "updated": "2027-01-01T15:27:02+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -21,7 +21,7 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 248
+    "value": 250
    },
    {
     "name": "Pantheon_",
@@ -270,6 +270,10 @@
     "value": 15
    },
    {
+    "name": "habbo-160-3",
+    "value": 13
+   },
+   {
     "name": ".Libellule",
     "value": 12
    },
@@ -280,10 +284,6 @@
    {
     "name": "VA2S",
     "value": 12
-   },
-   {
-    "name": "habbo-160-3",
-    "value": 11
    },
    {
     "name": "Hectorr",
@@ -419,7 +419,7 @@
    },
    {
     "name": "Juni_",
-    "value": 7628
+    "value": 7631
    },
    {
     "name": "Padre",
@@ -467,11 +467,11 @@
    },
    {
     "name": "thomas09249",
-    "value": 2802
+    "value": 2807
    },
    {
     "name": "Hectorr",
-    "value": 2741
+    "value": 2747
    },
    {
     "name": "Proxymore",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Juni_",
-    "value": 1666
+    "value": 1669
    },
    {
     "name": "apo4020",
@@ -636,12 +636,12 @@
     "value": 489
    },
    {
-    "name": "Fleur-IRIS",
-    "value": 443
+    "name": "thomas09249",
+    "value": 445
    },
    {
-    "name": "thomas09249",
-    "value": 440
+    "name": "Fleur-IRIS",
+    "value": 443
    },
    {
     "name": ".:Maye05:.",
@@ -689,7 +689,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 155
+    "value": 161
    },
    {
     "name": "ydob",
