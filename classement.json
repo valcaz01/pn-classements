@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T12:21:03+00:00",
+ "updated": "2027-01-01T12:27:07+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -109,7 +109,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 85
+    "value": 88
    },
    {
     "name": "VA2S",
@@ -294,6 +294,10 @@
     "value": 10
    },
    {
+    "name": "Hectorr",
+    "value": 9
+   },
+   {
     "name": "LorenzoVisconti",
     "value": 9
    },
@@ -312,10 +316,6 @@
    {
     "name": "Icarem",
     "value": 7
-   },
-   {
-    "name": "Hectorr",
-    "value": 6
    },
    {
     "name": "Loopita",
@@ -471,7 +471,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 2691
+    "value": 2695
    },
    {
     "name": "Proxymore",
@@ -717,7 +717,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 105
+    "value": 109
    },
    {
     "name": "Soumgm14",
