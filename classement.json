@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T22:42:35+00:00",
+ "updated": "2027-01-01T22:48:34+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -676,12 +676,12 @@
     "value": 275
    },
    {
-    "name": ".Libellule",
-    "value": 203
+    "name": "UriAile1100",
+    "value": 204
    },
    {
-    "name": "UriAile1100",
-    "value": 200
+    "name": ".Libellule",
+    "value": 203
    },
    {
     "name": "Padre",
