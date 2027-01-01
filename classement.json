@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T14:21:03+00:00",
+ "updated": "2027-01-01T14:27:05+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -419,7 +419,7 @@
    },
    {
     "name": "Juni_",
-    "value": 7585
+    "value": 7591
    },
    {
     "name": "Padre",
@@ -427,7 +427,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 5240
+    "value": 5246
    },
    {
     "name": "habbo-160-3",
@@ -483,7 +483,7 @@
    },
    {
     "name": "kouage32",
-    "value": 2074
+    "value": 2080
    },
    {
     "name": "Mr.Dino",
@@ -491,7 +491,7 @@
    },
    {
     "name": ".Libellule",
-    "value": 1918
+    "value": 1924
    },
    {
     "name": "Systex",
@@ -539,7 +539,7 @@
    },
    {
     "name": "xX_Reiina_Xx",
-    "value": 1309
+    "value": 1314
    },
    {
     "name": "Thomaaas28",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Juni_",
-    "value": 1623
+    "value": 1629
    },
    {
     "name": "apo4020",
@@ -629,7 +629,7 @@
    },
    {
     "name": "kouage32",
-    "value": 569
+    "value": 575
    },
    {
     "name": "-Massimo-",
@@ -657,19 +657,19 @@
    },
    {
     "name": "NOCARDIO",
-    "value": 285
+    "value": 288
    },
    {
     "name": "baptiste_duvert",
     "value": 275
    },
    {
-    "name": "BiBiCHarBo",
-    "value": 248
+    "name": "Pantheon_",
+    "value": 252
    },
    {
-    "name": "Pantheon_",
-    "value": 246
+    "name": "BiBiCHarBo",
+    "value": 248
    },
    {
     "name": "UriAile1100",
@@ -681,7 +681,7 @@
    },
    {
     "name": ".Libellule",
-    "value": 168
+    "value": 174
    },
    {
     "name": "tiff34",
@@ -725,7 +725,7 @@
    },
    {
     "name": "xX_Reiina_Xx",
-    "value": 83
+    "value": 88
    },
    {
     "name": "charlie-XCX123",
@@ -772,6 +772,10 @@
     "value": 42
    },
    {
+    "name": "oxhabboxo02",
+    "value": 42
+   },
+   {
     "name": ":::A:::UNICORN",
     "value": 40
    },
@@ -786,10 +790,6 @@
    {
     "name": "Mr.Dino",
     "value": 38
-   },
-   {
-    "name": "oxhabboxo02",
-    "value": 36
    },
    {
     "name": "Liberty.City",
