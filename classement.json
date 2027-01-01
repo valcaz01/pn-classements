@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T17:33:05+00:00",
+ "updated": "2027-01-01T17:39:01+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -133,7 +133,7 @@
    },
    {
     "name": "Piingouin.",
-    "value": 67
+    "value": 71
    },
    {
     "name": "ydob",
@@ -200,7 +200,7 @@
     "value": 41
    },
    {
-    "name": "Zebra-",
+    "name": "xX_Reiina_Xx",
     "value": 40
    }
   ],
@@ -298,6 +298,10 @@
     "value": 10
    },
    {
+    "name": "Piingouin.",
+    "value": 10
+   },
+   {
     "name": "Proxymore",
     "value": 10
    },
@@ -330,10 +334,6 @@
     "value": 6
    },
    {
-    "name": "Piingouin.",
-    "value": 6
-   },
-   {
     "name": "UriAile1100",
     "value": 6
    },
@@ -354,6 +354,10 @@
     "value": 5
    },
    {
+    "name": "xX_Reiina_Xx",
+    "value": 5
+   },
+   {
     "name": "baptiste_duvert",
     "value": 4
    },
@@ -367,10 +371,6 @@
    },
    {
     "name": "NOCARDIO",
-    "value": 4
-   },
-   {
-    "name": "xX_Reiina_Xx",
     "value": 4
    },
    {
@@ -415,7 +415,7 @@
    },
    {
     "name": "Juni_",
-    "value": 7740
+    "value": 7746
    },
    {
     "name": "dadou07",
@@ -451,7 +451,7 @@
    },
    {
     "name": "-Massimo-",
-    "value": 3405
+    "value": 3410
    },
    {
     "name": "L.Chevalier30",
@@ -471,7 +471,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 2796
+    "value": 2801
    },
    {
     "name": "Proxymore",
@@ -535,7 +535,7 @@
    },
    {
     "name": "xX_Reiina_Xx",
-    "value": 1353
+    "value": 1358
    },
    {
     "name": "fym",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Juni_",
-    "value": 1778
+    "value": 1784
    },
    {
     "name": "andrew16a",
@@ -633,7 +633,7 @@
    },
    {
     "name": "-Massimo-",
-    "value": 519
+    "value": 524
    },
    {
     "name": "thomas09249",
@@ -673,7 +673,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 210
+    "value": 215
    },
    {
     "name": "UriAile1100",
@@ -713,7 +713,7 @@
    },
    {
     "name": "xX_Reiina_Xx",
-    "value": 127
+    "value": 132
    },
    {
     "name": "-Kaweed",
@@ -729,7 +729,7 @@
    },
    {
     "name": "oxhabboxo02",
-    "value": 94
+    "value": 97
    },
    {
     "name": "charlie-XCX123",
