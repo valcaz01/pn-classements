@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T17:51:02+00:00",
+ "updated": "2027-01-01T17:57:04+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -9,11 +9,11 @@
    },
    {
     "name": "dadou07",
-    "value": 316
+    "value": 317
    },
    {
     "name": "BiBiCHarBo",
-    "value": 290
+    "value": 293
    },
    {
     "name": "andrew16a",
@@ -215,7 +215,7 @@
    },
    {
     "name": "dadou07",
-    "value": 42
+    "value": 43
    },
    {
     "name": "tiff34",
@@ -230,6 +230,10 @@
     "value": 36
    },
    {
+    "name": "BiBiCHarBo",
+    "value": 28
+   },
+   {
     "name": "thomas09249",
     "value": 28
    },
@@ -240,10 +244,6 @@
    {
     "name": "andrew16a",
     "value": 26
-   },
-   {
-    "name": "BiBiCHarBo",
-    "value": 25
    },
    {
     "name": "Pantheon_",
@@ -378,15 +378,15 @@
     "value": 4
    },
    {
+    "name": ".Dylan.",
+    "value": 3
+   },
+   {
     "name": "YT-MrPA",
     "value": 3
    },
    {
     "name": ".:Krustiz:.",
-    "value": 2
-   },
-   {
-    "name": ".Dylan.",
     "value": 2
    },
    {
@@ -471,7 +471,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 2812
+    "value": 2813
    },
    {
     "name": "Proxymore",
@@ -673,7 +673,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 226
+    "value": 227
    },
    {
     "name": "UriAile1100",
