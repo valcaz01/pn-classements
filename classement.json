@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T15:51:04+00:00",
+ "updated": "2027-01-01T15:57:01+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -109,7 +109,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 90
+    "value": 91
    },
    {
     "name": "VA2S",
@@ -278,16 +278,16 @@
     "value": 12
    },
    {
+    "name": "Hectorr",
+    "value": 12
+   },
+   {
     "name": "Lovepanda",
     "value": 12
    },
    {
     "name": "VA2S",
     "value": 12
-   },
-   {
-    "name": "Hectorr",
-    "value": 11
    },
    {
     "name": "Fleur-IRIS",
@@ -415,7 +415,7 @@
    },
    {
     "name": "Juni_",
-    "value": 7655
+    "value": 7661
    },
    {
     "name": "dadou07",
@@ -423,7 +423,7 @@
    },
    {
     "name": "Padre",
-    "value": 6747
+    "value": 6752
    },
    {
     "name": "Pantheon_",
@@ -467,11 +467,11 @@
    },
    {
     "name": "thomas09249",
-    "value": 2828
+    "value": 2832
    },
    {
     "name": "Hectorr",
-    "value": 2765
+    "value": 2770
    },
    {
     "name": "Proxymore",
@@ -575,7 +575,7 @@
    },
    {
     "name": "Loopita",
-    "value": 920
+    "value": 923
    },
    {
     "name": "Fleur-IRIS",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Juni_",
-    "value": 1693
+    "value": 1699
    },
    {
     "name": "apo4020",
@@ -637,7 +637,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 466
+    "value": 470
    },
    {
     "name": "Fleur-IRIS",
@@ -681,11 +681,11 @@
    },
    {
     "name": "Padre",
-    "value": 182
+    "value": 187
    },
    {
     "name": "Hectorr",
-    "value": 179
+    "value": 184
    },
    {
     "name": "tiff34",
@@ -693,7 +693,7 @@
    },
    {
     "name": "Loopita",
-    "value": 154
+    "value": 157
    },
    {
     "name": "ydob",
