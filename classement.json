@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T22:48:34+00:00",
+ "updated": "2027-01-01T22:54:32+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -61,7 +61,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 151
+    "value": 153
    },
    {
     "name": "Proxymore",
@@ -230,12 +230,12 @@
     "value": 36
    },
    {
-    "name": "BiBiCHarBo",
-    "value": 29
+    "name": "thomas09249",
+    "value": 30
    },
    {
-    "name": "thomas09249",
-    "value": 28
+    "name": "BiBiCHarBo",
+    "value": 29
    },
    {
     "name": "L.Chevalier30",
@@ -467,11 +467,11 @@
    },
    {
     "name": "Hectorr",
-    "value": 2888
+    "value": 2893
    },
    {
     "name": "thomas09249",
-    "value": 2876
+    "value": 2879
    },
    {
     "name": "Proxymore",
@@ -637,7 +637,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 514
+    "value": 517
    },
    {
     "name": "Fleur-IRIS",
@@ -656,12 +656,12 @@
     "value": 326
    },
    {
-    "name": "NOCARDIO",
+    "name": "Hectorr",
     "value": 307
    },
    {
-    "name": "Hectorr",
-    "value": 302
+    "name": "NOCARDIO",
+    "value": 307
    },
    {
     "name": "Pantheon_",
