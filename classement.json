@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T23:00:33+00:00",
+ "updated": "2027-01-01T23:06:33+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -113,7 +113,7 @@
    },
    {
     "name": "VA2S",
-    "value": 80
+    "value": 82
    },
    {
     "name": "Systex",
@@ -270,6 +270,10 @@
     "value": 15
    },
    {
+    "name": "VA2S",
+    "value": 14
+   },
+   {
     "name": "habbo-160-3",
     "value": 13
    },
@@ -287,10 +291,6 @@
    },
    {
     "name": "Piingouin.",
-    "value": 12
-   },
-   {
-    "name": "VA2S",
     "value": 12
    },
    {
@@ -499,7 +499,7 @@
    },
    {
     "name": "VA2S",
-    "value": 1799
+    "value": 1801
    },
    {
     "name": "Shizuku",
@@ -713,7 +713,7 @@
    },
    {
     "name": "VA2S",
-    "value": 137
+    "value": 139
    },
    {
     "name": "-Kaweed",
