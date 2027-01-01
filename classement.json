@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T11:03:04+00:00",
+ "updated": "2027-01-01T11:09:03+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
    {
     "name": "tiff34",
-    "value": 332
+    "value": 333
    },
    {
     "name": "dadou07",
@@ -222,11 +222,11 @@
     "value": 38
    },
    {
-    "name": "apo4020",
-    "value": 36
+    "name": "tiff34",
+    "value": 37
    },
    {
-    "name": "tiff34",
+    "name": "apo4020",
     "value": 36
    },
    {
@@ -487,7 +487,7 @@
    },
    {
     "name": "Mr.Dino",
-    "value": 1963
+    "value": 1965
    },
    {
     "name": ".Libellule",
@@ -808,8 +808,8 @@
     "value": 27
    },
    {
-    "name": "Proxymore",
-    "value": 26
+    "name": "YliesQuartz",
+    "value": 27
    }
   ]
  }
