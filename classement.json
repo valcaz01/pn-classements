@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T20:03:03+00:00",
+ "updated": "2027-01-01T20:09:03+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -73,7 +73,7 @@
    },
    {
     "name": "Shizuku",
-    "value": 147
+    "value": 148
    },
    {
     "name": "Zebigboss13140",
@@ -439,7 +439,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 4925
+    "value": 4931
    },
    {
     "name": "Heezia",
@@ -471,7 +471,7 @@
    },
    {
     "name": "Hectorr",
-    "value": 2850
+    "value": 2853
    },
    {
     "name": "Proxymore",
@@ -664,16 +664,16 @@
     "value": 275
    },
    {
+    "name": "BiBiCHarBo",
+    "value": 271
+   },
+   {
     "name": "Pantheon_",
     "value": 269
    },
    {
-    "name": "BiBiCHarBo",
-    "value": 265
-   },
-   {
     "name": "Hectorr",
-    "value": 264
+    "value": 267
    },
    {
     "name": "UriAile1100",
