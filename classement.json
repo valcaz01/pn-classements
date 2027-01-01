@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T13:45:02+00:00",
+ "updated": "2027-01-01T13:51:02+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -53,7 +53,7 @@
    },
    {
     "name": ".Libellule",
-    "value": 163
+    "value": 164
    },
    {
     "name": "pevanq640",
@@ -302,15 +302,15 @@
     "value": 9
    },
    {
+    "name": ".Libellule",
+    "value": 8
+   },
+   {
     "name": "Edri",
     "value": 8
    },
    {
     "name": "-Kaweed",
-    "value": 7
-   },
-   {
-    "name": ".Libellule",
     "value": 7
    },
    {
@@ -419,7 +419,7 @@
    },
    {
     "name": "Juni_",
-    "value": 7556
+    "value": 7560
    },
    {
     "name": "Padre",
@@ -451,7 +451,7 @@
    },
    {
     "name": "-Massimo-",
-    "value": 3356
+    "value": 3360
    },
    {
     "name": "L.Chevalier30",
@@ -483,7 +483,7 @@
    },
    {
     "name": "kouage32",
-    "value": 2045
+    "value": 2048
    },
    {
     "name": "Mr.Dino",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Juni_",
-    "value": 1594
+    "value": 1598
    },
    {
     "name": "apo4020",
@@ -629,11 +629,11 @@
    },
    {
     "name": "kouage32",
-    "value": 540
+    "value": 543
    },
    {
     "name": "-Massimo-",
-    "value": 470
+    "value": 474
    },
    {
     "name": "Fleur-IRIS",
@@ -661,7 +661,7 @@
    },
    {
     "name": "NOCARDIO",
-    "value": 261
+    "value": 262
    },
    {
     "name": "BiBiCHarBo",
