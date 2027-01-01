@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T11:27:03+00:00",
+ "updated": "2027-01-01T11:33:07+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -756,6 +756,10 @@
     "value": 50
    },
    {
+    "name": "YliesQuartz",
+    "value": 46
+   },
+   {
     "name": "p@chk@",
     "value": 43
    },
@@ -766,10 +770,6 @@
    {
     "name": "O-Deimos",
     "value": 42
-   },
-   {
-    "name": "YliesQuartz",
-    "value": 41
    },
    {
     "name": ":::A:::UNICORN",
