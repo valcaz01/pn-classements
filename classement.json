@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T13:21:02+00:00",
+ "updated": "2027-01-02T13:27:04+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -21,7 +21,7 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 253
+    "value": 255
    },
    {
     "name": "Pantheon_",
@@ -266,16 +266,16 @@
     "value": 18
    },
    {
+    "name": "habbo-160-3",
+    "value": 18
+   },
+   {
     "name": "fixy94",
     "value": 17
    },
    {
     "name": "Hectorr",
     "value": 17
-   },
-   {
-    "name": "habbo-160-3",
-    "value": 16
    },
    {
     "name": "VA2S",
@@ -318,6 +318,10 @@
     "value": 9
    },
    {
+    "name": "NOCARDIO",
+    "value": 8
+   },
+   {
     "name": "-Kaweed",
     "value": 7
    },
@@ -335,10 +339,6 @@
    },
    {
     "name": "LesdixGaga",
-    "value": 6
-   },
-   {
-    "name": "NOCARDIO",
     "value": 6
    },
    {
@@ -419,7 +419,7 @@
    },
    {
     "name": "dadou07",
-    "value": 7703
+    "value": 7709
    },
    {
     "name": "Padre",
@@ -483,7 +483,7 @@
    },
    {
     "name": "kouage32",
-    "value": 2224
+    "value": 2228
    },
    {
     "name": "Mr.Dino",
@@ -625,11 +625,11 @@
    },
    {
     "name": "kouage32",
-    "value": 719
+    "value": 723
    },
    {
     "name": "dadou07",
-    "value": 673
+    "value": 679
    },
    {
     "name": "-Massimo-",
