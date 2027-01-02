@@ -8,11 +8,13 @@ from urllib.parse import parse_qs, urlsplit
 
 from boutique_flash import edit_form, topic_path
 from boutique_forum import author_path, fields, local, unique
-from boutique_pe import PARIS, TOPIC
+from boutique_pe import PARIS
 
 LOG = logging.getLogger("pn.suggestions")
 FORUM = "/f10-suggestions-des-membres"
 LIST = re.compile(r"/f10(?:p(\d+))?-[a-zA-Z0-9-]+")
+# Forumactif conserve les traits de soulignement du pseudo dans le lien du sujet.
+TOPIC = re.compile(r"/t([1-9]\d*)-[a-zA-Z0-9_-]+")
 TITLE = "[PN] Suggestion de "
 ACTIVE = ("Suggestion · ", "Consultation en cours · ")
 WAIT = "En attente d’étude par la Supervision"
@@ -23,6 +25,10 @@ MIN_ID = 906
 def deadline(posted):
     # J+7 à 23 h 59 inclus. Compter en dates locales, y compris au changement d'heure.
     return datetime.combine(posted.astimezone(PARIS).date()+timedelta(days=8), time(), PARIS)
+
+
+def active_description(end):
+    return "Consultation en cours · Fin des votes le "+(end-timedelta(days=1)).strftime("%d/%m/%Y")
 
 
 def discover(forum, path):
@@ -170,7 +176,7 @@ def process(forum, tid, path, now, verifying=False):
     if not due:
         if not poll.close:
             return "terminé",0  # Fermeture anticipée manuelle.
-        text = "Consultation en cours · Fin des votes le "+(poll.end-timedelta(days=1)).strftime("%d/%m/%Y")
+        text = active_description(poll.end)
         color = BLUE
     elif poll.close:
         if verifying:
@@ -230,6 +236,16 @@ def cycle(forum, now=None):
                     raise
                 if poll:
                     forum.suggestions_status="v1-sondage-ok" if poll.close else "v1-clos"
+                    # Ce contrôle initial a déjà relu le vote natif. Si l'affichage est à jour,
+                    # enregistrer l'échéance localement, y compris après une réouverture.
+                    if (poll.close and poll.end > now and poll.color == BLUE
+                            and poll.text == active_description(poll.end)):
+                        with db:
+                            saved = db.execute("""UPDATE suggestions_pn SET etat='planifié',reveil=?,bail=0
+                                WHERE tid=? AND path=? AND bail<=? AND etat IN ('nouveau','terminé','planifié')""",
+                                (poll.end.timestamp(),tid,topics[tid],ts))
+                        if saved.rowcount == 1:
+                            forum.suggestions_status=poll.end.strftime("v2-planifié-%Y%m%d-%H%M")
             return
     if not db.execute(schedule,(ts,ts)).fetchone():
         return

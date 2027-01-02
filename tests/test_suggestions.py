@@ -55,7 +55,8 @@ class Fake(Forum):
         q=parse_qs(url.query)
         self.reads.append(href)
         if path in self.pages:
-            html="".join(f'<dd class="dterm"><a class="topictitle" href="/t{i}-exemple">{self.subject}</a>'
+            slug = getattr(self, "slug", "exemple")
+            html="".join(f'<dd class="dterm"><a class="topictitle" href="/t{i}-{slug}">{self.subject}</a>'
                          f'<span class="topic-description">{self.description}</span></dd>' for i in self.pages[path])
             return doc(path,html+f'<div class="pagination"><a href="{PAGE if PAGE in self.pages else s.FORUM}">2</a></div>')
         if path.startswith("/t"):
@@ -67,7 +68,7 @@ class Fake(Forum):
                 vote+=f'<a href="{path}?vote=viewresult">Résultats</a>'
             else:
                 vote+='<span>Sondage clos</span>'
-            day="Aujourd’hui à 10:15" if self.relative else "Mer 23 Déc 2026 - 10:15"
+            day="Aujourd’hui à 10:15" if self.relative else getattr(self, "day", "Mer 23 Déc 2026 - 10:15")
             return doc(path,f'<div class="sub-header-path"><a href="{s.FORUM}"></a><a href="/f{self.fid}-exemple"></a></div>'
                        f'<div class="content"><fieldset class="polls">{results}</fieldset><div class="right-box">{vote}</div></div><div class="post" id="p42">'
                        f'<div class="postprofile-name"><a href="/u2">Exemple</a></div><div class="topic-date">{day}</div>'
@@ -115,6 +116,48 @@ class Tests(unittest.TestCase):
         for month,elapsed in ((3,191),(10,193)):
             start=datetime(2026,month,23,tzinfo=PARIS)
             self.assertEqual(s.deadline(start).timestamp()-start.timestamp(),elapsed*3600)
+
+    def test_slug_underscore_year_boundary_and_change_of_vote(self):
+        f=self.f
+        f.slug="pn-suggestion-de-exemple_-nouveau-bareme"
+        f.day="Jeu 31 Déc 2026 - 19:02"
+        f.start=int(datetime(2026,12,31,19,2,50,tzinfo=PARIS).timestamp())
+        f.description="Consultation en cours · Fin des votes le 07/01/2027"
+        f.color,f.length,f.ballots=s.BLUE,"8",[3,2]
+        now=datetime(2027,1,2,2,20,tzinfo=PARIS)
+        end=datetime(2027,1,8,tzinfo=PARIS)
+        self.assertEqual(s.discover(f,s.FORUM)[0],{906:"/t906-"+f.slug})
+        s.cycle(f,now)
+        self.assertEqual(f.store.execute("SELECT etat,reveil,bail FROM suggestions_pn").fetchall(),
+                         [("planifié",end.timestamp(),0)])
+        self.assertEqual(f.suggestions_status,"v2-planifié-20270108-0000")
+        self.assertFalse(f.edits+f.closes)
+        # Changement de choix avant l'échéance. Le compteur ne doit pas être figé au démarrage.
+        f.ballots=[2,3]
+        s.cycle(f,end-timedelta(seconds=1))
+        self.assertFalse(f.edits+f.closes)
+        s.cycle(f,end)
+        f.length="7.20637"
+        s.cycle(f,end+timedelta(seconds=5))
+        self.assertEqual((len(f.closes),len(f.edits)),(1,1))
+        self.assertEqual((f.ballots,f.description),([2,3],s.WAIT))
+
+    def test_reopened_poll_rearmed_only_after_confirmation(self):
+        f=self.f
+        f.description,f.color,f.mode,f.length=DATE,s.BLUE,"","1.27"
+        s.cycle(f,POSTED+timedelta(days=2))
+        s.cycle(f,POSTED+timedelta(days=2))
+        def state():
+            return f.store.execute("SELECT etat,reveil FROM suggestions_pn").fetchone()
+        self.assertEqual(state(),("terminé",0))
+        del f.suggestions_status
+        s.cycle(f,POSTED+timedelta(days=3))
+        self.assertEqual(state(),("terminé",0))
+        f.mode,f.length="close_vote","8"
+        del f.suggestions_status
+        s.cycle(f,POSTED+timedelta(days=4))
+        self.assertEqual(state(),("planifié",END.timestamp()))
+        self.assertFalse(f.edits+f.closes)
 
     def test_first_pass_then_schedule_and_verify(self):
         f=self.f
