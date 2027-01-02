@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T15:09:07+00:00",
+ "updated": "2027-01-02T15:15:05+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -354,6 +354,10 @@
     "value": 5
    },
    {
+    "name": "flulaluxx",
+    "value": 5
+   },
+   {
     "name": "gotica",
     "value": 5
    },
@@ -375,10 +379,6 @@
    },
    {
     "name": "baptiste_duvert",
-    "value": 4
-   },
-   {
-    "name": "flulaluxx",
     "value": 4
    },
    {
@@ -415,7 +415,7 @@
    },
    {
     "name": "Juni_",
-    "value": 7863
+    "value": 7864
    },
    {
     "name": "dadou07",
@@ -471,7 +471,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 2921
+    "value": 2927
    },
    {
     "name": "Proxymore",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Juni_",
-    "value": 1901
+    "value": 1902
    },
    {
     "name": "andrew16a",
@@ -633,7 +633,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 559
+    "value": 565
    },
    {
     "name": "-Massimo-",
@@ -741,7 +741,7 @@
    },
    {
     "name": "flulaluxx",
-    "value": 77
+    "value": 82
    },
    {
     "name": "Icarem",
@@ -764,15 +764,15 @@
     "value": 56
    },
    {
+    "name": "SangoKush",
+    "value": 48
+   },
+   {
     "name": ":::A:::UNICORN",
     "value": 43
    },
    {
     "name": "p@chk@",
-    "value": 43
-   },
-   {
-    "name": "SangoKush",
     "value": 43
    },
    {
