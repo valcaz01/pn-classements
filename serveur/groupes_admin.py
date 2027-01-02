@@ -4,7 +4,7 @@ import time
 import unicodedata
 from urllib.parse import parse_qs, urlsplit
 
-from boutique_forum import local, unique
+from boutique_forum import SessionExpired, local, unique
 
 NAMES = {
     1:"Administrateurs", 3:"Gradés Débutants", 4:"Gradés Intermédiaires", 5:"Gradés Confirmés",
@@ -27,16 +27,26 @@ def _query(url, **required):
     return query
 
 
+def _check_session(doc, expected):
+    # Forumactif peut répondre 200 avec l'écran de connexion. Sur une vraie
+    # fiche d'utilisateur, le champ de changement de mot de passe est normal.
+    if (not doc.select_one(expected)
+            and doc.select_one('form input[name=password], form input[type=password]')):
+        raise SessionExpired("Reconnexion au panneau des groupes nécessaire")
+
+
 def index(forum):
     if time.monotonic() < getattr(forum,"group_index_expires",0):
         return forum.group_index
     home = forum.page(forum.bank_url)
+    _check_session(home, 'a[href*="sub=groups"], input[name=username_edit]')
     routes = set()
     for a in home.select('a[href*="sub=groups"]'):
         if _key(a.get_text(" ",strip=True)) == "administration des groupes":
             _query(a["href"],part="users_groups",sub="groups")
             routes.add(a["href"])
     doc = forum.page(unique(list(routes)))
+    _check_session(doc, 'a[href*="mode=editgroup"]')
     links = {}
     for link in doc.select('a[href*="mode=editgroup"]'):
         q = _query(link["href"],part="users_groups",sub="groups",mode="editgroup")
@@ -60,6 +70,7 @@ def _scan(forum, gid, target=""):
     for url in pages:
         _query(url,part="users_groups",sub="groups",mode="editgroup",g=gid)
         doc = forum.page(url)
+        _check_session(doc, 'form[name=post_user]')
         title = unique(doc.select('form[name=post] input[name=group_name]')).get("value","")
         if _key(title) != _key(NAMES[gid]):
             raise ValueError("Nom du groupe inattendu")
@@ -148,7 +159,13 @@ def ensure(forum,gid,profile,username,want):
     changes = {"useradd":username} if want else {"user_delete[]":profile[2:]}
     omit = {e["name"] for e in form.select("[name]")} - {"g","mode",button,*changes}
     try:
-        forum.send(form,button,changes,omit)
+        response = forum.send(form,button,changes,omit)
+        if response is not None:
+            _check_session(response, 'form[name=post_user]')
+    except SessionExpired:
+        # SessionExpired dérive de OSError. Laisser le service recréer sa
+        # session, puis refaire l'inventaire avant toute nouvelle écriture.
+        raise
     except (OSError,RuntimeError):
         pass  # Une réponse perdue ne prouve pas l'échec. Ne jamais renvoyer en aveugle.
     updated = read(forum,gid)

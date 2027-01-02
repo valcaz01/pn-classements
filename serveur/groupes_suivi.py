@@ -9,7 +9,7 @@ from urllib.parse import unquote, urlsplit
 
 from bs4 import BeautifulSoup
 from boutique_flash import edit_form, forum_is, topic_path
-from boutique_forum import author_path, unique
+from boutique_forum import SessionExpired, author_path, unique
 from boutique_pe import PARIS
 from rangs_flash import rank
 import groupes_admin
@@ -281,23 +281,29 @@ def process(forum, row):
         check_page(req)
         if (cmd,tid,card,actor) not in commands(req):
             raise Blocked("La demande n’est plus disponible.")
+        step = "Lecture des groupes Direction et Supervision impossible."
         try:
             if management(change)=="manuel":
                 raise Blocked("Traitement manuel uniquement.")
             if actor not in groupes_admin.read(forum,8) and (
                     management(change)=="supervision" or actor not in groupes_admin.read(forum,7)):
                 raise Blocked("Ce changement nécessite un responsable habilité.")
+            step = "Impossible de relire le Flash ou de contrôler son auteur."
             verify_flash(forum,tid,change)
+            step = "Impossible de confirmer la mise à jour de la fiche."
             update(forum,tid,card,change,"En cours · Vérification des groupes du forum…")
+            step = "Modification des groupes non confirmée. Vérifiez les accès avant de réessayer."
             name, detail = apply_groups(forum,change,known,actor)
             stamp = datetime.now(PARIS).strftime("%d/%m/%Y à %H:%M")
             signature = f"Confirmé par {name} le {stamp}"
             info = "Groupes vérifiés · "+detail
         except Blocked as exc:
             signature, info = "", f"À vérifier · {exc} (demande n°{cmd})"
+        except SessionExpired:
+            raise
         except Exception as exc:
-            LOG.warning("Adhésions du Flash %s à contrôler (%s)",tid,type(exc).__name__)
-            signature, info = "", f"À vérifier · Contrôle incomplet. Vérifiez les accès avant de réessayer (demande n°{cmd})."
+            LOG.warning("Flash %s, demande %s : %s (%s)",tid,cmd,step,type(exc).__name__)
+            signature, info = "", f"À vérifier · {step} (demande n°{cmd})"
         with db:
             db.execute("UPDATE groupes_suivi SET statut='retour',retour=?,signature=? WHERE tid=?",
                        (info,signature,tid))
@@ -329,6 +335,21 @@ def cycle(forum):
         db.execute("UPDATE groupes_suivi SET bail=? WHERE tid=?", (time.time()+300,row[0]))
     try:
         process(forum,row)
+    except SessionExpired:
+        # Conserver la commande signée. Au premier échec on prépare le texte
+        # de secours sans le publier. Au second, seule la fiche sera éditée.
+        # Une confirmation déjà enregistrée en phase retour reste intacte.
+        tid, cmd = row[0], row[4]
+        failure = ("À vérifier · Connexion du service interrompue malgré une reconnexion. "
+                   f"Contrôlez les accès avant de réessayer (demande n°{cmd}).")
+        with db:
+            db.execute("""UPDATE groupes_suivi SET
+                       statut=CASE WHEN statut='demandé' AND retour IS NOT NULL THEN 'retour' ELSE statut END,
+                       retour=COALESCE(retour,?), bail=?
+                       WHERE tid=? AND commande=? AND statut IN ('demandé','retour')""",
+                       (failure,time.time()+10,tid,cmd))
+        LOG.warning("Session interrompue pour le Flash %s, demande %s",tid,cmd)
+        raise
     except Exception as exc:
         LOG.warning("Confirmation du Flash %s à reprendre (%s)",row[0],type(exc).__name__)
         with db:

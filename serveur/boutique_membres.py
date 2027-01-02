@@ -732,6 +732,9 @@ class MembersForum(Forum):
         try:
             suivi_rangs.cycle(self)
             groupes_suivi.cycle(self)
+        except SessionExpired:
+            # Boutique.cycle renouvelle la connexion et les liens du panneau.
+            raise
         except Exception as error:
             logging.getLogger("pn.rangs").warning("Suivi à reprendre (%s)",type(error).__name__)
         if failures:
@@ -763,7 +766,7 @@ class MembersForum(Forum):
             except Exception:
                 display["suiviRangs"] = "accès à vérifier"
             # Lecture seule des formulaires d'un rang, d'un accès de pôle et de la Supervision.
-            status = {"source":"panneau-v2"}
+            status = {"source":"panneau-v2", "reconnexion":1}
             def where(exc):
                 return type(exc).__name__+"-"+"-".join(str(f.lineno) for f in traceback.extract_tb(exc.__traceback__)
                     if "groupes_" in f.filename)
