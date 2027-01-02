@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T17:16:05+00:00",
+ "updated": "2027-01-02T17:22:05+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -9,7 +9,7 @@
    },
    {
     "name": "dadou07",
-    "value": 321
+    "value": 324
    },
    {
     "name": "BiBiCHarBo",
@@ -156,12 +156,12 @@
     "value": 58
    },
    {
-    "name": "LesdixGaga",
+    "name": "kouage32",
     "value": 57
    },
    {
-    "name": "kouage32",
-    "value": 56
+    "name": "LesdixGaga",
+    "value": 57
    },
    {
     "name": "fym",
@@ -218,12 +218,12 @@
     "value": 51
    },
    {
-    "name": "Richesse",
-    "value": 48
+    "name": "dadou07",
+    "value": 50
    },
    {
-    "name": "dadou07",
-    "value": 47
+    "name": "Richesse",
+    "value": 48
    },
    {
     "name": "thomas09249",
@@ -255,7 +255,7 @@
    },
    {
     "name": "kouage32",
-    "value": 24
+    "value": 25
    },
    {
     "name": "Hectorr",
@@ -419,7 +419,7 @@
    },
    {
     "name": "dadou07",
-    "value": 7756
+    "value": 7758
    },
    {
     "name": "Padre",
@@ -435,7 +435,7 @@
    },
    {
     "name": "apo4020",
-    "value": 5050
+    "value": 5051
    },
    {
     "name": "BiBiCHarBo",
@@ -479,7 +479,7 @@
    },
    {
     "name": "kouage32",
-    "value": 2349
+    "value": 2352
    },
    {
     "name": "Zebigboss13140",
@@ -559,7 +559,7 @@
    },
    {
     "name": "juju141nam",
-    "value": 1163
+    "value": 1166
    },
    {
     "name": "Monsieur-RF",
@@ -621,15 +621,15 @@
    },
    {
     "name": "apo4020",
-    "value": 1050
+    "value": 1051
    },
    {
     "name": "kouage32",
-    "value": 844
+    "value": 847
    },
    {
     "name": "dadou07",
-    "value": 726
+    "value": 728
    },
    {
     "name": "thomas09249",
@@ -641,7 +641,7 @@
    },
    {
     "name": "NOCARDIO",
-    "value": 479
+    "value": 480
    },
    {
     "name": "Fleur-IRIS",
@@ -720,6 +720,10 @@
     "value": 149
    },
    {
+    "name": "juju141nam",
+    "value": 117
+   },
+   {
     "name": "-Kaweed",
     "value": 116
    },
@@ -732,12 +736,8 @@
     "value": 116
    },
    {
-    "name": "juju141nam",
-    "value": 114
-   },
-   {
     "name": "SangoKush",
-    "value": 112
+    "value": 113
    },
    {
     "name": "YliesQuartz",
@@ -800,15 +800,15 @@
     "value": 38
    },
    {
+    "name": "LMLM",
+    "value": 34
+   },
+   {
     "name": "Edri",
     "value": 33
    },
    {
     "name": "Liberty.City",
-    "value": 33
-   },
-   {
-    "name": "LMLM",
     "value": 33
    }
   ]
