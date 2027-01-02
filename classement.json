@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T15:21:03+00:00",
+ "updated": "2027-01-02T15:27:05+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -141,7 +141,7 @@
    },
    {
     "name": "gotica",
-    "value": 67
+    "value": 69
    },
    {
     "name": "girly12",
@@ -330,6 +330,10 @@
     "value": 7
    },
    {
+    "name": "gotica",
+    "value": 7
+   },
+   {
     "name": "Icarem",
     "value": 7
    },
@@ -355,10 +359,6 @@
    },
    {
     "name": "flulaluxx",
-    "value": 5
-   },
-   {
-    "name": "gotica",
     "value": 5
    },
    {
@@ -415,7 +415,7 @@
    },
    {
     "name": "Juni_",
-    "value": 7864
+    "value": 7868
    },
    {
     "name": "dadou07",
@@ -471,7 +471,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 2931
+    "value": 2936
    },
    {
     "name": "Proxymore",
@@ -483,7 +483,7 @@
    },
    {
     "name": "kouage32",
-    "value": 2250
+    "value": 2254
    },
    {
     "name": "Mr.Dino",
@@ -571,7 +571,7 @@
    },
    {
     "name": "Loopita",
-    "value": 950
+    "value": 954
    },
    {
     "name": "Astreu",
@@ -613,7 +613,7 @@
   "week": [
    {
     "name": "Juni_",
-    "value": 1902
+    "value": 1906
    },
    {
     "name": "andrew16a",
@@ -625,7 +625,7 @@
    },
    {
     "name": "kouage32",
-    "value": 745
+    "value": 749
    },
    {
     "name": "dadou07",
@@ -633,7 +633,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 569
+    "value": 574
    },
    {
     "name": "-Massimo-",
@@ -693,7 +693,7 @@
    },
    {
     "name": "Loopita",
-    "value": 184
+    "value": 188
    },
    {
     "name": "VA2S",
@@ -737,7 +737,7 @@
    },
    {
     "name": "flulaluxx",
-    "value": 86
+    "value": 90
    },
    {
     "name": "charlie-XCX123",
@@ -765,7 +765,7 @@
    },
    {
     "name": "SangoKush",
-    "value": 52
+    "value": 54
    },
    {
     "name": ":::A:::UNICORN",
