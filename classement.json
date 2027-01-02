@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T11:10:04+00:00",
+ "updated": "2027-01-02T11:16:06+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -141,7 +141,7 @@
    },
    {
     "name": "gotica",
-    "value": 64
+    "value": 65
    },
    {
     "name": "girly12",
@@ -390,6 +390,10 @@
     "value": 3
    },
    {
+    "name": "gotica",
+    "value": 3
+   },
+   {
     "name": "YT-MrPA",
     "value": 3
    },
@@ -399,10 +403,6 @@
    },
    {
     "name": "DealerLove",
-    "value": 2
-   },
-   {
-    "name": "EvoVIII",
     "value": 2
    }
   ]
