@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T08:34:05+00:00",
+ "updated": "2027-01-02T08:40:03+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -499,7 +499,7 @@
    },
    {
     "name": "VA2S",
-    "value": 1816
+    "value": 1821
    },
    {
     "name": "Shizuku",
@@ -700,16 +700,16 @@
     "value": 162
    },
    {
+    "name": "VA2S",
+    "value": 159
+   },
+   {
     "name": "xX_Reiina_Xx",
     "value": 156
    },
    {
     "name": "ydob",
     "value": 155
-   },
-   {
-    "name": "VA2S",
-    "value": 154
    },
    {
     "name": "Richesse",
