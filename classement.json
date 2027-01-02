@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T09:46:04+00:00",
+ "updated": "2027-01-02T09:52:06+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -21,7 +21,7 @@
    },
    {
     "name": "habbo-160-3",
-    "value": 250
+    "value": 253
    },
    {
     "name": "Pantheon_",
@@ -29,7 +29,7 @@
    },
    {
     "name": "Richesse",
-    "value": 233
+    "value": 234
    },
    {
     "name": "charlie-XCX123",
@@ -177,7 +177,7 @@
    },
    {
     "name": "Edri",
-    "value": 47
+    "value": 48
    },
    {
     "name": "Monsieur-RF",
@@ -215,7 +215,7 @@
    },
    {
     "name": "Richesse",
-    "value": 47
+    "value": 48
    },
    {
     "name": "tiff34",
@@ -266,16 +266,16 @@
     "value": 18
    },
    {
+    "name": "habbo-160-3",
+    "value": 16
+   },
+   {
     "name": "fixy94",
     "value": 15
    },
    {
     "name": "VA2S",
     "value": 15
-   },
-   {
-    "name": "habbo-160-3",
-    "value": 13
    },
    {
     "name": "Hectorr",
@@ -298,16 +298,16 @@
     "value": 11
    },
    {
+    "name": "Edri",
+    "value": 10
+   },
+   {
     "name": "Fleur-IRIS",
     "value": 10
    },
    {
     "name": "Proxymore",
     "value": 10
-   },
-   {
-    "name": "Edri",
-    "value": 9
    },
    {
     "name": "LorenzoVisconti",
@@ -427,7 +427,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 5289
+    "value": 5293
    },
    {
     "name": "habbo-160-3",
@@ -656,16 +656,16 @@
     "value": 326
    },
    {
+    "name": "NOCARDIO",
+    "value": 310
+   },
+   {
     "name": "Hectorr",
     "value": 307
    },
    {
-    "name": "NOCARDIO",
-    "value": 307
-   },
-   {
     "name": "Pantheon_",
-    "value": 295
+    "value": 299
    },
    {
     "name": "BiBiCHarBo",
@@ -792,12 +792,12 @@
     "value": 38
    },
    {
-    "name": "Liberty.City",
+    "name": "Edri",
     "value": 33
    },
    {
-    "name": "Edri",
-    "value": 32
+    "name": "Liberty.City",
+    "value": 33
    },
    {
     "name": "L-Hood",
