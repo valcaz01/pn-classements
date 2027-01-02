@@ -15,12 +15,12 @@ NOTICE = "/t908-gerer-les-groupes-forum-et-habbo"
 PAGE = re.compile(r"/t908(?:p\d+)?-gerer-les-groupes-forum-et-habbo")
 FLASH = re.compile(r"/t([1-9]\d*)-[A-Za-z0-9_-]+")
 BADGES = {
-    "Gradé débutant": "https://i.picrd.com/images/smbNpyQQMcZ.png",
+    "Gradé débutant": "https://i.servimg.com/u/f29/18/47/64/19/05-gra10.png",
     "Gradé intermédiaire": "https://i.servimg.com/u/f29/18/47/64/19/06-gra10.png",
-    "Gradé confirmé": "https://i.picrd.com/images/we915zq9AjN.png",
-    "Haut gradé": "https://i.picrd.com/images/Udrq8GmnDlR.png",
-    "Supervision": "https://i.picrd.com/images/sAuWAhpht2k.png",
-    "Direction": "https://i.picrd.com/images/L8ikDgOxYNY.png",
+    "Gradé confirmé": "https://i.servimg.com/u/f29/18/47/64/19/07-gra10.png",
+    "Haut gradé": "https://i.servimg.com/u/f29/18/47/64/19/08-hau10.png",
+    "Supervision": "https://i.servimg.com/u/f29/18/47/64/19/09-sup10.png",
+    "Direction": "https://i.servimg.com/u/f29/18/47/64/19/10-dir10.png",
 }
 LOG = logging.getLogger("pn.rangs")
 
