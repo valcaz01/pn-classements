@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T09:52:06+00:00",
+ "updated": "2027-01-02T09:58:04+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -338,6 +338,10 @@
     "value": 6
    },
    {
+    "name": "NOCARDIO",
+    "value": 6
+   },
+   {
     "name": "UriAile1100",
     "value": 6
    },
@@ -382,10 +386,6 @@
     "value": 4
    },
    {
-    "name": "NOCARDIO",
-    "value": 4
-   },
-   {
     "name": ".Dylan.",
     "value": 3
    },
@@ -427,7 +427,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 5293
+    "value": 5294
    },
    {
     "name": "habbo-160-3",
@@ -657,7 +657,7 @@
    },
    {
     "name": "NOCARDIO",
-    "value": 310
+    "value": 313
    },
    {
     "name": "Hectorr",
@@ -665,7 +665,7 @@
    },
    {
     "name": "Pantheon_",
-    "value": 299
+    "value": 300
    },
    {
     "name": "BiBiCHarBo",
