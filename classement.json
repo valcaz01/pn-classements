@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T16:58:06+00:00",
+ "updated": "2027-01-02T17:04:05+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -100,12 +100,12 @@
     "value": 103
    },
    {
-    "name": "Padre",
-    "value": 97
+    "name": "Hectorr",
+    "value": 99
    },
    {
-    "name": "Hectorr",
-    "value": 96
+    "name": "Padre",
+    "value": 97
    },
    {
     "name": "halos34",
@@ -258,6 +258,10 @@
     "value": 24
    },
    {
+    "name": "Hectorr",
+    "value": 20
+   },
+   {
     "name": "ydob",
     "value": 20
    },
@@ -275,10 +279,6 @@
    },
    {
     "name": "fixy94",
-    "value": 17
-   },
-   {
-    "name": "Hectorr",
     "value": 17
    },
    {
@@ -310,6 +310,10 @@
     "value": 10
    },
    {
+    "name": "NOCARDIO",
+    "value": 10
+   },
+   {
     "name": "Proxymore",
     "value": 10
    },
@@ -320,10 +324,6 @@
    {
     "name": "xX_Reiina_Xx",
     "value": 9
-   },
-   {
-    "name": "NOCARDIO",
-    "value": 8
    },
    {
     "name": "-Kaweed",
@@ -479,7 +479,7 @@
    },
    {
     "name": "kouage32",
-    "value": 2332
+    "value": 2338
    },
    {
     "name": "Zebigboss13140",
@@ -625,7 +625,7 @@
    },
    {
     "name": "kouage32",
-    "value": 827
+    "value": 833
    },
    {
     "name": "dadou07",
@@ -641,7 +641,7 @@
    },
    {
     "name": "NOCARDIO",
-    "value": 463
+    "value": 467
    },
    {
     "name": "Fleur-IRIS",
@@ -709,7 +709,7 @@
    },
    {
     "name": "flulaluxx",
-    "value": 157
+    "value": 163
    },
    {
     "name": "ydob",
@@ -737,7 +737,7 @@
    },
    {
     "name": "SangoKush",
-    "value": 102
+    "value": 103
    },
    {
     "name": "YliesQuartz",
