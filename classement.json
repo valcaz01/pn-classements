@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T08:22:05+00:00",
+ "updated": "2027-01-02T08:28:02+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -113,7 +113,7 @@
    },
    {
     "name": "VA2S",
-    "value": 82
+    "value": 83
    },
    {
     "name": "Systex",
@@ -271,7 +271,7 @@
    },
    {
     "name": "VA2S",
-    "value": 14
+    "value": 15
    },
    {
     "name": "habbo-160-3",
@@ -499,7 +499,7 @@
    },
    {
     "name": "VA2S",
-    "value": 1808
+    "value": 1811
    },
    {
     "name": "Shizuku",
@@ -713,7 +713,7 @@
    },
    {
     "name": "VA2S",
-    "value": 146
+    "value": 149
    },
    {
     "name": "-Kaweed",
@@ -768,16 +768,16 @@
     "value": 43
    },
    {
+    "name": ":::A:::UNICORN",
+    "value": 42
+   },
+   {
     "name": "CoreyTaylor",
     "value": 42
    },
    {
     "name": "O-Deimos",
     "value": 42
-   },
-   {
-    "name": ":::A:::UNICORN",
-    "value": 40
    },
    {
     "name": "Astreu",
