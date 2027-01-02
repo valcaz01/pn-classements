@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-02T00:48:31+00:00",
+ "updated": "2027-01-02T00:54:32+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
    {
     "name": "tiff34",
-    "value": 338
+    "value": 341
    },
    {
     "name": "dadou07",
@@ -29,7 +29,7 @@
    },
    {
     "name": "Richesse",
-    "value": 229
+    "value": 231
    },
    {
     "name": "charlie-XCX123",
@@ -214,16 +214,16 @@
     "value": 48
    },
    {
-    "name": "dadou07",
-    "value": 44
-   },
-   {
     "name": "Richesse",
-    "value": 43
+    "value": 45
    },
    {
     "name": "tiff34",
-    "value": 42
+    "value": 45
+   },
+   {
+    "name": "dadou07",
+    "value": 44
    },
    {
     "name": "apo4020",
