@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T14:39:03+00:00",
+ "updated": "2027-01-02T14:45:03+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -57,7 +57,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 160
+    "value": 162
    },
    {
     "name": ".:Maye05:.",
@@ -88,11 +88,11 @@
     "value": 132
    },
    {
-    "name": "Astreu",
-    "value": 122
+    "name": "Lovepanda",
+    "value": 126
    },
    {
-    "name": "Lovepanda",
+    "name": "Astreu",
     "value": 122
    },
    {
@@ -231,7 +231,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 37
+    "value": 39
    },
    {
     "name": "BiBiCHarBo",
@@ -270,6 +270,10 @@
     "value": 18
    },
    {
+    "name": "Lovepanda",
+    "value": 18
+   },
+   {
     "name": "fixy94",
     "value": 17
    },
@@ -280,10 +284,6 @@
    {
     "name": "VA2S",
     "value": 15
-   },
-   {
-    "name": "Lovepanda",
-    "value": 14
    },
    {
     "name": ".Libellule",
