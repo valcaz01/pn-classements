@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T18:10:02+00:00",
+ "updated": "2027-01-02T18:16:04+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -185,7 +185,7 @@
    },
    {
     "name": "xX_Reiina_Xx",
-    "value": 44
+    "value": 46
    },
    {
     "name": "---Jayden---",
@@ -302,6 +302,10 @@
     "value": 11
    },
    {
+    "name": "xX_Reiina_Xx",
+    "value": 11
+   },
+   {
     "name": "Edri",
     "value": 10
    },
@@ -319,10 +323,6 @@
    },
    {
     "name": "LorenzoVisconti",
-    "value": 9
-   },
-   {
-    "name": "xX_Reiina_Xx",
     "value": 9
    },
    {
@@ -411,7 +411,7 @@
   "total": [
    {
     "name": "andrew16a",
-    "value": 8297
+    "value": 8303
    },
    {
     "name": "Juni_",
@@ -479,7 +479,7 @@
    },
    {
     "name": "kouage32",
-    "value": 2391
+    "value": 2396
    },
    {
     "name": "Zebigboss13140",
@@ -551,7 +551,7 @@
    },
    {
     "name": "juju141nam",
-    "value": 1198
+    "value": 1203
    },
    {
     "name": "habbo22t",
@@ -617,7 +617,7 @@
    },
    {
     "name": "andrew16a",
-    "value": 1235
+    "value": 1241
    },
    {
     "name": "apo4020",
@@ -625,7 +625,7 @@
    },
    {
     "name": "kouage32",
-    "value": 886
+    "value": 891
    },
    {
     "name": "dadou07",
@@ -680,16 +680,16 @@
     "value": 233
    },
    {
+    "name": "flulaluxx",
+    "value": 204
+   },
+   {
     "name": "UriAile1100",
     "value": 204
    },
    {
     "name": ".Libellule",
     "value": 203
-   },
-   {
-    "name": "flulaluxx",
-    "value": 199
    },
    {
     "name": "tiff34",
@@ -717,19 +717,19 @@
    },
    {
     "name": "juju141nam",
-    "value": 149
+    "value": 154
+   },
+   {
+    "name": "SangoKush",
+    "value": 153
    },
    {
     "name": "Richesse",
     "value": 149
    },
    {
-    "name": "SangoKush",
-    "value": 147
-   },
-   {
     "name": "Soumgm14",
-    "value": 119
+    "value": 124
    },
    {
     "name": "-Kaweed",
@@ -804,12 +804,12 @@
     "value": 38
    },
    {
-    "name": "Piingouin.",
+    "name": "Kaeronklsk",
     "value": 34
    },
    {
-    "name": "Edri",
-    "value": 33
+    "name": "Piingouin.",
+    "value": 34
    }
   ]
  }
