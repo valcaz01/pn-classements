@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T08:28:02+00:00",
+ "updated": "2027-01-02T08:34:05+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -499,7 +499,7 @@
    },
    {
     "name": "VA2S",
-    "value": 1811
+    "value": 1816
    },
    {
     "name": "Shizuku",
@@ -708,11 +708,11 @@
     "value": 155
    },
    {
-    "name": "Richesse",
-    "value": 149
+    "name": "VA2S",
+    "value": 154
    },
    {
-    "name": "VA2S",
+    "name": "Richesse",
     "value": 149
    },
    {
@@ -764,12 +764,12 @@
     "value": 56
    },
    {
-    "name": "p@chk@",
+    "name": ":::A:::UNICORN",
     "value": 43
    },
    {
-    "name": ":::A:::UNICORN",
-    "value": 42
+    "name": "p@chk@",
+    "value": 43
    },
    {
     "name": "CoreyTaylor",
