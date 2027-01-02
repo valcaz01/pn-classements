@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-02T15:39:05+00:00",
+ "updated": "2027-01-02T15:45:03+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
    {
     "name": "tiff34",
-    "value": 346
+    "value": 347
    },
    {
     "name": "dadou07",
@@ -161,7 +161,7 @@
    },
    {
     "name": "kouage32",
-    "value": 54
+    "value": 55
    },
    {
     "name": "fym",
@@ -215,7 +215,7 @@
    },
    {
     "name": "tiff34",
-    "value": 50
+    "value": 51
    },
    {
     "name": "Richesse",
@@ -255,7 +255,7 @@
    },
    {
     "name": "kouage32",
-    "value": 22
+    "value": 23
    },
    {
     "name": "ydob",
@@ -471,7 +471,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 2947
+    "value": 2953
    },
    {
     "name": "Proxymore",
@@ -483,7 +483,7 @@
    },
    {
     "name": "kouage32",
-    "value": 2262
+    "value": 2268
    },
    {
     "name": "Mr.Dino",
@@ -566,12 +566,12 @@
     "value": 1014
    },
    {
-    "name": "elena6868",
-    "value": 970
+    "name": "Loopita",
+    "value": 971
    },
    {
-    "name": "Loopita",
-    "value": 966
+    "name": "elena6868",
+    "value": 970
    },
    {
     "name": "Astreu",
@@ -625,7 +625,7 @@
    },
    {
     "name": "kouage32",
-    "value": 757
+    "value": 763
    },
    {
     "name": "dadou07",
@@ -633,7 +633,7 @@
    },
    {
     "name": "thomas09249",
-    "value": 585
+    "value": 591
    },
    {
     "name": "-Massimo-",
@@ -676,16 +676,16 @@
     "value": 275
    },
    {
+    "name": "Loopita",
+    "value": 205
+   },
+   {
     "name": "UriAile1100",
     "value": 204
    },
    {
     "name": ".Libellule",
     "value": 203
-   },
-   {
-    "name": "Loopita",
-    "value": 200
    },
    {
     "name": "tiff34",
@@ -733,7 +733,7 @@
    },
    {
     "name": "flulaluxx",
-    "value": 96
+    "value": 101
    },
    {
     "name": "YliesQuartz",
