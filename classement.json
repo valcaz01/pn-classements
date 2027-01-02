@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T11:16:06+00:00",
+ "updated": "2027-01-02T11:22:06+00:00",
  "week_start": "2026-12-28",
  "xp": {
   "total": [
@@ -13,7 +13,7 @@
    },
    {
     "name": "BiBiCHarBo",
-    "value": 294
+    "value": 298
    },
    {
     "name": "andrew16a",
@@ -141,7 +141,7 @@
    },
    {
     "name": "gotica",
-    "value": 65
+    "value": 67
    },
    {
     "name": "girly12",
@@ -230,12 +230,12 @@
     "value": 38
    },
    {
-    "name": "thomas09249",
-    "value": 30
+    "name": "BiBiCHarBo",
+    "value": 33
    },
    {
-    "name": "BiBiCHarBo",
-    "value": 29
+    "name": "thomas09249",
+    "value": 30
    },
    {
     "name": "L.Chevalier30",
@@ -354,6 +354,10 @@
     "value": 5
    },
    {
+    "name": "gotica",
+    "value": 5
+   },
+   {
     "name": "juju141nam",
     "value": 5
    },
@@ -387,10 +391,6 @@
    },
    {
     "name": ".Dylan.",
-    "value": 3
-   },
-   {
-    "name": "gotica",
     "value": 3
    },
    {
